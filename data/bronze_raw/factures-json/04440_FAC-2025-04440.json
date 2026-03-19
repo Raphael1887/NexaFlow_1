@@ -1,0 +1,135 @@
+{
+  "_id": "1985ce581f1a4769b391fb4f5bc167c8",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04440",
+    "fac_key": "FAC-2025-04440--16f1e4a884d0",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-19T00:38:31Z",
+    "Montant_TTC": 14683.86,
+    "Montant_HT": 13348.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "277144609"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "573714786"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T01:11:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 297
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T01:11:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-21T06:56:00Z",
+      "date_enregistrement": "2025-05-21T06:56:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-19T01:39:31Z",
+        "date_fin": "2025-05-20T06:57:41Z",
+        "duree_traitement_sec": 105490,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-20T06:57:41Z",
+        "date_fin": "2025-05-21T06:56:00Z",
+        "duree_traitement_sec": 86299,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-21T06:56:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-24T00:51:31Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-19T00:38:39Z",
+    "date_maj_technique": "2025-05-24T16:57:55Z",
+    "trace_id": "42b603e3-8f12-49c2-840f-0d2dd1ee541b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 198526,
+    "depassement_sla": false,
+    "score_confiance": 0.567,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-20T16:38:31Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-19T04:38:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL"
+}

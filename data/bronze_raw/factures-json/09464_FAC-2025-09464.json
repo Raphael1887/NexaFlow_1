@@ -1,0 +1,134 @@
+{
+  "_id": "5186c6b8b91a4ac1820bc87348240b46",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09464",
+    "fac_key": "FAC-2025-09464--10046415605a",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-12T15:54:57Z",
+    "Montant_TTC": 20687.46,
+    "Montant_HT": 19608.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "014601581"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "757108592"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-12T16:53:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 223
+      }
+    ],
+    "date_derniere_decision": "2025-10-12T16:53:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-15T12:20:13Z",
+      "date_enregistrement": "2025-10-15T12:20:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-12T17:23:57Z",
+        "date_fin": "2025-10-13T05:04:52Z",
+        "duree_traitement_sec": 42055,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-13T05:04:52Z",
+        "date_fin": "2025-10-14T06:29:28Z",
+        "duree_traitement_sec": 91476,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-14T06:29:28Z",
+        "date_fin": "2025-10-15T12:20:13Z",
+        "duree_traitement_sec": 107445,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-15T12:20:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-17T15:41:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 2440.3,
+      "montant_ligne_ht": 4721.13,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.6,
+      "prix_unitaire_ht": 3679.97,
+      "montant_ligne_ht": 14887.84,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-12T15:55:02Z",
+    "date_maj_technique": "2025-10-31T22:12:03Z",
+    "trace_id": "fd336f51-1c80-4219-81da-4f2a86f57177",
+    "correlation_id": "fc6a6844-95c7-4971-b6aa-f9610001063d"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

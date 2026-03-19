@@ -1,0 +1,164 @@
+{
+  "_id": "2c9ac2310417417bb6a58afc12714f15",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06928",
+    "fac_key": "FAC-2025-06928--bff12045e62e",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-19T03:43:03Z",
+    "Montant_TTC": 15465.54,
+    "Montant_HT": 12887.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "217024873"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "766016562"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-19T03:59:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 295
+      }
+    ],
+    "date_derniere_decision": "2025-01-19T03:59:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-20T19:49:13Z",
+      "date_enregistrement": "2025-01-20T19:49:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-19T04:00:03Z",
+        "date_fin": "2025-01-19T11:54:44Z",
+        "duree_traitement_sec": 28481,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-19T11:54:44Z",
+        "date_fin": "2025-01-20T19:49:13Z",
+        "duree_traitement_sec": 114869,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-20T19:49:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-22T21:00:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.09,
+      "prix_unitaire_ht": 490.36,
+      "montant_ligne_ht": 904.72,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.4,
+      "prix_unitaire_ht": 8060.11,
+      "montant_ligne_ht": 11983.23,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-19T03:43:26Z",
+    "date_maj_technique": "2025-01-26T17:27:22Z",
+    "trace_id": "4c042098-76b6-4cee-a4fc-725e7fdd8382",
+    "correlation_id": "e7c2ec93-c0af-430f-895e-7872e3b23482"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1638145,
+    "depassement_sla": true,
+    "score_confiance": 0.567,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-20T00:43:03Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-20T02:43:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-815",
+    "contrat_ref": "CTR-154618",
+    "commande_ref": "CMD-563367"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

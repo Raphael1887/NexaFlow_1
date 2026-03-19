@@ -1,0 +1,121 @@
+{
+  "_id": "c34d781420dd4a729bc7e9613cae916b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02202",
+    "fac_key": "FAC-2025-02202--63f37f43ec0c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-03T20:42:27Z",
+    "Montant_TTC": 12510.42,
+    "Montant_HT": 12510.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "506883569"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "925791114"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-03T21:26:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 224
+      }
+    ],
+    "date_derniere_decision": "2025-04-03T21:26:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-06T05:28:30Z",
+      "date_enregistrement": "2025-04-06T05:28:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-03T21:29:27Z",
+        "date_fin": "2025-04-05T06:00:42Z",
+        "duree_traitement_sec": 117075,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-05T06:00:42Z",
+        "date_fin": "2025-04-06T05:28:30Z",
+        "duree_traitement_sec": 84468,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-06T05:28:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-08T14:58:29Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-23703"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 1.75,
+      "prix_unitaire_ht": 4872.84,
+      "montant_ligne_ht": 12510.42,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1675170,
+    "depassement_sla": true,
+    "score_confiance": 0.693,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-02202"
+}

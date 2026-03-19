@@ -1,0 +1,177 @@
+{
+  "_id": "e52c0d58a1604c2388a7ecf4bda3f40d",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-11845",
+    "fac_key": "FAC-2025-11845--2981fbc4f8bb",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-17T10:45:14Z",
+    "Montant_TTC": 9346.2,
+    "Montant_HT": 7788.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "129456718"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "089196296"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-17T11:05:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 595
+      }
+    ],
+    "date_derniere_decision": "2025-10-17T11:05:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-22T03:12:27Z",
+      "date_enregistrement": "2025-10-22T03:12:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-17T11:14:14Z",
+        "date_fin": "2025-10-19T09:43:55Z",
+        "duree_traitement_sec": 167381,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T09:43:55Z",
+        "date_fin": "2025-10-20T21:24:08Z",
+        "duree_traitement_sec": 128413,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-20T21:24:08Z",
+        "date_fin": "2025-10-22T03:12:27Z",
+        "duree_traitement_sec": 107299,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-22T03:12:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-23T04:49:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 6.31,
+      "prix_unitaire_ht": 252.16,
+      "montant_ligne_ht": 1155.58,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.8,
+      "prix_unitaire_ht": 99.68,
+      "montant_ligne_ht": 396.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 2.99,
+      "prix_unitaire_ht": 1541.43,
+      "montant_ligne_ht": 6236.02,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-17T10:45:21Z",
+    "date_maj_technique": "2025-10-31T09:29:55Z",
+    "trace_id": "935436f9-f0f7-4132-8bae-16b767d95d0b",
+    "correlation_id": "9848ef8e-77a3-4dc8-b702-2daaad19f95c"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-17T10:45:14Z",
+    "updated_at": "2025-10-20T16:00:14Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-18T05:45:14Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-19T02:45:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-19T13:45:14Z"
+    }
+  ],
+  "fac_id": "FAC-2025-11845",
+  "fac_key": "FAC-2025-11845--2981fbc4f8bb",
+  "fac_type": "O2C",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": true,
+  "fac_sdate": "2025-10-17T10:45:14Z",
+  "montant_ttc": 9346.2,
+  "montant_ht": 7788.5,
+  "emetteur_nom": "Delta Logistics",
+  "emetteur_siren": "129456718",
+  "recepteur_nom": "Hexa Logistics",
+  "recepteur_siren": "089196296"
+}

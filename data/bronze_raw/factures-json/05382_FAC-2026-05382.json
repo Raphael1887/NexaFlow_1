@@ -1,0 +1,137 @@
+{
+  "_id": "9a0678e813144137b545562c6652cde6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05382",
+    "fac_key": "FAC-2026-05382--1820c3e9ceb9",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-02T07:29:59Z",
+    "Montant_TTC": 23135.92,
+    "Montant_HT": 23135.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "279840336"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "332456072"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-02T08:06:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 539
+      }
+    ],
+    "date_derniere_decision": "2026-01-02T08:06:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-06T01:05:34Z",
+      "date_enregistrement": "2026-01-06T01:05:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-02T08:13:59Z",
+        "date_fin": "2026-01-02T17:49:28Z",
+        "duree_traitement_sec": 34529,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-02T17:49:28Z",
+        "date_fin": "2026-01-04T07:56:44Z",
+        "duree_traitement_sec": 137236,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-04T07:56:44Z",
+        "date_fin": "2026-01-06T01:05:34Z",
+        "duree_traitement_sec": 148130,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-06T01:05:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-07T03:41:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.0,
+      "prix_unitaire_ht": 3496.57,
+      "montant_ligne_ht": 14022.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.83,
+      "prix_unitaire_ht": 269.77,
+      "montant_ligne_ht": 1120.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.54,
+      "prix_unitaire_ht": 3909.39,
+      "montant_ligne_ht": 7992.83,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-02T07:30:13Z",
+    "date_maj_technique": "2026-01-05T23:58:41Z",
+    "trace_id": "267a7ec9-4f1a-468c-ac8c-8ddd25f02581",
+    "correlation_id": "eb28a59c-f834-459f-ac29-9e03fdfa9a09"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  }
+}

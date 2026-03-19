@@ -1,0 +1,158 @@
+{
+  "_id": "44cd29c002c7447d8e33e44b5f5da305",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00566",
+    "fac_key": "FAC-2025-00566--80305b64f22a",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-24T09:10:41Z",
+    "Montant_TTC": 10021.72,
+    "Montant_HT": 10021.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "847739202"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "407319718"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-24T09:11:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 133
+      }
+    ],
+    "date_derniere_decision": "2025-01-24T09:11:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-27T11:02:37Z",
+      "date_enregistrement": "2025-01-27T11:02:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-24T09:36:41Z",
+        "date_fin": "2025-01-25T14:34:39Z",
+        "duree_traitement_sec": 104278,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-25T14:34:39Z",
+        "date_fin": "2025-01-27T11:02:37Z",
+        "duree_traitement_sec": 160078,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-27T11:02:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-28T18:47:27Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.29,
+      "prix_unitaire_ht": 1030.76,
+      "montant_ligne_ht": 3393.84,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.49,
+      "prix_unitaire_ht": 653.17,
+      "montant_ligne_ht": 1611.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.44,
+      "prix_unitaire_ht": 1580.15,
+      "montant_ligne_ht": 5016.71,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-24T09:11:04Z",
+    "date_maj_technique": "2025-02-05T12:05:33Z",
+    "trace_id": "c585ef1f-5066-4626-82d8-845687ecb1e4",
+    "correlation_id": "fe62aefa-1825-4723-8a34-9cc9bcf9ed46"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-24T09:10:41Z",
+    "updated_at": "2025-02-02T09:57:41Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-25T12:10:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-24T13:10:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-24T22:10:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

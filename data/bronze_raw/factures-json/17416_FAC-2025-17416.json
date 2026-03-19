@@ -1,0 +1,119 @@
+{
+  "_id": "5cbea8d9ac0746deaba286d1dd65fdf6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17416",
+    "fac_key": "FAC-2025-17416--86d7f9763024",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-23T09:54:58Z",
+    "Montant_TTC": 11576.47,
+    "Montant_HT": 11576.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "896258432"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "208199008"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-23T10:22:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 860
+      }
+    ],
+    "date_derniere_decision": "2025-05-23T10:22:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-24T14:06:36Z",
+      "date_enregistrement": "2025-05-24T14:06:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-23T10:31:58Z",
+        "date_fin": "2025-05-23T15:43:43Z",
+        "duree_traitement_sec": 18705,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-23T15:43:43Z",
+        "date_fin": "2025-05-23T17:49:29Z",
+        "duree_traitement_sec": 7546,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-23T17:49:29Z",
+        "date_fin": "2025-05-24T14:06:36Z",
+        "duree_traitement_sec": 73027,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-24T14:06:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-26T12:08:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.75,
+      "prix_unitaire_ht": 936.32,
+      "montant_ligne_ht": 1923.54,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.94,
+      "prix_unitaire_ht": 9401.75,
+      "montant_ligne_ht": 9652.93,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "source": "PORTAIL"
+}

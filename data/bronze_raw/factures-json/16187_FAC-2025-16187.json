@@ -1,0 +1,152 @@
+{
+  "_id": "d4bc312be33143e5a731e0476eb1317c",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-16187",
+    "fac_key": "FAC-2025-16187--8e194b7bc661",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-22T04:06:46Z",
+    "Montant_TTC": 16172.32,
+    "Montant_HT": 16172.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "405284423"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "537341187"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-22T04:30:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 451
+      }
+    ],
+    "date_derniere_decision": "2025-07-22T04:30:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-25T06:32:40Z",
+      "date_enregistrement": "2025-07-25T06:32:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-22T04:45:46Z",
+        "date_fin": "2025-07-23T18:43:00Z",
+        "duree_traitement_sec": 136634,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-23T18:43:00Z",
+        "date_fin": "2025-07-24T15:39:40Z",
+        "duree_traitement_sec": 75400,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-24T15:39:40Z",
+        "date_fin": "2025-07-25T06:32:40Z",
+        "duree_traitement_sec": 53580,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-25T06:32:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-26T04:09:32Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.81,
+      "prix_unitaire_ht": 3265.63,
+      "montant_ligne_ht": 16172.32,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-22T04:07:09Z",
+    "date_maj_technique": "2025-08-02T14:53:16Z",
+    "trace_id": "9da3532d-5955-48b3-84bf-34f6619d71ee",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-24T14:06:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-24T13:06:46Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-24T17:06:46Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-16187",
+    "invoiceDate": "2025-07-22T04:06:46Z",
+    "issuerName": "Hexa Groupe"
+  }
+}

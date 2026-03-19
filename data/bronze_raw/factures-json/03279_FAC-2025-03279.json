@@ -1,0 +1,88 @@
+{
+  "_id": "27cba0bb62c74814a1b2e2ed0c5b8352",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03279",
+    "fac_key": "FAC-2025-03279--74b205d2190b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-18T01:24:06Z",
+    "Montant_TTC": 19461.23,
+    "Montant_HT": 16217.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "142154716"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "399278378"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-18T02:14:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 644
+      },
+      {
+        "date_retour": "2025-04-18T05:03:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 458
+      },
+      {
+        "date_retour": "2025-04-18T07:55:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 534
+      }
+    ],
+    "date_derniere_decision": "2025-04-18T07:55:06Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.64,
+      "prix_unitaire_ht": 7965.26,
+      "montant_ligne_ht": 16217.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-18T01:24:13Z",
+    "date_maj_technique": "2025-04-24T20:11:27Z",
+    "trace_id": "1cdb9e36-15dc-45d6-a1c4-ee231c051266",
+    "correlation_id": "c0360fc8-a0a7-4017-a4f5-21b51912279c"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 954555,
+    "depassement_sla": true,
+    "score_confiance": 0.849,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

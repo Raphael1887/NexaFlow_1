@@ -1,0 +1,152 @@
+{
+  "_id": "20d36a32ef884002a6d2cf601e1e1eb4",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08373",
+    "fac_key": "FAC-2025-08373--38d60bdfc511",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-07T18:43:57Z",
+    "Montant_TTC": 20715.38,
+    "Montant_HT": 18832.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "595047263"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "484445547"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-07T18:58:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 465
+      }
+    ],
+    "date_derniere_decision": "2025-05-07T18:58:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-10T15:41:14Z",
+      "date_enregistrement": "2025-05-10T15:41:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-07T19:13:57Z",
+        "date_fin": "2025-05-09T10:07:58Z",
+        "duree_traitement_sec": 140041,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-09T10:07:58Z",
+        "date_fin": "2025-05-10T06:30:06Z",
+        "duree_traitement_sec": 73328,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-10T06:30:06Z",
+        "date_fin": "2025-05-10T15:41:14Z",
+        "duree_traitement_sec": 33068,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-10T15:41:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-13T09:42:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 1285.72,
+      "montant_ligne_ht": 1860.27,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.86,
+      "prix_unitaire_ht": 2455.89,
+      "montant_ligne_ht": 11799.92,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.62,
+      "prix_unitaire_ht": 3040.87,
+      "montant_ligne_ht": 5171.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-07T18:44:06Z",
+    "date_maj_technique": "2025-05-13T05:56:38Z",
+    "trace_id": "cfc77a27-687a-4693-b885-2938d770ecbb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "source": "API"
+}

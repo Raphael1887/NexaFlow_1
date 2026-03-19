@@ -1,0 +1,166 @@
+{
+  "_id": "fb8ad04e543349538301222eee89b158",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03349",
+    "fac_key": "FAC-2025-03349--d6bc6e13ae52",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-06T13:49:40Z",
+    "Montant_TTC": 22412.27,
+    "Montant_HT": 21243.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "822556847"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-06T13:52:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 291
+      }
+    ],
+    "date_derniere_decision": "2025-02-06T13:52:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-08T13:14:00Z",
+      "date_enregistrement": "2025-02-08T13:14:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-06T13:55:40Z",
+        "date_fin": "2025-02-07T23:26:35Z",
+        "duree_traitement_sec": 120655,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-07T23:26:35Z",
+        "date_fin": "2025-02-08T13:14:00Z",
+        "duree_traitement_sec": 49645,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-08T13:14:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-10T08:05:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-13662"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.59,
+      "prix_unitaire_ht": 2568.18,
+      "montant_ligne_ht": 12255.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.21,
+      "prix_unitaire_ht": 3565.59,
+      "montant_ligne_ht": 3927.13,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.63,
+      "prix_unitaire_ht": 474.38,
+      "montant_ligne_ht": 1606.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 566.39,
+      "montant_ligne_ht": 2181.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 19.43,
+      "prix_unitaire_ht": 406.44,
+      "montant_ligne_ht": 1272.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-06T13:49:49Z",
+    "date_maj_technique": "2025-02-25T01:50:59Z",
+    "trace_id": "839a2679-9f59-45bc-8aab-defdf5b2ee0e",
+    "correlation_id": "82080d1e-5dff-4641-9267-28b4f191089d"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-06T13:49:40Z",
+    "updated_at": "2025-02-14T18:53:40Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-07T11:49:40Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-09T06:49:40Z"
+    }
+  ]
+}

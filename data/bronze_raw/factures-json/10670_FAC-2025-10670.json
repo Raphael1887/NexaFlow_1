@@ -1,0 +1,137 @@
+{
+  "_id": "4ed74f0a05ed432698457f45cd3728b7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10670",
+    "fac_key": "FAC-2025-10670--d078e117a5ee",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-15T22:48:53Z",
+    "Montant_TTC": 4057.1,
+    "Montant_HT": 3688.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "384678963"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "060314595"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-15T23:42:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 878
+      }
+    ],
+    "date_derniere_decision": "2025-09-15T23:42:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-19T12:25:49Z",
+      "date_enregistrement": "2025-09-19T12:25:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-16T00:03:53Z",
+        "date_fin": "2025-09-17T17:47:38Z",
+        "duree_traitement_sec": 150225,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-17T17:47:38Z",
+        "date_fin": "2025-09-18T22:11:03Z",
+        "duree_traitement_sec": 102205,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-18T22:11:03Z",
+        "date_fin": "2025-09-19T12:25:49Z",
+        "duree_traitement_sec": 51286,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-19T12:25:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-22T00:05:21Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.78,
+      "prix_unitaire_ht": 1302.55,
+      "montant_ligne_ht": 3688.27,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1772524,
+    "depassement_sla": true,
+    "score_confiance": 0.594,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-16T15:48:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-16T08:48:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-18T04:48:53Z"
+    }
+  ]
+}

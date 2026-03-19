@@ -1,0 +1,190 @@
+{
+  "_id": "ee7b1cadfc3845df90c7ecea8a7d2ad6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07091",
+    "fac_key": "FAC-2025-07091--dc08b0265c5c",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-11T07:58:09Z",
+    "Montant_TTC": 18554.65,
+    "Montant_HT": 18554.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "659308787"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "748119392"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T08:53:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 345
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T08:53:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-15T08:49:51Z",
+      "date_enregistrement": "2025-07-15T08:49:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T09:03:09Z",
+        "date_fin": "2025-07-13T02:31:13Z",
+        "duree_traitement_sec": 149284,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-13T02:31:13Z",
+        "date_fin": "2025-07-13T19:50:17Z",
+        "duree_traitement_sec": 62344,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-13T19:50:17Z",
+        "date_fin": "2025-07-15T08:49:51Z",
+        "duree_traitement_sec": 133174,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-15T08:49:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T11:33:08Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.31,
+      "prix_unitaire_ht": 541.22,
+      "montant_ligne_ht": 1390.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.69,
+      "prix_unitaire_ht": 772.73,
+      "montant_ligne_ht": 3262.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.95,
+      "prix_unitaire_ht": 358.98,
+      "montant_ligne_ht": 1468.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 12.96,
+      "prix_unitaire_ht": 81.5,
+      "montant_ligne_ht": 359.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 13.43,
+      "prix_unitaire_ht": 3506.66,
+      "montant_ligne_ht": 12072.72,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-11T07:58:24Z",
+    "date_maj_technique": "2025-07-22T03:01:03Z",
+    "trace_id": "5e0f1bf9-5356-4496-ab28-ea5d2a6c88e6",
+    "correlation_id": "46a26a17-66e4-42e6-864f-8c6ba8586b43"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 314356,
+    "depassement_sla": false,
+    "score_confiance": 0.914,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-11T11:58:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-14T06:58:09Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-836",
+    "contrat_ref": "CTR-226969",
+    "commande_ref": "CMD-315876"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

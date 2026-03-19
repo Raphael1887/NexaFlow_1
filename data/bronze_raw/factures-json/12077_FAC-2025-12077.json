@@ -1,0 +1,150 @@
+{
+  "_id": "fda8c552a43a4944bf887908bcb9462c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12077",
+    "fac_key": "FAC-2025-12077--18d68ad60b92",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-10T23:36:54Z",
+    "Montant_TTC": 20835.41,
+    "Montant_HT": 17362.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "864293554"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-11T00:20:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 545
+      }
+    ],
+    "date_derniere_decision": "2025-08-11T00:20:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-12T12:12:21Z",
+      "date_enregistrement": "2025-08-12T12:12:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-11T00:36:54Z",
+        "date_fin": "2025-08-12T08:35:09Z",
+        "duree_traitement_sec": 115095,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-12T08:35:09Z",
+        "date_fin": "2025-08-12T12:12:21Z",
+        "duree_traitement_sec": 13032,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-12T12:12:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-13T15:15:59Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-99340"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.95,
+      "prix_unitaire_ht": 1486.84,
+      "montant_ligne_ht": 3651.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.23,
+      "prix_unitaire_ht": 3280.56,
+      "montant_ligne_ht": 13710.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-10T23:37:12Z",
+    "date_maj_technique": "2025-08-30T19:11:58Z",
+    "trace_id": "597e0f3b-61e9-42c4-98dd-c8ed4bed98c3",
+    "correlation_id": "7dc5db42-63b4-4479-8084-c4f70f718607"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3914.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3164320,
+      "checksum": "9c66837be7d14d30924a61e3197d0185"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-13T22:36:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-11T17:36:54Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-12T09:36:54Z"
+    }
+  ],
+  "source": "GED"
+}

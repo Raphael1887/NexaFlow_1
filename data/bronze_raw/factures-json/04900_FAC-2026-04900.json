@@ -1,0 +1,145 @@
+{
+  "_id": "600eda4a21e4427e8dcc9222d73eaa96",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-04900",
+    "fac_key": "FAC-2026-04900--0a9c428d9482",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-05T07:41:49Z",
+    "Montant_TTC": 10996.08,
+    "Montant_HT": 10422.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "771896128"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "800865998"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-05T07:53:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 395
+      }
+    ],
+    "date_derniere_decision": "2026-03-05T07:53:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-08T20:28:03Z",
+      "date_enregistrement": "2026-03-08T20:28:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-05T08:03:49Z",
+        "date_fin": "2026-03-06T02:15:23Z",
+        "duree_traitement_sec": 65494,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-06T02:15:23Z",
+        "date_fin": "2026-03-07T17:11:23Z",
+        "duree_traitement_sec": 140160,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-07T17:11:23Z",
+        "date_fin": "2026-03-08T20:28:03Z",
+        "duree_traitement_sec": 98200,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-08T20:28:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-09T16:18:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.15,
+      "prix_unitaire_ht": 1379.81,
+      "montant_ligne_ht": 5099.26,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 2.3,
+      "prix_unitaire_ht": 633.26,
+      "montant_ligne_ht": 1657.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.09,
+      "prix_unitaire_ht": 766.3,
+      "montant_ligne_ht": 3666.28,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-05T07:41:57Z",
+    "date_maj_technique": "2026-03-19T15:46:01Z",
+    "trace_id": "32b0317d-772e-4d7b-9ff0-0a32e27d5931",
+    "correlation_id": "038e9368-d9e3-480f-b5e4-34f051f073e5"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 257505,
+    "depassement_sla": true,
+    "score_confiance": 0.765,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "source": "EMAIL"
+}

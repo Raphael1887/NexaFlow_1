@@ -1,0 +1,132 @@
+{
+  "_id": "30edb3056f3a49238507b9e9e8d6d905",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17131",
+    "fac_key": "FAC-2025-17131--a53e2a2ed138",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-18T06:44:05Z",
+    "Montant_TTC": 13434.78,
+    "Montant_HT": 12734.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "539013816"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "582485708"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-18T06:46:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 449
+      }
+    ],
+    "date_derniere_decision": "2025-06-18T06:46:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-20T06:30:17Z",
+      "date_enregistrement": "2025-06-20T06:30:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-18T06:55:05Z",
+        "date_fin": "2025-06-18T22:52:08Z",
+        "duree_traitement_sec": 57423,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T22:52:08Z",
+        "date_fin": "2025-06-20T06:30:17Z",
+        "duree_traitement_sec": 113889,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-20T06:30:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-22T11:22:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.55,
+      "prix_unitaire_ht": 252.84,
+      "montant_ligne_ht": 905.15,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.12,
+      "prix_unitaire_ht": 2628.88,
+      "montant_ligne_ht": 11829.24,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-409",
+    "contrat_ref": "CTR-199502",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

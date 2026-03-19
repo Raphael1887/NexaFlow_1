@@ -1,0 +1,150 @@
+{
+  "_id": "b34d71b495514d3497a9b11bf707bf2c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18913",
+    "fac_key": "FAC-2025-18913--8d032bce8106",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-19T02:13:23Z",
+    "Montant_TTC": 13461.19,
+    "Montant_HT": 11217.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "807143330"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-19T03:04:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 319
+      }
+    ],
+    "date_derniere_decision": "2025-07-19T03:04:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-22T15:59:56Z",
+      "date_enregistrement": "2025-07-22T15:59:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-19T03:34:23Z",
+        "date_fin": "2025-07-21T02:04:17Z",
+        "duree_traitement_sec": 167394,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-21T02:04:17Z",
+        "date_fin": "2025-07-22T15:59:56Z",
+        "duree_traitement_sec": 136539,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-22T15:59:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-23T15:49:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-18890"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.69,
+      "prix_unitaire_ht": 3757.34,
+      "montant_ligne_ht": 3975.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.84,
+      "prix_unitaire_ht": 2466.39,
+      "montant_ligne_ht": 7242.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-19T02:13:33Z",
+    "date_maj_technique": "2025-07-24T09:07:26Z",
+    "trace_id": "c917d3dc-c590-4caf-b7c3-2f139c4f391e",
+    "correlation_id": "75c09f34-29c2-4ce4-821e-b62bd1722493"
+  },
+  "kpi": {
+    "delai_total_sec": 1507983,
+    "depassement_sla": false,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-20T05:13:23Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-19T18:13:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-19T21:13:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "_id": "28e1faca7ab14265b03e6c6f8eace928",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12557",
+    "fac_key": "FAC-2025-12557--89191890c763",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-03T20:38:24Z",
+    "Montant_TTC": 791.71,
+    "Montant_HT": 719.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "014231104"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "451896228"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-03T21:27:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 855
+      },
+      {
+        "date_retour": "2025-08-04T00:11:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 591
+      }
+    ],
+    "date_derniere_decision": "2025-08-04T00:11:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.93,
+      "prix_unitaire_ht": 140.75,
+      "montant_ligne_ht": 440.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.7,
+      "prix_unitaire_ht": 99.28,
+      "montant_ligne_ht": 104.48,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 11.36,
+      "prix_unitaire_ht": 42.87,
+      "montant_ligne_ht": 174.61,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-03T20:38:24Z",
+    "updated_at": "2025-08-09T23:51:24Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-04T20:38:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-04T19:38:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-04T19:38:24Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-720",
+    "contrat_ref": "CTR-201331",
+    "commande_ref": "CMD-217989"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

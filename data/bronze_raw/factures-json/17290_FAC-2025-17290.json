@@ -1,0 +1,117 @@
+{
+  "_id": "858b94fb3b704b08b1f85f6a0a59227a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17290",
+    "fac_key": "FAC-2025-17290--934417daca9c",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-27T01:27:17Z",
+    "Montant_TTC": 10306.13,
+    "Montant_HT": 10306.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "976967127"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "479956901"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-27T02:24:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 61
+      }
+    ],
+    "date_derniere_decision": "2025-04-27T02:24:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-29T17:58:37Z",
+      "date_enregistrement": "2025-04-29T17:58:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-27T02:36:17Z",
+        "date_fin": "2025-04-27T15:12:23Z",
+        "duree_traitement_sec": 45366,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-27T15:12:23Z",
+        "date_fin": "2025-04-29T14:35:53Z",
+        "duree_traitement_sec": 170610,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-29T14:35:53Z",
+        "date_fin": "2025-04-29T17:58:37Z",
+        "duree_traitement_sec": 12164,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-29T17:58:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-02T10:31:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.88,
+      "prix_unitaire_ht": 2132.9,
+      "montant_ligne_ht": 10306.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-27T01:27:17Z",
+    "updated_at": "2025-05-03T06:46:17Z",
+    "events_count": 14
+  }
+}

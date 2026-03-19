@@ -1,0 +1,160 @@
+{
+  "_id": "1510efea3a4640188c5bb101a7079f41",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12096",
+    "fac_key": "FAC-2025-12096--12d4b59c8bbb",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-18T20:49:02Z",
+    "Montant_TTC": 4135.91,
+    "Montant_HT": 3446.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "296064535"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T21:43:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 849
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T21:43:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-21T03:33:54Z",
+      "date_enregistrement": "2025-10-21T03:33:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-18T22:12:02Z",
+        "date_fin": "2025-10-19T08:12:13Z",
+        "duree_traitement_sec": 36011,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T08:12:13Z",
+        "date_fin": "2025-10-19T11:22:59Z",
+        "duree_traitement_sec": 11446,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-19T11:22:59Z",
+        "date_fin": "2025-10-21T03:33:54Z",
+        "duree_traitement_sec": 144655,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-21T03:33:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-23T18:34:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.93,
+      "prix_unitaire_ht": 46.31,
+      "montant_ligne_ht": 122.86,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.56,
+      "prix_unitaire_ht": 246.62,
+      "montant_ligne_ht": 1206.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.56,
+      "prix_unitaire_ht": 137.9,
+      "montant_ligne_ht": 145.2,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.02,
+      "prix_unitaire_ht": 92.96,
+      "montant_ligne_ht": 386.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 1.15,
+      "prix_unitaire_ht": 403.18,
+      "montant_ligne_ht": 1585.39,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-18T20:49:02Z",
+    "updated_at": "2025-10-27T01:16:02Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL"
+}

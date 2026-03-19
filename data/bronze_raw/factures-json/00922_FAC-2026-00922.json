@@ -1,0 +1,191 @@
+{
+  "_id": "4ee9b90af89a4cf7bdb50f31f84e8436",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-00922",
+    "fac_key": "FAC-2026-00922--93b9e33a927e",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-18T09:19:39Z",
+    "Montant_TTC": 2011.42,
+    "Montant_HT": 1676.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "888444245"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "886453868"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-18T09:40:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 119
+      }
+    ],
+    "date_derniere_decision": "2026-01-18T09:40:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-20T09:44:24Z",
+      "date_enregistrement": "2026-01-20T09:44:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-18T10:09:39Z",
+        "date_fin": "2026-01-19T16:26:07Z",
+        "duree_traitement_sec": 108988,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-19T16:26:07Z",
+        "date_fin": "2026-01-20T09:44:24Z",
+        "duree_traitement_sec": 62297,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-20T09:44:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-21T15:54:56Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-11616"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.5,
+      "prix_unitaire_ht": 364.06,
+      "montant_ligne_ht": 1117.54,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 6.17,
+      "montant_ligne_ht": 14.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 91.88,
+      "montant_ligne_ht": 366.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.34,
+      "prix_unitaire_ht": 60.6,
+      "montant_ligne_ht": 178.12,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-18T09:20:08Z",
+    "date_maj_technique": "2026-01-25T20:20:58Z",
+    "trace_id": "4583222d-8bee-49c2-9b1c-1c078d54d176",
+    "correlation_id": "bf25660e-8a37-40f9-99eb-a560faf50d9a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2026-01-18T09:19:39Z",
+    "updated_at": "2026-01-21T16:02:39Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-18T22:19:39Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-18T11:19:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-19T19:19:39Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "fac_id": "FAC-2026-00922",
+  "fac_key": "FAC-2026-00922--93b9e33a927e",
+  "fac_type": "P2P",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture télécom entreprise",
+  "fac_assu": false,
+  "fac_sdate": "2026-01-18T09:19:39Z",
+  "montant_ttc": 2011.42,
+  "montant_ht": 1676.18,
+  "emetteur_nom": "Luna Santé",
+  "emetteur_siren": "888444245",
+  "recepteur_nom": "Alpha Consulting",
+  "recepteur_siren": "886453868"
+}

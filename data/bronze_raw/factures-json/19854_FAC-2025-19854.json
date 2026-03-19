@@ -1,0 +1,163 @@
+{
+  "_id": "e12f593ebd39477bb05549fde9755134",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19854",
+    "fac_key": "FAC-2025-19854--498b0c327eb2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-04T07:36:22Z",
+    "Montant_TTC": 733.07,
+    "Montant_HT": 610.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "366195403"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "688245649"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-04T07:46:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 411
+      }
+    ],
+    "date_derniere_decision": "2025-05-04T07:46:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-07T20:42:10Z",
+      "date_enregistrement": "2025-05-07T20:42:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-04T07:59:22Z",
+        "date_fin": "2025-05-05T07:57:01Z",
+        "duree_traitement_sec": 86259,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-05T07:57:01Z",
+        "date_fin": "2025-05-07T04:33:55Z",
+        "duree_traitement_sec": 160614,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-07T04:33:55Z",
+        "date_fin": "2025-05-07T20:42:10Z",
+        "duree_traitement_sec": 58095,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-07T20:42:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-10T14:05:47Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.94,
+      "prix_unitaire_ht": 187.32,
+      "montant_ligne_ht": 416.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.22,
+      "prix_unitaire_ht": 16.31,
+      "montant_ligne_ht": 37.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.72,
+      "prix_unitaire_ht": 35.82,
+      "montant_ligne_ht": 156.2,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-04T07:36:26Z",
+    "date_maj_technique": "2025-05-06T21:45:42Z",
+    "trace_id": "8a07deec-c97f-48fa-ac00-e6174254b2c6",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2040.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 609462,
+      "checksum": "60ba384d13494e39ab6936bccd76dd44"
+    },
+    {
+      "nom_fichier": "piece_2_8261.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 215190,
+      "checksum": "64a5bc6aad694b16becdfb80b64bbf45"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-569",
+    "contrat_ref": "CTR-904322",
+    "commande_ref": "CMD-513923"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

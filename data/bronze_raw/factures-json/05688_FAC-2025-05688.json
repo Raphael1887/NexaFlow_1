@@ -1,0 +1,181 @@
+{
+  "_id": "0693b268cdc8426981889712fd248bcc",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-05688",
+    "fac_key": "FAC-2025-05688--1fdd7cc7592d",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-10T00:01:56Z",
+    "Montant_TTC": 11806.37,
+    "Montant_HT": 11190.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "789975326"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "519464483"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-10T00:57:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 157
+      }
+    ],
+    "date_derniere_decision": "2025-02-10T00:57:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-13T00:19:45Z",
+      "date_enregistrement": "2025-02-13T00:19:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-10T01:07:56Z",
+        "date_fin": "2025-02-10T13:47:50Z",
+        "duree_traitement_sec": 45594,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-10T13:47:50Z",
+        "date_fin": "2025-02-12T00:40:21Z",
+        "duree_traitement_sec": 125551,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-12T00:40:21Z",
+        "date_fin": "2025-02-13T00:19:45Z",
+        "duree_traitement_sec": 85164,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-13T00:19:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-13T22:41:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-10T00:01:58Z",
+    "date_maj_technique": "2025-02-10T19:24:41Z",
+    "trace_id": "6769b22b-5be4-4cc5-843e-3cbe0844995d",
+    "correlation_id": "51172210-bae4-4110-913a-32ec2d0ce304"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2079.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2975141,
+      "checksum": "93b4143a233e4ebb95e54b1da7fcdf9a"
+    },
+    {
+      "nom_fichier": "piece_2_1351.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 847173,
+      "checksum": "983a30ce7b754f77922a701fec8c93bf"
+    },
+    {
+      "nom_fichier": "piece_3_5881.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 968644,
+      "checksum": "086d86bfb53c4223908909434887fc75"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2173242,
+    "depassement_sla": true,
+    "score_confiance": 0.959,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-12T01:01:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-11T10:01:56Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-10T12:01:56Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_id": "FAC-2025-05688",
+  "fac_key": "FAC-2025-05688--1fdd7cc7592d",
+  "fac_type": "O2C",
+  "fac_emet": "PRIM",
+  "fac_nom": "Avoir correctif",
+  "fac_assu": true,
+  "fac_sdate": "2025-02-10T00:01:56Z",
+  "montant_ttc": 11806.37,
+  "montant_ht": 11190.87,
+  "emetteur_nom": "Atlas Groupe",
+  "emetteur_siren": "789975326",
+  "recepteur_nom": "Omega Santé",
+  "recepteur_siren": "519464483"
+}

@@ -1,0 +1,169 @@
+{
+  "_id": "8bb39bf2d87f415585dbbd73baed96bf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17243",
+    "fac_key": "FAC-2025-17243--f76ad2a444c2",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-09T22:14:54Z",
+    "Montant_TTC": 19737.73,
+    "Montant_HT": 19737.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "284402841"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "428666376"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-09T22:54:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 776
+      }
+    ],
+    "date_derniere_decision": "2025-04-09T22:54:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-12T15:24:53Z",
+      "date_enregistrement": "2025-04-12T15:24:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-09T23:16:54Z",
+        "date_fin": "2025-04-11T12:33:54Z",
+        "duree_traitement_sec": 134220,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-11T12:33:54Z",
+        "date_fin": "2025-04-12T13:36:58Z",
+        "duree_traitement_sec": 90184,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-12T13:36:58Z",
+        "date_fin": "2025-04-12T15:24:53Z",
+        "duree_traitement_sec": 6475,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-12T15:24:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-13T11:24:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-09T22:15:23Z",
+    "date_maj_technique": "2025-04-19T14:21:10Z",
+    "trace_id": "0c6d2c31-53dc-4c0c-bc90-230635d410a1",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2978.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 450651,
+      "checksum": "4f617e59129b4e83b5ac1e90f276f597"
+    },
+    {
+      "nom_fichier": "piece_2_1854.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2647658,
+      "checksum": "48972eb8344046f4a6050786db649b56"
+    },
+    {
+      "nom_fichier": "piece_3_8157.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2299872,
+      "checksum": "369fa12541694e6e8379a69026d6c67f"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-11T17:14:54Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-11T12:14:54Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-10T10:14:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-140",
+    "contrat_ref": "CTR-537441",
+    "commande_ref": "CMD-316745"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

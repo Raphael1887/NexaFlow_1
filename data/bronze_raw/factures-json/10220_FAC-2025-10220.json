@@ -1,0 +1,128 @@
+{
+  "_id": "c8f93ace3fdd41f6b23f0cd80679bc75",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10220",
+    "fac_key": "FAC-2025-10220--bdabd43fd1dd",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-28T19:19:31Z",
+    "Montant_TTC": 22008.34,
+    "Montant_HT": 20007.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "861941137"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "455132511"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-28T19:43:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 578
+      }
+    ],
+    "date_derniere_decision": "2025-06-28T19:43:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-02T01:53:28Z",
+      "date_enregistrement": "2025-07-02T01:53:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-28T19:59:31Z",
+        "date_fin": "2025-06-30T04:18:22Z",
+        "duree_traitement_sec": 116331,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T04:18:22Z",
+        "date_fin": "2025-07-02T01:53:28Z",
+        "duree_traitement_sec": 164106,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-02T01:53:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-02T11:49:27Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.39,
+      "prix_unitaire_ht": 7686.28,
+      "montant_ligne_ht": 7833.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.85,
+      "prix_unitaire_ht": 3056.26,
+      "montant_ligne_ht": 12173.95,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-29T01:19:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

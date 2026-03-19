@@ -1,0 +1,147 @@
+{
+  "_id": "4d855dbfbf5e4bc4be7b4d840594905d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18622",
+    "fac_key": "FAC-2025-18622--567e5e6c7162",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-10T00:22:12Z",
+    "Montant_TTC": 10314.12,
+    "Montant_HT": 8595.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "892632943"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T00:49:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 588
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T00:49:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-12T00:26:13Z",
+      "date_enregistrement": "2025-10-12T00:26:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-10T01:06:12Z",
+        "date_fin": "2025-10-10T19:24:32Z",
+        "duree_traitement_sec": 65900,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-10T19:24:32Z",
+        "date_fin": "2025-10-12T00:26:13Z",
+        "duree_traitement_sec": 104501,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-12T00:26:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-12T11:02:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-85543"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-10T00:22:40Z",
+    "date_maj_technique": "2025-10-19T10:26:51Z",
+    "trace_id": "9759c6f0-1f88-405b-950a-c439fb4fe195",
+    "correlation_id": "dce4a6cd-b40a-4073-8c3b-906716ba6d2a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-10T00:22:12Z",
+    "updated_at": "2025-10-17T02:43:12Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 139343,
+    "depassement_sla": true,
+    "score_confiance": 0.86,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-10T11:22:12Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-11T18:22:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-10T06:22:12Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

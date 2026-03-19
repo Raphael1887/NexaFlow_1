@@ -1,0 +1,173 @@
+{
+  "_id": "a0b44b306ac441c094997ce4d3f52d5f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13568",
+    "fac_key": "FAC-2026-13568--408efabf48fc",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-07T12:43:14Z",
+    "Montant_TTC": 17699.55,
+    "Montant_HT": 16776.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "847936215"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "905254185"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T12:51:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 512
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T12:51:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-09T15:28:43Z",
+      "date_enregistrement": "2026-03-09T15:28:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-07T13:11:14Z",
+        "date_fin": "2026-03-08T02:49:08Z",
+        "duree_traitement_sec": 49074,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T02:49:08Z",
+        "date_fin": "2026-03-09T04:14:17Z",
+        "duree_traitement_sec": 91509,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-09T04:14:17Z",
+        "date_fin": "2026-03-09T15:28:43Z",
+        "duree_traitement_sec": 40466,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-09T15:28:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-11T12:40:01Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.72,
+      "prix_unitaire_ht": 3964.36,
+      "montant_ligne_ht": 11510.5,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.0,
+      "prix_unitaire_ht": 728.97,
+      "montant_ligne_ht": 3311.83,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.82,
+      "prix_unitaire_ht": 532.04,
+      "montant_ligne_ht": 1083.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 2.96,
+      "prix_unitaire_ht": 7.32,
+      "montant_ligne_ht": 35.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 7.53,
+      "prix_unitaire_ht": 92.06,
+      "montant_ligne_ht": 148.56,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 1.43,
+      "prix_unitaire_ht": 230.36,
+      "montant_ligne_ht": 687.12,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-07T12:43:14Z",
+    "date_maj_technique": "2026-03-13T04:27:50Z",
+    "trace_id": "a843daa8-4830-43b1-999d-66570f283631",
+    "correlation_id": "38c1b31b-08f8-44bb-9ca9-befb838b7341"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-373",
+    "contrat_ref": "CTR-702247",
+    "commande_ref": "CMD-916896"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

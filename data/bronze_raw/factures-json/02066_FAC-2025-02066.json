@@ -1,0 +1,149 @@
+{
+  "_id": "81aeb8f19c244e53b46d26676c987040",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02066",
+    "fac_key": "FAC-2025-02066--39821cad877a",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-10T14:43:12Z",
+    "Montant_TTC": 7171.21,
+    "Montant_HT": 6519.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "396263675"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "907066748"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T14:57:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 512
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T14:57:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-13T21:57:45Z",
+      "date_enregistrement": "2025-10-13T21:57:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-10T15:09:12Z",
+        "date_fin": "2025-10-12T05:47:36Z",
+        "duree_traitement_sec": 139104,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-12T05:47:36Z",
+        "date_fin": "2025-10-13T21:57:45Z",
+        "duree_traitement_sec": 144609,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-13T21:57:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-14T22:13:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 876.18,
+      "montant_ligne_ht": 3686.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 2.61,
+      "prix_unitaire_ht": 471.11,
+      "montant_ligne_ht": 1090.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.0,
+      "prix_unitaire_ht": 814.56,
+      "montant_ligne_ht": 1742.37,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-10T14:43:12Z",
+    "updated_at": "2025-10-10T18:11:12Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-11T01:43:12Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-896",
+    "contrat_ref": "CTR-800219",
+    "commande_ref": "CMD-720646"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

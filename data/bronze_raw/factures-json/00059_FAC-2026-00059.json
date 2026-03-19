@@ -1,0 +1,175 @@
+{
+  "_id": "9e4c4e7845fb4170a92188f942659909",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-00059",
+    "fac_key": "FAC-2026-00059--b917b82bfa23",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-08T01:32:09Z",
+    "Montant_TTC": 18623.22,
+    "Montant_HT": 18623.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "031365024"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "300979251"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-08T02:16:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 643
+      }
+    ],
+    "date_derniere_decision": "2026-01-08T02:16:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-10T19:16:46Z",
+      "date_enregistrement": "2026-01-10T19:16:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-08T02:18:09Z",
+        "date_fin": "2026-01-09T04:12:25Z",
+        "duree_traitement_sec": 93256,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-09T04:12:25Z",
+        "date_fin": "2026-01-10T19:16:46Z",
+        "duree_traitement_sec": 140661,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-10T19:16:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-13T04:59:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-02799"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.07,
+      "prix_unitaire_ht": 3211.21,
+      "montant_ligne_ht": 9444.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.31,
+      "prix_unitaire_ht": 950.45,
+      "montant_ligne_ht": 2813.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.55,
+      "prix_unitaire_ht": 2662.32,
+      "montant_ligne_ht": 6364.7,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-08T01:32:09Z",
+    "updated_at": "2026-01-15T01:32:09Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 778247,
+    "depassement_sla": true,
+    "score_confiance": 0.81,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-09T02:32:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-09T14:32:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-08T16:32:09Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-00059",
+    "invoiceDate": "2026-01-08T01:32:09Z",
+    "issuerName": "Delta Santé"
+  }
+}

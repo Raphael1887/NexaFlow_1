@@ -1,0 +1,144 @@
+{
+  "_id": "55526f46613f465b9054591903d43800",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11390",
+    "fac_key": "FAC-2025-11390--52d5a3a5c3a0",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-21T16:30:12Z",
+    "Montant_TTC": 20440.88,
+    "Montant_HT": 17034.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "546402963"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "230316442"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-21T17:27:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 431
+      }
+    ],
+    "date_derniere_decision": "2025-01-21T17:27:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-23T06:48:26Z",
+      "date_enregistrement": "2025-01-23T06:48:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-21T17:40:12Z",
+        "date_fin": "2025-01-22T04:59:15Z",
+        "duree_traitement_sec": 40743,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-22T04:59:15Z",
+        "date_fin": "2025-01-23T04:44:21Z",
+        "duree_traitement_sec": 85506,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-23T04:44:21Z",
+        "date_fin": "2025-01-23T06:48:26Z",
+        "duree_traitement_sec": 7445,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-23T06:48:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-25T21:02:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.0,
+      "prix_unitaire_ht": 2259.49,
+      "montant_ligne_ht": 4219.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.58,
+      "prix_unitaire_ht": 1705.31,
+      "montant_ligne_ht": 5313.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.73,
+      "prix_unitaire_ht": 3982.31,
+      "montant_ligne_ht": 7501.46,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-21T16:30:13Z",
+    "date_maj_technique": "2025-02-11T02:42:49Z",
+    "trace_id": "ac4d8ea8-d24e-4361-ae90-3ba5ceb8b24e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1353078,
+    "depassement_sla": false,
+    "score_confiance": 0.608,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

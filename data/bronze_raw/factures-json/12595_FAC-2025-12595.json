@@ -1,0 +1,155 @@
+{
+  "_id": "20a7e9d7539d400597a13194381ae6bc",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12595",
+    "fac_key": "FAC-2025-12595--ab54d2eb1b51",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-09T23:49:19Z",
+    "Montant_TTC": 5588.06,
+    "Montant_HT": 5080.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "596133846"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "787204898"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-10T00:48:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 816
+      }
+    ],
+    "date_derniere_decision": "2025-04-10T00:48:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-11T12:54:50Z",
+      "date_enregistrement": "2025-04-11T12:54:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-10T00:50:19Z",
+        "date_fin": "2025-04-10T18:58:57Z",
+        "duree_traitement_sec": 65318,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-10T18:58:57Z",
+        "date_fin": "2025-04-11T12:54:50Z",
+        "duree_traitement_sec": 64553,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-11T12:54:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-12T19:20:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.47,
+      "prix_unitaire_ht": 333.16,
+      "montant_ligne_ht": 1203.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 13.83,
+      "prix_unitaire_ht": 368.85,
+      "montant_ligne_ht": 1491.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.74,
+      "prix_unitaire_ht": 323.16,
+      "montant_ligne_ht": 1364.07,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.54,
+      "prix_unitaire_ht": 111.19,
+      "montant_ligne_ht": 396.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 10.68,
+      "prix_unitaire_ht": 529.69,
+      "montant_ligne_ht": 624.99,
+      "taux_tva": 0.1
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2587007,
+    "depassement_sla": true,
+    "score_confiance": 0.923,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-10T14:49:19Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-10T23:49:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-11T19:49:19Z"
+    }
+  ],
+  "source": "EDI",
+  "fac_id": "FAC-2025-12595"
+}

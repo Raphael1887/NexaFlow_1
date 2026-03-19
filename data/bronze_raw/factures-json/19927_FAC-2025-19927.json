@@ -1,0 +1,166 @@
+{
+  "_id": "292e18ba966f4933bb12bd72a8a7c817",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19927",
+    "fac_key": "FAC-2025-19927--6e08bad57886",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-13T04:36:41Z",
+    "Montant_TTC": 20209.54,
+    "Montant_HT": 20209.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "687374637"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "229598783"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-13T05:19:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 117
+      }
+    ],
+    "date_derniere_decision": "2025-07-13T05:19:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-16T17:57:57Z",
+      "date_enregistrement": "2025-07-16T17:57:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-13T05:35:41Z",
+        "date_fin": "2025-07-13T18:02:02Z",
+        "duree_traitement_sec": 44781,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-13T18:02:02Z",
+        "date_fin": "2025-07-14T22:32:54Z",
+        "duree_traitement_sec": 102652,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T22:32:54Z",
+        "date_fin": "2025-07-16T17:57:57Z",
+        "duree_traitement_sec": 156303,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-16T17:57:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-17T18:05:43Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.26,
+      "prix_unitaire_ht": 7798.59,
+      "montant_ligne_ht": 20209.54,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-13T04:36:41Z",
+    "updated_at": "2025-07-16T08:23:41Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 136327,
+    "depassement_sla": true,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-14T07:36:41Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-16T03:36:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-14T03:36:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-927",
+    "contrat_ref": "CTR-999321",
+    "commande_ref": "CMD-948896"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

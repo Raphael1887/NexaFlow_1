@@ -1,0 +1,136 @@
+{
+  "_id": "f000a636bd164628a2191649eb194193",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03189",
+    "fac_key": "FAC-2025-03189--f1f1feb59268",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-10T06:20:29Z",
+    "Montant_TTC": 25192.47,
+    "Montant_HT": 23879.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "047080613"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "693606454"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-10T07:04:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 590
+      }
+    ],
+    "date_derniere_decision": "2025-11-10T07:04:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-13T12:37:48Z",
+      "date_enregistrement": "2025-11-13T12:37:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-10T07:13:29Z",
+        "date_fin": "2025-11-11T07:25:29Z",
+        "duree_traitement_sec": 87120,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-11T07:25:29Z",
+        "date_fin": "2025-11-13T07:05:30Z",
+        "duree_traitement_sec": 171601,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-13T07:05:30Z",
+        "date_fin": "2025-11-13T12:37:48Z",
+        "duree_traitement_sec": 19938,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-13T12:37:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-14T00:05:43Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.46,
+      "prix_unitaire_ht": 336.99,
+      "montant_ligne_ht": 1341.62,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.48,
+      "prix_unitaire_ht": 15386.3,
+      "montant_ligne_ht": 22537.5,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1942270,
+    "depassement_sla": false,
+    "score_confiance": 0.798,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL"
+}

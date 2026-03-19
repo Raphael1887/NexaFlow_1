@@ -1,0 +1,186 @@
+{
+  "_id": "d45e680f5ae74b4b90c7ba5607aa5847",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-16501",
+    "fac_key": "FAC-2025-16501--cff84b5332dc",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-30T05:09:34Z",
+    "Montant_TTC": 22467.61,
+    "Montant_HT": 18723.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "137903101"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "488802860"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-30T05:12:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 617
+      }
+    ],
+    "date_derniere_decision": "2025-12-30T05:12:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-31T07:22:03Z",
+      "date_enregistrement": "2025-12-31T07:22:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-30T05:13:34Z",
+        "date_fin": "2025-12-30T13:09:22Z",
+        "duree_traitement_sec": 28548,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-30T13:09:22Z",
+        "date_fin": "2025-12-30T15:52:46Z",
+        "duree_traitement_sec": 9804,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-30T15:52:46Z",
+        "date_fin": "2025-12-31T07:22:03Z",
+        "duree_traitement_sec": 55757,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-31T07:22:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T10:22:46Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.21,
+      "prix_unitaire_ht": 3350.96,
+      "montant_ligne_ht": 8915.87,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.63,
+      "prix_unitaire_ht": 292.62,
+      "montant_ligne_ht": 1108.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 18.92,
+      "prix_unitaire_ht": 200.32,
+      "montant_ligne_ht": 987.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 19.69,
+      "prix_unitaire_ht": 1693.52,
+      "montant_ligne_ht": 7711.17,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-30T05:09:43Z",
+    "date_maj_technique": "2026-01-10T18:24:10Z",
+    "trace_id": "d78ecf40-2236-4170-bf24-f357aea89086",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-30T05:09:34Z",
+    "updated_at": "2025-12-31T10:12:34Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 2548198,
+    "depassement_sla": true,
+    "score_confiance": 0.514,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-31T22:09:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-16501",
+    "invoiceDate": "2025-12-30T05:09:34Z",
+    "issuerName": "Omega Énergie"
+  }
+}

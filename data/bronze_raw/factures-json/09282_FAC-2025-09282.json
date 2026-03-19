@@ -1,0 +1,132 @@
+{
+  "_id": "c1a379947c4b47fcba722fb29a366feb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09282",
+    "fac_key": "FAC-2025-09282--a283221e8181",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-09T00:24:32Z",
+    "Montant_TTC": 16233.14,
+    "Montant_HT": 14757.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "928977381"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-09T00:31:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 285
+      }
+    ],
+    "date_derniere_decision": "2025-12-09T00:31:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-11T17:19:31Z",
+      "date_enregistrement": "2025-12-11T17:19:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-09T00:38:32Z",
+        "date_fin": "2025-12-10T11:46:59Z",
+        "duree_traitement_sec": 126507,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-10T11:46:59Z",
+        "date_fin": "2025-12-11T17:19:31Z",
+        "duree_traitement_sec": 106352,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-11T17:19:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-12T02:14:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-05145"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.98,
+      "prix_unitaire_ht": 39.54,
+      "montant_ligne_ht": 197.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.31,
+      "prix_unitaire_ht": 67.45,
+      "montant_ligne_ht": 279.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.02,
+      "prix_unitaire_ht": 2909.71,
+      "montant_ligne_ht": 14280.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-09T16:24:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-09T21:24:32Z"
+    }
+  ]
+}

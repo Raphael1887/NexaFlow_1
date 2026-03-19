@@ -1,0 +1,149 @@
+{
+  "_id": "fd9e774b53ce4cdaa2f97fb89e60dc53",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02213",
+    "fac_key": "FAC-2025-02213--3912401c3713",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-19T07:27:00Z",
+    "Montant_TTC": 20615.69,
+    "Montant_HT": 17179.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "225307515"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "705320343"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-19T08:26:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 581
+      }
+    ],
+    "date_derniere_decision": "2025-08-19T08:26:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-19T16:45:15Z",
+      "date_enregistrement": "2025-08-19T16:45:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-19T08:46:00Z",
+        "date_fin": "2025-08-19T11:50:47Z",
+        "duree_traitement_sec": 11087,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-19T11:50:47Z",
+        "date_fin": "2025-08-19T16:45:15Z",
+        "duree_traitement_sec": 17668,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-19T16:45:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-20T23:34:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-87223"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.52,
+      "prix_unitaire_ht": 490.17,
+      "montant_ligne_ht": 2400.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.2,
+      "prix_unitaire_ht": 2087.78,
+      "montant_ligne_ht": 5790.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.47,
+      "prix_unitaire_ht": 63.89,
+      "montant_ligne_ht": 265.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.05,
+      "prix_unitaire_ht": 1798.09,
+      "montant_ligne_ht": 8723.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-19T07:27:17Z",
+    "date_maj_technique": "2025-09-04T07:31:03Z",
+    "trace_id": "43bb20aa-c96d-4b4c-8443-271414218a48",
+    "correlation_id": "179bc65b-1fe5-48c9-b252-9e6b62050aa4"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-664",
+    "contrat_ref": "CTR-901392",
+    "commande_ref": "CMD-582676"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

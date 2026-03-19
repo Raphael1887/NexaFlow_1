@@ -1,0 +1,128 @@
+{
+  "_id": "4c56c12c706e42c18a090c62c827aa57",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-18311",
+    "fac_key": "FAC-2026-18311--451000213f9f",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-18T15:10:34Z",
+    "Montant_TTC": 17555.6,
+    "Montant_HT": 17555.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "122751507"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "282097294"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-18T15:58:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 29
+      }
+    ],
+    "date_derniere_decision": "2026-02-18T15:58:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-19T18:19:26Z",
+      "date_enregistrement": "2026-02-19T18:19:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-18T16:19:34Z",
+        "date_fin": "2026-02-19T11:09:51Z",
+        "duree_traitement_sec": 67817,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-19T11:09:51Z",
+        "date_fin": "2026-02-19T18:19:26Z",
+        "duree_traitement_sec": 25775,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-19T18:19:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-22T07:48:43Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 6.49,
+      "prix_unitaire_ht": 1811.78,
+      "montant_ligne_ht": 2431.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.63,
+      "prix_unitaire_ht": 4631.69,
+      "montant_ligne_ht": 15123.81,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-18T15:10:57Z",
+    "date_maj_technique": "2026-03-09T00:45:00Z",
+    "trace_id": "1e38671c-2206-4c69-bea4-6fad21854068",
+    "correlation_id": "5249584c-f0e0-489a-ba8e-e9633050a9c8"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-18T15:10:34Z",
+    "updated_at": "2026-02-24T22:18:34Z",
+    "events_count": 5
+  }
+}

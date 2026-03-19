@@ -1,0 +1,139 @@
+{
+  "_id": "96b7e7a9f4624548894afed00962c35e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18614",
+    "fac_key": "FAC-2025-18614--00e891308c9a",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-29T05:42:13Z",
+    "Montant_TTC": 15053.99,
+    "Montant_HT": 15053.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "309530105"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "337075445"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-29T06:08:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 444
+      }
+    ],
+    "date_derniere_decision": "2025-09-29T06:08:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-30T20:04:52Z",
+      "date_enregistrement": "2025-09-30T20:04:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-29T06:34:13Z",
+        "date_fin": "2025-09-29T20:04:54Z",
+        "duree_traitement_sec": 48641,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-29T20:04:54Z",
+        "date_fin": "2025-09-30T20:04:52Z",
+        "duree_traitement_sec": 86398,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-30T20:04:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-02T00:55:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.09,
+      "prix_unitaire_ht": 1250.29,
+      "montant_ligne_ht": 6182.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.8,
+      "prix_unitaire_ht": 345.01,
+      "montant_ligne_ht": 1684.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.72,
+      "prix_unitaire_ht": 3043.03,
+      "montant_ligne_ht": 7186.25,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-29T05:42:13Z",
+    "updated_at": "2025-10-08T07:17:13Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-01T13:42:13Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-02T02:42:13Z"
+    }
+  ]
+}

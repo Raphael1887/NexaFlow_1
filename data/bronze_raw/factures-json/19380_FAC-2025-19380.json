@@ -1,0 +1,136 @@
+{
+  "_id": "4c927a74d1794ae38c880c10480acbe1",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19380",
+    "fac_key": "FAC-2025-19380--3f20dd519b98",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-16T23:11:28Z",
+    "Montant_TTC": 1581.28,
+    "Montant_HT": 1437.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "017140554"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "505204096"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-16T23:15:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 653
+      }
+    ],
+    "date_derniere_decision": "2025-08-16T23:15:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-19T02:49:47Z",
+      "date_enregistrement": "2025-08-19T02:49:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-16T23:26:28Z",
+        "date_fin": "2025-08-17T11:44:09Z",
+        "duree_traitement_sec": 44261,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-17T11:44:09Z",
+        "date_fin": "2025-08-18T06:03:37Z",
+        "duree_traitement_sec": 65968,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-18T06:03:37Z",
+        "date_fin": "2025-08-19T02:49:47Z",
+        "duree_traitement_sec": 74770,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-19T02:49:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-21T08:09:22Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-16T23:11:28Z",
+    "updated_at": "2025-08-27T05:33:28Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6790.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3519129,
+      "checksum": "a3c154063f4d415ebc325f82a095ceb0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1944792,
+    "depassement_sla": false,
+    "score_confiance": 0.902,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-18T10:11:28Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T14:11:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-17T01:11:28Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-19380"
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "9940c8bdec4f48ad97b203a25888cd2a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12936",
+    "fac_key": "FAC-2025-12936--2a446fc118fc",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-03T09:35:20Z",
+    "Montant_TTC": 4003.0,
+    "Montant_HT": 3639.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "823294447"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "113607781"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-03T10:13:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 517
+      }
+    ],
+    "date_derniere_decision": "2025-03-03T10:13:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-05T10:51:36Z",
+      "date_enregistrement": "2025-03-05T10:51:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-03T10:29:20Z",
+        "date_fin": "2025-03-04T11:43:48Z",
+        "duree_traitement_sec": 90868,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-04T11:43:48Z",
+        "date_fin": "2025-03-05T10:51:36Z",
+        "duree_traitement_sec": 83268,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-05T10:51:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-03-06T04:52:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-10193"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.98,
+      "prix_unitaire_ht": 1082.48,
+      "montant_ligne_ht": 1494.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.56,
+      "prix_unitaire_ht": 80.08,
+      "montant_ligne_ht": 393.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.96,
+      "prix_unitaire_ht": 357.35,
+      "montant_ligne_ht": 1750.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-03T09:35:23Z",
+    "date_maj_technique": "2025-03-08T02:56:28Z",
+    "trace_id": "5ca39047-e3e7-4dbc-b357-f4d2cde3d86b",
+    "correlation_id": "ccbf9923-ca15-40c5-a756-6fce7d83d25b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-03T23:35:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-230",
+    "contrat_ref": "CTR-293286",
+    "commande_ref": "CMD-464395"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

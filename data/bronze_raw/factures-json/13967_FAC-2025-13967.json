@@ -1,0 +1,164 @@
+{
+  "_id": "f6d3cfc96e4348099c9d6af05790fa0a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13967",
+    "fac_key": "FAC-2025-13967--43af7d738673",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-05T11:09:34Z",
+    "Montant_TTC": 3334.97,
+    "Montant_HT": 3161.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "768766288"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "011101433"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-05T11:15:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 820
+      }
+    ],
+    "date_derniere_decision": "2025-12-05T11:15:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-08T05:06:01Z",
+      "date_enregistrement": "2025-12-08T05:06:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-05T11:28:34Z",
+        "date_fin": "2025-12-06T10:16:39Z",
+        "duree_traitement_sec": 82085,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-06T10:16:39Z",
+        "date_fin": "2025-12-08T05:06:01Z",
+        "duree_traitement_sec": 154162,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-08T05:06:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-09T09:15:20Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.03,
+      "prix_unitaire_ht": 548.51,
+      "montant_ligne_ht": 823.29,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 4.79,
+      "prix_unitaire_ht": 362.52,
+      "montant_ligne_ht": 1096.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.58,
+      "prix_unitaire_ht": 66.07,
+      "montant_ligne_ht": 330.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.91,
+      "prix_unitaire_ht": 49.63,
+      "montant_ligne_ht": 169.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 16.82,
+      "prix_unitaire_ht": 208.83,
+      "montant_ligne_ht": 742.39,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-05T11:09:53Z",
+    "date_maj_technique": "2025-12-12T22:39:59Z",
+    "trace_id": "2bf33b60-6f69-4f4c-ada4-d59b6ba33a1d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2404408,
+    "depassement_sla": true,
+    "score_confiance": 0.978,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-05T21:09:34Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE"
+}

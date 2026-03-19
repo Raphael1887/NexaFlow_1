@@ -1,0 +1,152 @@
+{
+  "_id": "8771e1f8500e47d8950dcc1ae7c5cb4f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11037",
+    "fac_key": "FAC-2025-11037--0a9e3c1fb341",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-22T14:00:10Z",
+    "Montant_TTC": 25374.8,
+    "Montant_HT": 21145.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "756724606"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-22T14:14:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 655
+      }
+    ],
+    "date_derniere_decision": "2025-02-22T14:14:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-25T14:29:26Z",
+      "date_enregistrement": "2025-02-25T14:29:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-22T14:42:10Z",
+        "date_fin": "2025-02-23T20:37:53Z",
+        "duree_traitement_sec": 107743,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-23T20:37:53Z",
+        "date_fin": "2025-02-25T14:29:26Z",
+        "duree_traitement_sec": 150693,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-25T14:29:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-27T05:43:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-58565"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.73,
+      "prix_unitaire_ht": 3302.47,
+      "montant_ligne_ht": 12500.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 4.08,
+      "prix_unitaire_ht": 111.43,
+      "montant_ligne_ht": 445.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.52,
+      "prix_unitaire_ht": 1062.92,
+      "montant_ligne_ht": 3874.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 7.33,
+      "prix_unitaire_ht": 892.81,
+      "montant_ligne_ht": 4325.83,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-22T14:00:24Z",
+    "date_maj_technique": "2025-03-11T12:35:01Z",
+    "trace_id": "e34c4595-5945-4d3e-a9e4-7c5ae5f3fbc5",
+    "correlation_id": "86b4c077-3468-4c8e-8d4f-2878d98ee01d"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7576.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 926206,
+      "checksum": "ed6dbc2011984eae82809abb5339b1ef"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1016616,
+    "depassement_sla": true,
+    "score_confiance": 0.817,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

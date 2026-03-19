@@ -1,0 +1,138 @@
+{
+  "_id": "f18e5ee2ced14e3182581214fd27a961",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04222",
+    "fac_key": "FAC-2025-04222--5b104dbbe0f2",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-25T22:18:14Z",
+    "Montant_TTC": 18910.18,
+    "Montant_HT": 17191.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "530712560"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-25T22:22:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 618
+      }
+    ],
+    "date_derniere_decision": "2025-05-25T22:22:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-27T12:46:13Z",
+      "date_enregistrement": "2025-05-27T12:46:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-25T22:47:14Z",
+        "date_fin": "2025-05-26T05:30:47Z",
+        "duree_traitement_sec": 24213,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-26T05:30:47Z",
+        "date_fin": "2025-05-27T12:46:13Z",
+        "duree_traitement_sec": 112526,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-27T12:46:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-27T18:19:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.2,
+      "prix_unitaire_ht": 4007.4,
+      "montant_ligne_ht": 17191.07,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-25T22:18:38Z",
+    "date_maj_technique": "2025-06-06T03:59:14Z",
+    "trace_id": "b2ad42d4-7b47-45d1-ad57-4398969a189e",
+    "correlation_id": "a93e69ba-29cd-4534-a078-d0e01cf33105"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2245146,
+    "depassement_sla": false,
+    "score_confiance": 0.558,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-28T08:18:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

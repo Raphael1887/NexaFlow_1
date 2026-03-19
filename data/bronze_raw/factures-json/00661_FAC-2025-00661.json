@@ -1,0 +1,148 @@
+{
+  "_id": "0dc54b269b574bda93ee4a731be87df5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00661",
+    "fac_key": "FAC-2025-00661--c95d7c780290",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-26T20:02:14Z",
+    "Montant_TTC": 12682.74,
+    "Montant_HT": 11529.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "153330032"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "647413311"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-26T20:35:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 242
+      }
+    ],
+    "date_derniere_decision": "2025-06-26T20:35:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-29T07:20:46Z",
+      "date_enregistrement": "2025-06-29T07:20:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-26T21:01:14Z",
+        "date_fin": "2025-06-27T18:57:54Z",
+        "duree_traitement_sec": 79000,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T18:57:54Z",
+        "date_fin": "2025-06-29T01:00:03Z",
+        "duree_traitement_sec": 108129,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-29T01:00:03Z",
+        "date_fin": "2025-06-29T07:20:46Z",
+        "duree_traitement_sec": 22843,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-29T07:20:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-29T23:59:10Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.45,
+      "prix_unitaire_ht": 2691.45,
+      "montant_ligne_ht": 11529.76,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-26T20:02:14Z",
+    "updated_at": "2025-07-01T21:27:14Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 770767,
+    "depassement_sla": true,
+    "score_confiance": 0.606,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-29T06:02:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-29T01:02:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "ac94a1c560eb4a46b12bc174fa99e57e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-01591",
+    "fac_key": "FAC-2025-01591--4336c8a3de8d",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-29T14:09:47Z",
+    "Montant_TTC": 3764.23,
+    "Montant_HT": 3764.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "040071848"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "973706632"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-29T14:59:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 505
+      }
+    ],
+    "date_derniere_decision": "2025-11-29T14:59:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-02T08:10:52Z",
+      "date_enregistrement": "2025-12-02T08:10:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-29T15:11:47Z",
+        "date_fin": "2025-11-30T04:46:55Z",
+        "duree_traitement_sec": 48908,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-30T04:46:55Z",
+        "date_fin": "2025-12-01T10:18:19Z",
+        "duree_traitement_sec": 106284,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-01T10:18:19Z",
+        "date_fin": "2025-12-02T08:10:52Z",
+        "duree_traitement_sec": 78753,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-02T08:10:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-03T01:41:54Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.02,
+      "prix_unitaire_ht": 172.61,
+      "montant_ligne_ht": 415.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.36,
+      "prix_unitaire_ht": 926.01,
+      "montant_ligne_ht": 3348.32,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-29T14:10:03Z",
+    "date_maj_technique": "2025-12-15T02:19:07Z",
+    "trace_id": "0a5779c7-caa7-4526-b091-f6561f905a36",
+    "correlation_id": "ee27a1d6-ea54-43b9-8c0d-7f1b189c32e5"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4827.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2759577,
+      "checksum": "b9ec017de9794bb499ffe8e8aa089051"
+    },
+    {
+      "nom_fichier": "piece_2_7979.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 206372,
+      "checksum": "2df57cc4cd5643f6845db2bf0c14c208"
+    },
+    {
+      "nom_fichier": "piece_3_6766.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 151796,
+      "checksum": "b01ca095a0fd44e1bf64a0212f5f04cb"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-01591",
+    "invoiceDate": "2025-11-29T14:09:47Z",
+    "issuerName": "Gamma Retail"
+  }
+}

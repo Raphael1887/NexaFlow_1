@@ -1,0 +1,117 @@
+{
+  "_id": "de88b736268345ebb4c96f428982bcf0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-06647",
+    "fac_key": "FAC-2026-06647--a53c5b5df1d0",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-08T04:16:58Z",
+    "Montant_TTC": 18006.02,
+    "Montant_HT": 17067.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "166624232"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "229795110"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-08T04:30:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 185
+      }
+    ],
+    "date_derniere_decision": "2026-02-08T04:30:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-10T16:14:25Z",
+      "date_enregistrement": "2026-02-10T16:14:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-08T04:46:58Z",
+        "date_fin": "2026-02-08T18:01:09Z",
+        "duree_traitement_sec": 47651,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-08T18:01:09Z",
+        "date_fin": "2026-02-10T16:14:25Z",
+        "duree_traitement_sec": 166396,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-10T16:14:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-12T20:31:52Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.07,
+      "prix_unitaire_ht": 4.8,
+      "montant_ligne_ht": 17.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 13.76,
+      "prix_unitaire_ht": 7280.05,
+      "montant_ligne_ht": 17050.28,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-08T04:16:58Z",
+    "updated_at": "2026-02-09T13:08:58Z",
+    "events_count": 7
+  }
+}

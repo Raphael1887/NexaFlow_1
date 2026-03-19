@@ -1,0 +1,127 @@
+{
+  "_id": "425980009d274f1c865f3e009ed853b5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00050",
+    "fac_key": "FAC-2025-00050--d8a594f748e7",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-12T09:12:07Z",
+    "Montant_TTC": 5142.35,
+    "Montant_HT": 4874.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "413975523"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "357759492"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-12T09:33:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 448
+      }
+    ],
+    "date_derniere_decision": "2025-11-12T09:33:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-16T10:43:12Z",
+      "date_enregistrement": "2025-11-16T10:43:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-12T09:41:07Z",
+        "date_fin": "2025-11-14T08:21:58Z",
+        "duree_traitement_sec": 168051,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-14T08:21:58Z",
+        "date_fin": "2025-11-15T10:33:35Z",
+        "duree_traitement_sec": 94297,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-15T10:33:35Z",
+        "date_fin": "2025-11-16T10:43:12Z",
+        "duree_traitement_sec": 86977,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-16T10:43:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-18T14:08:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.33,
+      "prix_unitaire_ht": 1132.03,
+      "montant_ligne_ht": 4874.27,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 153807,
+    "depassement_sla": false,
+    "score_confiance": 0.772,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

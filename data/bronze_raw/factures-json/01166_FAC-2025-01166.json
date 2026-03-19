@@ -1,0 +1,187 @@
+{
+  "_id": "dd594aff9c704455b537e379306cd600",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01166",
+    "fac_key": "FAC-2025-01166--6ade865533a5",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-30T10:56:04Z",
+    "Montant_TTC": 1959.94,
+    "Montant_HT": 1781.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "118728843"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "035651169"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-30T11:28:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 839
+      }
+    ],
+    "date_derniere_decision": "2025-12-30T11:28:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-30T16:12:31Z",
+      "date_enregistrement": "2025-12-30T16:12:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-30T11:53:04Z",
+        "date_fin": "2025-12-30T13:59:08Z",
+        "duree_traitement_sec": 7564,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-30T13:59:08Z",
+        "date_fin": "2025-12-30T16:12:31Z",
+        "duree_traitement_sec": 8003,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-30T16:12:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-01T18:28:35Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-68408"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 9.58,
+      "prix_unitaire_ht": 65.64,
+      "montant_ligne_ht": 178.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.57,
+      "prix_unitaire_ht": 213.7,
+      "montant_ligne_ht": 468.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.78,
+      "prix_unitaire_ht": 99.13,
+      "montant_ligne_ht": 471.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.5,
+      "prix_unitaire_ht": 37.04,
+      "montant_ligne_ht": 128.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 5.75,
+      "prix_unitaire_ht": 44.02,
+      "montant_ligne_ht": 158.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 18.38,
+      "prix_unitaire_ht": 303.7,
+      "montant_ligne_ht": 375.12,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-30T10:56:04Z",
+    "updated_at": "2026-01-02T18:58:04Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2534.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 968097,
+      "checksum": "6f70dba966d943ffa4c1a45af6d52d9c"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-01T14:56:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-31T15:56:04Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "source": "API",
+  "fac_id": "FAC-2025-01166"
+}

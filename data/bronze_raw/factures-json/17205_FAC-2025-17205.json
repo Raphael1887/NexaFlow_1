@@ -1,0 +1,181 @@
+{
+  "_id": "2b6f2ca00c48458196244e4f32a5ba99",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-17205",
+    "fac_key": "FAC-2025-17205--263bf34d8426",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-10T07:03:16Z",
+    "Montant_TTC": 5315.31,
+    "Montant_HT": 5038.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "925233389"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-10T07:48:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 796
+      }
+    ],
+    "date_derniere_decision": "2025-08-10T07:48:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-13T07:43:22Z",
+      "date_enregistrement": "2025-08-13T07:43:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-10T08:10:16Z",
+        "date_fin": "2025-08-10T11:15:11Z",
+        "duree_traitement_sec": 11095,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-10T11:15:11Z",
+        "date_fin": "2025-08-11T15:26:41Z",
+        "duree_traitement_sec": 101490,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-11T15:26:41Z",
+        "date_fin": "2025-08-13T07:43:22Z",
+        "duree_traitement_sec": 145001,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-13T07:43:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-14T12:14:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.81,
+      "prix_unitaire_ht": 431.86,
+      "montant_ligne_ht": 1130.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.45,
+      "prix_unitaire_ht": 307.25,
+      "montant_ligne_ht": 868.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 5.64,
+      "prix_unitaire_ht": 583.3,
+      "montant_ligne_ht": 1271.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 19.85,
+      "prix_unitaire_ht": 316.3,
+      "montant_ligne_ht": 560.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 17.22,
+      "prix_unitaire_ht": 428.8,
+      "montant_ligne_ht": 674.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 13.95,
+      "prix_unitaire_ht": 120.96,
+      "montant_ligne_ht": 531.93,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-10T07:03:16Z",
+    "date_maj_technique": "2025-08-27T20:22:44Z",
+    "trace_id": "d19a353c-5348-4c9a-b829-b1f7e65554b7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2337479,
+    "depassement_sla": false,
+    "score_confiance": 0.551,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "fac_id": "FAC-2025-17205",
+  "fac_key": "FAC-2025-17205--263bf34d8426",
+  "fac_type": "O2C",
+  "fac_emet": "SAT2",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": false,
+  "fac_sdate": "2025-08-10T07:03:16Z",
+  "montant_ttc": 5315.31,
+  "montant_ht": 5038.21,
+  "emetteur_nom": "Atlas Services",
+  "emetteur_siren": "925233389",
+  "recepteur_nom": "Omega Industrie",
+  "recepteur_siren": null
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "5281ec9e16d6439ab3caddbfa9155f3c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06927",
+    "fac_key": "FAC-2025-06927--9d37716420e9",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-22T19:48:05Z",
+    "Montant_TTC": 20976.06,
+    "Montant_HT": 20976.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "660740271"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "072803341"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-22T20:32:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 658
+      }
+    ],
+    "date_derniere_decision": "2025-09-22T20:32:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-23T17:48:55Z",
+      "date_enregistrement": "2025-09-23T17:48:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-22T20:44:05Z",
+        "date_fin": "2025-09-23T12:26:20Z",
+        "duree_traitement_sec": 56535,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-23T12:26:20Z",
+        "date_fin": "2025-09-23T17:48:55Z",
+        "duree_traitement_sec": 19355,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-23T17:48:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-24T12:18:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-36580"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.94,
+      "prix_unitaire_ht": 2559.86,
+      "montant_ligne_ht": 11391.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 2.73,
+      "montant_ligne_ht": 12.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.5,
+      "prix_unitaire_ht": 159.43,
+      "montant_ligne_ht": 461.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 1.92,
+      "prix_unitaire_ht": 1954.11,
+      "montant_ligne_ht": 4328.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 8.28,
+      "prix_unitaire_ht": 62.61,
+      "montant_ligne_ht": 186.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 13.22,
+      "prix_unitaire_ht": 3639.02,
+      "montant_ligne_ht": 4595.31,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-25T14:48:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-710",
+    "contrat_ref": "CTR-973077",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

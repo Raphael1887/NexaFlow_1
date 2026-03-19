@@ -1,0 +1,126 @@
+{
+  "_id": "0c25e4c46f20493abd176d70776144e7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11690",
+    "fac_key": "FAC-2025-11690--dc4135950789",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-19T00:54:02Z",
+    "Montant_TTC": 13028.87,
+    "Montant_HT": 13028.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "628007682"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "588244199"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-19T01:37:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 22
+      }
+    ],
+    "date_derniere_decision": "2025-02-19T01:37:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-21T20:26:39Z",
+      "date_enregistrement": "2025-02-21T20:26:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-19T02:03:02Z",
+        "date_fin": "2025-02-19T16:59:37Z",
+        "duree_traitement_sec": 53795,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-19T16:59:37Z",
+        "date_fin": "2025-02-19T23:00:31Z",
+        "duree_traitement_sec": 21654,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-19T23:00:31Z",
+        "date_fin": "2025-02-21T20:26:39Z",
+        "duree_traitement_sec": 163568,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-21T20:26:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-22T13:52:32Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.87,
+      "prix_unitaire_ht": 2441.03,
+      "montant_ligne_ht": 4933.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.04,
+      "prix_unitaire_ht": 2681.41,
+      "montant_ligne_ht": 5426.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.99,
+      "prix_unitaire_ht": 1473.96,
+      "montant_ligne_ht": 2668.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  }
+}

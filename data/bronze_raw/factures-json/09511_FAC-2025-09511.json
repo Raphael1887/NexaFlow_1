@@ -1,0 +1,143 @@
+{
+  "_id": "6647a49fffaa47c29aeb3fed0c6d6384",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09511",
+    "fac_key": "FAC-2025-09511--9063d5604d81",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-30T08:56:16Z",
+    "Montant_TTC": 9818.82,
+    "Montant_HT": 8182.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "857349410"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "363129004"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-30T09:32:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 140
+      }
+    ],
+    "date_derniere_decision": "2025-01-30T09:32:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-31T19:09:20Z",
+      "date_enregistrement": "2025-01-31T19:09:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-30T09:48:16Z",
+        "date_fin": "2025-01-30T20:27:07Z",
+        "duree_traitement_sec": 38331,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T20:27:07Z",
+        "date_fin": "2025-01-30T23:07:47Z",
+        "duree_traitement_sec": 9640,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-30T23:07:47Z",
+        "date_fin": "2025-01-31T19:09:20Z",
+        "duree_traitement_sec": 72093,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-31T19:09:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-02T03:17:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.72,
+      "prix_unitaire_ht": 428.9,
+      "montant_ligne_ht": 1057.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 6.82,
+      "prix_unitaire_ht": 1708.6,
+      "montant_ligne_ht": 7124.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-30T08:56:40Z",
+    "date_maj_technique": "2025-02-14T22:55:08Z",
+    "trace_id": "57d1d483-8f0f-4ac7-b2b2-9eaecfeffcc0",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-02T06:56:16Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-02T00:56:16Z"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "_id": "be563a0fe296407990a723c07e5ca3b2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-16907",
+    "fac_key": "FAC-2026-16907--3fd3f93fcf1d",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-13T00:53:26Z",
+    "Montant_TTC": 961.51,
+    "Montant_HT": 801.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "019900643"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "368907849"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-13T01:22:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 736
+      }
+    ],
+    "date_derniere_decision": "2026-01-13T01:22:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-14T12:50:44Z",
+      "date_enregistrement": "2026-01-14T12:50:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-13T01:24:26Z",
+        "date_fin": "2026-01-13T11:23:49Z",
+        "duree_traitement_sec": 35963,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-13T11:23:49Z",
+        "date_fin": "2026-01-13T18:23:22Z",
+        "duree_traitement_sec": 25173,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-13T18:23:22Z",
+        "date_fin": "2026-01-14T12:50:44Z",
+        "duree_traitement_sec": 66442,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-14T12:50:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-16T10:32:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.86,
+      "prix_unitaire_ht": 65.84,
+      "montant_ligne_ht": 323.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.72,
+      "prix_unitaire_ht": 20.37,
+      "montant_ligne_ht": 41.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.4,
+      "prix_unitaire_ht": 37.37,
+      "montant_ligne_ht": 108.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 8.63,
+      "prix_unitaire_ht": 178.18,
+      "montant_ligne_ht": 327.73,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-187",
+    "contrat_ref": "CTR-365869",
+    "commande_ref": "CMD-387674"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "_id": "08c2c9ddaefa4ed6b544e8b0371d7759",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06622",
+    "fac_key": "FAC-2025-06622--d464d0308c5c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-27T03:08:21Z",
+    "Montant_TTC": 23766.88,
+    "Montant_HT": 23766.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "416167826"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "582943054"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-27T03:42:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 758
+      }
+    ],
+    "date_derniere_decision": "2025-07-27T03:42:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-30T08:53:46Z",
+      "date_enregistrement": "2025-07-30T08:53:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-27T03:59:21Z",
+        "date_fin": "2025-07-28T19:28:36Z",
+        "duree_traitement_sec": 142155,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-28T19:28:36Z",
+        "date_fin": "2025-07-30T08:53:46Z",
+        "duree_traitement_sec": 134710,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-30T08:53:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-01T09:43:01Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-20654"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.02,
+      "prix_unitaire_ht": 794.54,
+      "montant_ligne_ht": 3892.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.34,
+      "prix_unitaire_ht": 7052.19,
+      "montant_ligne_ht": 19873.91,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-27T03:08:28Z",
+    "date_maj_technique": "2025-08-11T07:11:35Z",
+    "trace_id": "dd09a13a-40ce-4bef-9a7c-ca7d6b5d1118",
+    "correlation_id": "640b18b8-ab2f-4a2c-9200-589bc0eab51e"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-27T03:08:21Z",
+    "updated_at": "2025-08-02T07:29:21Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8706.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3952847,
+      "checksum": "ce89eb9bbee34601bcb10bcded2e18ea"
+    },
+    {
+      "nom_fichier": "piece_2_3519.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2760990,
+      "checksum": "c6b51f82587542d0836af5334e80d708"
+    },
+    {
+      "nom_fichier": "piece_3_6734.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2099115,
+      "checksum": "595d7e51be6b4dd8854d7cdb8b9e4480"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 627877,
+    "depassement_sla": false,
+    "score_confiance": 0.743,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-28T01:08:21Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-28T17:08:21Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-27T10:08:21Z"
+    }
+  ]
+}

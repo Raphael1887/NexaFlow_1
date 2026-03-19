@@ -1,0 +1,133 @@
+{
+  "_id": "0f4de3bdbbe249a68f75faa728c02986",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17252",
+    "fac_key": "FAC-2025-17252--ce0329c162f4",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-30T13:56:29Z",
+    "Montant_TTC": 3766.13,
+    "Montant_HT": 3423.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "772710954"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "647744815"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-30T14:07:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      }
+    ],
+    "date_derniere_decision": "2025-05-30T14:07:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-31T12:43:35Z",
+      "date_enregistrement": "2025-05-31T12:43:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-30T14:16:29Z",
+        "date_fin": "2025-05-31T00:19:17Z",
+        "duree_traitement_sec": 36168,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-31T00:19:17Z",
+        "date_fin": "2025-05-31T12:43:35Z",
+        "duree_traitement_sec": 44658,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-31T12:43:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-02T02:24:36Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-22603"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.24,
+      "prix_unitaire_ht": 1006.03,
+      "montant_ligne_ht": 1939.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.86,
+      "prix_unitaire_ht": 226.32,
+      "montant_ligne_ht": 542.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.81,
+      "prix_unitaire_ht": 299.87,
+      "montant_ligne_ht": 941.73,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-30T13:56:40Z",
+    "date_maj_technique": "2025-06-07T01:01:08Z",
+    "trace_id": "f4766900-238e-46cb-b65b-833d02a1ad26",
+    "correlation_id": "da8203c7-38fa-461c-90b2-b1cf02cd4739"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE"
+}

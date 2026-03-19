@@ -1,0 +1,187 @@
+{
+  "_id": "b2e2f6846d9a409a8bf30f92ffc26737",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-10118",
+    "fac_key": "FAC-2025-10118--9299faf708b4",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-31T15:21:20Z",
+    "Montant_TTC": 10160.5,
+    "Montant_HT": 10160.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "342064280"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-31T15:45:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 598
+      }
+    ],
+    "date_derniere_decision": "2025-05-31T15:45:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-01T17:56:11Z",
+      "date_enregistrement": "2025-06-01T17:56:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-31T15:50:20Z",
+        "date_fin": "2025-06-01T00:26:48Z",
+        "duree_traitement_sec": 30988,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T00:26:48Z",
+        "date_fin": "2025-06-01T10:49:17Z",
+        "duree_traitement_sec": 37349,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-01T10:49:17Z",
+        "date_fin": "2025-06-01T17:56:11Z",
+        "duree_traitement_sec": 25614,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-01T17:56:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-03T13:23:07Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.82,
+      "prix_unitaire_ht": 1150.17,
+      "montant_ligne_ht": 3903.25,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 3.14,
+      "prix_unitaire_ht": 463.78,
+      "montant_ligne_ht": 1415.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.23,
+      "prix_unitaire_ht": 381.2,
+      "montant_ligne_ht": 1335.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 18.5,
+      "prix_unitaire_ht": 753.12,
+      "montant_ligne_ht": 3506.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-31T15:21:43Z",
+    "date_maj_technique": "2025-06-09T03:48:02Z",
+    "trace_id": "20f44c8c-f85d-42bc-bc14-2a2249589523",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-31T15:21:20Z",
+    "updated_at": "2025-06-10T22:10:20Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-02T07:21:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-03T05:21:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-02T15:21:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-10118",
+    "invoiceDate": "2025-05-31T15:21:20Z",
+    "issuerName": "Alpha Énergie"
+  }
+}

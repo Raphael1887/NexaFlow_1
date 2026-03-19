@@ -1,0 +1,150 @@
+{
+  "_id": "ff3cd415f7c9499eae00f058a88c56a7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-02118",
+    "fac_key": "FAC-2026-02118--f607c6187441",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-02T07:02:03Z",
+    "Montant_TTC": 16513.94,
+    "Montant_HT": 13761.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "395421601"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-02T07:48:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 194
+      }
+    ],
+    "date_derniere_decision": "2026-02-02T07:48:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-04T07:39:12Z",
+      "date_enregistrement": "2026-02-04T07:39:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-02T08:09:03Z",
+        "date_fin": "2026-02-03T00:58:13Z",
+        "duree_traitement_sec": 60550,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-03T00:58:13Z",
+        "date_fin": "2026-02-03T03:23:23Z",
+        "duree_traitement_sec": 8710,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-03T03:23:23Z",
+        "date_fin": "2026-02-04T07:39:12Z",
+        "duree_traitement_sec": 101749,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-04T07:39:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-04T23:04:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-02T07:02:31Z",
+    "date_maj_technique": "2026-02-17T16:38:32Z",
+    "trace_id": "e70f0076-58fe-4d78-b8d3-41754ab28f21",
+    "correlation_id": "e7a8e789-cfc7-4816-94a8-1a2c76831fb9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-02T07:02:03Z",
+    "updated_at": "2026-02-06T08:22:03Z",
+    "events_count": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-03T03:02:03Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-04T19:02:03Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-02T10:02:03Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-439",
+    "contrat_ref": "CTR-683801",
+    "commande_ref": "CMD-370799"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

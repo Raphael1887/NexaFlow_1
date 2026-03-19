@@ -1,0 +1,176 @@
+{
+  "_id": "dd2d405e2eee40cb8bb57ad99a615761",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06132",
+    "fac_key": "FAC-2025-06132--aabff43e5460",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-27T07:08:05Z",
+    "Montant_TTC": 14789.78,
+    "Montant_HT": 14789.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "913934333"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "992218974"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-27T07:12:05Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 25
+      },
+      {
+        "date_retour": "2025-07-27T07:55:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 621
+      }
+    ],
+    "date_derniere_decision": "2025-07-27T07:55:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-01T11:43:28Z",
+      "date_enregistrement": "2025-08-01T11:43:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-27T08:06:05Z",
+        "date_fin": "2025-07-29T03:34:01Z",
+        "duree_traitement_sec": 156476,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T03:34:01Z",
+        "date_fin": "2025-07-30T12:25:04Z",
+        "duree_traitement_sec": 118263,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-30T12:25:04Z",
+        "date_fin": "2025-08-01T11:43:28Z",
+        "duree_traitement_sec": 170304,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-01T11:43:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-04T01:08:29Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.95,
+      "prix_unitaire_ht": 1403.2,
+      "montant_ligne_ht": 2137.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.16,
+      "prix_unitaire_ht": 1007.09,
+      "montant_ligne_ht": 4979.4,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.02,
+      "prix_unitaire_ht": 2850.52,
+      "montant_ligne_ht": 5349.39,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 13.52,
+      "prix_unitaire_ht": 72.93,
+      "montant_ligne_ht": 291.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 9.85,
+      "prix_unitaire_ht": 1375.78,
+      "montant_ligne_ht": 2031.4,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-27T07:08:16Z",
+    "date_maj_technique": "2025-08-12T11:02:25Z",
+    "trace_id": "40bd78ee-3a10-44a4-bbd4-10bd610dbf5c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-07-27T07:08:05Z",
+    "updated_at": "2025-08-05T12:41:05Z",
+    "events_count": 1
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06132",
+    "invoiceDate": "2025-07-27T07:08:05Z",
+    "issuerName": "Hexa Holding"
+  }
+}

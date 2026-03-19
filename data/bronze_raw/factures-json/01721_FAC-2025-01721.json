@@ -1,0 +1,166 @@
+{
+  "_id": "90843559fb41439a847f5c700d3e1a10",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-01721",
+    "fac_key": "FAC-2025-01721--6da32fb817e0",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-27T16:09:14Z",
+    "Montant_TTC": 23198.25,
+    "Montant_HT": 21089.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "715848933"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "764914546"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-27T16:48:14Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 835
+      },
+      {
+        "date_retour": "2025-11-27T17:54:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 147
+      }
+    ],
+    "date_derniere_decision": "2025-11-27T17:54:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-02T16:55:17Z",
+      "date_enregistrement": "2025-12-02T16:55:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-27T17:55:14Z",
+        "date_fin": "2025-11-29T10:36:37Z",
+        "duree_traitement_sec": 146483,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-29T10:36:37Z",
+        "date_fin": "2025-11-30T23:02:54Z",
+        "duree_traitement_sec": 131177,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-30T23:02:54Z",
+        "date_fin": "2025-12-02T16:55:17Z",
+        "duree_traitement_sec": 150743,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-02T16:55:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-04T02:26:58Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 3222.42,
+      "montant_ligne_ht": 9125.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.61,
+      "prix_unitaire_ht": 2372.5,
+      "montant_ligne_ht": 5945.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.47,
+      "prix_unitaire_ht": 960.82,
+      "montant_ligne_ht": 3644.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 14.31,
+      "prix_unitaire_ht": 361.98,
+      "montant_ligne_ht": 1235.19,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 16.66,
+      "prix_unitaire_ht": 8.89,
+      "montant_ligne_ht": 38.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 14.36,
+      "prix_unitaire_ht": 260.97,
+      "montant_ligne_ht": 1101.16,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-01721",
+    "invoiceDate": "2025-11-27T16:09:14Z",
+    "issuerName": "Nova Santé"
+  }
+}

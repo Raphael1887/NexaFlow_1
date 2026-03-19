@@ -1,0 +1,138 @@
+{
+  "_id": "6621d98eb85142faaed83d18e3552d2f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05738",
+    "fac_key": "FAC-2025-05738--3ef3dd634be9",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-06T21:25:30Z",
+    "Montant_TTC": 6879.56,
+    "Montant_HT": 5732.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "386339540"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "675613883"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-06T21:52:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 91
+      }
+    ],
+    "date_derniere_decision": "2025-06-06T21:52:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-11T03:49:59Z",
+      "date_enregistrement": "2025-06-11T03:50:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-06T21:59:30Z",
+        "date_fin": "2025-06-08T05:25:04Z",
+        "duree_traitement_sec": 113134,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-08T05:25:04Z",
+        "date_fin": "2025-06-09T06:22:29Z",
+        "duree_traitement_sec": 89845,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-09T06:22:29Z",
+        "date_fin": "2025-06-11T03:49:59Z",
+        "duree_traitement_sec": 163650,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-11T03:49:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-11T19:24:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 822.24,
+      "montant_ligne_ht": 2681.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.74,
+      "prix_unitaire_ht": 730.46,
+      "montant_ligne_ht": 3051.93,
+      "taux_tva": 0.2
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2527503,
+    "depassement_sla": false,
+    "score_confiance": 0.93,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-07T13:25:30Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-09T19:25:30Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-08T21:25:30Z"
+    }
+  ],
+  "source": "API"
+}

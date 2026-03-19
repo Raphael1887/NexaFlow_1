@@ -1,0 +1,159 @@
+{
+  "_id": "f33b20d7e5e549db9286fd6b2746ecda",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19119",
+    "fac_key": "FAC-2025-19119--5d9cb0193854",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-10T12:22:57Z",
+    "Montant_TTC": 29517.7,
+    "Montant_HT": 24598.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "859453621"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "198563637"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-10T12:37:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 377
+      }
+    ],
+    "date_derniere_decision": "2025-04-10T12:37:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-13T02:59:56Z",
+      "date_enregistrement": "2025-04-13T02:59:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-10T13:07:57Z",
+        "date_fin": "2025-04-11T05:57:14Z",
+        "duree_traitement_sec": 60557,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-11T05:57:14Z",
+        "date_fin": "2025-04-13T02:59:56Z",
+        "duree_traitement_sec": 162162,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-13T02:59:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-13T21:12:01Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.14,
+      "prix_unitaire_ht": 1560.15,
+      "montant_ligne_ht": 6161.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.05,
+      "prix_unitaire_ht": 253.27,
+      "montant_ligne_ht": 1038.58,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.49,
+      "prix_unitaire_ht": 2478.12,
+      "montant_ligne_ht": 7053.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.26,
+      "prix_unitaire_ht": 200.99,
+      "montant_ligne_ht": 783.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 17.68,
+      "prix_unitaire_ht": 2157.82,
+      "montant_ligne_ht": 5182.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 13.24,
+      "prix_unitaire_ht": 3543.34,
+      "montant_ligne_ht": 4378.95,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2522156,
+    "depassement_sla": true,
+    "score_confiance": 0.946,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

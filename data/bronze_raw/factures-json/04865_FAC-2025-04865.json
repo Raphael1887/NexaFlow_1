@@ -1,0 +1,153 @@
+{
+  "_id": "afa47ecd555644c9a373e479b6381f26",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04865",
+    "fac_key": "FAC-2025-04865--d98d78e60b44",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-01T06:01:25Z",
+    "Montant_TTC": 23723.28,
+    "Montant_HT": 22486.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "376112330"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "448118598"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-01T06:40:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 841
+      }
+    ],
+    "date_derniere_decision": "2025-09-01T06:40:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-03T13:28:00Z",
+      "date_enregistrement": "2025-09-03T13:28:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-01T07:08:25Z",
+        "date_fin": "2025-09-02T07:05:01Z",
+        "duree_traitement_sec": 86196,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-02T07:05:01Z",
+        "date_fin": "2025-09-03T10:24:35Z",
+        "duree_traitement_sec": 98374,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-03T10:24:35Z",
+        "date_fin": "2025-09-03T13:28:00Z",
+        "duree_traitement_sec": 11005,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-03T13:28:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-05T23:57:56Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.99,
+      "prix_unitaire_ht": 2775.91,
+      "montant_ligne_ht": 13116.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.27,
+      "prix_unitaire_ht": 2157.82,
+      "montant_ligne_ht": 4285.56,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.42,
+      "prix_unitaire_ht": 56.17,
+      "montant_ligne_ht": 170.62,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.32,
+      "prix_unitaire_ht": 365.53,
+      "montant_ligne_ht": 1090.36,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.9,
+      "prix_unitaire_ht": 913.88,
+      "montant_ligne_ht": 3823.68,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-01T06:01:46Z",
+    "date_maj_technique": "2025-09-02T21:26:20Z",
+    "trace_id": "756224a6-2224-4e3a-ae90-4b6472eaead9",
+    "correlation_id": "97755c50-488d-4fbd-a969-3ecc90ca3f44"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  }
+}

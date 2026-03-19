@@ -1,0 +1,165 @@
+{
+  "_id": "ff1ef8f03f0a4b8f9eb64081f9ecbfed",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12009",
+    "fac_key": "FAC-2025-12009--291f28493ba1",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-28T14:52:29Z",
+    "Montant_TTC": 1758.64,
+    "Montant_HT": 1758.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "793565785"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "732048257"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-28T14:58:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 703
+      }
+    ],
+    "date_derniere_decision": "2025-10-28T14:58:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-01T03:16:37Z",
+      "date_enregistrement": "2025-11-01T03:16:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-28T15:04:29Z",
+        "date_fin": "2025-10-30T04:53:42Z",
+        "duree_traitement_sec": 136153,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-30T04:53:42Z",
+        "date_fin": "2025-11-01T03:16:37Z",
+        "duree_traitement_sec": 166975,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-01T03:16:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-02T19:26:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 16.16,
+      "prix_unitaire_ht": 182.57,
+      "montant_ligne_ht": 519.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.09,
+      "prix_unitaire_ht": 249.8,
+      "montant_ligne_ht": 1239.57,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-28T14:52:41Z",
+    "date_maj_technique": "2025-11-04T13:49:47Z",
+    "trace_id": "fd9c7a41-176d-410e-8cd1-49654aa4552b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-10-28T14:52:29Z",
+    "updated_at": "2025-10-28T19:34:29Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2975.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 701411,
+      "checksum": "9e173220f5fd4ed0be912629990e73c1"
+    },
+    {
+      "nom_fichier": "piece_2_9817.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2858707,
+      "checksum": "ee6500f4aed74c66b76bd020e97f8020"
+    },
+    {
+      "nom_fichier": "piece_3_5181.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2050657,
+      "checksum": "f7c43f0bd6214feaa5a4edde799a3266"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1929080,
+    "depassement_sla": true,
+    "score_confiance": 0.671,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

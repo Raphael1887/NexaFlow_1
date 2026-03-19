@@ -1,0 +1,179 @@
+{
+  "_id": "b974b6665530490c86f4dc3b56fa0370",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15151",
+    "fac_key": "FAC-2025-15151--1ebf67cb868c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-14T21:51:55Z",
+    "Montant_TTC": 3825.58,
+    "Montant_HT": 3626.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "246259548"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "524309718"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T22:46:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 687
+      },
+      {
+        "date_retour": "2025-12-15T01:12:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 73
+      },
+      {
+        "date_retour": "2025-12-15T01:27:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 149
+      }
+    ],
+    "date_derniere_decision": "2025-12-15T01:27:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-18T12:35:19Z",
+      "date_enregistrement": "2025-12-18T12:35:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-15T01:41:55Z",
+        "date_fin": "2025-12-15T02:51:59Z",
+        "duree_traitement_sec": 4204,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T02:51:59Z",
+        "date_fin": "2025-12-17T00:03:26Z",
+        "duree_traitement_sec": 162687,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-17T00:03:26Z",
+        "date_fin": "2025-12-18T12:35:19Z",
+        "duree_traitement_sec": 131513,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-18T12:35:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-19T15:09:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.27,
+      "prix_unitaire_ht": 541.86,
+      "montant_ligne_ht": 1613.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 16.46,
+      "prix_unitaire_ht": 92.73,
+      "montant_ligne_ht": 294.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 2.95,
+      "prix_unitaire_ht": 371.46,
+      "montant_ligne_ht": 520.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 2.15,
+      "prix_unitaire_ht": 327.63,
+      "montant_ligne_ht": 1197.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-12-14T21:51:55Z",
+    "updated_at": "2025-12-20T01:18:55Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9855.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1195024,
+      "checksum": "f7b17fb444c543ada8a200cd5d8018c8"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1772940,
+    "depassement_sla": false,
+    "score_confiance": 0.563,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15151",
+    "invoiceDate": "2025-12-14T21:51:55Z",
+    "issuerName": "Luna Holding"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "_id": "f868ecc4b16044ab86026ddbd4700599",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08860",
+    "fac_key": "FAC-2025-08860--b4ce00b0f592",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-08T14:20:58Z",
+    "Montant_TTC": 8870.58,
+    "Montant_HT": 8870.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "909972684"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "387843832"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-08T14:39:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 666
+      }
+    ],
+    "date_derniere_decision": "2025-01-08T14:39:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-10T12:48:59Z",
+      "date_enregistrement": "2025-01-10T12:48:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-08T14:40:58Z",
+        "date_fin": "2025-01-09T22:34:01Z",
+        "duree_traitement_sec": 114783,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-09T22:34:01Z",
+        "date_fin": "2025-01-10T12:48:59Z",
+        "duree_traitement_sec": 51298,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-10T12:48:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-12T01:47:23Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.37,
+      "prix_unitaire_ht": 669.34,
+      "montant_ligne_ht": 3051.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 8.3,
+      "montant_ligne_ht": 26.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.87,
+      "prix_unitaire_ht": 13.01,
+      "montant_ligne_ht": 49.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.04,
+      "prix_unitaire_ht": 712.11,
+      "montant_ligne_ht": 1147.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 17.28,
+      "prix_unitaire_ht": 1003.13,
+      "montant_ligne_ht": 1889.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 2.58,
+      "prix_unitaire_ht": 950.13,
+      "montant_ligne_ht": 2707.04,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-01-08T14:20:58Z",
+    "updated_at": "2025-01-17T23:17:58Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-10T18:20:58Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-09T06:20:58Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-11T11:20:58Z"
+    }
+  ]
+}

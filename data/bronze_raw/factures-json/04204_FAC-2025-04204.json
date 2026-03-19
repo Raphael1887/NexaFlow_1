@@ -1,0 +1,174 @@
+{
+  "_id": "2aa2c10ba1f448c394f9a49651bc596c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04204",
+    "fac_key": "FAC-2025-04204--d9c658edfc6e",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-19T16:35:09Z",
+    "Montant_TTC": 23339.73,
+    "Montant_HT": 22122.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "473210855"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "319003817"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-19T17:08:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 636
+      }
+    ],
+    "date_derniere_decision": "2025-06-19T17:08:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-23T04:26:14Z",
+      "date_enregistrement": "2025-06-23T04:26:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-19T17:11:09Z",
+        "date_fin": "2025-06-21T00:43:47Z",
+        "duree_traitement_sec": 113558,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-21T00:43:47Z",
+        "date_fin": "2025-06-21T20:58:32Z",
+        "duree_traitement_sec": 72885,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-21T20:58:32Z",
+        "date_fin": "2025-06-23T04:26:14Z",
+        "duree_traitement_sec": 113262,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-23T04:26:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-25T01:06:45Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.58,
+      "prix_unitaire_ht": 1025.72,
+      "montant_ligne_ht": 3736.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.52,
+      "prix_unitaire_ht": 2033.97,
+      "montant_ligne_ht": 6922.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 5.4,
+      "prix_unitaire_ht": 2782.53,
+      "montant_ligne_ht": 7628.88,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.94,
+      "prix_unitaire_ht": 176.75,
+      "montant_ligne_ht": 770.96,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 17.65,
+      "prix_unitaire_ht": 643.86,
+      "montant_ligne_ht": 3064.16,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-19T16:35:14Z",
+    "date_maj_technique": "2025-06-23T05:03:45Z",
+    "trace_id": "b0645b42-b6a7-49aa-85ef-5c0d38ec0dc7",
+    "correlation_id": "e0e49f7e-6315-421a-b0a7-c52ff9c059e4"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-19T16:35:09Z",
+    "updated_at": "2025-06-25T22:23:09Z",
+    "events_count": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE"
+}

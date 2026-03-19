@@ -1,0 +1,183 @@
+{
+  "_id": "baba173069cd44ec9c34cd3c60766e76",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04246",
+    "fac_key": "FAC-2026-04246--ccc5b5eb1d22",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-24T23:58:20Z",
+    "Montant_TTC": 17309.86,
+    "Montant_HT": 17309.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "202491292"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "671170782"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-25T00:20:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 502
+      }
+    ],
+    "date_derniere_decision": "2026-02-25T00:20:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-27T19:12:36Z",
+      "date_enregistrement": "2026-02-27T19:12:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-25T00:38:20Z",
+        "date_fin": "2026-02-26T21:36:16Z",
+        "duree_traitement_sec": 161876,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-26T21:36:16Z",
+        "date_fin": "2026-02-27T19:12:36Z",
+        "duree_traitement_sec": 77780,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-27T19:12:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-28T21:41:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.72,
+      "prix_unitaire_ht": 1202.53,
+      "montant_ligne_ht": 5790.44,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.61,
+      "prix_unitaire_ht": 751.37,
+      "montant_ligne_ht": 3640.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.24,
+      "prix_unitaire_ht": 1216.35,
+      "montant_ligne_ht": 4388.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 946.95,
+      "montant_ligne_ht": 2015.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.79,
+      "prix_unitaire_ht": 208.4,
+      "montant_ligne_ht": 760.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 19.91,
+      "prix_unitaire_ht": 185.68,
+      "montant_ligne_ht": 714.67,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-24T23:58:41Z",
+    "date_maj_technique": "2026-03-01T11:47:34Z",
+    "trace_id": "1df009b2-9d73-4e1e-b0c0-d01db025fb51",
+    "correlation_id": "6cdc3fdb-92ca-4d68-916a-32ecb8a0c515"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-27T08:58:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-26T13:58:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-26T18:58:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

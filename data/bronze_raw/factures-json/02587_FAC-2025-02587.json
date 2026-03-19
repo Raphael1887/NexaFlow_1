@@ -1,0 +1,173 @@
+{
+  "_id": "187b0730af80443aae8bf8c6bcf2a332",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02587",
+    "fac_key": "FAC-2025-02587--72e28d8ec63a",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-25T10:45:49Z",
+    "Montant_TTC": 5952.42,
+    "Montant_HT": 5642.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "014067558"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "347616605"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-25T11:17:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 280
+      }
+    ],
+    "date_derniere_decision": "2025-11-25T11:17:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-27T22:32:17Z",
+      "date_enregistrement": "2025-11-27T22:32:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-25T11:43:49Z",
+        "date_fin": "2025-11-26T23:19:42Z",
+        "duree_traitement_sec": 128153,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-26T23:19:42Z",
+        "date_fin": "2025-11-27T22:32:17Z",
+        "duree_traitement_sec": 83555,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-27T22:32:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-28T18:33:52Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.79,
+      "prix_unitaire_ht": 199.7,
+      "montant_ligne_ht": 939.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 328.94,
+      "montant_ligne_ht": 1294.06,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.2,
+      "prix_unitaire_ht": 98.45,
+      "montant_ligne_ht": 491.71,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 1526.06,
+      "montant_ligne_ht": 1667.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 9.71,
+      "prix_unitaire_ht": 149.96,
+      "montant_ligne_ht": 717.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 10.67,
+      "prix_unitaire_ht": 109.35,
+      "montant_ligne_ht": 532.6,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-11-25T10:45:49Z",
+    "updated_at": "2025-12-04T15:55:49Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-27T17:45:49Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-25T13:45:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

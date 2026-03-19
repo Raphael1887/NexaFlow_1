@@ -1,0 +1,158 @@
+{
+  "_id": "81163cea03e74ac9806d27393b172454",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-19451",
+    "fac_key": "FAC-2026-19451--2f862f0e7649",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-24T06:43:14Z",
+    "Montant_TTC": 7676.78,
+    "Montant_HT": 7676.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "296802003"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "437482362"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-24T07:12:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 898
+      }
+    ],
+    "date_derniere_decision": "2026-02-24T07:12:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-26T08:16:40Z",
+      "date_enregistrement": "2026-02-26T08:16:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-24T07:26:14Z",
+        "date_fin": "2026-02-25T16:04:26Z",
+        "duree_traitement_sec": 117492,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-25T16:04:26Z",
+        "date_fin": "2026-02-26T08:16:40Z",
+        "duree_traitement_sec": 58334,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-26T08:16:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-27T07:03:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-19112"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.93,
+      "prix_unitaire_ht": 147.09,
+      "montant_ligne_ht": 328.81,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.97,
+      "prix_unitaire_ht": 1101.46,
+      "montant_ligne_ht": 4179.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 13.57,
+      "prix_unitaire_ht": 1296.7,
+      "montant_ligne_ht": 3168.54,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-24T06:43:15Z",
+    "date_maj_technique": "2026-02-25T05:32:25Z",
+    "trace_id": "086c3f74-efae-4e02-bf27-ef17904230f5",
+    "correlation_id": "c06650bf-6f11-4553-b05f-46e60687ae36"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2026-02-24T06:43:14Z",
+    "updated_at": "2026-03-04T08:47:14Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-707",
+    "contrat_ref": "CTR-360120",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

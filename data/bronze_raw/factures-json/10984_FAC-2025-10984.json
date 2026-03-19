@@ -1,0 +1,157 @@
+{
+  "_id": "c744e8776a3c4e57a5d761c67d89ddb2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10984",
+    "fac_key": "FAC-2025-10984--632ec2aca293",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-31T23:08:21Z",
+    "Montant_TTC": 26902.06,
+    "Montant_HT": 24456.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "788741445"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "723380747"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-31T23:27:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 548
+      }
+    ],
+    "date_derniere_decision": "2025-01-31T23:27:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T23:50:50Z",
+      "date_enregistrement": "2025-02-02T23:50:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-31T23:37:21Z",
+        "date_fin": "2025-02-02T13:38:56Z",
+        "duree_traitement_sec": 136895,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-02T13:38:56Z",
+        "date_fin": "2025-02-02T14:25:05Z",
+        "duree_traitement_sec": 2769,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-02T14:25:05Z",
+        "date_fin": "2025-02-02T23:50:50Z",
+        "duree_traitement_sec": 33945,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T23:50:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-04T08:41:33Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-31T23:08:41Z",
+    "date_maj_technique": "2025-02-10T01:48:03Z",
+    "trace_id": "90814329-0e68-42c0-9e45-841fab8294ae",
+    "correlation_id": "891c7c50-bc0a-4af9-870a-834f961f9b38"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-31T23:08:21Z",
+    "updated_at": "2025-02-05T05:57:21Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1271.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 163924,
+      "checksum": "6782a5e8c1e349248966430b2eb6379b"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-02T19:08:21Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-02T11:08:21Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-03T11:08:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "GED"
+}

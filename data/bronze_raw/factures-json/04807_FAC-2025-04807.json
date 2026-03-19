@@ -1,0 +1,118 @@
+{
+  "_id": "9217dd6ac32b4669b9a8e2fbef73dbfc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04807",
+    "fac_key": "FAC-2025-04807--282f60685a62",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-03T11:55:12Z",
+    "Montant_TTC": 12121.62,
+    "Montant_HT": 11489.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "491417379"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "230126646"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-03T12:29:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 884
+      }
+    ],
+    "date_derniere_decision": "2025-06-03T12:29:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-06T01:18:39Z",
+      "date_enregistrement": "2025-06-06T01:18:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-03T12:40:12Z",
+        "date_fin": "2025-06-04T20:39:12Z",
+        "duree_traitement_sec": 115140,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-04T20:39:12Z",
+        "date_fin": "2025-06-06T01:18:39Z",
+        "duree_traitement_sec": 103167,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-06T01:18:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-07T18:52:34Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.38,
+      "prix_unitaire_ht": 325.54,
+      "montant_ligne_ht": 885.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.86,
+      "prix_unitaire_ht": 2547.95,
+      "montant_ligne_ht": 2654.33,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.36,
+      "prix_unitaire_ht": 1717.64,
+      "montant_ligne_ht": 7949.47,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  }
+}

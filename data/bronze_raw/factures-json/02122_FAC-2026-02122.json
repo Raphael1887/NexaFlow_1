@@ -1,0 +1,110 @@
+{
+  "_id": "bca150ebeddf4b9eb4b209296e131695",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-02122",
+    "fac_key": "FAC-2026-02122--9803a48b687e",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-06T21:08:58Z",
+    "Montant_TTC": 23094.77,
+    "Montant_HT": 21890.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "406936465"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "396540840"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-06T22:00:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 885
+      },
+      {
+        "date_retour": "2026-01-07T00:49:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 545
+      },
+      {
+        "date_retour": "2026-01-07T02:39:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 584
+      }
+    ],
+    "date_derniere_decision": "2026-01-07T02:39:58Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-06T21:09:21Z",
+    "date_maj_technique": "2026-01-20T17:30:17Z",
+    "trace_id": "b30fa345-131c-4ce6-9d45-93d5e0489df0",
+    "correlation_id": "85c2bd76-6c33-483f-91b3-fc6b7b8a98ca"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1239066,
+    "depassement_sla": false,
+    "score_confiance": 0.525,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-07T12:08:58Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-08T19:08:58Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-09T16:08:58Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-659",
+    "contrat_ref": "CTR-488053",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

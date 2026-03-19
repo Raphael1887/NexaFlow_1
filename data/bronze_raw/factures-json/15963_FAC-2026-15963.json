@@ -1,0 +1,148 @@
+{
+  "_id": "4e82fa3d615842c6b82e85078e8441f7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15963",
+    "fac_key": "FAC-2026-15963--c19e38253e61",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-31T21:29:47Z",
+    "Montant_TTC": 1805.13,
+    "Montant_HT": 1641.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "103058693"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "727616147"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-31T22:01:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 651
+      }
+    ],
+    "date_derniere_decision": "2026-01-31T22:01:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-02T21:18:21Z",
+      "date_enregistrement": "2026-02-02T21:18:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-31T22:23:47Z",
+        "date_fin": "2026-02-02T11:41:54Z",
+        "duree_traitement_sec": 134287,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-02T11:41:54Z",
+        "date_fin": "2026-02-02T19:48:17Z",
+        "duree_traitement_sec": 29183,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-02T19:48:17Z",
+        "date_fin": "2026-02-02T21:18:21Z",
+        "duree_traitement_sec": 5404,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-02T21:18:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-04T00:04:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 19.07,
+      "prix_unitaire_ht": 1001.47,
+      "montant_ligne_ht": 1641.03,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-31T21:29:52Z",
+    "date_maj_technique": "2026-02-21T09:58:47Z",
+    "trace_id": "0cbad741-17ad-418d-9612-8ced43f2b2d7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 256386,
+    "depassement_sla": false,
+    "score_confiance": 0.682,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-03T00:29:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-03T13:29:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-01T10:29:47Z"
+    }
+  ]
+}

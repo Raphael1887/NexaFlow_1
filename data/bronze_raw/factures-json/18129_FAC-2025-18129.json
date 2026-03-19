@@ -1,0 +1,106 @@
+{
+  "_id": "4ad2cea7a1c348aebc8547d5b7b217e3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18129",
+    "fac_key": "FAC-2025-18129--34e5afbf7d10",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-21T16:15:52Z",
+    "Montant_TTC": 18978.63,
+    "Montant_HT": 18978.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "818685025"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-21T16:57:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 363
+      },
+      {
+        "date_retour": "2025-04-21T17:57:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 193
+      },
+      {
+        "date_retour": "2025-04-21T19:19:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 655
+      }
+    ],
+    "date_derniere_decision": "2025-04-21T19:19:52Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.37,
+      "prix_unitaire_ht": 6289.79,
+      "montant_ligne_ht": 18978.63,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-04-21T16:15:52Z",
+    "updated_at": "2025-04-23T22:10:52Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1769464,
+    "depassement_sla": false,
+    "score_confiance": 0.571,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-23T13:15:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-24T15:15:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-23T05:15:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

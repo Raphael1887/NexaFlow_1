@@ -1,0 +1,156 @@
+{
+  "_id": "e7febe157263420cac8e4999e9936eda",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17571",
+    "fac_key": "FAC-2025-17571--fac2fe8c02a2",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-14T17:42:19Z",
+    "Montant_TTC": 19898.71,
+    "Montant_HT": 19898.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "803320877"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "665701568"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-14T18:04:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 680
+      }
+    ],
+    "date_derniere_decision": "2025-04-14T18:04:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-16T12:26:50Z",
+      "date_enregistrement": "2025-04-16T12:26:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-14T18:31:19Z",
+        "date_fin": "2025-04-15T17:15:38Z",
+        "duree_traitement_sec": 81859,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T17:15:38Z",
+        "date_fin": "2025-04-16T12:26:50Z",
+        "duree_traitement_sec": 69072,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-16T12:26:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-19T00:53:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 1.6,
+      "prix_unitaire_ht": 1865.02,
+      "montant_ligne_ht": 4023.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.82,
+      "prix_unitaire_ht": 1994.02,
+      "montant_ligne_ht": 5351.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 1447.84,
+      "montant_ligne_ht": 2891.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.76,
+      "prix_unitaire_ht": 1839.15,
+      "montant_ligne_ht": 7631.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-14T17:42:29Z",
+    "date_maj_technique": "2025-04-19T14:38:00Z",
+    "trace_id": "3375d19f-5451-4833-b74a-5d0bc3288497",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1300285,
+    "depassement_sla": true,
+    "score_confiance": 0.634,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-454",
+    "contrat_ref": "CTR-492160",
+    "commande_ref": "CMD-322871"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

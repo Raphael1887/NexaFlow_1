@@ -1,0 +1,154 @@
+{
+  "_id": "c1d519c556614336adc2c0e9e8f58b00",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12179",
+    "fac_key": "FAC-2025-12179--20cd295ffe22",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-15T03:05:37Z",
+    "Montant_TTC": 7239.23,
+    "Montant_HT": 6861.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "722338681"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "116463155"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-15T04:02:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 467
+      }
+    ],
+    "date_derniere_decision": "2025-08-15T04:02:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-19T14:51:06Z",
+      "date_enregistrement": "2025-08-19T14:51:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-15T04:24:37Z",
+        "date_fin": "2025-08-15T23:39:31Z",
+        "duree_traitement_sec": 69294,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-15T23:39:31Z",
+        "date_fin": "2025-08-17T22:22:59Z",
+        "duree_traitement_sec": 168208,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-17T22:22:59Z",
+        "date_fin": "2025-08-19T14:51:06Z",
+        "duree_traitement_sec": 145687,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-19T14:51:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-20T09:12:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.21,
+      "prix_unitaire_ht": 541.24,
+      "montant_ligne_ht": 1954.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.54,
+      "prix_unitaire_ht": 3804.31,
+      "montant_ligne_ht": 4907.67,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-15T03:05:42Z",
+    "date_maj_technique": "2025-08-24T23:14:41Z",
+    "trace_id": "0adc2973-2f93-4e68-b0fa-0799c990c02c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3735.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 892762,
+      "checksum": "3ee2080bd6ca4dfa8a799a6427862408"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-16T02:05:37Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12179",
+    "invoiceDate": "2025-08-15T03:05:37Z",
+    "issuerName": "Delta Retail"
+  }
+}

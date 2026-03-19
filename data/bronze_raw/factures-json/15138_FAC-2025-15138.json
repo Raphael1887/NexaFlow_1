@@ -1,0 +1,78 @@
+{
+  "_id": "c58940397e144c2186e54c2c2cc60f87",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15138",
+    "fac_key": "FAC-2025-15138--c6edb956b00c",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-02T08:34:11Z",
+    "Montant_TTC": 2553.57,
+    "Montant_HT": 2420.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "842576402"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "055267332"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-02T08:42:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 292
+      },
+      {
+        "date_retour": "2025-08-02T09:06:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 687
+      },
+      {
+        "date_retour": "2025-08-02T10:45:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 564
+      }
+    ],
+    "date_derniere_decision": "2025-08-02T10:45:11Z"
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-02T08:34:28Z",
+    "date_maj_technique": "2025-08-22T21:46:45Z",
+    "trace_id": "c09415eb-90db-425e-bead-83405dffc4e4",
+    "correlation_id": "e3ed3947-7d29-41b8-8abb-0eead93026db"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-02T08:34:11Z",
+    "updated_at": "2025-08-07T14:52:11Z",
+    "events_count": 7
+  }
+}

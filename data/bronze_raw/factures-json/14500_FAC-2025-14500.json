@@ -1,0 +1,143 @@
+{
+  "_id": "3f958c4434a34c359e550bec29f1fbf7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14500",
+    "fac_key": "FAC-2025-14500--bf177d0417b2",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-18T04:53:22Z",
+    "Montant_TTC": 11111.43,
+    "Montant_HT": 10101.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "094544673"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-18T05:34:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 657
+      }
+    ],
+    "date_derniere_decision": "2025-06-18T05:34:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-20T23:27:00Z",
+      "date_enregistrement": "2025-06-20T23:27:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-18T05:59:22Z",
+        "date_fin": "2025-06-20T01:20:31Z",
+        "duree_traitement_sec": 156069,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-20T01:20:31Z",
+        "date_fin": "2025-06-20T23:27:00Z",
+        "duree_traitement_sec": 79589,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-20T23:27:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-22T13:58:32Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-18T04:53:49Z",
+    "date_maj_technique": "2025-06-18T19:32:44Z",
+    "trace_id": "ed9266c6-7b1c-4cf5-9821-499f23b9a13e",
+    "correlation_id": "c0f27e90-f2e9-457a-abf8-f218277a09a6"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6977.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1397172,
+      "checksum": "a20669a8425d4bb2b096262835c66a0a"
+    },
+    {
+      "nom_fichier": "piece_2_3832.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1476271,
+      "checksum": "b9d36f309197438482996d1de40b59ac"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-20T00:53:22Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-20T19:53:22Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-377",
+    "contrat_ref": "CTR-521250",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

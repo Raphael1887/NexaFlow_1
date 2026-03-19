@@ -1,0 +1,151 @@
+{
+  "_id": "77cb7c4e24e64defb6bdf4d742849ca7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15662",
+    "fac_key": "FAC-2025-15662--eb891d448756",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T16:34:38Z",
+    "Montant_TTC": 3456.0,
+    "Montant_HT": 3275.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "920169655"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "263278934"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T17:33:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 842
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T17:33:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-17T23:48:52Z",
+      "date_enregistrement": "2025-02-17T23:48:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T18:03:38Z",
+        "date_fin": "2025-02-17T04:58:28Z",
+        "duree_traitement_sec": 125690,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-17T04:58:28Z",
+        "date_fin": "2025-02-17T23:48:52Z",
+        "duree_traitement_sec": 67824,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-17T23:48:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-20T06:48:23Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-65840"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.21,
+      "prix_unitaire_ht": 985.24,
+      "montant_ligne_ht": 3275.83,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-02-15T16:34:38Z",
+    "updated_at": "2025-02-21T00:28:38Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-17T16:34:38Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-16T09:34:38Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-15T23:34:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-552",
+    "contrat_ref": "CTR-261077",
+    "commande_ref": "CMD-575381"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

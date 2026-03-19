@@ -1,0 +1,132 @@
+{
+  "_id": "257c0add852a41868f8e7baa060c6556",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-19630",
+    "fac_key": "FAC-2026-19630--ba62f8e78051",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-19T12:31:47Z",
+    "Montant_TTC": 13242.46,
+    "Montant_HT": 13242.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "253497844"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "228659296"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-19T12:45:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 637
+      }
+    ],
+    "date_derniere_decision": "2026-01-19T12:45:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-21T16:36:06Z",
+      "date_enregistrement": "2026-01-21T16:36:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-19T13:14:47Z",
+        "date_fin": "2026-01-20T17:15:19Z",
+        "duree_traitement_sec": 100832,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-20T17:15:19Z",
+        "date_fin": "2026-01-20T21:02:33Z",
+        "duree_traitement_sec": 13634,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-20T21:02:33Z",
+        "date_fin": "2026-01-21T16:36:06Z",
+        "duree_traitement_sec": 70413,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-21T16:36:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-22T13:40:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 2870.56,
+      "montant_ligne_ht": 7848.3,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.98,
+      "prix_unitaire_ht": 1293.35,
+      "montant_ligne_ht": 5394.16,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-19T12:31:47Z",
+    "updated_at": "2026-01-21T17:17:47Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 497401,
+    "depassement_sla": false,
+    "score_confiance": 0.546,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

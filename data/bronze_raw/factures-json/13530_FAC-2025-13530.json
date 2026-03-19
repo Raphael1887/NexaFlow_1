@@ -1,0 +1,124 @@
+{
+  "_id": "be9cbf02cf404fb6a6c8190d1291bfee",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13530",
+    "fac_key": "FAC-2025-13530--ce62d6893449",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-29T10:18:09Z",
+    "Montant_TTC": 9621.97,
+    "Montant_HT": 9621.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "788215053"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "665661763"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-29T10:38:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 886
+      }
+    ],
+    "date_derniere_decision": "2025-11-29T10:38:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-01T18:00:05Z",
+      "date_enregistrement": "2025-12-01T18:00:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-29T10:49:09Z",
+        "date_fin": "2025-11-30T12:26:14Z",
+        "duree_traitement_sec": 92225,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-30T12:26:14Z",
+        "date_fin": "2025-12-01T18:00:05Z",
+        "duree_traitement_sec": 106431,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-01T18:00:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-02T18:49:55Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-29T10:18:23Z",
+    "date_maj_technique": "2025-12-10T06:00:22Z",
+    "trace_id": "0677a2f4-38d1-41da-994f-ff7a08b70656",
+    "correlation_id": "22109189-d9b7-487d-bdb0-9ce22359c558"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 39721,
+    "depassement_sla": true,
+    "score_confiance": 0.816,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-29T12:18:09Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-02T02:18:09Z"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "e88408932e5144eaa0a9fd846596c63d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17190",
+    "fac_key": "FAC-2025-17190--abf7a9c71338",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-04T11:47:36Z",
+    "Montant_TTC": 14187.21,
+    "Montant_HT": 13447.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "930082839"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "357533232"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-04T12:12:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 97
+      }
+    ],
+    "date_derniere_decision": "2025-11-04T12:12:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-06T10:45:32Z",
+      "date_enregistrement": "2025-11-06T10:45:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-04T12:27:36Z",
+        "date_fin": "2025-11-05T20:21:02Z",
+        "duree_traitement_sec": 114806,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-05T20:21:02Z",
+        "date_fin": "2025-11-05T20:42:51Z",
+        "duree_traitement_sec": 1309,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-05T20:42:51Z",
+        "date_fin": "2025-11-06T10:45:32Z",
+        "duree_traitement_sec": 50561,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-06T10:45:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-07T13:39:03Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 6.78,
+      "prix_unitaire_ht": 1013.94,
+      "montant_ligne_ht": 1479.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.65,
+      "prix_unitaire_ht": 2206.03,
+      "montant_ligne_ht": 8053.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.65,
+      "prix_unitaire_ht": 936.2,
+      "montant_ligne_ht": 3914.1,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-04T11:47:41Z",
+    "date_maj_technique": "2025-11-08T19:46:22Z",
+    "trace_id": "23921338-8f7b-43d0-acf0-a017d07fa18f",
+    "correlation_id": "c1b93406-9197-4760-932f-5a2e24158596"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1302403,
+    "depassement_sla": false,
+    "score_confiance": 0.959,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-06T10:47:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "_id": "c0674f8fa7734f89a8ac0a3e6ef25ef7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05676",
+    "fac_key": "FAC-2025-05676--1f342c920fb0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-29T10:09:31Z",
+    "Montant_TTC": 9293.21,
+    "Montant_HT": 8448.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "402804868"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "867644658"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-29T11:05:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 709
+      }
+    ],
+    "date_derniere_decision": "2025-01-29T11:05:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T11:09:16Z",
+      "date_enregistrement": "2025-02-02T11:09:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-29T11:17:31Z",
+        "date_fin": "2025-01-30T23:01:40Z",
+        "duree_traitement_sec": 128649,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T23:01:40Z",
+        "date_fin": "2025-01-31T11:57:18Z",
+        "duree_traitement_sec": 46538,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-31T11:57:18Z",
+        "date_fin": "2025-02-02T11:09:16Z",
+        "duree_traitement_sec": 169918,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T11:09:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-04T06:18:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 10.78,
+      "prix_unitaire_ht": 842.07,
+      "montant_ligne_ht": 1344.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.31,
+      "prix_unitaire_ht": 1989.82,
+      "montant_ligne_ht": 7103.53,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 38094,
+    "depassement_sla": true,
+    "score_confiance": 0.827,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

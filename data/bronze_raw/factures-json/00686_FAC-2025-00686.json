@@ -1,0 +1,153 @@
+{
+  "_id": "7c879e0941b2472c8ceb83d36e59420b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00686",
+    "fac_key": "FAC-2025-00686--6021a706ccb9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-27T16:00:51Z",
+    "Montant_TTC": 19904.54,
+    "Montant_HT": 18866.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "343650941"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "672408962"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-27T16:06:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 740
+      }
+    ],
+    "date_derniere_decision": "2025-12-27T16:06:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-30T23:15:05Z",
+      "date_enregistrement": "2025-12-30T23:15:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-27T16:34:51Z",
+        "date_fin": "2025-12-28T21:35:19Z",
+        "duree_traitement_sec": 104428,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T21:35:19Z",
+        "date_fin": "2025-12-29T02:06:36Z",
+        "duree_traitement_sec": 16277,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-29T02:06:36Z",
+        "date_fin": "2025-12-30T23:15:05Z",
+        "duree_traitement_sec": 162509,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-30T23:15:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-01T09:32:06Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.61,
+      "prix_unitaire_ht": 8975.98,
+      "montant_ligne_ht": 10594.24,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.46,
+      "prix_unitaire_ht": 1465.46,
+      "montant_ligne_ht": 4691.37,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 3.85,
+      "prix_unitaire_ht": 1275.27,
+      "montant_ligne_ht": 1677.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 12.07,
+      "prix_unitaire_ht": 55.57,
+      "montant_ligne_ht": 143.95,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 1.66,
+      "prix_unitaire_ht": 376.49,
+      "montant_ligne_ht": 1760.22,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-27T16:01:21Z",
+    "date_maj_technique": "2026-01-12T01:21:45Z",
+    "trace_id": "fd088ea1-f252-41c9-a238-c1e14d771cd0",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  }
+}

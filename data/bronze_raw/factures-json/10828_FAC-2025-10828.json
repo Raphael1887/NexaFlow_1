@@ -1,0 +1,148 @@
+{
+  "_id": "12da5084bcb546d284c5320c719ba24f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10828",
+    "fac_key": "FAC-2025-10828--fba95d72d8f7",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-21T08:17:36Z",
+    "Montant_TTC": 5892.92,
+    "Montant_HT": 5892.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "894356238"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "606087127"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-21T08:37:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 739
+      }
+    ],
+    "date_derniere_decision": "2025-05-21T08:37:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-22T03:36:25Z",
+      "date_enregistrement": "2025-05-22T03:36:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-21T08:39:36Z",
+        "date_fin": "2025-05-21T17:29:39Z",
+        "duree_traitement_sec": 31803,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-21T17:29:39Z",
+        "date_fin": "2025-05-22T03:36:25Z",
+        "duree_traitement_sec": 36406,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-22T03:36:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-24T07:52:05Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-46238"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.93,
+      "prix_unitaire_ht": 16.43,
+      "montant_ligne_ht": 63.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 3.7,
+      "prix_unitaire_ht": 1428.0,
+      "montant_ligne_ht": 2727.86,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.32,
+      "prix_unitaire_ht": 344.91,
+      "montant_ligne_ht": 1049.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 10.11,
+      "prix_unitaire_ht": 674.93,
+      "montant_ligne_ht": 2052.19,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1813384,
+    "depassement_sla": true,
+    "score_confiance": 0.696,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-23T04:17:36Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-24T03:17:36Z"
+    }
+  ],
+  "source": "SFTP"
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "7b345df3c4e74b1fb708984f4e870e7a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14280",
+    "fac_key": "FAC-2025-14280--b6abd222da3e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-01T11:52:50Z",
+    "Montant_TTC": 759.12,
+    "Montant_HT": 759.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "754529386"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-01T12:26:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 210
+      }
+    ],
+    "date_derniere_decision": "2025-07-01T12:26:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-06T11:04:49Z",
+      "date_enregistrement": "2025-07-06T11:04:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-01T12:46:50Z",
+        "date_fin": "2025-07-03T10:53:38Z",
+        "duree_traitement_sec": 166008,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-03T10:53:38Z",
+        "date_fin": "2025-07-05T00:05:51Z",
+        "duree_traitement_sec": 133933,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-05T00:05:51Z",
+        "date_fin": "2025-07-06T11:04:49Z",
+        "duree_traitement_sec": 125938,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-06T11:04:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-08T21:26:29Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.41,
+      "prix_unitaire_ht": 232.76,
+      "montant_ligne_ht": 759.12,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-02T23:52:50Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-02T03:52:50Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

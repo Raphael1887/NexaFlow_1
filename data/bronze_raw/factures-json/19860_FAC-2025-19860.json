@@ -1,0 +1,112 @@
+{
+  "_id": "46a65053a4324348a44599f0fbd28da3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19860",
+    "fac_key": "FAC-2025-19860--0a54258918d3",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-19T05:27:49Z",
+    "Montant_TTC": 15634.71,
+    "Montant_HT": 15634.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "535257382"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "486871825"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-19T05:53:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 742
+      },
+      {
+        "date_retour": "2025-07-19T08:01:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 823
+      },
+      {
+        "date_retour": "2025-07-19T08:50:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 551
+      }
+    ],
+    "date_derniere_decision": "2025-07-19T08:50:49Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.11,
+      "prix_unitaire_ht": 5181.15,
+      "montant_ligne_ht": 15634.71,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-07-19T05:28:09Z",
+    "date_maj_technique": "2025-07-23T13:26:13Z",
+    "trace_id": "06dd76d4-ac7a-4df1-a34e-9ef6c1efa5c8",
+    "correlation_id": "0eeed1ad-0157-4fb0-be5c-5054e8283a19"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-07-19T05:27:49Z",
+    "updated_at": "2025-07-25T11:00:49Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-19T15:27:49Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-20T15:27:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

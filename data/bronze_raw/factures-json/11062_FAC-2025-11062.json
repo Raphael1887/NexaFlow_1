@@ -1,0 +1,188 @@
+{
+  "_id": "53c0c64ce6474e5cb60697ca70815f2f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-11062",
+    "fac_key": "FAC-2025-11062--44aad92b2ce5",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-17T00:10:51Z",
+    "Montant_TTC": 5712.03,
+    "Montant_HT": 5192.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "049946809"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "032812742"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-17T00:54:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 521
+      }
+    ],
+    "date_derniere_decision": "2025-09-17T00:54:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-18T12:41:27Z",
+      "date_enregistrement": "2025-09-18T12:41:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-17T01:16:51Z",
+        "date_fin": "2025-09-17T08:46:28Z",
+        "duree_traitement_sec": 26977,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-17T08:46:28Z",
+        "date_fin": "2025-09-18T08:32:34Z",
+        "duree_traitement_sec": 85566,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-18T08:32:34Z",
+        "date_fin": "2025-09-18T12:41:27Z",
+        "duree_traitement_sec": 14933,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-18T12:41:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-19T18:04:39Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.55,
+      "prix_unitaire_ht": 496.83,
+      "montant_ligne_ht": 2291.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.32,
+      "prix_unitaire_ht": 315.78,
+      "montant_ligne_ht": 1475.15,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 17.25,
+      "prix_unitaire_ht": 103.68,
+      "montant_ligne_ht": 265.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 15.23,
+      "prix_unitaire_ht": 66.13,
+      "montant_ligne_ht": 286.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 19.43,
+      "prix_unitaire_ht": 320.41,
+      "montant_ligne_ht": 874.74,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-17T00:10:56Z",
+    "date_maj_technique": "2025-09-19T21:41:58Z",
+    "trace_id": "d1303f64-5d74-4419-a8f3-5267aa1b7242",
+    "correlation_id": "e28f6179-e316-4e9e-8e91-2894fa5495c2"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-09-17T00:10:51Z",
+    "updated_at": "2025-09-21T05:42:51Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-18T18:10:51Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-18T16:10:51Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-18T08:10:51Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-11062"
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "12b7741668cc4ecab48d3a74342735a0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04001",
+    "fac_key": "FAC-2025-04001--a7c6919b57e4",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-01T23:00:31Z",
+    "Montant_TTC": 27841.24,
+    "Montant_HT": 23201.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "844399216"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "652428423"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-01T23:44:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 790
+      }
+    ],
+    "date_derniere_decision": "2025-04-01T23:44:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-04T03:08:20Z",
+      "date_enregistrement": "2025-04-04T03:08:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-01T23:59:31Z",
+        "date_fin": "2025-04-02T10:01:32Z",
+        "duree_traitement_sec": 36121,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-02T10:01:32Z",
+        "date_fin": "2025-04-04T03:08:20Z",
+        "duree_traitement_sec": 148008,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-04T03:08:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-06T05:00:40Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-67102"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.53,
+      "prix_unitaire_ht": 3225.29,
+      "montant_ligne_ht": 14990.99,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.94,
+      "prix_unitaire_ht": 3782.78,
+      "montant_ligne_ht": 8210.04,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-01T23:00:32Z",
+    "date_maj_technique": "2025-04-20T23:45:24Z",
+    "trace_id": "36d4e75d-6714-475e-97cb-4d6cc096d33b",
+    "correlation_id": "888d97ce-31a4-41ec-ae13-5fed6b05c8cf"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6742.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1314223,
+      "checksum": "ed9423b257ef49ad92e554bf7ced5523"
+    },
+    {
+      "nom_fichier": "piece_2_5485.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 940173,
+      "checksum": "c692915e745f42e89947d3674519e84b"
+    },
+    {
+      "nom_fichier": "piece_3_9006.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3191002,
+      "checksum": "77eb2ac9b71140468bd5a7e2065fd82c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1968955,
+    "depassement_sla": false,
+    "score_confiance": 0.727,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-04T18:00:31Z"
+    }
+  ]
+}

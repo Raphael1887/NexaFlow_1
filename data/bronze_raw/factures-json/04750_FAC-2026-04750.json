@@ -1,0 +1,181 @@
+{
+  "_id": "5b2a7d1632284b71aa07c181025a81f0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04750",
+    "fac_key": "FAC-2026-04750--eebf8b8db007",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T17:19:26Z",
+    "Montant_TTC": 23482.9,
+    "Montant_HT": 21348.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "436018051"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "033995101"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T18:01:26Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 276
+      },
+      {
+        "date_retour": "2026-03-06T18:48:26Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 470
+      },
+      {
+        "date_retour": "2026-03-06T20:05:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 203
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T20:05:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-08T16:05:35Z",
+      "date_enregistrement": "2026-03-08T16:05:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T20:12:26Z",
+        "date_fin": "2026-03-06T20:24:37Z",
+        "duree_traitement_sec": 731,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-06T20:24:37Z",
+        "date_fin": "2026-03-08T16:05:35Z",
+        "duree_traitement_sec": 157258,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-08T16:05:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-03-11T00:03:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-19740"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.25,
+      "prix_unitaire_ht": 6112.08,
+      "montant_ligne_ht": 14284.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.81,
+      "prix_unitaire_ht": 1517.89,
+      "montant_ligne_ht": 3154.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 15.39,
+      "prix_unitaire_ht": 643.36,
+      "montant_ligne_ht": 2338.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 3.82,
+      "prix_unitaire_ht": 249.49,
+      "montant_ligne_ht": 815.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 7.38,
+      "prix_unitaire_ht": 70.7,
+      "montant_ligne_ht": 285.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 11.39,
+      "prix_unitaire_ht": 154.79,
+      "montant_ligne_ht": 469.73,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-03-06T17:19:38Z",
+    "date_maj_technique": "2026-03-19T02:13:07Z",
+    "trace_id": "239cee96-ad88-452d-ae62-a44aeac2e379",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-06T17:19:26Z",
+    "updated_at": "2026-03-16T00:57:26Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2587236,
+    "depassement_sla": false,
+    "score_confiance": 0.973,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "1648ba5c4a5641249ff591307ca84d62",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11647",
+    "fac_key": "FAC-2025-11647--40c96f6b7411",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-21T02:36:16Z",
+    "Montant_TTC": 5620.76,
+    "Montant_HT": 5327.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "710713761"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "563617325"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-21T03:23:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 319
+      }
+    ],
+    "date_derniere_decision": "2025-12-21T03:23:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-23T19:32:13Z",
+      "date_enregistrement": "2025-12-23T19:32:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-21T03:38:16Z",
+        "date_fin": "2025-12-22T20:44:10Z",
+        "duree_traitement_sec": 147954,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-22T20:44:10Z",
+        "date_fin": "2025-12-23T19:32:13Z",
+        "duree_traitement_sec": 82083,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-23T19:32:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-26T13:53:26Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.31,
+      "prix_unitaire_ht": 2130.61,
+      "montant_ligne_ht": 5327.73,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-21T02:36:29Z",
+    "date_maj_technique": "2026-01-10T11:17:14Z",
+    "trace_id": "73f1cfb8-5022-40d9-88df-03e20c00bfec",
+    "correlation_id": "ea850791-4c64-419e-89c6-12145915bfc0"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-12-21T02:36:16Z",
+    "updated_at": "2025-12-26T05:01:16Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4544.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1137739,
+      "checksum": "37fe36fd64d64cc797cc1ba77678b582"
+    },
+    {
+      "nom_fichier": "piece_2_3819.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1783428,
+      "checksum": "442fb0c8884e41809aea20afe51cf56d"
+    },
+    {
+      "nom_fichier": "piece_3_9435.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3175610,
+      "checksum": "ccc490bd8fb74cea99932a31670938b2"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-23T05:36:16Z"
+    }
+  ]
+}

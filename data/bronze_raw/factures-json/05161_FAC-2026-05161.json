@@ -1,0 +1,130 @@
+{
+  "_id": "1a17bda7369b41f79a8a6720b72be9fb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05161",
+    "fac_key": "FAC-2026-05161--01f06ea68b41",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-13T10:34:12Z",
+    "Montant_TTC": 8794.72,
+    "Montant_HT": 8794.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "312682393"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "114643557"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-13T10:58:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 134
+      }
+    ],
+    "date_derniere_decision": "2026-01-13T10:58:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-16T18:07:49Z",
+      "date_enregistrement": "2026-01-16T18:07:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-13T11:24:12Z",
+        "date_fin": "2026-01-14T22:50:17Z",
+        "duree_traitement_sec": 127565,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-14T22:50:17Z",
+        "date_fin": "2026-01-16T18:07:49Z",
+        "duree_traitement_sec": 155852,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-16T18:07:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-18T02:55:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.82,
+      "prix_unitaire_ht": 3531.93,
+      "montant_ligne_ht": 8794.72,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-13T10:34:40Z",
+    "date_maj_technique": "2026-01-22T19:08:33Z",
+    "trace_id": "b2e780e2-b2ba-463d-87c3-6ef5f3dfd52f",
+    "correlation_id": "8ef3f7f5-5d16-4b7d-b718-6172aefdd5ec"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2185413,
+    "depassement_sla": false,
+    "score_confiance": 0.592,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

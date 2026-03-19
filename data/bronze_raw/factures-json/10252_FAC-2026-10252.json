@@ -1,0 +1,195 @@
+{
+  "_id": "8b0f100a517e45fbbed60eae261be85d",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-10252",
+    "fac_key": "FAC-2026-10252--f263078bbae4",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-24T11:22:02Z",
+    "Montant_TTC": 1679.46,
+    "Montant_HT": 1679.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "292361479"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "027041615"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-24T11:51:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 744
+      }
+    ],
+    "date_derniere_decision": "2026-02-24T11:51:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-27T11:38:30Z",
+      "date_enregistrement": "2026-02-27T11:38:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-24T11:56:02Z",
+        "date_fin": "2026-02-25T15:09:54Z",
+        "duree_traitement_sec": 98032,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-25T15:09:54Z",
+        "date_fin": "2026-02-27T11:38:30Z",
+        "duree_traitement_sec": 160116,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-27T11:38:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-03-01T01:17:25Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.83,
+      "prix_unitaire_ht": 242.99,
+      "montant_ligne_ht": 879.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.68,
+      "prix_unitaire_ht": 40.63,
+      "montant_ligne_ht": 111.93,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 7.93,
+      "prix_unitaire_ht": 39.05,
+      "montant_ligne_ht": 186.89,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 8.11,
+      "prix_unitaire_ht": 238.25,
+      "montant_ligne_ht": 501.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-24T11:22:16Z",
+    "date_maj_technique": "2026-03-04T01:39:30Z",
+    "trace_id": "03a8f86c-a114-4ea3-b7cb-ed2201e311ad",
+    "correlation_id": "76741d2d-7825-423d-91a6-d2a3f8b08c7b"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2994.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2101694,
+      "checksum": "936e2d8e22274b018c477e7b9446f31f"
+    },
+    {
+      "nom_fichier": "piece_2_5979.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3396547,
+      "checksum": "34fcae4239b44e5fa28ba49f3e82e6d5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1346938,
+    "depassement_sla": true,
+    "score_confiance": 0.639,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-26T11:22:02Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-26T01:22:02Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_id": "FAC-2026-10252",
+  "fac_key": "FAC-2026-10252--f263078bbae4",
+  "fac_type": "P2P",
+  "fac_emet": "GED",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": true,
+  "fac_sdate": "2026-02-24T11:22:02Z",
+  "montant_ttc": 1679.46,
+  "montant_ht": 1679.46,
+  "emetteur_nom": "Luna Groupe",
+  "emetteur_siren": "292361479",
+  "recepteur_nom": "Nova Industrie",
+  "recepteur_siren": "027041615"
+}

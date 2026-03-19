@@ -1,0 +1,132 @@
+{
+  "_id": "63ebefdc87774e5d92483d1982bb7cc2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16089",
+    "fac_key": "FAC-2025-16089--3c9032df79cd",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-31T21:14:07Z",
+    "Montant_TTC": 20298.07,
+    "Montant_HT": 20298.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "617143561"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "200873352"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-31T22:01:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 303
+      }
+    ],
+    "date_derniere_decision": "2025-10-31T22:01:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-02T05:46:07Z",
+      "date_enregistrement": "2025-11-02T05:46:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-31T22:14:07Z",
+        "date_fin": "2025-11-01T21:39:08Z",
+        "duree_traitement_sec": 84301,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-01T21:39:08Z",
+        "date_fin": "2025-11-02T00:54:09Z",
+        "duree_traitement_sec": 11701,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-02T00:54:09Z",
+        "date_fin": "2025-11-02T05:46:07Z",
+        "duree_traitement_sec": 17518,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-02T05:46:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-02T18:55:32Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 4426.07,
+      "montant_ligne_ht": 20298.07,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-31T21:14:07Z",
+    "updated_at": "2025-11-08T23:39:07Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3421.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3811660,
+      "checksum": "b3950fc4f7884c0dada574dac456fb8c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 273151,
+    "depassement_sla": true,
+    "score_confiance": 0.835,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

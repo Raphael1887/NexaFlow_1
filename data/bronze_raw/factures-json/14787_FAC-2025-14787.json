@@ -1,0 +1,161 @@
+{
+  "_id": "236bdc47fa0947299ca17532e15c09ba",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14787",
+    "fac_key": "FAC-2025-14787--710aa1250bf2",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-28T05:10:56Z",
+    "Montant_TTC": 21197.14,
+    "Montant_HT": 20092.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "432927575"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-28T05:18:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 253
+      }
+    ],
+    "date_derniere_decision": "2025-04-28T05:18:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-30T05:22:45Z",
+      "date_enregistrement": "2025-04-30T05:22:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-28T05:35:56Z",
+        "date_fin": "2025-04-29T07:41:02Z",
+        "duree_traitement_sec": 93906,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-29T07:41:02Z",
+        "date_fin": "2025-04-30T05:22:45Z",
+        "duree_traitement_sec": 78103,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-30T05:22:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-30T16:01:42Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.47,
+      "prix_unitaire_ht": 3830.49,
+      "montant_ligne_ht": 11737.65,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.53,
+      "prix_unitaire_ht": 1233.7,
+      "montant_ligne_ht": 2904.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.41,
+      "prix_unitaire_ht": 229.38,
+      "montant_ligne_ht": 1083.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 15.79,
+      "prix_unitaire_ht": 894.86,
+      "montant_ligne_ht": 4365.85,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-28T05:11:18Z",
+    "date_maj_technique": "2025-05-15T22:05:52Z",
+    "trace_id": "7c5b029d-f8ec-41a6-9845-d76432a2480e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8215.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2799369,
+      "checksum": "b5afa27e9d9440c4be87859469d1c13d"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-501",
+    "contrat_ref": "CTR-900743",
+    "commande_ref": "CMD-636231"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

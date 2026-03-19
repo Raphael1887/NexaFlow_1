@@ -1,0 +1,156 @@
+{
+  "_id": "d53458288aa74551a1d763f0e5d3ed6a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13342",
+    "fac_key": "FAC-2025-13342--ebdfed927ac0",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-20T14:16:53Z",
+    "Montant_TTC": 11453.09,
+    "Montant_HT": 10856.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "513222198"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "900787082"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-20T15:02:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 590
+      },
+      {
+        "date_retour": "2025-01-20T15:46:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 567
+      }
+    ],
+    "date_derniere_decision": "2025-01-20T15:46:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-23T05:41:07Z",
+      "date_enregistrement": "2025-01-23T05:41:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-20T15:52:53Z",
+        "date_fin": "2025-01-21T05:30:55Z",
+        "duree_traitement_sec": 49082,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-21T05:30:55Z",
+        "date_fin": "2025-01-21T20:54:29Z",
+        "duree_traitement_sec": 55414,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-21T20:54:29Z",
+        "date_fin": "2025-01-23T05:41:07Z",
+        "duree_traitement_sec": 117998,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-23T05:41:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-25T07:54:50Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.59,
+      "prix_unitaire_ht": 4004.71,
+      "montant_ligne_ht": 4176.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.04,
+      "prix_unitaire_ht": 1244.39,
+      "montant_ligne_ht": 3938.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 4.85,
+      "prix_unitaire_ht": 551.69,
+      "montant_ligne_ht": 2740.61,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-20T14:16:59Z",
+    "date_maj_technique": "2025-01-22T00:40:58Z",
+    "trace_id": "af4eaea5-a8b5-416a-bc2a-4cb7280b2bd2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-734",
+    "contrat_ref": "CTR-614536",
+    "commande_ref": "CMD-257654"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

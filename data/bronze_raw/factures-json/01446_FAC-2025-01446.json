@@ -1,0 +1,148 @@
+{
+  "_id": "3c896017c7654770bcfb9ac3e81fcd35",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01446",
+    "fac_key": "FAC-2025-01446--e8a26335068f",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-06T05:19:20Z",
+    "Montant_TTC": 12749.1,
+    "Montant_HT": 11590.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "463766886"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "214477520"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-06T05:39:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 755
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T05:39:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-10T08:30:02Z",
+      "date_enregistrement": "2025-08-10T08:30:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-06T05:44:20Z",
+        "date_fin": "2025-08-07T12:54:34Z",
+        "duree_traitement_sec": 112214,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-07T12:54:34Z",
+        "date_fin": "2025-08-08T09:16:29Z",
+        "duree_traitement_sec": 73315,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-08T09:16:29Z",
+        "date_fin": "2025-08-10T08:30:02Z",
+        "duree_traitement_sec": 170013,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-10T08:30:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-12T15:51:00Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.77,
+      "prix_unitaire_ht": 1518.13,
+      "montant_ligne_ht": 6490.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.93,
+      "prix_unitaire_ht": 541.01,
+      "montant_ligne_ht": 1102.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 626.97,
+      "montant_ligne_ht": 1251.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 12.17,
+      "prix_unitaire_ht": 886.35,
+      "montant_ligne_ht": 2746.03,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

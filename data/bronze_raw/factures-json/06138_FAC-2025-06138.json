@@ -1,0 +1,160 @@
+{
+  "_id": "7a8200bef6974038864e1dc005312220",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06138",
+    "fac_key": "FAC-2025-06138--f2206bc393fa",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-23T13:30:30Z",
+    "Montant_TTC": 12514.1,
+    "Montant_HT": 11861.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "350187931"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "833841739"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T13:49:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 15
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T13:49:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-25T06:35:30Z",
+      "date_enregistrement": "2025-10-25T06:35:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T14:11:30Z",
+        "date_fin": "2025-10-23T21:29:41Z",
+        "duree_traitement_sec": 26291,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-23T21:29:41Z",
+        "date_fin": "2025-10-25T06:35:30Z",
+        "duree_traitement_sec": 119149,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-25T06:35:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-26T08:45:33Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.06,
+      "prix_unitaire_ht": 47.72,
+      "montant_ligne_ht": 176.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.66,
+      "prix_unitaire_ht": 2333.34,
+      "montant_ligne_ht": 7423.4,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.98,
+      "prix_unitaire_ht": 881.38,
+      "montant_ligne_ht": 1559.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.55,
+      "prix_unitaire_ht": 297.22,
+      "montant_ligne_ht": 485.36,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 12.09,
+      "prix_unitaire_ht": 712.81,
+      "montant_ligne_ht": 1171.32,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 4.12,
+      "prix_unitaire_ht": 811.53,
+      "montant_ligne_ht": 1046.0,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-23T13:30:38Z",
+    "date_maj_technique": "2025-10-29T16:22:17Z",
+    "trace_id": "c32ca513-a6a6-488f-b509-ec8145096c16",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-10-23T13:30:30Z",
+    "updated_at": "2025-10-24T22:00:30Z",
+    "events_count": 10
+  }
+}

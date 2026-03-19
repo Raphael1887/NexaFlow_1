@@ -1,0 +1,117 @@
+{
+  "_id": "cc850f08f07d4b4f956e9cfa22179c51",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06067",
+    "fac_key": "FAC-2025-06067--ca4066f18079",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-04T21:27:59Z",
+    "Montant_TTC": 18531.59,
+    "Montant_HT": 15442.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "288672928"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "476077483"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-04T22:04:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 333
+      }
+    ],
+    "date_derniere_decision": "2025-04-04T22:04:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-07T02:11:36Z",
+      "date_enregistrement": "2025-04-07T02:11:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-04T22:18:59Z",
+        "date_fin": "2025-04-05T10:14:41Z",
+        "duree_traitement_sec": 42942,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-05T10:14:41Z",
+        "date_fin": "2025-04-06T12:08:56Z",
+        "duree_traitement_sec": 93255,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-06T12:08:56Z",
+        "date_fin": "2025-04-07T02:11:36Z",
+        "duree_traitement_sec": 50560,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-07T02:11:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-08T02:43:19Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.16,
+      "prix_unitaire_ht": 9070.02,
+      "montant_ligne_ht": 15442.99,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 928694,
+    "depassement_sla": false,
+    "score_confiance": 0.943,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

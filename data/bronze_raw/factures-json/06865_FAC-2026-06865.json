@@ -1,0 +1,148 @@
+{
+  "_id": "89f2e3d425f643d88853760cde1759ac",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-06865",
+    "fac_key": "FAC-2026-06865--85ccca1effab",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-04T20:02:49Z",
+    "Montant_TTC": 6901.09,
+    "Montant_HT": 6541.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "246027417"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "196827659"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T20:37:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 429
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T20:37:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-08T02:40:58Z",
+      "date_enregistrement": "2026-01-08T02:41:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-04T20:42:49Z",
+        "date_fin": "2026-01-05T18:14:49Z",
+        "duree_traitement_sec": 77520,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-05T18:14:49Z",
+        "date_fin": "2026-01-06T18:33:21Z",
+        "duree_traitement_sec": 87512,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-06T18:33:21Z",
+        "date_fin": "2026-01-08T02:40:58Z",
+        "duree_traitement_sec": 115657,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-08T02:40:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-10T02:57:54Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.41,
+      "prix_unitaire_ht": 2828.72,
+      "montant_ligne_ht": 6541.32,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-04T20:03:04Z",
+    "date_maj_technique": "2026-01-24T02:38:20Z",
+    "trace_id": "174b817d-f165-4874-8042-8f9f4633dce3",
+    "correlation_id": "21544f25-cc0c-4d6e-8d66-31afea7b81a1"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4111.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2195087,
+      "checksum": "2fd4ced6f9c0449a92462e3e7697c8b9"
+    },
+    {
+      "nom_fichier": "piece_2_2605.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2411115,
+      "checksum": "50aeb14bd278495d93a87fc73ae0130e"
+    },
+    {
+      "nom_fichier": "piece_3_6498.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 248809,
+      "checksum": "2fc5871909af42f286c9927b67792225"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1241327,
+    "depassement_sla": false,
+    "score_confiance": 0.629,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

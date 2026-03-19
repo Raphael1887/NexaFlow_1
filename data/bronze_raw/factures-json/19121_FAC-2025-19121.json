@@ -1,0 +1,163 @@
+{
+  "_id": "aec19b216b374b8592f8f7f070f00904",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-19121",
+    "fac_key": "FAC-2025-19121--875b9074069a",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-28T14:24:36Z",
+    "Montant_TTC": 3330.38,
+    "Montant_HT": 2775.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "313136703"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "529855194"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-28T15:13:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 817
+      }
+    ],
+    "date_derniere_decision": "2025-01-28T15:13:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-29T14:33:52Z",
+      "date_enregistrement": "2025-01-29T14:33:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-28T15:20:36Z",
+        "date_fin": "2025-01-29T12:59:40Z",
+        "duree_traitement_sec": 77944,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-29T12:59:40Z",
+        "date_fin": "2025-01-29T14:33:52Z",
+        "duree_traitement_sec": 5652,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-29T14:33:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-31T05:58:27Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 1.41,
+      "prix_unitaire_ht": 944.07,
+      "montant_ligne_ht": 2775.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-28T14:24:37Z",
+    "date_maj_technique": "2025-02-06T07:27:53Z",
+    "trace_id": "c30ba451-d958-4df0-968d-fad4e031dffe",
+    "correlation_id": "297bac7b-3fa4-4b0d-913b-3784da966feb"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9443.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2166961,
+      "checksum": "9283bfb5cc514e1781072e5bda89e9d8"
+    },
+    {
+      "nom_fichier": "piece_2_7289.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 966728,
+      "checksum": "961a769bed1a487ba93bc0af8c6f7572"
+    },
+    {
+      "nom_fichier": "piece_3_4554.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 562162,
+      "checksum": "dd956bfc2d6342d0872241bb27656163"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1542214,
+    "depassement_sla": true,
+    "score_confiance": 0.519,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-31T13:24:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-31T14:24:36Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-19121",
+    "invoiceDate": "2025-01-28T14:24:36Z",
+    "issuerName": "Delta Santé"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "_id": "d84915b794d1461fbe4149e0e606e96b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09876",
+    "fac_key": "FAC-2025-09876--5a4f8b05809b",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-26T16:55:02Z",
+    "Montant_TTC": 2272.43,
+    "Montant_HT": 1893.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "224201153"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-26T17:11:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 822
+      }
+    ],
+    "date_derniere_decision": "2025-01-26T17:11:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-28T16:01:54Z",
+      "date_enregistrement": "2025-01-28T16:01:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-26T17:17:02Z",
+        "date_fin": "2025-01-28T00:56:40Z",
+        "duree_traitement_sec": 113978,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-28T00:56:40Z",
+        "date_fin": "2025-01-28T16:01:54Z",
+        "duree_traitement_sec": 54314,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-28T16:01:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-30T08:52:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-56075"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.86,
+      "prix_unitaire_ht": 736.97,
+      "montant_ligne_ht": 1893.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2159360,
+    "depassement_sla": false,
+    "score_confiance": 0.67,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-503",
+    "contrat_ref": "CTR-811761",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

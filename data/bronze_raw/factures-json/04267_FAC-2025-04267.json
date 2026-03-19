@@ -1,0 +1,150 @@
+{
+  "_id": "4ec55fbad2254fe59ebf66c59d588709",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04267",
+    "fac_key": "FAC-2025-04267--7c2845574f98",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-28T06:02:04Z",
+    "Montant_TTC": 21206.84,
+    "Montant_HT": 17672.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "492812948"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "642909675"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-28T06:49:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 873
+      }
+    ],
+    "date_derniere_decision": "2025-11-28T06:49:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-30T07:51:07Z",
+      "date_enregistrement": "2025-11-30T07:51:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-28T07:06:04Z",
+        "date_fin": "2025-11-28T13:18:46Z",
+        "duree_traitement_sec": 22362,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-28T13:18:46Z",
+        "date_fin": "2025-11-30T04:28:52Z",
+        "duree_traitement_sec": 141006,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-30T04:28:52Z",
+        "date_fin": "2025-11-30T07:51:07Z",
+        "duree_traitement_sec": 12135,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-30T07:51:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-01T07:49:54Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.55,
+      "prix_unitaire_ht": 7026.19,
+      "montant_ligne_ht": 17672.37,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5317.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2248394,
+      "checksum": "270d10f1bc8e4bb4bf848e0b89ffc82e"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-29T06:02:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-28T23:02:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-28T22:02:04Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-477",
+    "contrat_ref": "CTR-351399",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "_id": "6ab1218df7954042ba6020f65b037c90",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-14489",
+    "fac_key": "FAC-2025-14489--1de8e5916700",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-18T14:55:22Z",
+    "Montant_TTC": 29916.97,
+    "Montant_HT": 24930.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "658527969"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "705438630"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-18T15:38:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 305
+      }
+    ],
+    "date_derniere_decision": "2025-05-18T15:38:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-19T10:19:10Z",
+      "date_enregistrement": "2025-05-19T10:19:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-18T15:39:22Z",
+        "date_fin": "2025-05-18T21:53:42Z",
+        "duree_traitement_sec": 22460,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-18T21:53:42Z",
+        "date_fin": "2025-05-19T10:19:10Z",
+        "duree_traitement_sec": 44728,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-19T10:19:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-20T15:55:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.56,
+      "prix_unitaire_ht": 2187.89,
+      "montant_ligne_ht": 6941.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.05,
+      "prix_unitaire_ht": 1482.16,
+      "montant_ligne_ht": 3518.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.42,
+      "prix_unitaire_ht": 2087.88,
+      "montant_ligne_ht": 4561.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.94,
+      "prix_unitaire_ht": 2503.94,
+      "montant_ligne_ht": 9908.85,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-18T14:55:48Z",
+    "date_maj_technique": "2025-05-31T01:33:33Z",
+    "trace_id": "b990b3d1-ca00-4825-8e87-82d73d9d9b28",
+    "correlation_id": "ac83e7fc-3e14-47b7-a89d-3b4e69dbb3da"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9832.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1342247,
+      "checksum": "242ec56318064d6abf4ff6a9ae091cd2"
+    },
+    {
+      "nom_fichier": "piece_2_6328.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1790179,
+      "checksum": "a159718bab204101b62aab1cd17289a6"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-20T00:55:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "fac_id": "FAC-2025-14489",
+  "fac_key": "FAC-2025-14489--1de8e5916700",
+  "fac_type": "P2P",
+  "fac_emet": "SAT2",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": false,
+  "fac_sdate": "2025-05-18T14:55:22Z",
+  "montant_ttc": 29916.97,
+  "montant_ht": 24930.81,
+  "emetteur_nom": "Gamma Santé",
+  "emetteur_siren": "658527969",
+  "recepteur_nom": "Gamma Industrie",
+  "recepteur_siren": "705438630"
+}

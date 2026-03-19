@@ -1,0 +1,149 @@
+{
+  "_id": "cc7cbf963bac44559cacc5fa9a9c2d81",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04237",
+    "fac_key": "FAC-2025-04237--c80656b99cd4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-24T16:40:37Z",
+    "Montant_TTC": 3941.17,
+    "Montant_HT": 3284.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "840130856"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "874230152"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-24T17:26:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 801
+      }
+    ],
+    "date_derniere_decision": "2025-08-24T17:26:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-27T21:55:14Z",
+      "date_enregistrement": "2025-08-27T21:55:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-24T17:33:37Z",
+        "date_fin": "2025-08-26T07:35:16Z",
+        "duree_traitement_sec": 136899,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-26T07:35:16Z",
+        "date_fin": "2025-08-27T21:55:14Z",
+        "duree_traitement_sec": 137998,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-27T21:55:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-29T01:59:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-44402"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.53,
+      "prix_unitaire_ht": 508.73,
+      "montant_ligne_ht": 1362.79,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.44,
+      "prix_unitaire_ht": 66.59,
+      "montant_ligne_ht": 306.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.13,
+      "prix_unitaire_ht": 705.16,
+      "montant_ligne_ht": 1615.12,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1824728,
+    "depassement_sla": true,
+    "score_confiance": 0.712,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-24T20:40:37Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-436",
+    "contrat_ref": "CTR-609698",
+    "commande_ref": "CMD-890590"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

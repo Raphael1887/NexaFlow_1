@@ -1,0 +1,175 @@
+{
+  "_id": "d1e85ad9d78c4a3fb15995ce24290ba8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00357",
+    "fac_key": "FAC-2025-00357--42935eda0fca",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-25T21:54:05Z",
+    "Montant_TTC": 4138.54,
+    "Montant_HT": 4138.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "424873962"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "188312497"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-25T22:54:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 671
+      }
+    ],
+    "date_derniere_decision": "2025-05-25T22:54:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-30T13:56:43Z",
+      "date_enregistrement": "2025-05-30T13:56:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-25T23:00:05Z",
+        "date_fin": "2025-05-26T17:47:47Z",
+        "duree_traitement_sec": 67662,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-26T17:47:47Z",
+        "date_fin": "2025-05-28T16:04:41Z",
+        "duree_traitement_sec": 166614,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-28T16:04:41Z",
+        "date_fin": "2025-05-30T13:56:43Z",
+        "duree_traitement_sec": 165122,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-30T13:56:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-01T17:05:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.51,
+      "prix_unitaire_ht": 1174.84,
+      "montant_ligne_ht": 2619.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.85,
+      "prix_unitaire_ht": 811.9,
+      "montant_ligne_ht": 951.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 12.65,
+      "prix_unitaire_ht": 172.76,
+      "montant_ligne_ht": 567.6,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 128284,
+    "depassement_sla": true,
+    "score_confiance": 0.784,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-28T11:54:05Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-26T19:54:05Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-26T14:54:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-835",
+    "contrat_ref": "CTR-381469",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

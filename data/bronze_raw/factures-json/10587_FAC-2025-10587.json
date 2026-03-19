@@ -1,0 +1,182 @@
+{
+  "_id": "6ade7624a2bf4d2db63e64ed3183b701",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10587",
+    "fac_key": "FAC-2025-10587--2179807b06a6",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-29T01:53:29Z",
+    "Montant_TTC": 16109.63,
+    "Montant_HT": 13424.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "408778707"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "635378863"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-29T02:33:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 740
+      }
+    ],
+    "date_derniere_decision": "2025-06-29T02:33:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-02T09:21:01Z",
+      "date_enregistrement": "2025-07-02T09:21:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-29T02:37:29Z",
+        "date_fin": "2025-06-30T00:11:28Z",
+        "duree_traitement_sec": 77639,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T00:11:28Z",
+        "date_fin": "2025-06-30T16:25:55Z",
+        "duree_traitement_sec": 58467,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-30T16:25:55Z",
+        "date_fin": "2025-07-02T09:21:01Z",
+        "duree_traitement_sec": 147306,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-02T09:21:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-03T12:38:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.55,
+      "prix_unitaire_ht": 1093.33,
+      "montant_ligne_ht": 4156.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.5,
+      "prix_unitaire_ht": 200.89,
+      "montant_ligne_ht": 620.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 10.28,
+      "prix_unitaire_ht": 327.93,
+      "montant_ligne_ht": 1161.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 13.71,
+      "prix_unitaire_ht": 4690.07,
+      "montant_ligne_ht": 7485.52,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-29T01:53:29Z",
+    "date_maj_technique": "2025-07-11T14:52:34Z",
+    "trace_id": "3d9a7b9a-0285-4bf9-90c2-9f2cf519a0de",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-29T01:53:29Z",
+    "updated_at": "2025-07-05T04:11:29Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-30T08:53:29Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-526",
+    "contrat_ref": "CTR-897606",
+    "commande_ref": "CMD-814906"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

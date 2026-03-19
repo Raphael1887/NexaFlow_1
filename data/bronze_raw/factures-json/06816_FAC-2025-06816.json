@@ -1,0 +1,162 @@
+{
+  "_id": "0ba6f3a0bc4347f8b8f76393092b1544",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06816",
+    "fac_key": "FAC-2025-06816--ca608597bfcc",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-01T12:38:58Z",
+    "Montant_TTC": 16980.74,
+    "Montant_HT": 15437.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "242396370"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "399526339"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T13:21:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 719
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T13:21:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-03T04:21:57Z",
+      "date_enregistrement": "2025-06-03T04:22:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T13:48:58Z",
+        "date_fin": "2025-06-02T01:03:58Z",
+        "duree_traitement_sec": 40500,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-02T01:03:58Z",
+        "date_fin": "2025-06-02T09:19:21Z",
+        "duree_traitement_sec": 29723,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-02T09:19:21Z",
+        "date_fin": "2025-06-03T04:21:57Z",
+        "duree_traitement_sec": 68556,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-03T04:21:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-04T09:58:33Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.03,
+      "prix_unitaire_ht": 5483.79,
+      "montant_ligne_ht": 6805.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.96,
+      "prix_unitaire_ht": 3707.79,
+      "montant_ligne_ht": 4138.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.25,
+      "prix_unitaire_ht": 3825.69,
+      "montant_ligne_ht": 4493.01,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-01T12:39:08Z",
+    "date_maj_technique": "2025-06-21T20:48:32Z",
+    "trace_id": "48338953-dd5e-4769-b2b5-33cf6f36e6c4",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-01T12:38:58Z",
+    "updated_at": "2025-06-02T13:50:58Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 815369,
+    "depassement_sla": true,
+    "score_confiance": 0.612,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

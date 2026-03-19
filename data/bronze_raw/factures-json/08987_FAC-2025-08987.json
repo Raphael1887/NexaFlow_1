@@ -1,0 +1,186 @@
+{
+  "_id": "cce63d385fc445aca6ac0095d4234d53",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08987",
+    "fac_key": "FAC-2025-08987--a98051761f2a",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-01T20:08:58Z",
+    "Montant_TTC": 20796.88,
+    "Montant_HT": 18906.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "114782077"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "974733322"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-01T20:51:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 729
+      }
+    ],
+    "date_derniere_decision": "2025-01-01T20:51:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-04T14:01:27Z",
+      "date_enregistrement": "2025-01-04T14:01:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-01T21:20:58Z",
+        "date_fin": "2025-01-03T08:35:12Z",
+        "duree_traitement_sec": 126854,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-03T08:35:12Z",
+        "date_fin": "2025-01-03T21:35:31Z",
+        "duree_traitement_sec": 46819,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-03T21:35:31Z",
+        "date_fin": "2025-01-04T14:01:27Z",
+        "duree_traitement_sec": 59156,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-04T14:01:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-07T04:00:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.89,
+      "prix_unitaire_ht": 3918.52,
+      "montant_ligne_ht": 10875.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.16,
+      "prix_unitaire_ht": 1245.47,
+      "montant_ligne_ht": 4260.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.72,
+      "prix_unitaire_ht": 345.61,
+      "montant_ligne_ht": 1293.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 15.01,
+      "prix_unitaire_ht": 81.31,
+      "montant_ligne_ht": 331.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 15.43,
+      "prix_unitaire_ht": 1062.82,
+      "montant_ligne_ht": 2144.44,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-01T20:09:02Z",
+    "date_maj_technique": "2025-01-14T07:52:05Z",
+    "trace_id": "3fc4c67c-a9a1-4a6a-852f-0a67a8b5c380",
+    "correlation_id": "7c56d633-c2ba-4d01-b96a-7a3b67b3a4a6"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-01-01T20:08:58Z",
+    "updated_at": "2025-01-09T20:26:58Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-986",
+    "contrat_ref": "CTR-830617",
+    "commande_ref": "CMD-608021"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

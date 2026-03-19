@@ -1,0 +1,146 @@
+{
+  "_id": "77aba0e1fe5e491cbc1c030cf99fb665",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12731",
+    "fac_key": "FAC-2025-12731--1f39c5d81edb",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-24T09:44:13Z",
+    "Montant_TTC": 12884.64,
+    "Montant_HT": 12212.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "741701648"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "154095658"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-24T10:14:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 284
+      }
+    ],
+    "date_derniere_decision": "2025-10-24T10:14:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-26T11:06:04Z",
+      "date_enregistrement": "2025-10-26T11:06:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-24T10:26:13Z",
+        "date_fin": "2025-10-25T04:53:52Z",
+        "duree_traitement_sec": 66459,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-25T04:53:52Z",
+        "date_fin": "2025-10-26T11:06:04Z",
+        "duree_traitement_sec": 108732,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-26T11:06:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-10-28T00:29:33Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-46094"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.14,
+      "prix_unitaire_ht": 772.59,
+      "montant_ligne_ht": 2145.4,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.32,
+      "prix_unitaire_ht": 1820.34,
+      "montant_ligne_ht": 2479.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.08,
+      "prix_unitaire_ht": 4552.46,
+      "montant_ligne_ht": 7588.0,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-24T09:44:19Z",
+    "date_maj_technique": "2025-11-03T13:18:36Z",
+    "trace_id": "31e4d05c-7b87-44cc-9668-f8fc4948ac8b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-24T09:44:13Z",
+    "updated_at": "2025-10-24T14:38:13Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

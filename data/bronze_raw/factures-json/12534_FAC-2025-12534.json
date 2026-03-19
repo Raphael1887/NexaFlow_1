@@ -1,0 +1,156 @@
+{
+  "_id": "31eb9d49f1ac4bffaf6d24a529c4c5d0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12534",
+    "fac_key": "FAC-2025-12534--64664a8b4500",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-14T21:14:17Z",
+    "Montant_TTC": 27492.64,
+    "Montant_HT": 24993.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "156153416"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "920132198"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-14T21:40:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 352
+      }
+    ],
+    "date_derniere_decision": "2025-06-14T21:40:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-17T00:04:05Z",
+      "date_enregistrement": "2025-06-17T00:04:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-14T21:53:17Z",
+        "date_fin": "2025-06-15T17:24:54Z",
+        "duree_traitement_sec": 70297,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-15T17:24:54Z",
+        "date_fin": "2025-06-16T08:08:15Z",
+        "duree_traitement_sec": 53001,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-16T08:08:15Z",
+        "date_fin": "2025-06-17T00:04:05Z",
+        "duree_traitement_sec": 57350,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-17T00:04:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-18T20:48:31Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.99,
+      "prix_unitaire_ht": 2651.25,
+      "montant_ligne_ht": 8602.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.68,
+      "prix_unitaire_ht": 450.31,
+      "montant_ligne_ht": 2008.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 12.62,
+      "prix_unitaire_ht": 324.68,
+      "montant_ligne_ht": 548.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 6.07,
+      "prix_unitaire_ht": 226.22,
+      "montant_ligne_ht": 965.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 16.21,
+      "prix_unitaire_ht": 2834.91,
+      "montant_ligne_ht": 12868.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-14T21:14:17Z",
+    "updated_at": "2025-06-14T23:32:17Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 806506,
+    "depassement_sla": true,
+    "score_confiance": 0.817,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

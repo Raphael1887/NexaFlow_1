@@ -1,0 +1,144 @@
+{
+  "_id": "f05ef97534fb416eb3c563093895ab39",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13067",
+    "fac_key": "FAC-2025-13067--fd60770644bd",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-03T00:49:41Z",
+    "Montant_TTC": 6159.55,
+    "Montant_HT": 5132.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "702915863"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "142441896"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T01:29:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 604
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T01:29:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-04T01:48:09Z",
+      "date_enregistrement": "2025-07-04T01:48:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T01:37:41Z",
+        "date_fin": "2025-07-03T08:08:37Z",
+        "duree_traitement_sec": 23456,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-03T08:08:37Z",
+        "date_fin": "2025-07-03T11:13:09Z",
+        "duree_traitement_sec": 11072,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-03T11:13:09Z",
+        "date_fin": "2025-07-04T01:48:09Z",
+        "duree_traitement_sec": 52500,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-04T01:48:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-05T09:00:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.66,
+      "prix_unitaire_ht": 750.55,
+      "montant_ligne_ht": 2649.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 6.1,
+      "prix_unitaire_ht": 817.52,
+      "montant_ligne_ht": 1316.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.82,
+      "prix_unitaire_ht": 300.65,
+      "montant_ligne_ht": 1166.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-03T00:49:43Z",
+    "date_maj_technique": "2025-07-04T02:58:32Z",
+    "trace_id": "a5585721-270a-42e1-812f-7e01e4af12bb",
+    "correlation_id": "1a576446-32ca-46f3-a243-852c30175505"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2396483,
+    "depassement_sla": false,
+    "score_confiance": 0.854,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

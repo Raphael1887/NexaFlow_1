@@ -1,0 +1,152 @@
+{
+  "_id": "469e14c51ea74bf682efce5d095f51b8",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09301",
+    "fac_key": "FAC-2025-09301--37cf4c91feca",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-13T16:49:38Z",
+    "Montant_TTC": 26360.99,
+    "Montant_HT": 21967.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "225885351"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "432911028"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-13T17:45:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 346
+      }
+    ],
+    "date_derniere_decision": "2025-08-13T17:45:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-15T12:45:47Z",
+      "date_enregistrement": "2025-08-15T12:45:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-13T18:14:38Z",
+        "date_fin": "2025-08-14T13:09:53Z",
+        "duree_traitement_sec": 68115,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-14T13:09:53Z",
+        "date_fin": "2025-08-15T12:45:47Z",
+        "duree_traitement_sec": 84954,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-15T12:45:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-17T04:55:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-18234"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.69,
+      "prix_unitaire_ht": 6938.23,
+      "montant_ligne_ht": 21967.49,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-13T16:50:08Z",
+    "date_maj_technique": "2025-08-20T02:20:39Z",
+    "trace_id": "9288d370-134e-4d4e-a2b0-af96fb1e4819",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-13T16:49:38Z",
+    "updated_at": "2025-08-18T01:44:38Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1246183,
+    "depassement_sla": true,
+    "score_confiance": 0.624,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-15T08:49:38Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-16T06:49:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09301",
+    "invoiceDate": "2025-08-13T16:49:38Z",
+    "issuerName": "Hexa Services"
+  }
+}

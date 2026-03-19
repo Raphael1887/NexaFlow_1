@@ -1,0 +1,128 @@
+{
+  "_id": "beef21dafd1c4741ae0db7b05d872dcb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12061",
+    "fac_key": "FAC-2026-12061--69f40dd79aa0",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-15T20:57:39Z",
+    "Montant_TTC": 3293.83,
+    "Montant_HT": 3293.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "137713557"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "335216473"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-15T21:56:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 430
+      }
+    ],
+    "date_derniere_decision": "2026-01-15T21:56:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-18T07:43:07Z",
+      "date_enregistrement": "2026-01-18T07:43:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-15T22:02:39Z",
+        "date_fin": "2026-01-17T11:00:26Z",
+        "duree_traitement_sec": 133067,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-17T11:00:26Z",
+        "date_fin": "2026-01-17T22:49:52Z",
+        "duree_traitement_sec": 42566,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-17T22:49:52Z",
+        "date_fin": "2026-01-18T07:43:07Z",
+        "duree_traitement_sec": 31995,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-18T07:43:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-20T02:06:56Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.5,
+      "prix_unitaire_ht": 1217.39,
+      "montant_ligne_ht": 3293.83,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-17T14:57:39Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

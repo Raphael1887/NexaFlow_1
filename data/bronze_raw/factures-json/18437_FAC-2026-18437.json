@@ -1,0 +1,148 @@
+{
+  "_id": "767f09aecc5d4330813f4dae07156128",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-18437",
+    "fac_key": "FAC-2026-18437--164bc7d0a988",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-14T13:07:47Z",
+    "Montant_TTC": 18056.15,
+    "Montant_HT": 18056.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "467946944"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "761639791"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T13:09:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 114
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T13:09:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-19T07:48:36Z",
+      "date_enregistrement": "2026-02-19T07:48:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T13:13:47Z",
+        "date_fin": "2026-02-15T16:08:22Z",
+        "duree_traitement_sec": 96875,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-15T16:08:22Z",
+        "date_fin": "2026-02-17T12:14:42Z",
+        "duree_traitement_sec": 158780,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-17T12:14:42Z",
+        "date_fin": "2026-02-19T07:48:36Z",
+        "duree_traitement_sec": 156834,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-19T07:48:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-20T08:53:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-14T13:08:01Z",
+    "date_maj_technique": "2026-02-23T08:06:54Z",
+    "trace_id": "cdeb4c91-ad11-4852-9f7f-4fe04cc099d2",
+    "correlation_id": "d072e987-c879-43fb-9d29-bcd6ebf38966"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 161622,
+    "depassement_sla": false,
+    "score_confiance": 0.7,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-14T17:07:47Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-365",
+    "contrat_ref": "CTR-403661",
+    "commande_ref": "CMD-496074"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

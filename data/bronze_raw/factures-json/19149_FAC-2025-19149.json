@@ -1,0 +1,141 @@
+{
+  "_id": "ad54ba1386a942c7bc95ede02e55b134",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19149",
+    "fac_key": "FAC-2025-19149--a76ea941e99e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-13T17:16:34Z",
+    "Montant_TTC": 8584.51,
+    "Montant_HT": 7153.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "619089629"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "082316367"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-13T17:40:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 628
+      }
+    ],
+    "date_derniere_decision": "2025-12-13T17:40:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-16T17:47:46Z",
+      "date_enregistrement": "2025-12-16T17:47:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-13T17:57:34Z",
+        "date_fin": "2025-12-15T09:48:07Z",
+        "duree_traitement_sec": 143433,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T09:48:07Z",
+        "date_fin": "2025-12-15T21:44:36Z",
+        "duree_traitement_sec": 42989,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-15T21:44:36Z",
+        "date_fin": "2025-12-16T17:47:46Z",
+        "duree_traitement_sec": 72190,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-16T17:47:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-17T19:31:27Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.28,
+      "prix_unitaire_ht": 1422.01,
+      "montant_ligne_ht": 4016.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.83,
+      "prix_unitaire_ht": 481.31,
+      "montant_ligne_ht": 1136.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.79,
+      "prix_unitaire_ht": 34.97,
+      "montant_ligne_ht": 80.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.82,
+      "prix_unitaire_ht": 454.0,
+      "montant_ligne_ht": 1919.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1878722,
+    "depassement_sla": false,
+    "score_confiance": 0.964,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

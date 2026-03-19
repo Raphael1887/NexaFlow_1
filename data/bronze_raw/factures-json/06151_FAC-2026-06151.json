@@ -1,0 +1,165 @@
+{
+  "_id": "988c0f42cdb344e799ee5206a0ae0886",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-06151",
+    "fac_key": "FAC-2026-06151--6511de211d8e",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-04T14:10:16Z",
+    "Montant_TTC": 7588.82,
+    "Montant_HT": 7193.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "100393075"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": "728911799"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-04T14:15:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 278
+      }
+    ],
+    "date_derniere_decision": "2026-03-04T14:15:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-03-05T02:49:18Z",
+      "date_enregistrement": "2026-03-05T02:49:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-04T14:25:16Z",
+        "date_fin": "2026-03-05T01:54:03Z",
+        "duree_traitement_sec": 41327,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-05T01:54:03Z",
+        "date_fin": "2026-03-05T02:49:18Z",
+        "duree_traitement_sec": 3315,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-03-05T02:49:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-03-06T01:28:59Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.05,
+      "prix_unitaire_ht": 1020.73,
+      "montant_ligne_ht": 2808.09,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.06,
+      "prix_unitaire_ht": 2324.59,
+      "montant_ligne_ht": 4385.1,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-04T14:10:16Z",
+    "updated_at": "2026-03-06T20:12:16Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5833.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1124805,
+      "checksum": "76b11087f75148bfb3e529603f61284e"
+    },
+    {
+      "nom_fichier": "piece_2_2553.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2572303,
+      "checksum": "1b229f9fb9c04bc9b8b49b82c6a500fa"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 240622,
+    "depassement_sla": false,
+    "score_confiance": 0.569,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-05T05:10:16Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-05T10:10:16Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-05T23:10:16Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "source": "GED"
+}

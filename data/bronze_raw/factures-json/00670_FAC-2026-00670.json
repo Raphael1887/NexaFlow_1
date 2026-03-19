@@ -1,0 +1,187 @@
+{
+  "_id": "fcaa3cf4e6464fe2b8af845df4a3e114",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-00670",
+    "fac_key": "FAC-2026-00670--b6288b3ec893",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-07T18:46:36Z",
+    "Montant_TTC": 12547.72,
+    "Montant_HT": 10456.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "229978532"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "339893090"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T19:18:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 842
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T19:18:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-12T01:11:45Z",
+      "date_enregistrement": "2026-03-12T01:11:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-07T19:42:36Z",
+        "date_fin": "2026-03-09T19:31:07Z",
+        "duree_traitement_sec": 172111,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-09T19:31:07Z",
+        "date_fin": "2026-03-10T17:40:28Z",
+        "duree_traitement_sec": 79761,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-10T17:40:28Z",
+        "date_fin": "2026-03-12T01:11:45Z",
+        "duree_traitement_sec": 113477,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-12T01:11:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-12T20:06:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.6,
+      "prix_unitaire_ht": 219.27,
+      "montant_ligne_ht": 344.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.44,
+      "prix_unitaire_ht": 6316.42,
+      "montant_ligne_ht": 6491.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.49,
+      "prix_unitaire_ht": 781.15,
+      "montant_ligne_ht": 993.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 18.3,
+      "prix_unitaire_ht": 357.45,
+      "montant_ligne_ht": 1095.7,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 15.6,
+      "prix_unitaire_ht": 571.18,
+      "montant_ligne_ht": 1530.71,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-03-07T18:47:05Z",
+    "date_maj_technique": "2026-03-20T21:40:19Z",
+    "trace_id": "0e20df12-57dc-4c1c-8083-80e7e9f3c1a5",
+    "correlation_id": "bacfe5ce-7fd5-4916-bdd0-c8c5dcf0d2c5"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-07T18:46:36Z",
+    "updated_at": "2026-03-17T21:50:36Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1141176,
+    "depassement_sla": false,
+    "score_confiance": 0.963,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-09T04:46:36Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-10T07:46:36Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-10T15:46:36Z"
+    }
+  ]
+}

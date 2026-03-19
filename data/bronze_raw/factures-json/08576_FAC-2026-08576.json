@@ -1,0 +1,160 @@
+{
+  "_id": "aced5c8bce984e209915b2534ff88aab",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08576",
+    "fac_key": "FAC-2026-08576--405a678dcb2b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-01T12:26:38Z",
+    "Montant_TTC": 10367.33,
+    "Montant_HT": 10367.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "115251391"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "931628728"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-01T13:17:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 614
+      }
+    ],
+    "date_derniere_decision": "2026-02-01T13:17:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-04T10:57:07Z",
+      "date_enregistrement": "2026-02-04T10:57:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-01T13:45:38Z",
+        "date_fin": "2026-02-02T21:58:11Z",
+        "duree_traitement_sec": 115953,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-02T21:58:11Z",
+        "date_fin": "2026-02-04T04:41:42Z",
+        "duree_traitement_sec": 110611,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-04T04:41:42Z",
+        "date_fin": "2026-02-04T10:57:07Z",
+        "duree_traitement_sec": 22525,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-04T10:57:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-06T14:24:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.8,
+      "prix_unitaire_ht": 1406.51,
+      "montant_ligne_ht": 4152.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 4.97,
+      "prix_unitaire_ht": 71.03,
+      "montant_ligne_ht": 221.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.57,
+      "prix_unitaire_ht": 178.36,
+      "montant_ligne_ht": 858.89,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 9.6,
+      "prix_unitaire_ht": 446.1,
+      "montant_ligne_ht": 1595.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 3.95,
+      "prix_unitaire_ht": 2113.27,
+      "montant_ligne_ht": 3538.64,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-01T12:26:43Z",
+    "date_maj_technique": "2026-02-19T12:06:37Z",
+    "trace_id": "09da1bd5-571a-4ada-85d7-ef049268a721",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 815056,
+    "depassement_sla": false,
+    "score_confiance": 0.527,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

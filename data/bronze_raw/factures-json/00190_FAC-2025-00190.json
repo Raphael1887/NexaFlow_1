@@ -1,0 +1,152 @@
+{
+  "_id": "8545c250d99547db8273ed9ba2ccb909",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00190",
+    "fac_key": "FAC-2025-00190--0ba3ded11123",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-01T00:16:14Z",
+    "Montant_TTC": 29088.24,
+    "Montant_HT": 24240.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "819277885"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "534864010"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T00:25:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 722
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T00:25:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-03T09:07:49Z",
+      "date_enregistrement": "2025-08-03T09:07:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T00:36:14Z",
+        "date_fin": "2025-08-02T06:37:25Z",
+        "duree_traitement_sec": 108071,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-02T06:37:25Z",
+        "date_fin": "2025-08-03T09:07:49Z",
+        "duree_traitement_sec": 95424,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-03T09:07:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-04T08:39:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-93298"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.39,
+      "prix_unitaire_ht": 11285.07,
+      "montant_ligne_ht": 15804.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 2.81,
+      "prix_unitaire_ht": 4101.3,
+      "montant_ligne_ht": 8435.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-01T00:16:39Z",
+    "date_maj_technique": "2025-08-03T08:41:59Z",
+    "trace_id": "1f0c7cd0-a496-4db1-bd4f-8322f343706b",
+    "correlation_id": "eb4c69c6-532f-4c8d-aab9-8643f63e2254"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1762385,
+    "depassement_sla": true,
+    "score_confiance": 0.829,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-01T14:16:14Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-262",
+    "contrat_ref": "CTR-719555",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

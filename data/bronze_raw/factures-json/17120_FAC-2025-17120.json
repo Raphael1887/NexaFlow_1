@@ -1,0 +1,122 @@
+{
+  "_id": "fbfa812872764f1ebca5a49e032f390e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17120",
+    "fac_key": "FAC-2025-17120--4d02511c54a4",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-29T09:50:14Z",
+    "Montant_TTC": 20759.86,
+    "Montant_HT": 18872.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "601891518"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "687211628"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.28,
+      "prix_unitaire_ht": 1862.64,
+      "montant_ligne_ht": 5187.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 5.52,
+      "prix_unitaire_ht": 2911.55,
+      "montant_ligne_ht": 9331.82,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.91,
+      "prix_unitaire_ht": 2166.41,
+      "montant_ligne_ht": 2548.54,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 14.88,
+      "prix_unitaire_ht": 545.48,
+      "montant_ligne_ht": 1804.66,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-29T09:50:36Z",
+    "date_maj_technique": "2025-07-09T06:16:28Z",
+    "trace_id": "012e67e8-9427-4513-a950-e5a117717ed2",
+    "correlation_id": "dc191867-d7e4-4c24-a4c3-143e57967c61"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 421598,
+    "depassement_sla": true,
+    "score_confiance": 0.897,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-01T14:50:14Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-29T12:50:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-30T23:50:14Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-564",
+    "contrat_ref": "CTR-425289",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

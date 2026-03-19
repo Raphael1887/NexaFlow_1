@@ -1,0 +1,165 @@
+{
+  "_id": "3931fcc661364be090640aba930f3535",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12391",
+    "fac_key": "FAC-2025-12391--1edd7b8d4368",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-04T02:15:38Z",
+    "Montant_TTC": 23900.47,
+    "Montant_HT": 22654.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "194005856"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-04T02:30:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 897
+      }
+    ],
+    "date_derniere_decision": "2025-04-04T02:30:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-05T23:16:58Z",
+      "date_enregistrement": "2025-04-05T23:17:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-04T02:48:38Z",
+        "date_fin": "2025-04-04T06:36:00Z",
+        "duree_traitement_sec": 13642,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-04T06:36:00Z",
+        "date_fin": "2025-04-05T08:40:34Z",
+        "duree_traitement_sec": 93874,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-05T08:40:34Z",
+        "date_fin": "2025-04-05T23:16:58Z",
+        "duree_traitement_sec": 52584,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-05T23:16:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-06T12:56:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.49,
+      "prix_unitaire_ht": 6563.17,
+      "montant_ligne_ht": 12317.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 16.59,
+      "prix_unitaire_ht": 6220.9,
+      "montant_ligne_ht": 7144.99,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 12.36,
+      "prix_unitaire_ht": 817.9,
+      "montant_ligne_ht": 3192.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-04T02:15:42Z",
+    "date_maj_technique": "2025-04-17T12:53:24Z",
+    "trace_id": "7d317ea8-efd5-4152-8739-46649b4d0f79",
+    "correlation_id": "b1581374-6d26-403b-85df-b1649074c4b6"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-04T02:15:38Z",
+    "updated_at": "2025-04-06T05:26:38Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1883988,
+    "depassement_sla": true,
+    "score_confiance": 0.974,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-05T01:15:38Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-04T07:15:38Z"
+    }
+  ]
+}

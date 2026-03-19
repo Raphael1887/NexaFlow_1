@@ -1,0 +1,156 @@
+{
+  "_id": "75a619594198431f986a6e19948a6935",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05337",
+    "fac_key": "FAC-2025-05337--e95f41987071",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-27T08:30:57Z",
+    "Montant_TTC": 6253.46,
+    "Montant_HT": 5211.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "798855163"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "069546606"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-27T09:00:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 698
+      }
+    ],
+    "date_derniere_decision": "2025-07-27T09:00:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-29T22:43:42Z",
+      "date_enregistrement": "2025-07-29T22:43:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-27T09:06:57Z",
+        "date_fin": "2025-07-28T10:38:39Z",
+        "duree_traitement_sec": 91902,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-28T10:38:39Z",
+        "date_fin": "2025-07-28T22:41:45Z",
+        "duree_traitement_sec": 43386,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-28T22:41:45Z",
+        "date_fin": "2025-07-29T22:43:42Z",
+        "duree_traitement_sec": 86517,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-29T22:43:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-30T16:49:03Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 16.55,
+      "prix_unitaire_ht": 606.07,
+      "montant_ligne_ht": 2682.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 11.47,
+      "prix_unitaire_ht": 17.75,
+      "montant_ligne_ht": 45.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 3.72,
+      "prix_unitaire_ht": 524.86,
+      "montant_ligne_ht": 2483.4,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-27T08:31:02Z",
+    "date_maj_technique": "2025-08-03T17:57:01Z",
+    "trace_id": "8de909ab-220e-4dc1-8216-909331da5962",
+    "correlation_id": "4c8d4ad7-5754-4c2a-bc74-442934d263ab"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1959550,
+    "depassement_sla": true,
+    "score_confiance": 0.804,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-197",
+    "contrat_ref": "CTR-692236",
+    "commande_ref": "CMD-232676"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

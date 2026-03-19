@@ -1,0 +1,130 @@
+{
+  "_id": "ec0cfb3edd85406ba9a0a3b56a61df62",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19984",
+    "fac_key": "FAC-2025-19984--0dafb7165429",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-30T21:21:17Z",
+    "Montant_TTC": 4048.05,
+    "Montant_HT": 4048.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "055470361"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "472601471"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T21:26:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 573
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T21:26:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-03T05:23:22Z",
+      "date_enregistrement": "2025-07-03T05:23:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-30T21:43:17Z",
+        "date_fin": "2025-07-01T23:50:30Z",
+        "duree_traitement_sec": 94033,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-01T23:50:30Z",
+        "date_fin": "2025-07-03T05:23:22Z",
+        "duree_traitement_sec": 106372,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-03T05:23:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-05T02:58:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-21084"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.21,
+      "prix_unitaire_ht": 793.11,
+      "montant_ligne_ht": 2579.85,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.4,
+      "prix_unitaire_ht": 327.45,
+      "montant_ligne_ht": 1468.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-01T10:21:17Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-03T14:21:17Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-01T18:21:17Z"
+    }
+  ]
+}

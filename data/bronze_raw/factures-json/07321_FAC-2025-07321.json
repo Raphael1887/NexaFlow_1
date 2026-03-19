@@ -1,0 +1,126 @@
+{
+  "_id": "d2dd2bf7fbeb4b48a62042ab3b1aa9d4",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07321",
+    "fac_key": "FAC-2025-07321--583d1d812ddb",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-05T23:58:16Z",
+    "Montant_TTC": 19140.38,
+    "Montant_HT": 15950.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "508874918"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "335011752"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-06T00:17:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 843
+      }
+    ],
+    "date_derniere_decision": "2025-11-06T00:17:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-08T04:31:51Z",
+      "date_enregistrement": "2025-11-08T04:31:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-06T00:36:16Z",
+        "date_fin": "2025-11-07T11:45:42Z",
+        "duree_traitement_sec": 126566,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-07T11:45:42Z",
+        "date_fin": "2025-11-07T16:20:02Z",
+        "duree_traitement_sec": 16460,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-07T16:20:02Z",
+        "date_fin": "2025-11-08T04:31:51Z",
+        "duree_traitement_sec": 43909,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-08T04:31:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-09T15:46:04Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-07T15:58:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-06T22:58:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-07T14:58:16Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-07321"
+}

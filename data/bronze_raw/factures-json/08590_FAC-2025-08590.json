@@ -1,0 +1,140 @@
+{
+  "_id": "a87bd7a9e6754733afab31020ab80d9b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08590",
+    "fac_key": "FAC-2025-08590--a91c11f5b098",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-10T05:11:35Z",
+    "Montant_TTC": 7912.32,
+    "Montant_HT": 7912.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "587312835"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": "541066998"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-10T05:42:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 154
+      }
+    ],
+    "date_derniere_decision": "2025-08-10T05:42:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-14T07:15:53Z",
+      "date_enregistrement": "2025-08-14T07:15:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-10T05:53:35Z",
+        "date_fin": "2025-08-11T01:56:12Z",
+        "duree_traitement_sec": 72157,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-11T01:56:12Z",
+        "date_fin": "2025-08-12T21:50:05Z",
+        "duree_traitement_sec": 158033,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-12T21:50:05Z",
+        "date_fin": "2025-08-14T07:15:53Z",
+        "duree_traitement_sec": 120348,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-14T07:15:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-15T19:01:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.08,
+      "prix_unitaire_ht": 808.15,
+      "montant_ligne_ht": 2571.4,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.05,
+      "prix_unitaire_ht": 1303.6,
+      "montant_ligne_ht": 3369.94,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.75,
+      "prix_unitaire_ht": 503.24,
+      "montant_ligne_ht": 1970.98,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-13T03:11:35Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-11T13:11:35Z"
+    }
+  ]
+}

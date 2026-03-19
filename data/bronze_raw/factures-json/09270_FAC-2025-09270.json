@@ -1,0 +1,184 @@
+{
+  "_id": "87c00db0292946b591defd5e5a7451e8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09270",
+    "fac_key": "FAC-2025-09270--e2340d71cfdf",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-23T09:32:35Z",
+    "Montant_TTC": 5652.69,
+    "Montant_HT": 5652.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "977097725"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T09:57:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 249
+      },
+      {
+        "date_retour": "2025-02-23T10:54:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 435
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T10:54:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-24T02:13:41Z",
+      "date_enregistrement": "2025-02-24T02:13:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T11:14:35Z",
+        "date_fin": "2025-02-23T14:15:17Z",
+        "duree_traitement_sec": 10842,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-23T14:15:17Z",
+        "date_fin": "2025-02-24T02:13:41Z",
+        "duree_traitement_sec": 43104,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-24T02:13:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-25T01:21:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.69,
+      "prix_unitaire_ht": 1142.05,
+      "montant_ligne_ht": 2683.15,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.18,
+      "prix_unitaire_ht": 72.54,
+      "montant_ligne_ht": 229.63,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.8,
+      "prix_unitaire_ht": 187.41,
+      "montant_ligne_ht": 825.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.22,
+      "prix_unitaire_ht": 658.76,
+      "montant_ligne_ht": 1336.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 8.69,
+      "prix_unitaire_ht": 82.41,
+      "montant_ligne_ht": 255.1,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 8.06,
+      "prix_unitaire_ht": 65.25,
+      "montant_ligne_ht": 322.15,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-23T09:32:52Z",
+    "date_maj_technique": "2025-03-09T14:11:52Z",
+    "trace_id": "1e616ac0-e0a9-4f80-acc0-0b3b7a2b2af2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-23T09:32:35Z",
+    "updated_at": "2025-02-26T10:18:35Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1529104,
+    "depassement_sla": false,
+    "score_confiance": 0.668,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "_id": "5e8f2bae0e904158b1a2b0be241a92a8",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-08562",
+    "fac_key": "FAC-2025-08562--30957f02f0ea",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-16T21:24:45Z",
+    "Montant_TTC": 21837.74,
+    "Montant_HT": 19852.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "745363250"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "647488320"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-16T22:05:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 148
+      }
+    ],
+    "date_derniere_decision": "2025-01-16T22:05:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-19T02:01:44Z",
+      "date_enregistrement": "2025-01-19T02:01:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-16T22:10:45Z",
+        "date_fin": "2025-01-18T03:39:13Z",
+        "duree_traitement_sec": 106108,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T03:39:13Z",
+        "date_fin": "2025-01-18T19:50:33Z",
+        "duree_traitement_sec": 58280,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-18T19:50:33Z",
+        "date_fin": "2025-01-19T02:01:44Z",
+        "duree_traitement_sec": 22271,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-19T02:01:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-20T20:54:47Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.52,
+      "prix_unitaire_ht": 4729.58,
+      "montant_ligne_ht": 19852.49,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3383.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 141798,
+      "checksum": "6cb1b92e25524d848e237305ef62251f"
+    },
+    {
+      "nom_fichier": "piece_2_6383.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3230424,
+      "checksum": "699224b97ed54819ae63927a118df5ec"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-18T08:24:45Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-19T20:24:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-08562",
+    "invoiceDate": "2025-01-16T21:24:45Z",
+    "issuerName": "Sigma Logistics"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "_id": "6a2f9d6bfe114754b38e18d45a7b43b3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16649",
+    "fac_key": "FAC-2025-16649--8aa1476fb0f2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-24T04:06:24Z",
+    "Montant_TTC": 21919.28,
+    "Montant_HT": 19926.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "543457773"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "960826823"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-24T04:58:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 76
+      }
+    ],
+    "date_derniere_decision": "2025-11-24T04:58:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-27T10:57:09Z",
+      "date_enregistrement": "2025-11-27T10:57:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-24T05:15:24Z",
+        "date_fin": "2025-11-26T01:34:01Z",
+        "duree_traitement_sec": 159517,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-26T01:34:01Z",
+        "date_fin": "2025-11-26T19:26:26Z",
+        "duree_traitement_sec": 64345,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-26T19:26:26Z",
+        "date_fin": "2025-11-27T10:57:09Z",
+        "duree_traitement_sec": 55843,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-27T10:57:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-29T21:48:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-24T04:06:51Z",
+    "date_maj_technique": "2025-11-30T15:13:27Z",
+    "trace_id": "c6f84c82-6a9d-4766-a86a-5f0c3eb7a5a4",
+    "correlation_id": "fb9c5a5b-bc76-4235-8ce7-2df443c10a8e"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

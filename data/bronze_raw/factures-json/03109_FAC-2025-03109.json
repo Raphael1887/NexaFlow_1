@@ -1,0 +1,175 @@
+{
+  "_id": "b30bcf0589834a9c8ced7b88026424fa",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03109",
+    "fac_key": "FAC-2025-03109--e7ac826acd75",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-30T17:06:25Z",
+    "Montant_TTC": 15978.19,
+    "Montant_HT": 15978.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "149616788"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "726680160"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T17:12:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 473
+      }
+    ],
+    "date_derniere_decision": "2025-03-30T17:12:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-01T04:13:20Z",
+      "date_enregistrement": "2025-04-01T04:13:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-30T17:36:25Z",
+        "date_fin": "2025-03-30T20:58:27Z",
+        "duree_traitement_sec": 12122,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-30T20:58:27Z",
+        "date_fin": "2025-04-01T04:13:20Z",
+        "duree_traitement_sec": 112493,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-01T04:13:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-03T20:15:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-97649"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.95,
+      "prix_unitaire_ht": 6677.6,
+      "montant_ligne_ht": 15978.19,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-30T17:06:46Z",
+    "date_maj_technique": "2025-04-15T19:38:27Z",
+    "trace_id": "81a3a34c-3e34-41a7-977a-8afd93aedcbe",
+    "correlation_id": "b82044a3-a91f-49a3-abf4-7f3ed867ac9e"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-30T17:06:25Z",
+    "updated_at": "2025-04-07T21:24:25Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9236.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1900993,
+      "checksum": "072973c7534347dab39b5604c668ec39"
+    },
+    {
+      "nom_fichier": "piece_2_9541.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 868481,
+      "checksum": "6e100db7e89e4291baec305d360a3f4a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1392774,
+    "depassement_sla": false,
+    "score_confiance": 0.982,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-30T21:06:25Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-02T13:06:25Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-02T10:06:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE"
+}

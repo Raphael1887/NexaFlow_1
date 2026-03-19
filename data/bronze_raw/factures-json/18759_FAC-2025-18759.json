@@ -1,0 +1,159 @@
+{
+  "_id": "d744e6f9aebe4eb7b7bc90e76e42c61f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18759",
+    "fac_key": "FAC-2025-18759--7e4f94a44314",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-16T16:12:24Z",
+    "Montant_TTC": 17331.09,
+    "Montant_HT": 17331.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "173353314"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "592479849"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-16T16:22:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 541
+      }
+    ],
+    "date_derniere_decision": "2025-08-16T16:22:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-17T22:36:24Z",
+      "date_enregistrement": "2025-08-17T22:36:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-16T16:43:24Z",
+        "date_fin": "2025-08-17T02:01:09Z",
+        "duree_traitement_sec": 33465,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-17T02:01:09Z",
+        "date_fin": "2025-08-17T22:36:24Z",
+        "duree_traitement_sec": 74115,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-17T22:36:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-19T10:26:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-87196"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.24,
+      "prix_unitaire_ht": 2826.24,
+      "montant_ligne_ht": 9279.09,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.74,
+      "prix_unitaire_ht": 957.57,
+      "montant_ligne_ht": 2759.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.33,
+      "prix_unitaire_ht": 16.41,
+      "montant_ligne_ht": 68.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 9.49,
+      "prix_unitaire_ht": 400.82,
+      "montant_ligne_ht": 1829.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 11.4,
+      "prix_unitaire_ht": 4.34,
+      "montant_ligne_ht": 11.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 8.41,
+      "prix_unitaire_ht": 747.41,
+      "montant_ligne_ht": 3382.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 177435,
+    "depassement_sla": true,
+    "score_confiance": 0.516,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "3aaea5589c29455a8b246c931b5dc103",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12908",
+    "fac_key": "FAC-2025-12908--3dc27120041f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-20T00:15:59Z",
+    "Montant_TTC": 22384.5,
+    "Montant_HT": 22384.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "731096501"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "807018753"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T00:59:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 396
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T00:59:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-22T04:51:06Z",
+      "date_enregistrement": "2025-06-22T04:51:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T01:20:59Z",
+        "date_fin": "2025-06-20T12:26:56Z",
+        "duree_traitement_sec": 39957,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-20T12:26:56Z",
+        "date_fin": "2025-06-21T05:43:31Z",
+        "duree_traitement_sec": 62195,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-21T05:43:31Z",
+        "date_fin": "2025-06-22T04:51:06Z",
+        "duree_traitement_sec": 83255,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-22T04:51:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-24T07:50:20Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.95,
+      "prix_unitaire_ht": 2471.88,
+      "montant_ligne_ht": 7300.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.4,
+      "prix_unitaire_ht": 3058.77,
+      "montant_ligne_ht": 6051.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.33,
+      "prix_unitaire_ht": 3997.92,
+      "montant_ligne_ht": 9032.94,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1187515,
+    "depassement_sla": true,
+    "score_confiance": 0.943,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

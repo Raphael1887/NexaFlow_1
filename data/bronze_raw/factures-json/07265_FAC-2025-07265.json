@@ -1,0 +1,149 @@
+{
+  "_id": "152486b7069541539ff3cae5c9f8ccbc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07265",
+    "fac_key": "FAC-2025-07265--a8cd629c173e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-30T15:06:55Z",
+    "Montant_TTC": 9062.18,
+    "Montant_HT": 9062.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "640679040"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "345244844"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-30T15:26:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 421
+      }
+    ],
+    "date_derniere_decision": "2025-09-30T15:26:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-02T01:04:46Z",
+      "date_enregistrement": "2025-10-02T01:04:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-30T15:30:55Z",
+        "date_fin": "2025-10-01T05:36:41Z",
+        "duree_traitement_sec": 50746,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-01T05:36:41Z",
+        "date_fin": "2025-10-02T01:04:46Z",
+        "duree_traitement_sec": 70085,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-02T01:04:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-03T13:35:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-50587"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.91,
+      "prix_unitaire_ht": 276.02,
+      "montant_ligne_ht": 1265.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.49,
+      "prix_unitaire_ht": 1138.11,
+      "montant_ligne_ht": 2775.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 1.87,
+      "prix_unitaire_ht": 123.21,
+      "montant_ligne_ht": 138.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 8.12,
+      "prix_unitaire_ht": 346.77,
+      "montant_ligne_ht": 1139.55,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 92.16,
+      "montant_ligne_ht": 264.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 3.6,
+      "prix_unitaire_ht": 969.82,
+      "montant_ligne_ht": 3478.24,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 131752,
+    "depassement_sla": false,
+    "score_confiance": 0.568,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

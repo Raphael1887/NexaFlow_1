@@ -1,0 +1,103 @@
+{
+  "_id": "dba1ff72cdab4a7899e91b0d1e5ac664",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01579",
+    "fac_key": "FAC-2025-01579--0caf9e77c6f5",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-23T05:03:06Z",
+    "Montant_TTC": 2143.32,
+    "Montant_HT": 2031.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "930876526"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T05:25:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 404
+      },
+      {
+        "date_retour": "2025-08-23T06:31:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 126
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T06:31:06Z"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-23T05:03:34Z",
+    "date_maj_technique": "2025-09-10T03:06:35Z",
+    "trace_id": "e6a95b4e-5548-417e-9510-91bed9caa43a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2077629,
+    "depassement_sla": false,
+    "score_confiance": 0.998,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-24T14:03:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-23T18:03:06Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-24T18:03:06Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-01579"
+}

@@ -1,0 +1,147 @@
+{
+  "_id": "989a8c8839664bc09d0c33a5e8d121ab",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04979",
+    "fac_key": "FAC-2025-04979--56010e1a306e",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-27T00:07:47Z",
+    "Montant_TTC": 7355.2,
+    "Montant_HT": 6971.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "883087672"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "663544780"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-27T00:35:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 332
+      }
+    ],
+    "date_derniere_decision": "2025-12-27T00:35:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-29T13:28:54Z",
+      "date_enregistrement": "2025-12-29T13:28:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-27T01:02:47Z",
+        "date_fin": "2025-12-28T04:47:51Z",
+        "duree_traitement_sec": 99904,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T04:47:51Z",
+        "date_fin": "2025-12-29T08:26:48Z",
+        "duree_traitement_sec": 99537,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-29T08:26:48Z",
+        "date_fin": "2025-12-29T13:28:54Z",
+        "duree_traitement_sec": 18126,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-29T13:28:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-01T10:01:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.95,
+      "prix_unitaire_ht": 869.65,
+      "montant_ligne_ht": 2073.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.57,
+      "prix_unitaire_ht": 2091.7,
+      "montant_ligne_ht": 4898.07,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-27T00:07:52Z",
+    "date_maj_technique": "2026-01-14T07:27:36Z",
+    "trace_id": "54b57938-5b04-4f91-accb-82084b1eccd1",
+    "correlation_id": "c7f1745e-1750-43ad-b43b-4c0d06f7bae9"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-27T00:07:47Z",
+    "updated_at": "2026-01-03T00:30:47Z",
+    "events_count": 13
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL"
+}

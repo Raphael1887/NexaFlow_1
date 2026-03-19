@@ -1,0 +1,177 @@
+{
+  "_id": "7008fdc4f2a8406c8aa55d890768b99b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09689",
+    "fac_key": "FAC-2025-09689--a83f05224d42",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-23T11:45:37Z",
+    "Montant_TTC": 2902.1,
+    "Montant_HT": 2418.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "607029451"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "642612810"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T12:21:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 169
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T12:21:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-24T08:49:57Z",
+      "date_enregistrement": "2025-08-24T08:49:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-23T12:24:37Z",
+        "date_fin": "2025-08-23T23:05:52Z",
+        "duree_traitement_sec": 38475,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-23T23:05:52Z",
+        "date_fin": "2025-08-24T08:49:57Z",
+        "duree_traitement_sec": 35045,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-24T08:49:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-26T02:36:14Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.36,
+      "prix_unitaire_ht": 52.97,
+      "montant_ligne_ht": 182.58,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 16.42,
+      "prix_unitaire_ht": 374.85,
+      "montant_ligne_ht": 1025.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 88.9,
+      "montant_ligne_ht": 410.28,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.44,
+      "prix_unitaire_ht": 122.55,
+      "montant_ligne_ht": 422.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 13.76,
+      "prix_unitaire_ht": 297.37,
+      "montant_ligne_ht": 377.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-23T11:46:06Z",
+    "date_maj_technique": "2025-08-31T01:42:57Z",
+    "trace_id": "b0adae39-1c9c-480c-ad4c-efb4ad11ebd9",
+    "correlation_id": "ec2acdc0-a7e1-4a6b-be62-53db4f78930f"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-23T14:45:37Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-24T21:45:37Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-26T00:45:37Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-09689"
+}

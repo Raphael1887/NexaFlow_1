@@ -1,0 +1,169 @@
+{
+  "_id": "35e40a2ded744f75950cf10a53ce2f10",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03133",
+    "fac_key": "FAC-2025-03133--5d06f52c33ee",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-12T19:03:25Z",
+    "Montant_TTC": 5203.75,
+    "Montant_HT": 4336.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "121927571"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "779272015"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T19:40:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 278
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T19:40:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-14T19:16:01Z",
+      "date_enregistrement": "2025-01-14T19:16:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T19:48:25Z",
+        "date_fin": "2025-01-13T09:05:23Z",
+        "duree_traitement_sec": 47818,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T09:05:23Z",
+        "date_fin": "2025-01-14T19:16:01Z",
+        "duree_traitement_sec": 123038,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-14T19:16:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-17T00:52:14Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-86044"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.14,
+      "prix_unitaire_ht": 594.56,
+      "montant_ligne_ht": 2711.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.87,
+      "prix_unitaire_ht": 356.92,
+      "montant_ligne_ht": 1624.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-12T19:03:38Z",
+    "date_maj_technique": "2025-01-17T22:24:03Z",
+    "trace_id": "d31bdcc1-caaf-4f52-9fa0-5f6aba5cd713",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-01-12T19:03:25Z",
+    "updated_at": "2025-01-13T01:19:25Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4747.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2373285,
+      "checksum": "7c5a41c16a35465e99da64a3fbf70436"
+    },
+    {
+      "nom_fichier": "piece_2_5005.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3791031,
+      "checksum": "ed34fdef19e145d0a0df5d2a9ce0325a"
+    },
+    {
+      "nom_fichier": "piece_3_2790.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2397182,
+      "checksum": "c50cc53371944b53a0b8990f6014a347"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 950120,
+    "depassement_sla": true,
+    "score_confiance": 0.802,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

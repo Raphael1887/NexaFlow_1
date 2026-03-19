@@ -1,0 +1,160 @@
+{
+  "_id": "184f1febbbed4324ba033fb39ccfb40c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04441",
+    "fac_key": "FAC-2025-04441--90930d08a0d0",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-19T01:03:38Z",
+    "Montant_TTC": 2496.45,
+    "Montant_HT": 2366.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "826136993"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "913382350"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T01:24:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 290
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T01:24:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-21T17:56:40Z",
+      "date_enregistrement": "2025-05-21T17:56:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-19T01:43:38Z",
+        "date_fin": "2025-05-20T03:35:01Z",
+        "duree_traitement_sec": 93083,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-20T03:35:01Z",
+        "date_fin": "2025-05-20T18:04:08Z",
+        "duree_traitement_sec": 52147,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-20T18:04:08Z",
+        "date_fin": "2025-05-21T17:56:40Z",
+        "duree_traitement_sec": 85952,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-21T17:56:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-23T10:32:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-19T01:03:57Z",
+    "date_maj_technique": "2025-05-25T22:51:37Z",
+    "trace_id": "3c544930-17ab-4cf9-8527-2a1436eebd92",
+    "correlation_id": "3bf70896-7c22-4e92-aedc-aea492a02d32"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2043868,
+    "depassement_sla": true,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-21T11:03:38Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-21T15:03:38Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-19T09:03:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-940",
+    "contrat_ref": "CTR-292288",
+    "commande_ref": "CMD-261380"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

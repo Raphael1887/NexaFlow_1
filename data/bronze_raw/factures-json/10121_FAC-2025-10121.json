@@ -1,0 +1,153 @@
+{
+  "_id": "7d620a1cce3948f48b19e99de0576763",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10121",
+    "fac_key": "FAC-2025-10121--64de21bfc005",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-07T03:45:19Z",
+    "Montant_TTC": 2735.47,
+    "Montant_HT": 2592.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "554110132"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "202869999"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-07T04:20:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 212
+      },
+      {
+        "date_retour": "2025-05-07T06:47:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 463
+      }
+    ],
+    "date_derniere_decision": "2025-05-07T06:47:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-09T04:25:34Z",
+      "date_enregistrement": "2025-05-09T04:25:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-07T07:09:19Z",
+        "date_fin": "2025-05-08T06:54:46Z",
+        "duree_traitement_sec": 85527,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-08T06:54:46Z",
+        "date_fin": "2025-05-09T04:25:34Z",
+        "duree_traitement_sec": 77448,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-09T04:25:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-10T11:49:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.21,
+      "prix_unitaire_ht": 281.62,
+      "montant_ligne_ht": 434.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.61,
+      "prix_unitaire_ht": 499.98,
+      "montant_ligne_ht": 822.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 9.65,
+      "prix_unitaire_ht": 596.87,
+      "montant_ligne_ht": 1336.65,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-07T03:45:47Z",
+    "date_maj_technique": "2025-05-24T06:37:02Z",
+    "trace_id": "5643954c-2464-4635-bb83-53ee98dbda92",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1976429,
+    "depassement_sla": false,
+    "score_confiance": 0.82,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

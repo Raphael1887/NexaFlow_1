@@ -1,0 +1,136 @@
+{
+  "_id": "0883531eee09495ea5ee51a19281156b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07782",
+    "fac_key": "FAC-2025-07782--079796b8caf7",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-21T11:09:13Z",
+    "Montant_TTC": 5039.63,
+    "Montant_HT": 4776.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "673682682"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-21T11:20:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 576
+      }
+    ],
+    "date_derniere_decision": "2025-05-21T11:20:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-24T14:46:25Z",
+      "date_enregistrement": "2025-05-24T14:46:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-21T11:41:13Z",
+        "date_fin": "2025-05-22T21:44:30Z",
+        "duree_traitement_sec": 122597,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-22T21:44:30Z",
+        "date_fin": "2025-05-24T14:46:25Z",
+        "duree_traitement_sec": 147715,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-24T14:46:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-25T16:46:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-59261"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.59,
+      "prix_unitaire_ht": 990.89,
+      "montant_ligne_ht": 4776.9,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-05-21T11:09:13Z",
+    "updated_at": "2025-05-28T15:08:13Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1876.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2933975,
+      "checksum": "9fb783bdb3624a5c8442612b553e9804"
+    },
+    {
+      "nom_fichier": "piece_2_1318.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3350964,
+      "checksum": "44aff3486d2842b894f7cd90418f2135"
+    },
+    {
+      "nom_fichier": "piece_3_6727.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1315159,
+      "checksum": "cd65ecfaa8f342f0a518064a48084659"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2398071,
+    "depassement_sla": true,
+    "score_confiance": 0.966,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

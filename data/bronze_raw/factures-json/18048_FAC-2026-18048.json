@@ -1,0 +1,150 @@
+{
+  "_id": "776c46ca6e364ecc898163c90404f22a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18048",
+    "fac_key": "FAC-2026-18048--7891f27732d8",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-08T13:54:06Z",
+    "Montant_TTC": 10338.95,
+    "Montant_HT": 10338.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "435368954"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "655628405"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-08T13:59:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 286
+      }
+    ],
+    "date_derniere_decision": "2026-02-08T13:59:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-12T01:20:43Z",
+      "date_enregistrement": "2026-02-12T01:20:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-08T14:22:06Z",
+        "date_fin": "2026-02-09T13:10:48Z",
+        "duree_traitement_sec": 82122,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-09T13:10:48Z",
+        "date_fin": "2026-02-10T13:04:51Z",
+        "duree_traitement_sec": 86043,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-10T13:04:51Z",
+        "date_fin": "2026-02-12T01:20:43Z",
+        "duree_traitement_sec": 130552,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-12T01:20:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-14T14:32:06Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.7,
+      "prix_unitaire_ht": 1307.78,
+      "montant_ligne_ht": 5568.14,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.26,
+      "prix_unitaire_ht": 284.71,
+      "montant_ligne_ht": 1083.2,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 3.58,
+      "prix_unitaire_ht": 147.53,
+      "montant_ligne_ht": 610.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 5.41,
+      "prix_unitaire_ht": 893.46,
+      "montant_ligne_ht": 3077.44,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 404050,
+    "depassement_sla": true,
+    "score_confiance": 0.793,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-08T18:54:06Z"
+    }
+  ],
+  "source": "GED"
+}

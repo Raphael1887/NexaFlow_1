@@ -1,0 +1,123 @@
+{
+  "_id": "fc1e83dda4924e2884fd692ac4353003",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04922",
+    "fac_key": "FAC-2025-04922--e61bc114629d",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-19T20:26:43Z",
+    "Montant_TTC": 13864.17,
+    "Montant_HT": 12603.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "652757543"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "907114406"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-19T20:29:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      },
+      {
+        "date_retour": "2025-06-19T20:50:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 759
+      },
+      {
+        "date_retour": "2025-06-19T21:32:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 119
+      }
+    ],
+    "date_derniere_decision": "2025-06-19T21:32:43Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.39,
+      "prix_unitaire_ht": 493.28,
+      "montant_ligne_ht": 1162.55,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.22,
+      "prix_unitaire_ht": 94.97,
+      "montant_ligne_ht": 454.88,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 1.21,
+      "prix_unitaire_ht": 3427.51,
+      "montant_ligne_ht": 10986.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-19T20:26:43Z",
+    "updated_at": "2025-06-30T02:02:43Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-21T06:26:43Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-22T09:26:43Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-22T10:26:43Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

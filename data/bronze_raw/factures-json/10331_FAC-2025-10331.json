@@ -1,0 +1,188 @@
+{
+  "_id": "f476482984fc4b4a9b10f7a0da605205",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-10331",
+    "fac_key": "FAC-2025-10331--12948ed8493a",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-25T21:05:31Z",
+    "Montant_TTC": 5846.41,
+    "Montant_HT": 5541.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "186970574"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "957519409"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-25T22:01:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 477
+      }
+    ],
+    "date_derniere_decision": "2025-10-25T22:01:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-28T04:39:21Z",
+      "date_enregistrement": "2025-10-28T04:39:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-25T22:13:31Z",
+        "date_fin": "2025-10-26T05:27:01Z",
+        "duree_traitement_sec": 26010,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-26T05:27:01Z",
+        "date_fin": "2025-10-26T17:37:26Z",
+        "duree_traitement_sec": 43825,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-26T17:37:26Z",
+        "date_fin": "2025-10-28T04:39:21Z",
+        "duree_traitement_sec": 126115,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-28T04:39:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-30T12:48:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.68,
+      "prix_unitaire_ht": 2527.37,
+      "montant_ligne_ht": 2860.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.62,
+      "prix_unitaire_ht": 935.47,
+      "montant_ligne_ht": 2681.39,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-25T21:05:59Z",
+    "date_maj_technique": "2025-11-01T17:47:22Z",
+    "trace_id": "80e24283-4287-4347-99a3-082519385157",
+    "correlation_id": "98b547d2-d1ec-469a-881d-bc3e25168f68"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-10-25T21:05:31Z",
+    "updated_at": "2025-11-04T04:51:31Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1986.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1367147,
+      "checksum": "eb5de10e13ec41ea83a1cc9d4b6a7f2b"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1267926,
+    "depassement_sla": false,
+    "score_confiance": 0.741,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-27T16:05:31Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-26T06:05:31Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-26T01:05:31Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "fac_id": "FAC-2025-10331",
+  "fac_key": "FAC-2025-10331--12948ed8493a",
+  "fac_type": "O2C",
+  "fac_emet": "SAT2",
+  "fac_nom": "Avoir correctif",
+  "fac_assu": true,
+  "fac_sdate": "2025-10-25T21:05:31Z",
+  "montant_ttc": 5846.41,
+  "montant_ht": 5541.62,
+  "emetteur_nom": "Alpha Services",
+  "emetteur_siren": "186970574",
+  "recepteur_nom": "Gamma Digital",
+  "recepteur_siren": "957519409"
+}

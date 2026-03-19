@@ -1,0 +1,155 @@
+{
+  "_id": "ad76a01efa8a46778c0dab6c2b51df68",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06850",
+    "fac_key": "FAC-2025-06850--6f78dcc8a5db",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-04T15:29:13Z",
+    "Montant_TTC": 5610.25,
+    "Montant_HT": 4675.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "138808615"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "006874815"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-04T15:45:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 726
+      }
+    ],
+    "date_derniere_decision": "2025-12-04T15:45:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-08T16:33:54Z",
+      "date_enregistrement": "2025-12-08T16:33:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-04T15:53:13Z",
+        "date_fin": "2025-12-06T13:20:53Z",
+        "duree_traitement_sec": 163660,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-06T13:20:53Z",
+        "date_fin": "2025-12-07T12:53:16Z",
+        "duree_traitement_sec": 84743,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-07T12:53:16Z",
+        "date_fin": "2025-12-08T16:33:54Z",
+        "duree_traitement_sec": 99638,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-08T16:33:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-10T11:19:28Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.67,
+      "prix_unitaire_ht": 1938.21,
+      "montant_ligne_ht": 2904.1,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.44,
+      "prix_unitaire_ht": 182.67,
+      "montant_ligne_ht": 605.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.86,
+      "prix_unitaire_ht": 115.88,
+      "montant_ligne_ht": 398.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 15.42,
+      "prix_unitaire_ht": 100.66,
+      "montant_ligne_ht": 329.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 17.09,
+      "prix_unitaire_ht": 103.15,
+      "montant_ligne_ht": 437.8,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-04T15:29:17Z",
+    "date_maj_technique": "2025-12-05T16:13:43Z",
+    "trace_id": "9210e24a-a270-45f4-a7b8-821732bfecfe",
+    "correlation_id": "3efe0ebb-3610-4e83-84c4-6ccfa2479733"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-06850"
+}

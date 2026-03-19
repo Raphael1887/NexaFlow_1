@@ -1,0 +1,134 @@
+{
+  "_id": "d71b6eaf260e42099283ffacbae8e125",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03331",
+    "fac_key": "FAC-2025-03331--32908f4862be",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-04T05:28:32Z",
+    "Montant_TTC": 16491.84,
+    "Montant_HT": 14992.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "711524661"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "844793217"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-04T05:52:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 848
+      }
+    ],
+    "date_derniere_decision": "2025-03-04T05:52:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-06T02:34:17Z",
+      "date_enregistrement": "2025-03-06T02:34:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-04T06:02:32Z",
+        "date_fin": "2025-03-05T00:52:39Z",
+        "duree_traitement_sec": 67807,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-05T00:52:39Z",
+        "date_fin": "2025-03-06T02:34:17Z",
+        "duree_traitement_sec": 92498,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-06T02:34:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-07T02:48:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-62850"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.63,
+      "prix_unitaire_ht": 4974.11,
+      "montant_ligne_ht": 14992.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-04T05:28:32Z",
+    "updated_at": "2025-03-11T08:42:32Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1526918,
+    "depassement_sla": true,
+    "score_confiance": 0.833,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-04T16:28:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-06T01:28:32Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-513",
+    "contrat_ref": "CTR-678990",
+    "commande_ref": "CMD-639587"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

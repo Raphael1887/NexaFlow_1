@@ -1,0 +1,160 @@
+{
+  "_id": "559fd4cecc0e43be935ab18f6a25ecf3",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-19011",
+    "fac_key": "FAC-2026-19011--8d9e73ba76a7",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-02T15:55:47Z",
+    "Montant_TTC": 9233.74,
+    "Montant_HT": 9233.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "636583060"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "609591430"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-02T16:36:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 212
+      }
+    ],
+    "date_derniere_decision": "2026-02-02T16:36:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-04T22:38:41Z",
+      "date_enregistrement": "2026-02-04T22:38:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-02T17:02:47Z",
+        "date_fin": "2026-02-02T23:47:42Z",
+        "duree_traitement_sec": 24295,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-02T23:47:42Z",
+        "date_fin": "2026-02-04T22:38:41Z",
+        "duree_traitement_sec": 168659,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-04T22:38:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-05T23:03:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.64,
+      "prix_unitaire_ht": 1212.72,
+      "montant_ligne_ht": 3534.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.53,
+      "prix_unitaire_ht": 1780.28,
+      "montant_ligne_ht": 5699.36,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5759.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3183015,
+      "checksum": "7b5edb81f136421fac017c05f6794b09"
+    },
+    {
+      "nom_fichier": "piece_2_4533.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 315969,
+      "checksum": "318af5d153f548d7bc9cc53ef430a3a5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1999804,
+    "depassement_sla": false,
+    "score_confiance": 0.864,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-04T23:55:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-05T05:55:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-02T20:55:47Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-19011",
+    "invoiceDate": "2026-02-02T15:55:47Z",
+    "issuerName": "Gamma Consulting"
+  }
+}

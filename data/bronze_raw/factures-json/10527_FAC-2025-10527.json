@@ -1,0 +1,107 @@
+{
+  "_id": "8fa9e9ebada44630a791d63c3ebeeec2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10527",
+    "fac_key": "FAC-2025-10527--b4c82825befc",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-07T13:07:25Z",
+    "Montant_TTC": 24505.48,
+    "Montant_HT": 24505.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "210686469"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-07T13:36:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 54
+      }
+    ],
+    "date_derniere_decision": "2025-01-07T13:36:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-08T12:05:59Z",
+      "date_enregistrement": "2025-01-08T12:06:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-07T13:47:25Z",
+        "date_fin": "2025-01-08T03:04:50Z",
+        "duree_traitement_sec": 47845,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-08T03:04:50Z",
+        "date_fin": "2025-01-08T12:05:59Z",
+        "duree_traitement_sec": 32469,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-08T12:05:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-09T04:34:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8913.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3077076,
+      "checksum": "afff536be6b640adb5ded7db7183ae3e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1641138,
+    "depassement_sla": true,
+    "score_confiance": 0.988,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

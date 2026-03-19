@@ -1,0 +1,144 @@
+{
+  "_id": "3f6dd537caa542ba92a4b45b6bd54537",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00953",
+    "fac_key": "FAC-2025-00953--7b5000c92ba8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-20T02:03:22Z",
+    "Montant_TTC": 10797.06,
+    "Montant_HT": 10797.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "764670574"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "080001826"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-20T02:15:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 73
+      }
+    ],
+    "date_derniere_decision": "2025-11-20T02:15:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-24T13:46:42Z",
+      "date_enregistrement": "2025-11-24T13:46:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-20T02:41:22Z",
+        "date_fin": "2025-11-21T06:37:07Z",
+        "duree_traitement_sec": 100545,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-21T06:37:07Z",
+        "date_fin": "2025-11-22T17:35:28Z",
+        "duree_traitement_sec": 125901,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-22T17:35:28Z",
+        "date_fin": "2025-11-24T13:46:42Z",
+        "duree_traitement_sec": 159074,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-24T13:46:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-24T23:00:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.44,
+      "prix_unitaire_ht": 746.62,
+      "montant_ligne_ht": 2642.3,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.37,
+      "prix_unitaire_ht": 450.62,
+      "montant_ligne_ht": 1517.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.28,
+      "prix_unitaire_ht": 1855.56,
+      "montant_ligne_ht": 6637.33,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-20T02:03:22Z",
+    "updated_at": "2025-11-30T06:17:22Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1762198,
+    "depassement_sla": true,
+    "score_confiance": 0.962,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

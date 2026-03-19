@@ -1,0 +1,160 @@
+{
+  "_id": "a1f3a925423944ebb7571e2cb3eb21f6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03004",
+    "fac_key": "FAC-2025-03004--5cf23aceb4e0",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-22T11:03:13Z",
+    "Montant_TTC": 16690.65,
+    "Montant_HT": 15820.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "331280622"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-22T11:50:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 691
+      }
+    ],
+    "date_derniere_decision": "2025-11-22T11:50:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-23T16:29:03Z",
+      "date_enregistrement": "2025-11-23T16:29:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-22T12:11:13Z",
+        "date_fin": "2025-11-23T15:27:20Z",
+        "duree_traitement_sec": 98167,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-23T15:27:20Z",
+        "date_fin": "2025-11-23T16:29:03Z",
+        "duree_traitement_sec": 3703,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-23T16:29:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-24T17:24:26Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.79,
+      "prix_unitaire_ht": 7968.68,
+      "montant_ligne_ht": 15820.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-22T11:03:40Z",
+    "date_maj_technique": "2025-12-03T10:42:51Z",
+    "trace_id": "45de7583-7425-4e98-9d63-466f415b2d3c",
+    "correlation_id": "2a1c7c41-6bec-4c60-bafd-d1baad8c4dca"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7176.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3375550,
+      "checksum": "629875f9ec1641c88f32fa3531b66b57"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 615201,
+    "depassement_sla": true,
+    "score_confiance": 0.933,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-25T01:03:13Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-23T07:03:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-23T12:03:13Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-03004"
+}

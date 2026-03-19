@@ -1,0 +1,166 @@
+{
+  "_id": "09e409fd74104838bde4a39f963b50f5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05572",
+    "fac_key": "FAC-2026-05572--1a6fd0f67440",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-22T13:19:45Z",
+    "Montant_TTC": 96.85,
+    "Montant_HT": 96.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "647742388"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "527135950"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-22T13:23:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 110
+      }
+    ],
+    "date_derniere_decision": "2026-02-22T13:23:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-24T12:36:59Z",
+      "date_enregistrement": "2026-02-24T12:37:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-22T13:32:45Z",
+        "date_fin": "2026-02-23T01:30:34Z",
+        "duree_traitement_sec": 43069,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-23T01:30:34Z",
+        "date_fin": "2026-02-24T12:36:59Z",
+        "duree_traitement_sec": 126385,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-24T12:36:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-25T10:44:39Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-91580"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.93,
+      "prix_unitaire_ht": 6.29,
+      "montant_ligne_ht": 24.26,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.99,
+      "prix_unitaire_ht": 2.44,
+      "montant_ligne_ht": 11.27,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.4,
+      "prix_unitaire_ht": 9.42,
+      "montant_ligne_ht": 22.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 19.79,
+      "prix_unitaire_ht": 10.41,
+      "montant_ligne_ht": 22.44,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 16.79,
+      "prix_unitaire_ht": 3.4,
+      "montant_ligne_ht": 16.31,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-22T13:20:12Z",
+    "date_maj_technique": "2026-03-12T15:16:33Z",
+    "trace_id": "2b8daa0c-3dfa-40e0-b25e-6bfbae604862",
+    "correlation_id": "7d1d32b7-b1df-4d1a-b5fa-11382934e07e"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9235.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 792076,
+      "checksum": "db885a43a14e44d6b08fa0c608c0d0ce"
+    },
+    {
+      "nom_fichier": "piece_2_7624.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1999691,
+      "checksum": "d5c5b58bcbce47dcbe7c8bc417ef424e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 118499,
+    "depassement_sla": true,
+    "score_confiance": 0.694,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

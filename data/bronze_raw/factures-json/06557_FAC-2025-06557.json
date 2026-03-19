@@ -1,0 +1,141 @@
+{
+  "_id": "6dbe10899d48462cbc808d54f88b43e4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06557",
+    "fac_key": "FAC-2025-06557--99bca168e46e",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-31T18:06:37Z",
+    "Montant_TTC": 19968.07,
+    "Montant_HT": 18152.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "252660428"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "448111566"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-31T18:33:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 204
+      }
+    ],
+    "date_derniere_decision": "2025-05-31T18:33:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-02T23:33:33Z",
+      "date_enregistrement": "2025-06-02T23:33:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-31T18:39:37Z",
+        "date_fin": "2025-06-01T18:59:57Z",
+        "duree_traitement_sec": 87620,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T18:59:57Z",
+        "date_fin": "2025-06-02T23:33:33Z",
+        "duree_traitement_sec": 102816,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-02T23:33:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-04T10:33:51Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-45171"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.02,
+      "prix_unitaire_ht": 2344.47,
+      "montant_ligne_ht": 3114.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.48,
+      "prix_unitaire_ht": 3130.48,
+      "montant_ligne_ht": 8435.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 11.87,
+      "prix_unitaire_ht": 21.86,
+      "montant_ligne_ht": 74.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.61,
+      "prix_unitaire_ht": 369.73,
+      "montant_ligne_ht": 1461.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 6.73,
+      "prix_unitaire_ht": 1419.98,
+      "montant_ligne_ht": 5066.44,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 223728,
+    "depassement_sla": true,
+    "score_confiance": 0.779,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

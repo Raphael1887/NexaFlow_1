@@ -1,0 +1,99 @@
+{
+  "_id": "5e22cbe1289e451d9af42cae9b8a1506",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10405",
+    "fac_key": "FAC-2025-10405--51542265f84c",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-27T01:29:11Z",
+    "Montant_TTC": 23754.61,
+    "Montant_HT": 19795.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "540353093"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "549212978"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-27T02:00:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 214
+      },
+      {
+        "date_retour": "2025-04-27T04:00:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 273
+      }
+    ],
+    "date_derniere_decision": "2025-04-27T04:00:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-28T18:32:15Z",
+      "date_enregistrement": "2025-04-28T18:32:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-27T04:01:11Z",
+        "date_fin": "2025-04-28T07:25:42Z",
+        "duree_traitement_sec": 98671,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-28T07:25:42Z",
+        "date_fin": "2025-04-28T18:32:15Z",
+        "duree_traitement_sec": 39993,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-28T18:32:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-01T00:22:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-06474"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  }
+}

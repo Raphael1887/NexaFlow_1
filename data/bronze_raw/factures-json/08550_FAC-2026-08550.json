@@ -1,0 +1,145 @@
+{
+  "_id": "a518c2cfc31c40c29adde771ae928bfb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08550",
+    "fac_key": "FAC-2026-08550--c23fde44cadb",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-11T14:17:06Z",
+    "Montant_TTC": 18303.46,
+    "Montant_HT": 16639.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "380405735"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "978330274"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T15:02:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 401
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T15:02:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-13T01:48:03Z",
+      "date_enregistrement": "2026-01-13T01:48:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T15:15:06Z",
+        "date_fin": "2026-01-11T21:42:34Z",
+        "duree_traitement_sec": 23248,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-11T21:42:34Z",
+        "date_fin": "2026-01-12T20:05:12Z",
+        "duree_traitement_sec": 80558,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-12T20:05:12Z",
+        "date_fin": "2026-01-13T01:48:03Z",
+        "duree_traitement_sec": 20571,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-13T01:48:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-14T08:44:48Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.45,
+      "prix_unitaire_ht": 1472.53,
+      "montant_ligne_ht": 7112.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.14,
+      "prix_unitaire_ht": 1327.31,
+      "montant_ligne_ht": 4128.95,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.37,
+      "prix_unitaire_ht": 3745.91,
+      "montant_ligne_ht": 5398.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-11T14:17:18Z",
+    "date_maj_technique": "2026-01-25T12:28:28Z",
+    "trace_id": "ccd9c2f0-51bd-49ac-a9c1-4c869b2cf587",
+    "correlation_id": "af61243e-87b0-49bd-b14a-20d80033b6f2"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-13T07:17:06Z"
+    }
+  ]
+}

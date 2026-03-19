@@ -1,0 +1,168 @@
+{
+  "_id": "93703aaf90fa43ec9396acce9f80c549",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09653",
+    "fac_key": "FAC-2025-09653--b0ab3af94806",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-29T03:01:19Z",
+    "Montant_TTC": 25751.99,
+    "Montant_HT": 21459.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "171441502"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T03:27:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 871
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T03:27:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-01T15:33:17Z",
+      "date_enregistrement": "2025-08-01T15:33:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T03:31:19Z",
+        "date_fin": "2025-07-29T19:53:08Z",
+        "duree_traitement_sec": 58909,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T19:53:08Z",
+        "date_fin": "2025-07-30T20:07:31Z",
+        "duree_traitement_sec": 87263,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-30T20:07:31Z",
+        "date_fin": "2025-08-01T15:33:17Z",
+        "duree_traitement_sec": 156346,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-01T15:33:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-03T04:33:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.45,
+      "prix_unitaire_ht": 7867.99,
+      "montant_ligne_ht": 10746.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 14.92,
+      "prix_unitaire_ht": 960.08,
+      "montant_ligne_ht": 1689.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.97,
+      "prix_unitaire_ht": 901.65,
+      "montant_ligne_ht": 3613.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 8.96,
+      "prix_unitaire_ht": 1611.06,
+      "montant_ligne_ht": 2360.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 3.09,
+      "prix_unitaire_ht": 791.83,
+      "montant_ligne_ht": 3050.4,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-29T03:01:42Z",
+    "date_maj_technique": "2025-07-31T06:16:52Z",
+    "trace_id": "256556f6-2f3c-4b44-8062-18935d73364c",
+    "correlation_id": "d58bf9a5-fa87-483e-85bc-67421872449a"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 840802,
+    "depassement_sla": true,
+    "score_confiance": 0.719,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-30T02:01:19Z"
+    }
+  ]
+}

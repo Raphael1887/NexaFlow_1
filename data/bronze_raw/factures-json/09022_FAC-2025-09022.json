@@ -1,0 +1,146 @@
+{
+  "_id": "1bfd5f934c8e47be92e72d5df1d3611c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09022",
+    "fac_key": "FAC-2025-09022--b4f3bbaef21e",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-09T14:32:30Z",
+    "Montant_TTC": 18697.13,
+    "Montant_HT": 18697.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "411424454"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "271341780"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-09T15:09:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 460
+      }
+    ],
+    "date_derniere_decision": "2025-03-09T15:09:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-11T07:55:59Z",
+      "date_enregistrement": "2025-03-11T07:56:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-09T15:23:30Z",
+        "date_fin": "2025-03-10T03:03:56Z",
+        "duree_traitement_sec": 42026,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-10T03:03:56Z",
+        "date_fin": "2025-03-11T07:55:59Z",
+        "duree_traitement_sec": 103923,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-11T07:55:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-11T20:28:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-80392"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.75,
+      "prix_unitaire_ht": 745.79,
+      "montant_ligne_ht": 3652.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 13.4,
+      "prix_unitaire_ht": 3153.87,
+      "montant_ligne_ht": 15044.35,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-09T14:32:59Z",
+    "date_maj_technique": "2025-03-22T01:20:18Z",
+    "trace_id": "f25b17ac-c407-4ac4-99bd-36885299cde0",
+    "correlation_id": "654243c5-4e11-4748-b960-516c800625d9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9501.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 802193,
+      "checksum": "dd161bd90f8349ca9a8fc99ec3768436"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 753461,
+    "depassement_sla": true,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

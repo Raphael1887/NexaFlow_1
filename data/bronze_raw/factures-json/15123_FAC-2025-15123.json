@@ -1,0 +1,147 @@
+{
+  "_id": "11c1eb9c2e814982af01f66ce3dda1da",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15123",
+    "fac_key": "FAC-2025-15123--fd51bf872bf5",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-26T14:25:38Z",
+    "Montant_TTC": 1811.41,
+    "Montant_HT": 1811.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "760276234"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "810635918"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-26T15:17:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 660
+      }
+    ],
+    "date_derniere_decision": "2025-09-26T15:17:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-28T16:51:54Z",
+      "date_enregistrement": "2025-09-28T16:51:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-26T15:31:38Z",
+        "date_fin": "2025-09-28T01:26:35Z",
+        "duree_traitement_sec": 122097,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-28T01:26:35Z",
+        "date_fin": "2025-09-28T16:51:54Z",
+        "duree_traitement_sec": 55519,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-28T16:51:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-30T14:05:34Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-18273"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.13,
+      "prix_unitaire_ht": 391.3,
+      "montant_ligne_ht": 1811.41,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-26T14:26:01Z",
+    "date_maj_technique": "2025-10-15T09:03:11Z",
+    "trace_id": "d585f7da-8b59-4277-a449-c72b362b2508",
+    "correlation_id": "a49be2bf-a3ce-4002-9e85-6a8c490fa7b2"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-29T07:25:38Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-29T09:25:38Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-28T13:25:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-149",
+    "contrat_ref": "CTR-384409",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "b7e3abb8d37d428c99f85b58ddfc8dd5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02900",
+    "fac_key": "FAC-2025-02900--2519ff4c776d",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-21T21:11:57Z",
+    "Montant_TTC": 11863.24,
+    "Montant_HT": 9886.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "924050516"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "905444307"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-21T21:30:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 582
+      }
+    ],
+    "date_derniere_decision": "2025-11-21T21:30:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-23T07:07:03Z",
+      "date_enregistrement": "2025-11-23T07:07:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-21T21:39:57Z",
+        "date_fin": "2025-11-22T17:25:11Z",
+        "duree_traitement_sec": 71114,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-22T17:25:11Z",
+        "date_fin": "2025-11-23T07:07:03Z",
+        "duree_traitement_sec": 49312,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-23T07:07:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-23T20:18:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.94,
+      "prix_unitaire_ht": 2407.62,
+      "montant_ligne_ht": 3714.21,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.68,
+      "prix_unitaire_ht": 311.34,
+      "montant_ligne_ht": 1529.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 1.36,
+      "prix_unitaire_ht": 36.72,
+      "montant_ligne_ht": 137.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 7.1,
+      "prix_unitaire_ht": 50.2,
+      "montant_ligne_ht": 149.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 11.02,
+      "prix_unitaire_ht": 482.23,
+      "montant_ligne_ht": 1546.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 907.43,
+      "montant_ligne_ht": 2808.17,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-21T21:11:58Z",
+    "date_maj_technique": "2025-12-02T01:54:54Z",
+    "trace_id": "bb0d3e1d-74fc-4601-97f6-faef497bc4dd",
+    "correlation_id": "a0d3842f-c3c4-4c9c-879c-c09b14758bc1"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-11-21T21:11:57Z",
+    "updated_at": "2025-12-02T05:53:57Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-23T00:11:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-24T16:11:57Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE"
+}

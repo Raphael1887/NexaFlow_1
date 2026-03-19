@@ -1,0 +1,159 @@
+{
+  "_id": "9748d541d4024671a13a6fd4c764b173",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-17870",
+    "fac_key": "FAC-2025-17870--027d9f0a83b7",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-07T04:09:33Z",
+    "Montant_TTC": 4352.5,
+    "Montant_HT": 4125.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "906603703"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "209603703"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-07T04:48:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 623
+      }
+    ],
+    "date_derniere_decision": "2025-12-07T04:48:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-10T14:49:36Z",
+      "date_enregistrement": "2025-12-10T14:49:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-07T04:52:33Z",
+        "date_fin": "2025-12-07T20:35:20Z",
+        "duree_traitement_sec": 56567,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-07T20:35:20Z",
+        "date_fin": "2025-12-09T16:42:15Z",
+        "duree_traitement_sec": 158815,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-09T16:42:15Z",
+        "date_fin": "2025-12-10T14:49:36Z",
+        "duree_traitement_sec": 79641,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-10T14:49:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-12T10:43:54Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.38,
+      "prix_unitaire_ht": 557.89,
+      "montant_ligne_ht": 1462.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.52,
+      "prix_unitaire_ht": 421.73,
+      "montant_ligne_ht": 1395.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 284.68,
+      "montant_ligne_ht": 1267.41,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-07T04:09:50Z",
+    "date_maj_technique": "2025-12-22T14:56:55Z",
+    "trace_id": "02f12ec4-5430-4ca8-9bd3-77a21f271d7a",
+    "correlation_id": "3256f3a2-52ec-436d-99f9-25ed1fd277d4"
+  },
+  "kpi": {
+    "delai_total_sec": 67833,
+    "depassement_sla": true,
+    "score_confiance": 0.618,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-07T12:09:33Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-08T23:09:33Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-17870",
+    "invoiceDate": "2025-12-07T04:09:33Z",
+    "issuerName": "Nova Holding"
+  }
+}

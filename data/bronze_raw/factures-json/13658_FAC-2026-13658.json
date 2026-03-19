@@ -1,0 +1,154 @@
+{
+  "_id": "e77e008a04fe43cc8c2ed4d9beb5d9d1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13658",
+    "fac_key": "FAC-2026-13658--29dc33571a46",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-27T08:16:21Z",
+    "Montant_TTC": 13090.4,
+    "Montant_HT": 12407.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "322566749"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "482077137"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-27T08:17:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 279
+      }
+    ],
+    "date_derniere_decision": "2026-01-27T08:17:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-30T03:34:14Z",
+      "date_enregistrement": "2026-01-30T03:34:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-27T08:23:21Z",
+        "date_fin": "2026-01-28T18:40:32Z",
+        "duree_traitement_sec": 123431,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-28T18:40:32Z",
+        "date_fin": "2026-01-30T03:34:14Z",
+        "duree_traitement_sec": 118422,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-30T03:34:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-01T04:10:47Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-39625"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.51,
+      "prix_unitaire_ht": 3422.91,
+      "montant_ligne_ht": 5966.32,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.62,
+      "prix_unitaire_ht": 880.79,
+      "montant_ligne_ht": 3478.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.61,
+      "prix_unitaire_ht": 255.25,
+      "montant_ligne_ht": 486.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 13.75,
+      "prix_unitaire_ht": 1225.2,
+      "montant_ligne_ht": 2476.18,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-27T08:16:21Z",
+    "updated_at": "2026-02-03T12:53:21Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7594.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2345314,
+      "checksum": "2240c1d9ad304558a5532e62e6795d5c"
+    },
+    {
+      "nom_fichier": "piece_2_3065.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1471815,
+      "checksum": "13e1114a825843859b5947355bc3011a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 180982,
+    "depassement_sla": false,
+    "score_confiance": 0.51,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

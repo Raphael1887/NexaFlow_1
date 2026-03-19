@@ -1,0 +1,170 @@
+{
+  "_id": "f381cacdd4734e1983841ec8f13cc8dc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10596",
+    "fac_key": "FAC-2025-10596--0e39e3504c3c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-05T04:40:37Z",
+    "Montant_TTC": 16152.83,
+    "Montant_HT": 15310.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "772134969"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "337143019"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-05T05:40:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 595
+      }
+    ],
+    "date_derniere_decision": "2025-09-05T05:40:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-06T00:37:49Z",
+      "date_enregistrement": "2025-09-06T00:37:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-05T06:04:37Z",
+        "date_fin": "2025-09-05T08:37:01Z",
+        "duree_traitement_sec": 9144,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-05T08:37:01Z",
+        "date_fin": "2025-09-06T00:37:49Z",
+        "duree_traitement_sec": 57648,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-06T00:37:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-07T17:35:02Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.49,
+      "prix_unitaire_ht": 3458.38,
+      "montant_ligne_ht": 10369.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.36,
+      "prix_unitaire_ht": 652.68,
+      "montant_ligne_ht": 2651.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 853.05,
+      "montant_ligne_ht": 1109.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 4.91,
+      "prix_unitaire_ht": 588.44,
+      "montant_ligne_ht": 1181.34,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-05T04:40:54Z",
+    "date_maj_technique": "2025-09-07T12:43:19Z",
+    "trace_id": "ed1eb49e-f32b-4018-b012-0fbc2e5f3080",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-05T04:40:37Z",
+    "updated_at": "2025-09-13T07:05:37Z",
+    "events_count": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-302",
+    "contrat_ref": "CTR-695519",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

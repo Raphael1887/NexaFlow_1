@@ -1,0 +1,147 @@
+{
+  "_id": "247558904d65470881407afc8863ac93",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09937",
+    "fac_key": "FAC-2025-09937--8fd031cb0f17",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-11T20:10:19Z",
+    "Montant_TTC": 573.74,
+    "Montant_HT": 478.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "168459969"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-11T20:37:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 238
+      },
+      {
+        "date_retour": "2025-09-11T23:10:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 256
+      },
+      {
+        "date_retour": "2025-09-12T01:41:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 573
+      }
+    ],
+    "date_derniere_decision": "2025-09-12T01:41:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-13T21:56:33Z",
+      "date_enregistrement": "2025-09-13T21:56:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-12T01:51:19Z",
+        "date_fin": "2025-09-12T09:53:15Z",
+        "duree_traitement_sec": 28916,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-12T09:53:15Z",
+        "date_fin": "2025-09-13T08:29:34Z",
+        "duree_traitement_sec": 81379,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-13T08:29:34Z",
+        "date_fin": "2025-09-13T21:56:33Z",
+        "duree_traitement_sec": 48419,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-13T21:56:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-16T19:54:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.84,
+      "prix_unitaire_ht": 15.03,
+      "montant_ligne_ht": 57.7,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.42,
+      "prix_unitaire_ht": 89.71,
+      "montant_ligne_ht": 420.42,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-11T20:10:19Z",
+    "updated_at": "2025-09-14T00:18:19Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1745874,
+    "depassement_sla": true,
+    "score_confiance": 0.587,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "source": "PORTAIL"
+}

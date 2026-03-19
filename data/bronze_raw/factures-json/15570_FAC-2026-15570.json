@@ -1,0 +1,145 @@
+{
+  "_id": "10e38fbc7a074902ad39d1dbfa1ff680",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-15570",
+    "fac_key": "FAC-2026-15570--3fc8a22ad161",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T01:36:25Z",
+    "Montant_TTC": 3841.49,
+    "Montant_HT": 3492.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "767993247"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "090745074"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T02:24:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 339
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T02:24:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-02T07:16:58Z",
+      "date_enregistrement": "2026-03-02T07:17:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T02:32:25Z",
+        "date_fin": "2026-03-01T09:08:53Z",
+        "duree_traitement_sec": 110188,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-01T09:08:53Z",
+        "date_fin": "2026-03-01T23:37:17Z",
+        "duree_traitement_sec": 52104,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-01T23:37:17Z",
+        "date_fin": "2026-03-02T07:16:58Z",
+        "duree_traitement_sec": 27581,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-02T07:16:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-03T18:46:19Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.86,
+      "prix_unitaire_ht": 216.31,
+      "montant_ligne_ht": 479.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 10.68,
+      "prix_unitaire_ht": 1466.46,
+      "montant_ligne_ht": 3013.18,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2026-02-28T01:36:25Z",
+    "updated_at": "2026-03-01T09:30:25Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3887.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3383978,
+      "checksum": "3bb25c3b96bd4a27aa11fe475bbde515"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-987",
+    "contrat_ref": "CTR-584828",
+    "commande_ref": "CMD-459317"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

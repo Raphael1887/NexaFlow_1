@@ -1,0 +1,150 @@
+{
+  "_id": "7d56f07b0b494231b43e5377dae7d534",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08118",
+    "fac_key": "FAC-2025-08118--9ec6d9e2f89c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-20T04:20:11Z",
+    "Montant_TTC": 15749.91,
+    "Montant_HT": 14928.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "737073643"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "205160908"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T04:49:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 347
+      },
+      {
+        "date_retour": "2025-09-20T05:19:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 23
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T05:19:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-25T04:45:19Z",
+      "date_enregistrement": "2025-09-25T04:45:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T05:39:11Z",
+        "date_fin": "2025-09-22T02:37:56Z",
+        "duree_traitement_sec": 161925,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-22T02:37:56Z",
+        "date_fin": "2025-09-23T15:11:50Z",
+        "duree_traitement_sec": 131634,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-23T15:11:50Z",
+        "date_fin": "2025-09-25T04:45:19Z",
+        "duree_traitement_sec": 135209,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-25T04:45:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-27T01:37:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.78,
+      "prix_unitaire_ht": 2680.77,
+      "montant_ligne_ht": 7090.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 128.88,
+      "montant_ligne_ht": 569.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.94,
+      "prix_unitaire_ht": 3073.25,
+      "montant_ligne_ht": 7269.02,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-09-20T04:20:11Z",
+    "updated_at": "2025-09-20T13:15:11Z",
+    "events_count": 13
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

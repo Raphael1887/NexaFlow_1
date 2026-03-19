@@ -1,0 +1,140 @@
+{
+  "_id": "a468a8a9c0b8434381d9458e660e9a10",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13999",
+    "fac_key": "FAC-2026-13999--e2b96a25c7b0",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-20T07:05:09Z",
+    "Montant_TTC": 1002.08,
+    "Montant_HT": 910.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "853937289"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "216888764"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T07:37:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 27
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T07:37:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-22T09:30:00Z",
+      "date_enregistrement": "2026-02-22T09:30:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T07:45:09Z",
+        "date_fin": "2026-02-20T23:31:30Z",
+        "duree_traitement_sec": 56781,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-20T23:31:30Z",
+        "date_fin": "2026-02-22T09:30:00Z",
+        "duree_traitement_sec": 122310,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-22T09:30:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-24T18:47:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-63442"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-20T07:05:25Z",
+    "date_maj_technique": "2026-02-21T21:15:18Z",
+    "trace_id": "2d3f9ff9-9338-4ba8-aab1-d54caa54b417",
+    "correlation_id": "6bd424dc-e698-4fe0-a9a8-ea7b634eb962"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7308.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2312306,
+      "checksum": "edfc05b3efb3459f8090d619a73b11fa"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1113565,
+    "depassement_sla": false,
+    "score_confiance": 0.847,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-300",
+    "contrat_ref": "CTR-235272",
+    "commande_ref": "CMD-717943"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

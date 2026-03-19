@@ -1,0 +1,152 @@
+{
+  "_id": "84bbea209c3145579b787ba1ae48108a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19900",
+    "fac_key": "FAC-2025-19900--354ef914ddbc",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-20T13:01:42Z",
+    "Montant_TTC": 12183.29,
+    "Montant_HT": 10152.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "824705453"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "692534032"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T13:39:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 411
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T13:39:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-23T18:24:20Z",
+      "date_enregistrement": "2025-06-23T18:24:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T14:03:42Z",
+        "date_fin": "2025-06-20T21:42:31Z",
+        "duree_traitement_sec": 27529,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-20T21:42:31Z",
+        "date_fin": "2025-06-22T13:56:11Z",
+        "duree_traitement_sec": 144820,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-22T13:56:11Z",
+        "date_fin": "2025-06-23T18:24:20Z",
+        "duree_traitement_sec": 102489,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-23T18:24:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-26T01:17:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 1759.51,
+      "montant_ligne_ht": 4654.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.3,
+      "prix_unitaire_ht": 2498.07,
+      "montant_ligne_ht": 3229.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.14,
+      "prix_unitaire_ht": 607.68,
+      "montant_ligne_ht": 2268.5,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-06-20T13:01:42Z",
+    "updated_at": "2025-06-22T20:16:42Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1609789,
+    "depassement_sla": true,
+    "score_confiance": 0.567,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-333",
+    "contrat_ref": "CTR-293504",
+    "commande_ref": "CMD-176953"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

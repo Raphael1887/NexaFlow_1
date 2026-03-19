@@ -1,0 +1,109 @@
+{
+  "_id": "5c3e71fd3c264b85a2bb69cb2eda0e52",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07367",
+    "fac_key": "FAC-2025-07367--ed363579f711",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-04T22:47:30Z",
+    "Montant_TTC": 12693.83,
+    "Montant_HT": 12693.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "193191382"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "311620419"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-04T23:04:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 145
+      }
+    ],
+    "date_derniere_decision": "2025-01-04T23:04:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-05T07:29:25Z",
+      "date_enregistrement": "2025-01-05T07:29:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-04T23:26:30Z",
+        "date_fin": "2025-01-05T06:29:51Z",
+        "duree_traitement_sec": 25401,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-05T06:29:51Z",
+        "date_fin": "2025-01-05T07:29:25Z",
+        "duree_traitement_sec": 3574,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-05T07:29:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-06T15:01:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1657550,
+    "depassement_sla": true,
+    "score_confiance": 0.531,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

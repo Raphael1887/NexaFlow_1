@@ -1,0 +1,160 @@
+{
+  "_id": "305dda22a5344c82aa8a10390799e6c4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08047",
+    "fac_key": "FAC-2026-08047--a0056609a78a",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-03T20:31:06Z",
+    "Montant_TTC": 23498.17,
+    "Montant_HT": 23498.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "188009078"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "320479671"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-03T21:16:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 171
+      }
+    ],
+    "date_derniere_decision": "2026-03-03T21:16:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-07T10:41:13Z",
+      "date_enregistrement": "2026-03-07T10:41:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-03T21:19:06Z",
+        "date_fin": "2026-03-05T04:54:11Z",
+        "duree_traitement_sec": 113705,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-05T04:54:11Z",
+        "date_fin": "2026-03-07T03:26:45Z",
+        "duree_traitement_sec": 167554,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-07T03:26:45Z",
+        "date_fin": "2026-03-07T10:41:13Z",
+        "duree_traitement_sec": 26068,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-07T10:41:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-09T09:51:01Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.89,
+      "prix_unitaire_ht": 2831.57,
+      "montant_ligne_ht": 9235.9,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.25,
+      "prix_unitaire_ht": 1458.58,
+      "montant_ligne_ht": 3442.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.56,
+      "prix_unitaire_ht": 2966.71,
+      "montant_ligne_ht": 10819.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-03-03T20:31:06Z",
+    "updated_at": "2026-03-08T23:14:06Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 288292,
+    "depassement_sla": true,
+    "score_confiance": 0.543,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-06T15:31:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-04T18:31:06Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-06T01:31:06Z"
+    }
+  ]
+}

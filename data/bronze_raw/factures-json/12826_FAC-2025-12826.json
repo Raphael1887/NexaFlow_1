@@ -1,0 +1,152 @@
+{
+  "_id": "b18231e6ef9542d49dc23c92a6ed4376",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12826",
+    "fac_key": "FAC-2025-12826--2a0b52414648",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-16T04:03:52Z",
+    "Montant_TTC": 4976.77,
+    "Montant_HT": 4976.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "532349340"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-16T04:27:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 168
+      }
+    ],
+    "date_derniere_decision": "2025-07-16T04:27:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-19T08:37:12Z",
+      "date_enregistrement": "2025-07-19T08:37:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-16T04:50:52Z",
+        "date_fin": "2025-07-17T10:37:17Z",
+        "duree_traitement_sec": 107185,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-17T10:37:17Z",
+        "date_fin": "2025-07-19T08:37:12Z",
+        "duree_traitement_sec": 165595,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-19T08:37:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-20T14:36:49Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-79735"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.88,
+      "prix_unitaire_ht": 368.7,
+      "montant_ligne_ht": 1678.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.23,
+      "prix_unitaire_ht": 1288.57,
+      "montant_ligne_ht": 1601.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.53,
+      "prix_unitaire_ht": 211.27,
+      "montant_ligne_ht": 767.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.72,
+      "prix_unitaire_ht": 74.06,
+      "montant_ligne_ht": 293.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 15.67,
+      "prix_unitaire_ht": 228.27,
+      "montant_ligne_ht": 636.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1844970,
+    "depassement_sla": false,
+    "score_confiance": 0.884,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

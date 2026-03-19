@@ -1,0 +1,117 @@
+{
+  "_id": "df0473c834fc461ebd2415e504e8027d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09713",
+    "fac_key": "FAC-2025-09713--b4efcf4567e6",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-24T22:39:28Z",
+    "Montant_TTC": 21917.8,
+    "Montant_HT": 20775.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "908488168"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "077037359"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-24T22:46:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 256
+      },
+      {
+        "date_retour": "2025-02-24T23:17:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 300
+      },
+      {
+        "date_retour": "2025-02-25T01:50:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 198
+      }
+    ],
+    "date_derniere_decision": "2025-02-25T01:50:28Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.51,
+      "prix_unitaire_ht": 13719.29,
+      "montant_ligne_ht": 14119.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.91,
+      "prix_unitaire_ht": 1673.59,
+      "montant_ligne_ht": 6655.97,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-24T22:39:28Z",
+    "updated_at": "2025-03-01T01:31:28Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9325.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 338885,
+      "checksum": "de69e43898644efc9b24227757f06011"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-27T19:39:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-27T17:39:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

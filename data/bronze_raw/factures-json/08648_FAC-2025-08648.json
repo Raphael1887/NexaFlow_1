@@ -1,0 +1,193 @@
+{
+  "_id": "5ed5a101c9a74b34b56a28b6b143591b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08648",
+    "fac_key": "FAC-2025-08648--ae13a88a764f",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-13T08:44:12Z",
+    "Montant_TTC": 7321.63,
+    "Montant_HT": 6939.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "124325607"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "770143654"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-13T09:23:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 696
+      }
+    ],
+    "date_derniere_decision": "2025-05-13T09:23:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-16T20:12:05Z",
+      "date_enregistrement": "2025-05-16T20:12:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-13T09:47:12Z",
+        "date_fin": "2025-05-14T11:41:27Z",
+        "duree_traitement_sec": 93255,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-14T11:41:27Z",
+        "date_fin": "2025-05-15T16:25:12Z",
+        "duree_traitement_sec": 103425,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-15T16:25:12Z",
+        "date_fin": "2025-05-16T20:12:05Z",
+        "duree_traitement_sec": 100013,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-16T20:12:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-18T08:46:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.67,
+      "prix_unitaire_ht": 333.42,
+      "montant_ligne_ht": 1273.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.02,
+      "prix_unitaire_ht": 1697.68,
+      "montant_ligne_ht": 3633.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.42,
+      "prix_unitaire_ht": 311.61,
+      "montant_ligne_ht": 1260.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 15.82,
+      "prix_unitaire_ht": 59.07,
+      "montant_ligne_ht": 143.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 10.06,
+      "prix_unitaire_ht": 39.56,
+      "montant_ligne_ht": 134.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 6.45,
+      "prix_unitaire_ht": 259.37,
+      "montant_ligne_ht": 494.38,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-13T08:44:30Z",
+    "date_maj_technique": "2025-05-22T09:10:23Z",
+    "trace_id": "c40ab418-c14b-40d0-8317-ae241c155bf1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-15T01:44:12Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-14T10:44:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-15T13:44:12Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-277",
+    "contrat_ref": "CTR-464213",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

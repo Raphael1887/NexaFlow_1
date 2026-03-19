@@ -1,0 +1,157 @@
+{
+  "_id": "6b31a9c4d51842638f7c498a342ace42",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17964",
+    "fac_key": "FAC-2025-17964--ac33959258df",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-07T00:51:45Z",
+    "Montant_TTC": 294.12,
+    "Montant_HT": 267.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "911026666"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": "214785731"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-07T00:55:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 93
+      }
+    ],
+    "date_derniere_decision": "2025-01-07T00:55:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-09T05:33:24Z",
+      "date_enregistrement": "2025-01-09T05:33:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-07T01:14:45Z",
+        "date_fin": "2025-01-08T03:50:25Z",
+        "duree_traitement_sec": 95740,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-08T03:50:25Z",
+        "date_fin": "2025-01-09T05:33:24Z",
+        "duree_traitement_sec": 92579,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-09T05:33:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-11T14:38:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-07T00:52:04Z",
+    "date_maj_technique": "2025-01-07T10:32:27Z",
+    "trace_id": "5426ddf6-c6c1-498f-8122-b96933e9f351",
+    "correlation_id": "c171ece8-bd80-4eef-91ec-84fa0a9dabb9"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-07T00:51:45Z",
+    "updated_at": "2025-01-15T03:30:45Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2537.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3578762,
+      "checksum": "7addeaf658b2451b83f8555bb35620cb"
+    },
+    {
+      "nom_fichier": "piece_2_2082.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 366369,
+      "checksum": "6a803fc7dde24176b747cef6464a4a90"
+    },
+    {
+      "nom_fichier": "piece_3_3407.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2811253,
+      "checksum": "dd23c8487cbd47bf9d5436824509cb2c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1236154,
+    "depassement_sla": true,
+    "score_confiance": 0.704,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-08T20:51:45Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-07T18:51:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-07T02:51:45Z"
+    }
+  ]
+}

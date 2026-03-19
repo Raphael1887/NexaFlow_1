@@ -1,0 +1,158 @@
+{
+  "_id": "2a0380d87d0644cc9af033ce0b935ee1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15203",
+    "fac_key": "FAC-2025-15203--1b8f10aae7f2",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-22T04:54:25Z",
+    "Montant_TTC": 25258.32,
+    "Montant_HT": 22962.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "186457687"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "957088143"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-22T05:50:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 739
+      }
+    ],
+    "date_derniere_decision": "2025-08-22T05:50:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-27T01:18:50Z",
+      "date_enregistrement": "2025-08-27T01:18:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-22T06:04:25Z",
+        "date_fin": "2025-08-23T22:51:30Z",
+        "duree_traitement_sec": 146825,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-23T22:51:30Z",
+        "date_fin": "2025-08-25T08:52:54Z",
+        "duree_traitement_sec": 122484,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-25T08:52:54Z",
+        "date_fin": "2025-08-27T01:18:50Z",
+        "duree_traitement_sec": 145556,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-27T01:18:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-27T20:54:56Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.82,
+      "prix_unitaire_ht": 3388.6,
+      "montant_ligne_ht": 11109.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.98,
+      "prix_unitaire_ht": 3935.57,
+      "montant_ligne_ht": 11852.61,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-22T04:54:25Z",
+    "date_maj_technique": "2025-09-01T14:26:45Z",
+    "trace_id": "2f2ad93e-eb1b-4490-9a6e-94fe794bcceb",
+    "correlation_id": "ec7e85cd-7679-457b-aba6-365f386ff975"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-22T04:54:25Z",
+    "updated_at": "2025-08-26T07:16:25Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-23T16:54:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE"
+}

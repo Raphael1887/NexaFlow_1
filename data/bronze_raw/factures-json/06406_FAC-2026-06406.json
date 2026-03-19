@@ -1,0 +1,167 @@
+{
+  "_id": "9bdb9d948bcf4a469fb41e8a19ae8216",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-06406",
+    "fac_key": "FAC-2026-06406--4e0585f5021a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-02T01:05:05Z",
+    "Montant_TTC": 8342.74,
+    "Montant_HT": 6952.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "079825448"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "850790292"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-02T02:04:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 580
+      }
+    ],
+    "date_derniere_decision": "2026-03-02T02:04:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-03T06:33:50Z",
+      "date_enregistrement": "2026-03-03T06:33:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-02T02:12:05Z",
+        "date_fin": "2026-03-02T14:08:01Z",
+        "duree_traitement_sec": 42956,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-02T14:08:01Z",
+        "date_fin": "2026-03-03T06:33:50Z",
+        "duree_traitement_sec": 59149,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-03T06:33:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-03T22:51:30Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-96583"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.48,
+      "prix_unitaire_ht": 1456.09,
+      "montant_ligne_ht": 2629.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.93,
+      "prix_unitaire_ht": 443.77,
+      "montant_ligne_ht": 1928.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.37,
+      "prix_unitaire_ht": 610.02,
+      "montant_ligne_ht": 1326.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 7.35,
+      "prix_unitaire_ht": 363.17,
+      "montant_ligne_ht": 1067.94,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-03-02T01:05:05Z",
+    "date_maj_technique": "2026-03-17T00:18:38Z",
+    "trace_id": "fafea12b-7268-471d-8a53-8de09a22f907",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-03T00:05:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-640",
+    "contrat_ref": "CTR-982982",
+    "commande_ref": "CMD-734361"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

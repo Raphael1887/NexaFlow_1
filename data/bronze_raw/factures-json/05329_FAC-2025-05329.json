@@ -1,0 +1,153 @@
+{
+  "_id": "8cdc2682247e4caf82aaf1e3c9819cdd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05329",
+    "fac_key": "FAC-2025-05329--4f900cc4a07d",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-20T06:41:17Z",
+    "Montant_TTC": 5986.75,
+    "Montant_HT": 5674.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "851131694"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "935987695"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T06:50:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 117
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T06:50:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-22T11:10:50Z",
+      "date_enregistrement": "2025-09-22T11:10:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T06:55:17Z",
+        "date_fin": "2025-09-20T16:04:01Z",
+        "duree_traitement_sec": 32924,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T16:04:01Z",
+        "date_fin": "2025-09-22T11:10:50Z",
+        "duree_traitement_sec": 155209,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-22T11:10:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-23T07:26:05Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-22246"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.43,
+      "prix_unitaire_ht": 357.33,
+      "montant_ligne_ht": 1531.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 1488.38,
+      "montant_ligne_ht": 2239.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 4.97,
+      "prix_unitaire_ht": 1137.29,
+      "montant_ligne_ht": 1903.67,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-20T06:41:41Z",
+    "date_maj_technique": "2025-10-05T10:29:53Z",
+    "trace_id": "b21f74f6-63bf-40e1-8431-8bfcbd63517e",
+    "correlation_id": "d0febde8-958a-46d5-93d8-5f8713e661cb"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-20T06:41:17Z",
+    "updated_at": "2025-09-21T07:43:17Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 969715,
+    "depassement_sla": true,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

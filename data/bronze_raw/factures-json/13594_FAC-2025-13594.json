@@ -1,0 +1,167 @@
+{
+  "_id": "2ce51f2beedc47478ebbbbb105ca0f58",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13594",
+    "fac_key": "FAC-2025-13594--5b97326c2d23",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-19T01:20:40Z",
+    "Montant_TTC": 24377.54,
+    "Montant_HT": 24377.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "114744384"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-19T01:54:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 511
+      }
+    ],
+    "date_derniere_decision": "2025-10-19T01:54:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-19T10:34:16Z",
+      "date_enregistrement": "2025-10-19T10:34:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-19T02:09:40Z",
+        "date_fin": "2025-10-19T08:26:18Z",
+        "duree_traitement_sec": 22598,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T08:26:18Z",
+        "date_fin": "2025-10-19T10:34:16Z",
+        "duree_traitement_sec": 7678,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-19T10:34:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-19T22:31:19Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.65,
+      "prix_unitaire_ht": 1048.47,
+      "montant_ligne_ht": 1503.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.74,
+      "prix_unitaire_ht": 7782.17,
+      "montant_ligne_ht": 22873.63,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-19T01:20:52Z",
+    "date_maj_technique": "2025-10-27T23:48:10Z",
+    "trace_id": "4f23d55d-20b6-40ff-afc8-64fbe63fd0bf",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3593.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2312207,
+      "checksum": "67139a484fec4ba694b4ede5d0fa7848"
+    },
+    {
+      "nom_fichier": "piece_2_8346.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 98893,
+      "checksum": "6b279960e06b415b85042365368001e2"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-20T22:20:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-20T07:20:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-19T02:20:40Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-130",
+    "contrat_ref": "CTR-968791",
+    "commande_ref": "CMD-857481"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

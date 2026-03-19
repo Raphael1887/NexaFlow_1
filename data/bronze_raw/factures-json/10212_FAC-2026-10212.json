@@ -1,0 +1,165 @@
+{
+  "_id": "cd347e0de93c4870a0bf75815443db31",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10212",
+    "fac_key": "FAC-2026-10212--24ad041e67be",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-18T15:16:47Z",
+    "Montant_TTC": 2989.81,
+    "Montant_HT": 2989.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "776058044"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "579093525"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-18T15:44:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 537
+      }
+    ],
+    "date_derniere_decision": "2026-02-18T15:44:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-21T07:31:41Z",
+      "date_enregistrement": "2026-02-21T07:31:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-18T15:53:47Z",
+        "date_fin": "2026-02-19T06:41:44Z",
+        "duree_traitement_sec": 53277,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-19T06:41:44Z",
+        "date_fin": "2026-02-20T21:55:41Z",
+        "duree_traitement_sec": 141237,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-20T21:55:41Z",
+        "date_fin": "2026-02-21T07:31:41Z",
+        "duree_traitement_sec": 34560,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-21T07:31:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-22T08:34:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 9.65,
+      "prix_unitaire_ht": 215.44,
+      "montant_ligne_ht": 331.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 7.94,
+      "prix_unitaire_ht": 242.66,
+      "montant_ligne_ht": 886.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.09,
+      "prix_unitaire_ht": 154.21,
+      "montant_ligne_ht": 717.12,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 9.51,
+      "prix_unitaire_ht": 285.86,
+      "montant_ligne_ht": 446.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 10.01,
+      "prix_unitaire_ht": 206.34,
+      "montant_ligne_ht": 241.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 9.86,
+      "prix_unitaire_ht": 142.15,
+      "montant_ligne_ht": 366.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1882943,
+    "depassement_sla": false,
+    "score_confiance": 0.666,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-21T13:16:47Z"
+    }
+  ]
+}

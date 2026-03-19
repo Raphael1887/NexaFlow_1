@@ -1,0 +1,92 @@
+{
+  "_id": "4b8fe6d11f7e4a819e91d83dc1d00a25",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19078",
+    "fac_key": "FAC-2025-19078--850d32882405",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-04T21:22:13Z",
+    "Montant_TTC": 16720.0,
+    "Montant_HT": 13933.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "149455485"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "697879183"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T21:26:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 879
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T21:26:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-05T22:38:21Z",
+      "date_enregistrement": "2025-02-05T22:38:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T21:38:13Z",
+        "date_fin": "2025-02-05T03:00:01Z",
+        "duree_traitement_sec": 19308,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-05T03:00:01Z",
+        "date_fin": "2025-02-05T22:38:21Z",
+        "duree_traitement_sec": 70700,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-05T22:38:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-07T16:33:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  }
+}

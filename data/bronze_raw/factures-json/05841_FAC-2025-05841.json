@@ -1,0 +1,107 @@
+{
+  "_id": "7ba9340107454bcfad34ab64c53ba056",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05841",
+    "fac_key": "FAC-2025-05841--01a1bc5bd627",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-28T16:49:13Z",
+    "Montant_TTC": 18998.95,
+    "Montant_HT": 18998.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "073340255"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-28T17:37:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 801
+      }
+    ],
+    "date_derniere_decision": "2025-07-28T17:37:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-31T00:59:53Z",
+      "date_enregistrement": "2025-07-31T00:59:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-28T17:55:13Z",
+        "date_fin": "2025-07-29T16:19:35Z",
+        "duree_traitement_sec": 80662,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T16:19:35Z",
+        "date_fin": "2025-07-29T23:29:31Z",
+        "duree_traitement_sec": 25796,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-29T23:29:31Z",
+        "date_fin": "2025-07-31T00:59:53Z",
+        "duree_traitement_sec": 91822,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-31T00:59:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-01T11:29:38Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1727399,
+    "depassement_sla": true,
+    "score_confiance": 0.928,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

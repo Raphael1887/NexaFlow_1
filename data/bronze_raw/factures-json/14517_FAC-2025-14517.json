@@ -1,0 +1,169 @@
+{
+  "_id": "25be2b8cdc244d5e832d61bf7afe8ba7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14517",
+    "fac_key": "FAC-2025-14517--90b9981ba0a4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-15T05:22:27Z",
+    "Montant_TTC": 11462.45,
+    "Montant_HT": 10420.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "269555042"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "201738987"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-15T05:36:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 180
+      }
+    ],
+    "date_derniere_decision": "2025-07-15T05:36:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-19T03:22:26Z",
+      "date_enregistrement": "2025-07-19T03:22:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-15T06:01:27Z",
+        "date_fin": "2025-07-16T11:38:34Z",
+        "duree_traitement_sec": 106627,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-16T11:38:34Z",
+        "date_fin": "2025-07-18T11:04:24Z",
+        "duree_traitement_sec": 170750,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-18T11:04:24Z",
+        "date_fin": "2025-07-19T03:22:26Z",
+        "duree_traitement_sec": 58682,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-19T03:22:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-21T11:15:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.42,
+      "prix_unitaire_ht": 2647.6,
+      "montant_ligne_ht": 6455.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.59,
+      "prix_unitaire_ht": 2838.79,
+      "montant_ligne_ht": 3965.31,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-15T05:22:55Z",
+    "date_maj_technique": "2025-07-23T19:50:30Z",
+    "trace_id": "13e5cfa1-86cb-4486-85c1-6d1325177c55",
+    "correlation_id": "3c18088c-6e0b-4327-85a4-4e418487ba2e"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-07-15T05:22:27Z",
+    "updated_at": "2025-07-23T13:23:27Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 313460,
+    "depassement_sla": false,
+    "score_confiance": 0.659,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-978",
+    "contrat_ref": "CTR-216836",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

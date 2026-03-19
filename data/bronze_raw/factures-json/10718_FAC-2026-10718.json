@@ -1,0 +1,140 @@
+{
+  "_id": "087f585be39449e7baf7123338952f72",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10718",
+    "fac_key": "FAC-2026-10718--09846f3bfbfa",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-06T07:23:13Z",
+    "Montant_TTC": 19022.88,
+    "Montant_HT": 19022.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "782638865"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "739210477"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-06T07:34:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 797
+      }
+    ],
+    "date_derniere_decision": "2026-01-06T07:34:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-08T02:54:43Z",
+      "date_enregistrement": "2026-01-08T02:54:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-06T07:57:13Z",
+        "date_fin": "2026-01-07T06:53:30Z",
+        "duree_traitement_sec": 82577,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-07T06:53:30Z",
+        "date_fin": "2026-01-08T02:54:43Z",
+        "duree_traitement_sec": 72073,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-08T02:54:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-10T11:16:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-32938"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.5,
+      "prix_unitaire_ht": 2832.05,
+      "montant_ligne_ht": 6931.03,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.31,
+      "prix_unitaire_ht": 2039.04,
+      "montant_ligne_ht": 3451.32,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.01,
+      "prix_unitaire_ht": 2028.91,
+      "montant_ligne_ht": 8640.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-06T07:23:27Z",
+    "date_maj_technique": "2026-01-26T21:37:44Z",
+    "trace_id": "be2f40d6-ae81-4b41-9c33-75a09c05960b",
+    "correlation_id": "dcb51922-973a-4e77-aeef-f777221d57b7"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1201115,
+    "depassement_sla": false,
+    "score_confiance": 0.913,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

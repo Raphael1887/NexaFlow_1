@@ -1,0 +1,138 @@
+{
+  "_id": "c240bd05de384c879c02255a12f3b603",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10307",
+    "fac_key": "FAC-2026-10307--bca0248dcc56",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-29T11:11:28Z",
+    "Montant_TTC": 23392.26,
+    "Montant_HT": 23392.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "323543322"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "730354162"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-29T11:12:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 200
+      }
+    ],
+    "date_derniere_decision": "2026-01-29T11:12:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-02T02:42:08Z",
+      "date_enregistrement": "2026-02-02T02:42:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-29T11:15:28Z",
+        "date_fin": "2026-01-29T12:23:14Z",
+        "duree_traitement_sec": 4066,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-29T12:23:14Z",
+        "date_fin": "2026-01-31T11:11:39Z",
+        "duree_traitement_sec": 168505,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-31T11:11:39Z",
+        "date_fin": "2026-02-02T02:42:08Z",
+        "duree_traitement_sec": 142229,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-02T02:42:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-04T06:54:05Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.49,
+      "prix_unitaire_ht": 21997.02,
+      "montant_ligne_ht": 23392.26,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-29T11:11:29Z",
+    "date_maj_technique": "2026-01-29T19:26:09Z",
+    "trace_id": "5b358957-2f5a-4d11-8101-ed5114741927",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 95872,
+    "depassement_sla": true,
+    "score_confiance": 0.643,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

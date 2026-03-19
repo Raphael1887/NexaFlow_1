@@ -1,0 +1,155 @@
+{
+  "_id": "508fe0da24af43cfa78efe3a927800e2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12737",
+    "fac_key": "FAC-2025-12737--fe82bae03d0b",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-26T15:28:23Z",
+    "Montant_TTC": 4260.22,
+    "Montant_HT": 3550.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "990311721"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-26T16:19:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 246
+      }
+    ],
+    "date_derniere_decision": "2025-07-26T16:19:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-29T16:09:36Z",
+      "date_enregistrement": "2025-07-29T16:09:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-26T16:43:23Z",
+        "date_fin": "2025-07-27T23:02:49Z",
+        "duree_traitement_sec": 109166,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-27T23:02:49Z",
+        "date_fin": "2025-07-29T03:08:35Z",
+        "duree_traitement_sec": 101146,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-29T03:08:35Z",
+        "date_fin": "2025-07-29T16:09:36Z",
+        "duree_traitement_sec": 46861,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-29T16:09:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-31T09:48:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.75,
+      "prix_unitaire_ht": 413.44,
+      "montant_ligne_ht": 472.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 6.06,
+      "prix_unitaire_ht": 1870.39,
+      "montant_ligne_ht": 3077.82,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-26T15:28:26Z",
+    "date_maj_technique": "2025-08-13T00:51:43Z",
+    "trace_id": "2922605e-74fb-42cc-8cc9-a315f64eebf5",
+    "correlation_id": "e2043140-af87-42b1-8fad-9dee5ddd3c12"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-26T15:28:23Z",
+    "updated_at": "2025-08-02T22:39:23Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 699039,
+    "depassement_sla": false,
+    "score_confiance": 0.862,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-942",
+    "contrat_ref": "CTR-103011",
+    "commande_ref": "CMD-525635"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

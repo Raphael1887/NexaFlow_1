@@ -1,0 +1,106 @@
+{
+  "_id": "8cb926a2e79b45c6be44b1bcc3307f49",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01738",
+    "fac_key": "FAC-2025-01738--f4e1ff32caca",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-19T09:20:29Z",
+    "Montant_TTC": 29121.98,
+    "Montant_HT": 24268.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "122548469"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "313628141"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-19T09:25:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 224
+      },
+      {
+        "date_retour": "2025-11-19T11:49:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 891
+      }
+    ],
+    "date_derniere_decision": "2025-11-19T11:49:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.09,
+      "prix_unitaire_ht": 18890.1,
+      "montant_ligne_ht": 24268.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-19T09:20:57Z",
+    "date_maj_technique": "2025-12-06T09:18:14Z",
+    "trace_id": "d1ea7fa5-715c-4941-9773-4108caf46cb9",
+    "correlation_id": "751e5913-ffd4-4d73-8a2d-848357223819"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1062869,
+    "depassement_sla": false,
+    "score_confiance": 0.905,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-22T07:20:29Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-20T06:20:29Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-22T08:20:29Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

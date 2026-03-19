@@ -1,0 +1,186 @@
+{
+  "_id": "ea62aed07456423ab5dc16b679fea6b4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18809",
+    "fac_key": "FAC-2025-18809--b7ae4caf7669",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-04T19:20:50Z",
+    "Montant_TTC": 11208.78,
+    "Montant_HT": 10189.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "883305308"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "493847924"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-04T19:58:50Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 30
+      },
+      {
+        "date_retour": "2025-12-04T22:05:50Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 126
+      },
+      {
+        "date_retour": "2025-12-05T00:19:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 838
+      }
+    ],
+    "date_derniere_decision": "2025-12-05T00:19:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-09T01:25:02Z",
+      "date_enregistrement": "2025-12-09T01:25:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-05T00:21:50Z",
+        "date_fin": "2025-12-06T05:12:29Z",
+        "duree_traitement_sec": 103839,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-06T05:12:29Z",
+        "date_fin": "2025-12-08T02:38:59Z",
+        "duree_traitement_sec": 163590,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-08T02:38:59Z",
+        "date_fin": "2025-12-09T01:25:02Z",
+        "duree_traitement_sec": 81963,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-09T01:25:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-10T18:36:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.53,
+      "prix_unitaire_ht": 308.75,
+      "montant_ligne_ht": 1460.27,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.93,
+      "prix_unitaire_ht": 554.19,
+      "montant_ligne_ht": 2730.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 18.37,
+      "prix_unitaire_ht": 1454.79,
+      "montant_ligne_ht": 2583.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 11.98,
+      "prix_unitaire_ht": 1225.99,
+      "montant_ligne_ht": 1563.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 12.06,
+      "prix_unitaire_ht": 1564.69,
+      "montant_ligne_ht": 1852.05,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-04T19:21:16Z",
+    "date_maj_technique": "2025-12-06T07:06:42Z",
+    "trace_id": "54a553e0-06a0-41bc-b977-d109ffa78a66",
+    "correlation_id": "e1d20883-f067-4b39-8cfa-a48ba3d7746f"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-12-04T19:20:50Z",
+    "updated_at": "2025-12-06T01:31:50Z",
+    "events_count": 8
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-367",
+    "contrat_ref": "CTR-333578",
+    "commande_ref": "CMD-508599"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

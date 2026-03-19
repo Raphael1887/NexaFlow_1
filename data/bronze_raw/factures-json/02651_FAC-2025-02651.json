@@ -1,0 +1,119 @@
+{
+  "_id": "7510ac551fe84a60a1087e0f6ca69d71",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02651",
+    "fac_key": "FAC-2025-02651--5f59035c92aa",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-02T13:41:25Z",
+    "Montant_TTC": 6304.41,
+    "Montant_HT": 6304.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "713850574"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "985675712"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-02T14:09:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 512
+      },
+      {
+        "date_retour": "2025-11-02T15:11:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 868
+      }
+    ],
+    "date_derniere_decision": "2025-11-02T15:11:25Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.85,
+      "prix_unitaire_ht": 1281.27,
+      "montant_ligne_ht": 2109.54,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 491.98,
+      "montant_ligne_ht": 1751.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.92,
+      "prix_unitaire_ht": 1218.08,
+      "montant_ligne_ht": 1261.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 17.68,
+      "prix_unitaire_ht": 603.79,
+      "montant_ligne_ht": 1181.83,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-02T13:41:32Z",
+    "date_maj_technique": "2025-11-09T11:12:07Z",
+    "trace_id": "c24d2184-2f43-45cc-8496-b3b3ecebad65",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-02T13:41:25Z",
+    "updated_at": "2025-11-04T17:42:25Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4717.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3376619,
+      "checksum": "6894e382805b4922a0a55a4f6113993d"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-04T19:41:25Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-05T09:41:25Z"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "b0495f89b32c45a2878b8ee2f4f6c88f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04178",
+    "fac_key": "FAC-2025-04178--b40592c0b2fa",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-22T14:11:07Z",
+    "Montant_TTC": 25863.37,
+    "Montant_HT": 23512.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "143614535"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "160228405"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-22T14:52:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 191
+      }
+    ],
+    "date_derniere_decision": "2025-09-22T14:52:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-25T00:41:00Z",
+      "date_enregistrement": "2025-09-25T00:41:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-22T15:22:07Z",
+        "date_fin": "2025-09-24T14:03:16Z",
+        "duree_traitement_sec": 168069,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-24T14:03:16Z",
+        "date_fin": "2025-09-25T00:41:00Z",
+        "duree_traitement_sec": 38264,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-25T00:41:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-27T07:20:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.4,
+      "prix_unitaire_ht": 2808.36,
+      "montant_ligne_ht": 10936.13,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.35,
+      "prix_unitaire_ht": 7362.95,
+      "montant_ligne_ht": 8554.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.39,
+      "prix_unitaire_ht": 1643.32,
+      "montant_ligne_ht": 2591.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 5.93,
+      "prix_unitaire_ht": 36.11,
+      "montant_ligne_ht": 167.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 2.05,
+      "prix_unitaire_ht": 21.79,
+      "montant_ligne_ht": 83.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 16.14,
+      "prix_unitaire_ht": 377.52,
+      "montant_ligne_ht": 1178.25,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-22T14:11:23Z",
+    "date_maj_technique": "2025-10-02T13:38:22Z",
+    "trace_id": "ff48b1e1-3f61-4105-88db-7f464dd6bba5",
+    "correlation_id": "ae5cd29f-9e40-427f-8688-53ae4884fb47"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-22T14:11:07Z",
+    "updated_at": "2025-09-30T17:55:07Z",
+    "events_count": 11
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-743",
+    "contrat_ref": "CTR-181225",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

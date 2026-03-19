@@ -1,0 +1,150 @@
+{
+  "_id": "a4cba5b597974ed49eb8be168c54d8b4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03883",
+    "fac_key": "FAC-2025-03883--9631b0c9c88e",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-24T10:22:22Z",
+    "Montant_TTC": 20599.1,
+    "Montant_HT": 18726.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "928389967"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-24T10:50:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 251
+      }
+    ],
+    "date_derniere_decision": "2025-05-24T10:50:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-26T07:33:40Z",
+      "date_enregistrement": "2025-05-26T07:33:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-24T11:18:22Z",
+        "date_fin": "2025-05-24T13:54:50Z",
+        "duree_traitement_sec": 9388,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-24T13:54:50Z",
+        "date_fin": "2025-05-25T06:14:08Z",
+        "duree_traitement_sec": 58758,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-25T06:14:08Z",
+        "date_fin": "2025-05-26T07:33:40Z",
+        "duree_traitement_sec": 91172,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-26T07:33:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-27T13:27:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.95,
+      "prix_unitaire_ht": 6316.37,
+      "montant_ligne_ht": 6609.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.61,
+      "prix_unitaire_ht": 2803.32,
+      "montant_ligne_ht": 12117.04,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-24T10:22:31Z",
+    "date_maj_technique": "2025-05-25T05:11:41Z",
+    "trace_id": "78ef5183-9a19-4fc0-a0c8-c84b3fe74698",
+    "correlation_id": "737f67c5-7ea8-4af0-9566-b828ef27637e"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-24T10:22:22Z",
+    "updated_at": "2025-05-30T13:04:22Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-24T19:22:22Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-25T11:22:22Z"
+    }
+  ]
+}

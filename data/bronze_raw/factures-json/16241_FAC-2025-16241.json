@@ -1,0 +1,174 @@
+{
+  "_id": "302640cee3974fdfbd773f213825e04b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16241",
+    "fac_key": "FAC-2025-16241--d9b6064c9cb3",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-03T15:45:20Z",
+    "Montant_TTC": 26048.24,
+    "Montant_HT": 23680.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "988662090"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-03T16:22:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 735
+      }
+    ],
+    "date_derniere_decision": "2025-02-03T16:22:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-05T14:35:26Z",
+      "date_enregistrement": "2025-02-05T14:35:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-03T16:25:20Z",
+        "date_fin": "2025-02-04T10:35:42Z",
+        "duree_traitement_sec": 65422,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-04T10:35:42Z",
+        "date_fin": "2025-02-04T19:49:33Z",
+        "duree_traitement_sec": 33231,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-04T19:49:33Z",
+        "date_fin": "2025-02-05T14:35:26Z",
+        "duree_traitement_sec": 67553,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-05T14:35:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-06T15:17:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.06,
+      "prix_unitaire_ht": 8125.3,
+      "montant_ligne_ht": 13680.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 14.69,
+      "prix_unitaire_ht": 1713.75,
+      "montant_ligne_ht": 4369.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 6.7,
+      "prix_unitaire_ht": 2140.28,
+      "montant_ligne_ht": 3000.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 12.53,
+      "prix_unitaire_ht": 1244.93,
+      "montant_ligne_ht": 2629.61,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-03T15:45:28Z",
+    "date_maj_technique": "2025-02-13T14:03:09Z",
+    "trace_id": "4735eae1-9a0f-4d91-865f-83d030db354c",
+    "correlation_id": "92d4a1ba-0edb-41c5-948c-fd3f6593b1ad"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-03T15:45:20Z",
+    "updated_at": "2025-02-12T19:56:20Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-04T20:45:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

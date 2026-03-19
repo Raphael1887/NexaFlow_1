@@ -1,0 +1,133 @@
+{
+  "_id": "578ac2c98ee3404190548feea2c41015",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11462",
+    "fac_key": "FAC-2025-11462--e54494a76ba8",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-17T14:39:24Z",
+    "Montant_TTC": 9880.19,
+    "Montant_HT": 8233.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "908976743"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "096014824"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-17T15:39:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 774
+      }
+    ],
+    "date_derniere_decision": "2025-07-17T15:39:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-21T12:42:51Z",
+      "date_enregistrement": "2025-07-21T12:42:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-17T15:40:24Z",
+        "date_fin": "2025-07-18T17:20:01Z",
+        "duree_traitement_sec": 92377,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-18T17:20:01Z",
+        "date_fin": "2025-07-20T10:23:11Z",
+        "duree_traitement_sec": 147790,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-20T10:23:11Z",
+        "date_fin": "2025-07-21T12:42:51Z",
+        "duree_traitement_sec": 94780,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-21T12:42:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-22T21:37:55Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.41,
+      "prix_unitaire_ht": 671.87,
+      "montant_ligne_ht": 2361.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 1661.89,
+      "montant_ligne_ht": 5871.53,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-17T14:39:43Z",
+    "date_maj_technique": "2025-07-26T01:54:52Z",
+    "trace_id": "d1530281-0bb6-4671-a847-9f9e38ca5164",
+    "correlation_id": "ba0bafd0-f091-44cd-8c0d-65a438f967c2"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE"
+}

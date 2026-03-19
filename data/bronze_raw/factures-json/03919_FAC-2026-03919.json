@@ -1,0 +1,113 @@
+{
+  "_id": "c4a6dcb4f4a34582893a9797664c3810",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03919",
+    "fac_key": "FAC-2026-03919--f7e6ec39a51f",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-20T05:59:05Z",
+    "Montant_TTC": 1681.67,
+    "Montant_HT": 1528.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "529305996"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "599340597"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T06:00:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 356
+      }
+    ],
+    "date_derniere_decision": "2026-01-20T06:00:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-22T06:26:48Z",
+      "date_enregistrement": "2026-01-22T06:26:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-20T06:04:05Z",
+        "date_fin": "2026-01-21T07:58:58Z",
+        "duree_traitement_sec": 93293,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-21T07:58:58Z",
+        "date_fin": "2026-01-22T06:26:48Z",
+        "duree_traitement_sec": 80870,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-22T06:26:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-22T15:29:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-95419"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 266695,
+    "depassement_sla": true,
+    "score_confiance": 0.618,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-22T09:59:05Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-22T20:59:05Z"
+    }
+  ]
+}

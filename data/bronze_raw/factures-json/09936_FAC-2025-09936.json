@@ -1,0 +1,140 @@
+{
+  "_id": "540582995a314f198d6c9981ed221e33",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09936",
+    "fac_key": "FAC-2025-09936--0b4f5df79448",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-26T05:47:32Z",
+    "Montant_TTC": 11024.89,
+    "Montant_HT": 10022.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "108363482"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "715165971"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-26T06:41:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 215
+      }
+    ],
+    "date_derniere_decision": "2025-01-26T06:41:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-28T13:55:00Z",
+      "date_enregistrement": "2025-01-28T13:55:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-26T07:04:32Z",
+        "date_fin": "2025-01-27T18:32:52Z",
+        "duree_traitement_sec": 127700,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-27T18:32:52Z",
+        "date_fin": "2025-01-28T13:55:00Z",
+        "duree_traitement_sec": 69728,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-28T13:55:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-31T00:14:51Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-26T05:47:32Z",
+    "updated_at": "2025-01-29T11:13:32Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 35661,
+    "depassement_sla": true,
+    "score_confiance": 0.573,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-28T10:47:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-28T22:47:32Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-26T18:47:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

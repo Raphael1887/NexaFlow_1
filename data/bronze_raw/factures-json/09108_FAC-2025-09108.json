@@ -1,0 +1,127 @@
+{
+  "_id": "ec6554ace9c746d7a700296e2bb42236",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09108",
+    "fac_key": "FAC-2025-09108--08ae29a6e76f",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-05T16:00:34Z",
+    "Montant_TTC": 18103.9,
+    "Montant_HT": 18103.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "503290442"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-05T16:10:34Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 604
+      },
+      {
+        "date_retour": "2025-01-05T18:09:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 37
+      },
+      {
+        "date_retour": "2025-01-05T18:38:34Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 66
+      }
+    ],
+    "date_derniere_decision": "2025-01-05T18:38:34Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.06,
+      "prix_unitaire_ht": 1509.68,
+      "montant_ligne_ht": 2235.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.51,
+      "prix_unitaire_ht": 3444.88,
+      "montant_ligne_ht": 15868.07,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-05T16:00:55Z",
+    "date_maj_technique": "2025-01-18T08:31:54Z",
+    "trace_id": "9d5026fd-3962-484b-a938-c13d28e29f2c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-01-05T16:00:34Z",
+    "updated_at": "2025-01-06T19:15:34Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7570.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3996848,
+      "checksum": "0df714cc28cb49d7b707c03d693e759c"
+    },
+    {
+      "nom_fichier": "piece_2_6151.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 727100,
+      "checksum": "bad756a5e4b7494581e07845cfd39ba9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1131455,
+    "depassement_sla": false,
+    "score_confiance": 0.807,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "9c8b5749cff0401a89f4ef87275a1e52",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12571",
+    "fac_key": "FAC-2025-12571--4c8614408b5d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-03T09:56:50Z",
+    "Montant_TTC": 11793.21,
+    "Montant_HT": 11178.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "070883434"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "552656477"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T10:42:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 277
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T10:42:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-05T08:56:59Z",
+      "date_enregistrement": "2025-07-05T08:57:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T10:45:50Z",
+        "date_fin": "2025-07-03T11:49:22Z",
+        "duree_traitement_sec": 3812,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-03T11:49:22Z",
+        "date_fin": "2025-07-04T23:49:58Z",
+        "duree_traitement_sec": 129636,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-04T23:49:58Z",
+        "date_fin": "2025-07-05T08:56:59Z",
+        "duree_traitement_sec": 32821,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-05T08:56:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-06T13:52:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.63,
+      "prix_unitaire_ht": 2736.5,
+      "montant_ligne_ht": 11178.4,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2249657,
+    "depassement_sla": true,
+    "score_confiance": 0.942,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-05T05:56:50Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-04T09:56:50Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-04T12:56:50Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-371",
+    "contrat_ref": "CTR-482251",
+    "commande_ref": "CMD-628825"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

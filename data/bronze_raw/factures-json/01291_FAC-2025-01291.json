@@ -1,0 +1,122 @@
+{
+  "_id": "c40351ade19f49a09d3cf82ae6337959",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01291",
+    "fac_key": "FAC-2025-01291--0fe00618c6ec",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-08T20:05:16Z",
+    "Montant_TTC": 21488.9,
+    "Montant_HT": 19535.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "825307760"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "684311490"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T20:23:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 398
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T20:23:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-09T12:09:41Z",
+      "date_enregistrement": "2025-02-09T12:09:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T20:29:16Z",
+        "date_fin": "2025-02-09T10:41:17Z",
+        "duree_traitement_sec": 51121,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-09T10:41:17Z",
+        "date_fin": "2025-02-09T12:09:41Z",
+        "duree_traitement_sec": 5304,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-09T12:09:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-11T06:08:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.51,
+      "prix_unitaire_ht": 923.41,
+      "montant_ligne_ht": 3573.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.29,
+      "prix_unitaire_ht": 6629.46,
+      "montant_ligne_ht": 15961.76,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-297",
+    "contrat_ref": "CTR-339836",
+    "commande_ref": "CMD-288847"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

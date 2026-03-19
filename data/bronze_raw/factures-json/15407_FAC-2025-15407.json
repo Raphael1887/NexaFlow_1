@@ -1,0 +1,93 @@
+{
+  "_id": "3080ebaa70b54f57a91e8fecaae1daf6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15407",
+    "fac_key": "FAC-2025-15407--b2f41137889f",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-08T15:50:20Z",
+    "Montant_TTC": 11357.71,
+    "Montant_HT": 9464.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "168009153"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "210783081"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T16:06:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 214
+      },
+      {
+        "date_retour": "2025-10-08T18:48:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 841
+      },
+      {
+        "date_retour": "2025-10-08T21:45:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 167
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T21:45:20Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.36,
+      "prix_unitaire_ht": 701.96,
+      "montant_ligne_ht": 3036.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 976.18,
+      "montant_ligne_ht": 4050.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 18.85,
+      "prix_unitaire_ht": 530.11,
+      "montant_ligne_ht": 2377.8,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2093546,
+    "depassement_sla": false,
+    "score_confiance": 0.526,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

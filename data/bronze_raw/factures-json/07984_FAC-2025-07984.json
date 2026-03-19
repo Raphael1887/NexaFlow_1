@@ -1,0 +1,156 @@
+{
+  "_id": "0a5a795614af4ba983ffe27c89110198",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07984",
+    "fac_key": "FAC-2025-07984--33680686612e",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-18T01:05:17Z",
+    "Montant_TTC": 13092.36,
+    "Montant_HT": 10910.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "097152680"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "013811645"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-18T01:11:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 184
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T01:11:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-19T06:13:04Z",
+      "date_enregistrement": "2025-02-19T06:13:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-18T01:21:17Z",
+        "date_fin": "2025-02-18T12:32:39Z",
+        "duree_traitement_sec": 40282,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T12:32:39Z",
+        "date_fin": "2025-02-19T06:13:04Z",
+        "duree_traitement_sec": 63625,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-19T06:13:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-21T02:13:01Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.16,
+      "prix_unitaire_ht": 1050.49,
+      "montant_ligne_ht": 2155.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.24,
+      "prix_unitaire_ht": 1393.39,
+      "montant_ligne_ht": 5571.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.06,
+      "prix_unitaire_ht": 362.86,
+      "montant_ligne_ht": 1333.79,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 6.95,
+      "prix_unitaire_ht": 1751.11,
+      "montant_ligne_ht": 1849.03,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-18T01:05:32Z",
+    "date_maj_technique": "2025-02-27T01:06:02Z",
+    "trace_id": "cdaabde6-001c-44a7-bad3-d3280c53030c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-02-18T01:05:17Z",
+    "updated_at": "2025-02-25T03:55:17Z",
+    "events_count": 7
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-245",
+    "contrat_ref": "CTR-678949",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "99d6a57303dd4515ac8fbbc13677421c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02726",
+    "fac_key": "FAC-2025-02726--3ef236ab0cf0",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-12T17:30:43Z",
+    "Montant_TTC": 23587.73,
+    "Montant_HT": 21443.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "967733629"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-12T17:33:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 499
+      }
+    ],
+    "date_derniere_decision": "2025-05-12T17:33:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-14T02:30:51Z",
+      "date_enregistrement": "2025-05-14T02:30:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-12T17:51:43Z",
+        "date_fin": "2025-05-12T19:56:29Z",
+        "duree_traitement_sec": 7486,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-12T19:56:29Z",
+        "date_fin": "2025-05-14T02:30:51Z",
+        "duree_traitement_sec": 110062,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-14T02:30:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-16T06:54:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-88896"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.67,
+      "prix_unitaire_ht": 2436.95,
+      "montant_ligne_ht": 4469.15,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.09,
+      "prix_unitaire_ht": 6052.55,
+      "montant_ligne_ht": 16974.24,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-12T17:30:57Z",
+    "date_maj_technique": "2025-05-29T04:38:55Z",
+    "trace_id": "75de486e-e6e8-407e-97a0-cecdd4d4846e",
+    "correlation_id": "d81e57fa-fabf-49d4-93e8-f47178de3368"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-620",
+    "contrat_ref": "CTR-213953",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

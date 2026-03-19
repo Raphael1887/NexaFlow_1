@@ -1,0 +1,88 @@
+{
+  "_id": "b2a1b4455f564aa5b3804076242da6c5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11752",
+    "fac_key": "FAC-2025-11752--46865c2e4086",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-06T23:50:20Z",
+    "Montant_TTC": 2859.24,
+    "Montant_HT": 2859.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "922298656"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "999177614"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-07T00:40:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 651
+      },
+      {
+        "date_retour": "2025-07-07T02:42:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 591
+      },
+      {
+        "date_retour": "2025-07-07T05:41:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 484
+      }
+    ],
+    "date_derniere_decision": "2025-07-07T05:41:20Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 1.17,
+      "prix_unitaire_ht": 275.32,
+      "montant_ligne_ht": 414.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.32,
+      "prix_unitaire_ht": 1329.61,
+      "montant_ligne_ht": 2444.87,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

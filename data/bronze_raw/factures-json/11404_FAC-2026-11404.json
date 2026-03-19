@@ -1,0 +1,146 @@
+{
+  "_id": "d8bbeef0feb745d187cac31e27618386",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11404",
+    "fac_key": "FAC-2026-11404--3961d93b9171",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-13T15:42:09Z",
+    "Montant_TTC": 10107.08,
+    "Montant_HT": 9188.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "494464874"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "422744947"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-13T15:43:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 873
+      }
+    ],
+    "date_derniere_decision": "2026-01-13T15:43:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-17T12:11:02Z",
+      "date_enregistrement": "2026-01-17T12:11:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-13T16:13:09Z",
+        "date_fin": "2026-01-15T00:54:38Z",
+        "duree_traitement_sec": 117689,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-15T00:54:38Z",
+        "date_fin": "2026-01-16T03:53:10Z",
+        "duree_traitement_sec": 97112,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-16T03:53:10Z",
+        "date_fin": "2026-01-17T12:11:02Z",
+        "duree_traitement_sec": 116272,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-17T12:11:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-18T07:51:44Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.28,
+      "prix_unitaire_ht": 1864.1,
+      "montant_ligne_ht": 9188.25,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-13T15:42:17Z",
+    "date_maj_technique": "2026-01-24T03:56:24Z",
+    "trace_id": "001dbd71-14f3-40e2-b1a8-3f9767307ae8",
+    "correlation_id": "d9e076ae-8f88-452e-95ac-286d33133c5c"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3261.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 118895,
+      "checksum": "379289972ef2456881a3d18f5c2aff48"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 936397,
+    "depassement_sla": false,
+    "score_confiance": 0.747,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

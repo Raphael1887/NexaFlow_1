@@ -1,0 +1,132 @@
+{
+  "_id": "6971a4ee091a4cc8b6f7e0aac8fa34e2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05927",
+    "fac_key": "FAC-2025-05927--243cd56c4a49",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-16T13:45:31Z",
+    "Montant_TTC": 17914.67,
+    "Montant_HT": 17914.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "927646734"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "694771990"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-16T14:41:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 772
+      }
+    ],
+    "date_derniere_decision": "2025-09-16T14:41:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-18T15:46:25Z",
+      "date_enregistrement": "2025-09-18T15:46:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-16T14:42:31Z",
+        "date_fin": "2025-09-16T22:57:29Z",
+        "duree_traitement_sec": 29698,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-16T22:57:29Z",
+        "date_fin": "2025-09-18T15:46:25Z",
+        "duree_traitement_sec": 146936,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-18T15:46:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-20T02:26:40Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-78094"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 8865.7,
+      "montant_ligne_ht": 17914.67,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-16T13:45:57Z",
+    "date_maj_technique": "2025-10-04T13:18:10Z",
+    "trace_id": "931797ff-7913-4c29-a0e7-4852ea6dac37",
+    "correlation_id": "e88eeba0-3635-4d65-a415-7c49ec477e40"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 157951,
+    "depassement_sla": false,
+    "score_confiance": 0.777,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-18T05:45:31Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

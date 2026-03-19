@@ -1,0 +1,110 @@
+{
+  "_id": "fac4bb39531147a7adb8b7011b6f7904",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04575",
+    "fac_key": "FAC-2025-04575--655a1bdaa6ad",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-21T15:23:38Z",
+    "Montant_TTC": 24903.43,
+    "Montant_HT": 22639.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "354124211"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "204076322"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-21T16:22:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 88
+      }
+    ],
+    "date_derniere_decision": "2025-11-21T16:22:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-23T07:39:42Z",
+      "date_enregistrement": "2025-11-23T07:39:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-21T16:52:38Z",
+        "date_fin": "2025-11-22T14:59:13Z",
+        "duree_traitement_sec": 79595,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-22T14:59:13Z",
+        "date_fin": "2025-11-23T07:39:42Z",
+        "duree_traitement_sec": 60029,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-23T07:39:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-11-25T12:05:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-79877"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-21T15:24:06Z",
+    "date_maj_technique": "2025-12-11T03:05:53Z",
+    "trace_id": "bada97c9-a9cf-4d86-ad0f-73bb09253797",
+    "correlation_id": "9ec75196-7261-45be-affe-f54fba1be5ee"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-11-21T15:23:38Z",
+    "updated_at": "2025-11-23T23:10:38Z",
+    "events_count": 13
+  }
+}

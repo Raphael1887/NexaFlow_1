@@ -1,0 +1,142 @@
+{
+  "_id": "55b9aa69ba564b809f02b8d54eea3299",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-15236",
+    "fac_key": "FAC-2026-15236--495422ad784d",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-14T16:25:03Z",
+    "Montant_TTC": 25962.33,
+    "Montant_HT": 24608.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "309499428"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "867898010"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T17:01:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 767
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T17:01:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-15T21:45:52Z",
+      "date_enregistrement": "2026-02-15T21:45:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T17:06:03Z",
+        "date_fin": "2026-02-15T06:13:34Z",
+        "duree_traitement_sec": 47251,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-15T06:13:34Z",
+        "date_fin": "2026-02-15T21:45:52Z",
+        "duree_traitement_sec": 55938,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-15T21:45:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-17T18:42:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-14T16:25:03Z",
+    "updated_at": "2026-02-14T22:57:03Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2686.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1279667,
+      "checksum": "a2b6d169a1c04aaead15bd79a136b167"
+    },
+    {
+      "nom_fichier": "piece_2_4549.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 180862,
+      "checksum": "b960fc99d1b347718195e1547c3c9c3c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2209431,
+    "depassement_sla": false,
+    "score_confiance": 0.57,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-183",
+    "contrat_ref": "CTR-150354",
+    "commande_ref": "CMD-342220"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

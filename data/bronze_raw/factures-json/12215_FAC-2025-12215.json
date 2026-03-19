@@ -1,0 +1,165 @@
+{
+  "_id": "d43ed6f52e224e088be97de062f6f8d1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12215",
+    "fac_key": "FAC-2025-12215--5836ba736f64",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-12T12:54:45Z",
+    "Montant_TTC": 7887.19,
+    "Montant_HT": 7887.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "127871371"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "351289513"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-12T13:33:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 665
+      }
+    ],
+    "date_derniere_decision": "2025-08-12T13:33:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-15T19:08:13Z",
+      "date_enregistrement": "2025-08-15T19:08:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-12T13:57:45Z",
+        "date_fin": "2025-08-14T06:01:31Z",
+        "duree_traitement_sec": 144226,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-14T06:01:31Z",
+        "date_fin": "2025-08-15T19:04:09Z",
+        "duree_traitement_sec": 133358,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-15T19:04:09Z",
+        "date_fin": "2025-08-15T19:08:13Z",
+        "duree_traitement_sec": 244,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-15T19:08:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-16T17:39:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.34,
+      "prix_unitaire_ht": 831.36,
+      "montant_ligne_ht": 2762.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.13,
+      "prix_unitaire_ht": 20.83,
+      "montant_ligne_ht": 91.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 7.07,
+      "prix_unitaire_ht": 24.39,
+      "montant_ligne_ht": 120.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 1.05,
+      "prix_unitaire_ht": 1052.44,
+      "montant_ligne_ht": 4911.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-08-12T12:54:45Z",
+    "updated_at": "2025-08-12T21:54:45Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-14T16:54:45Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-12T23:54:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

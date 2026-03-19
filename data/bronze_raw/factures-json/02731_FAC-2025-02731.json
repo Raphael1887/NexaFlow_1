@@ -1,0 +1,149 @@
+{
+  "_id": "99ea759af4b145459f61d252919355c2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02731",
+    "fac_key": "FAC-2025-02731--aa51c18b3928",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-08T08:45:34Z",
+    "Montant_TTC": 23911.95,
+    "Montant_HT": 21738.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "867181526"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "258797389"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T09:03:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 713
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T09:03:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-10T08:15:33Z",
+      "date_enregistrement": "2025-02-10T08:15:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T09:07:34Z",
+        "date_fin": "2025-02-09T14:29:52Z",
+        "duree_traitement_sec": 105738,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-09T14:29:52Z",
+        "date_fin": "2025-02-10T04:36:34Z",
+        "duree_traitement_sec": 50802,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-10T04:36:34Z",
+        "date_fin": "2025-02-10T08:15:33Z",
+        "duree_traitement_sec": 13139,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-10T08:15:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-11T21:16:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.7,
+      "prix_unitaire_ht": 5456.92,
+      "montant_ligne_ht": 21738.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-08T08:45:48Z",
+    "date_maj_technique": "2025-02-23T12:40:12Z",
+    "trace_id": "a39b0cdb-f612-438d-9d31-3f802c66c8f1",
+    "correlation_id": "22dea953-2301-4b2e-bccd-4254dac8f67c"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6771.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2112498,
+      "checksum": "311c707ce4e24d9594ec0e58c40a793d"
+    },
+    {
+      "nom_fichier": "piece_2_9161.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3065409,
+      "checksum": "425e2e0244a14586bc9dd186d997d712"
+    },
+    {
+      "nom_fichier": "piece_3_7764.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1753775,
+      "checksum": "42b0376fbcd146fcb5ae9ce29c0f3045"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-10T13:45:34Z"
+    }
+  ]
+}

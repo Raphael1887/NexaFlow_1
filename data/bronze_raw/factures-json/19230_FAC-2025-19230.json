@@ -1,0 +1,154 @@
+{
+  "_id": "bbfdef22cd84442fbbbca2b5b0b1d226",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19230",
+    "fac_key": "FAC-2025-19230--52c22799e9ff",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-05T15:23:23Z",
+    "Montant_TTC": 10656.84,
+    "Montant_HT": 9688.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "778918252"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "109367752"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-05T16:07:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 755
+      }
+    ],
+    "date_derniere_decision": "2025-03-05T16:07:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-08T12:00:32Z",
+      "date_enregistrement": "2025-03-08T12:00:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-05T16:20:23Z",
+        "date_fin": "2025-03-05T18:04:22Z",
+        "duree_traitement_sec": 6239,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-05T18:04:22Z",
+        "date_fin": "2025-03-06T21:32:42Z",
+        "duree_traitement_sec": 98900,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-06T21:32:42Z",
+        "date_fin": "2025-03-08T12:00:32Z",
+        "duree_traitement_sec": 138470,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-08T12:00:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-09T12:49:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-03-05T15:23:26Z",
+    "date_maj_technique": "2025-03-09T00:41:46Z",
+    "trace_id": "5b2785bb-e6d9-4155-829c-2452769ce76a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 25617,
+    "depassement_sla": false,
+    "score_confiance": 0.671,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-06T16:23:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-08T02:23:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-340",
+    "contrat_ref": "CTR-115871",
+    "commande_ref": "CMD-932482"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

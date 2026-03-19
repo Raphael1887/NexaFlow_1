@@ -1,0 +1,182 @@
+{
+  "_id": "6f2116d2bc9d44a2b3ef835694f3a385",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17766",
+    "fac_key": "FAC-2025-17766--f313ca0f0dbb",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-12T13:23:31Z",
+    "Montant_TTC": 3662.0,
+    "Montant_HT": 3662.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "632691887"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "422722401"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-12T13:36:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 407
+      }
+    ],
+    "date_derniere_decision": "2025-05-12T13:36:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-15T18:18:43Z",
+      "date_enregistrement": "2025-05-15T18:18:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-12T14:00:31Z",
+        "date_fin": "2025-05-13T01:13:34Z",
+        "duree_traitement_sec": 40383,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-13T01:13:34Z",
+        "date_fin": "2025-05-13T23:27:11Z",
+        "duree_traitement_sec": 80017,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-13T23:27:11Z",
+        "date_fin": "2025-05-15T18:18:43Z",
+        "duree_traitement_sec": 154292,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-15T18:18:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-17T00:45:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.33,
+      "prix_unitaire_ht": 1008.81,
+      "montant_ligne_ht": 2133.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.44,
+      "prix_unitaire_ht": 282.97,
+      "montant_ligne_ht": 1047.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.96,
+      "prix_unitaire_ht": 5.5,
+      "montant_ligne_ht": 9.51,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 14.17,
+      "prix_unitaire_ht": 62.65,
+      "montant_ligne_ht": 281.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 13.16,
+      "prix_unitaire_ht": 37.77,
+      "montant_ligne_ht": 188.61,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-12T13:23:32Z",
+    "date_maj_technique": "2025-05-22T16:59:48Z",
+    "trace_id": "d1baaca2-c468-46d9-a6ca-4e33cf74ba9a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-12T13:23:31Z",
+    "updated_at": "2025-05-22T18:06:31Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-13T07:23:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

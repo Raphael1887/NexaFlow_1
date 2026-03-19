@@ -1,0 +1,150 @@
+{
+  "_id": "9dbed19abb964ea3a33dde5db68d2841",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19232",
+    "fac_key": "FAC-2025-19232--706385f25f4c",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-25T20:27:23Z",
+    "Montant_TTC": 626.66,
+    "Montant_HT": 522.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "268267865"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "347965275"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-25T20:50:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 223
+      }
+    ],
+    "date_derniere_decision": "2025-12-25T20:50:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-28T02:21:08Z",
+      "date_enregistrement": "2025-12-28T02:21:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-25T20:51:23Z",
+        "date_fin": "2025-12-26T18:03:12Z",
+        "duree_traitement_sec": 76309,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-26T18:03:12Z",
+        "date_fin": "2025-12-28T02:21:08Z",
+        "duree_traitement_sec": 116276,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-28T02:21:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-28T15:36:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.19,
+      "prix_unitaire_ht": 76.53,
+      "montant_ligne_ht": 305.8,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.61,
+      "prix_unitaire_ht": 43.41,
+      "montant_ligne_ht": 88.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 2.22,
+      "prix_unitaire_ht": 62.02,
+      "montant_ligne_ht": 127.83,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-25T20:27:46Z",
+    "date_maj_technique": "2026-01-12T16:46:06Z",
+    "trace_id": "a80c1e61-30dc-4bda-9355-e05af5547ebe",
+    "correlation_id": "fa1f73ce-6832-47c1-9092-b4bf970d8dfb"
+  },
+  "kpi": {
+    "delai_total_sec": 26633,
+    "depassement_sla": false,
+    "score_confiance": 0.649,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-356",
+    "contrat_ref": "CTR-212250",
+    "commande_ref": "CMD-896392"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

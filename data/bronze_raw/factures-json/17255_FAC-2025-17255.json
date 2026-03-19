@@ -1,0 +1,192 @@
+{
+  "_id": "792355a8314e4c13a43577dec92eeda8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17255",
+    "fac_key": "FAC-2025-17255--7da081f1fc57",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-05T12:11:23Z",
+    "Montant_TTC": 9883.5,
+    "Montant_HT": 8236.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "069220898"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "182239138"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-05T13:09:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 639
+      }
+    ],
+    "date_derniere_decision": "2025-06-05T13:09:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-07T12:50:07Z",
+      "date_enregistrement": "2025-06-07T12:50:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-05T13:10:23Z",
+        "date_fin": "2025-06-06T07:38:00Z",
+        "duree_traitement_sec": 66457,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T07:38:00Z",
+        "date_fin": "2025-06-07T12:50:07Z",
+        "duree_traitement_sec": 105127,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-07T12:50:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-07T17:21:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.4,
+      "prix_unitaire_ht": 1098.08,
+      "montant_ligne_ht": 3433.74,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.81,
+      "prix_unitaire_ht": 469.65,
+      "montant_ligne_ht": 734.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.2,
+      "prix_unitaire_ht": 379.17,
+      "montant_ligne_ht": 1393.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 19.85,
+      "prix_unitaire_ht": 523.0,
+      "montant_ligne_ht": 1683.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 2.1,
+      "prix_unitaire_ht": 134.72,
+      "montant_ligne_ht": 584.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 12.32,
+      "prix_unitaire_ht": 83.37,
+      "montant_ligne_ht": 407.78,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-05T12:11:33Z",
+    "date_maj_technique": "2025-06-09T10:56:59Z",
+    "trace_id": "ced0c281-d7c6-47f7-80c3-b785ebd23323",
+    "correlation_id": "d3c28018-06b4-42f9-a77f-869f17907ef2"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1918776,
+    "depassement_sla": false,
+    "score_confiance": 0.738,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-05T19:11:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-08T12:11:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-07T09:11:23Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-845",
+    "contrat_ref": "CTR-456993",
+    "commande_ref": "CMD-907136"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

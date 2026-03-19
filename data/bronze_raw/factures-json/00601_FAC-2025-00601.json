@@ -1,0 +1,174 @@
+{
+  "_id": "c1f5bc0902534ddc9e9d0219525576a3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00601",
+    "fac_key": "FAC-2025-00601--3909c53d4687",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-01T07:57:42Z",
+    "Montant_TTC": 1614.52,
+    "Montant_HT": 1530.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "131464421"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "780559227"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T08:40:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 139
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T08:40:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-04T21:57:33Z",
+      "date_enregistrement": "2025-02-04T21:57:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T08:55:42Z",
+        "date_fin": "2025-02-02T14:02:08Z",
+        "duree_traitement_sec": 104786,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-02T14:02:08Z",
+        "date_fin": "2025-02-04T08:33:23Z",
+        "duree_traitement_sec": 153075,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-04T08:33:23Z",
+        "date_fin": "2025-02-04T21:57:33Z",
+        "duree_traitement_sec": 48250,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-04T21:57:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-06T19:52:30Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.51,
+      "prix_unitaire_ht": 212.53,
+      "montant_ligne_ht": 741.77,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.5,
+      "prix_unitaire_ht": 96.53,
+      "montant_ligne_ht": 252.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 10.61,
+      "prix_unitaire_ht": 17.92,
+      "montant_ligne_ht": 85.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 3.15,
+      "prix_unitaire_ht": 316.62,
+      "montant_ligne_ht": 450.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-01T07:57:42Z",
+    "updated_at": "2025-02-03T08:43:42Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1134.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1192602,
+      "checksum": "e364a696611e449fa9998a316fac7951"
+    },
+    {
+      "nom_fichier": "piece_2_3332.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2944720,
+      "checksum": "35896c5f911c4794a64749ee0fad9851"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2390473,
+    "depassement_sla": true,
+    "score_confiance": 0.618,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-02T11:57:42Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-03T15:57:42Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-02T23:57:42Z"
+    }
+  ]
+}

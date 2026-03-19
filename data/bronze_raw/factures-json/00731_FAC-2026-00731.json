@@ -1,0 +1,162 @@
+{
+  "_id": "8bc7609b483447a78a569da64a48c079",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-00731",
+    "fac_key": "FAC-2026-00731--cb8070c1a92f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-04T11:38:05Z",
+    "Montant_TTC": 13407.7,
+    "Montant_HT": 13407.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "223197895"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "201089810"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T12:25:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 826
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T12:25:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-05T23:09:53Z",
+      "date_enregistrement": "2026-01-05T23:09:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-04T12:35:05Z",
+        "date_fin": "2026-01-05T20:37:39Z",
+        "duree_traitement_sec": 115354,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-05T20:37:39Z",
+        "date_fin": "2026-01-05T23:09:53Z",
+        "duree_traitement_sec": 9134,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-05T23:09:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-07T15:12:50Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-32817"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 6.07,
+      "prix_unitaire_ht": 1131.27,
+      "montant_ligne_ht": 4561.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.34,
+      "prix_unitaire_ht": 2944.11,
+      "montant_ligne_ht": 8846.1,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-04T11:38:23Z",
+    "date_maj_technique": "2026-01-09T06:05:24Z",
+    "trace_id": "534c30fe-b42d-4613-b09e-8ebecf5655d3",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4932.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2496221,
+      "checksum": "b0d846d344b24c6eb7f3fde0cd1d5f37"
+    },
+    {
+      "nom_fichier": "piece_2_8284.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2962790,
+      "checksum": "d0a5fe87332d4343b55e1ef14b696346"
+    },
+    {
+      "nom_fichier": "piece_3_3866.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1311355,
+      "checksum": "367dcc235d5e4fffa97ea15be23da6a3"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-06T08:38:05Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-05T14:38:05Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-05T08:38:05Z"
+    }
+  ],
+  "source": "EMAIL"
+}

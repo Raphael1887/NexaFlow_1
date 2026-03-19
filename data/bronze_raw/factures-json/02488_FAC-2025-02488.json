@@ -1,0 +1,167 @@
+{
+  "_id": "0b97d0fc138f4bd28a34e1c8eefe5ed1",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02488",
+    "fac_key": "FAC-2025-02488--b9948e6c91d3",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-09T02:08:09Z",
+    "Montant_TTC": 3555.46,
+    "Montant_HT": 2962.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "464639321"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "692993277"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-09T02:18:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 807
+      }
+    ],
+    "date_derniere_decision": "2025-04-09T02:18:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-12T06:43:23Z",
+      "date_enregistrement": "2025-04-12T06:43:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-09T02:37:09Z",
+        "date_fin": "2025-04-10T21:07:00Z",
+        "duree_traitement_sec": 152991,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-10T21:07:00Z",
+        "date_fin": "2025-04-12T06:43:23Z",
+        "duree_traitement_sec": 120983,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-12T06:43:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-13T22:51:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-00715"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.63,
+      "prix_unitaire_ht": 452.44,
+      "montant_ligne_ht": 1770.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.09,
+      "prix_unitaire_ht": 104.41,
+      "montant_ligne_ht": 227.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.27,
+      "prix_unitaire_ht": 465.29,
+      "montant_ligne_ht": 964.98,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-09T02:08:30Z",
+    "date_maj_technique": "2025-04-27T15:38:32Z",
+    "trace_id": "35b33f24-2081-402e-b28e-9ebca96754f5",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-04-09T02:08:09Z",
+    "updated_at": "2025-04-10T04:39:09Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 101344,
+    "depassement_sla": true,
+    "score_confiance": 0.542,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-10T17:08:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-10T14:08:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-11T20:08:09Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-476",
+    "contrat_ref": "CTR-159651",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

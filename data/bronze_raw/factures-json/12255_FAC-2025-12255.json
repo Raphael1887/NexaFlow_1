@@ -1,0 +1,153 @@
+{
+  "_id": "21c79521b86b40d998e93ea4c04e7c6a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12255",
+    "fac_key": "FAC-2025-12255--18263dc23635",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-19T03:27:01Z",
+    "Montant_TTC": 23965.5,
+    "Montant_HT": 21786.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "073084923"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "465190937"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-19T04:22:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 117
+      }
+    ],
+    "date_derniere_decision": "2025-11-19T04:22:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-20T10:21:50Z",
+      "date_enregistrement": "2025-11-20T10:21:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-19T04:26:01Z",
+        "date_fin": "2025-11-19T18:03:57Z",
+        "duree_traitement_sec": 49076,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-19T18:03:57Z",
+        "date_fin": "2025-11-20T10:21:50Z",
+        "duree_traitement_sec": 58673,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-20T10:21:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-22T22:48:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.73,
+      "prix_unitaire_ht": 4082.27,
+      "montant_ligne_ht": 15078.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.56,
+      "prix_unitaire_ht": 3089.6,
+      "montant_ligne_ht": 3407.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.94,
+      "prix_unitaire_ht": 1323.31,
+      "montant_ligne_ht": 2050.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 13.84,
+      "prix_unitaire_ht": 432.68,
+      "montant_ligne_ht": 646.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 345.73,
+      "montant_ligne_ht": 604.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-19T03:27:01Z",
+    "updated_at": "2025-11-22T09:38:01Z",
+    "events_count": 15
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-749",
+    "contrat_ref": "CTR-696280",
+    "commande_ref": "CMD-281808"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

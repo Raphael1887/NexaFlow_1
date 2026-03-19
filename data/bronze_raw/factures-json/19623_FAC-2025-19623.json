@@ -1,0 +1,154 @@
+{
+  "_id": "c41a85552cbf494ab71039b04930694e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19623",
+    "fac_key": "FAC-2025-19623--28f43a5f0204",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-02T07:33:57Z",
+    "Montant_TTC": 13601.85,
+    "Montant_HT": 12892.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "355217555"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "248804896"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-02T07:53:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 811
+      }
+    ],
+    "date_derniere_decision": "2025-10-02T07:53:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-03T20:31:13Z",
+      "date_enregistrement": "2025-10-03T20:31:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-02T08:21:57Z",
+        "date_fin": "2025-10-03T17:07:46Z",
+        "duree_traitement_sec": 117949,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-03T17:07:46Z",
+        "date_fin": "2025-10-03T20:31:13Z",
+        "duree_traitement_sec": 12207,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-03T20:31:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-06T15:38:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-44418"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 127.29,
+      "montant_ligne_ht": 211.15,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.29,
+      "prix_unitaire_ht": 1211.06,
+      "montant_ligne_ht": 3605.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.11,
+      "prix_unitaire_ht": 1846.78,
+      "montant_ligne_ht": 9076.59,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-02T07:34:27Z",
+    "date_maj_technique": "2025-10-15T06:37:14Z",
+    "trace_id": "cfb04081-4d82-488b-a375-35e5c1c3f444",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-02T07:33:57Z",
+    "updated_at": "2025-10-04T14:02:57Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 487875,
+    "depassement_sla": true,
+    "score_confiance": 0.667,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

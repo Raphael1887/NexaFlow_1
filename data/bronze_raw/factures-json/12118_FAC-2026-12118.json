@@ -1,0 +1,154 @@
+{
+  "_id": "88fc094955eb4c72b70aebc5c88d61e8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12118",
+    "fac_key": "FAC-2026-12118--8408b9801a16",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-15T17:17:08Z",
+    "Montant_TTC": 6860.68,
+    "Montant_HT": 6503.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "253815233"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-15T17:22:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 206
+      }
+    ],
+    "date_derniere_decision": "2026-01-15T17:22:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-18T07:27:35Z",
+      "date_enregistrement": "2026-01-18T07:27:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-15T17:34:08Z",
+        "date_fin": "2026-01-17T06:17:51Z",
+        "duree_traitement_sec": 132223,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-17T06:17:51Z",
+        "date_fin": "2026-01-17T17:35:02Z",
+        "duree_traitement_sec": 40631,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-17T17:35:02Z",
+        "date_fin": "2026-01-18T07:27:35Z",
+        "duree_traitement_sec": 49953,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-18T07:27:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-19T20:35:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 10.98,
+      "prix_unitaire_ht": 1284.46,
+      "montant_ligne_ht": 2798.58,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.51,
+      "prix_unitaire_ht": 667.98,
+      "montant_ligne_ht": 2560.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 5.43,
+      "prix_unitaire_ht": 93.12,
+      "montant_ligne_ht": 413.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 13.25,
+      "prix_unitaire_ht": 288.08,
+      "montant_ligne_ht": 729.78,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-18T01:17:08Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-18T05:17:08Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-15T22:17:08Z"
+    }
+  ]
+}

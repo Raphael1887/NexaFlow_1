@@ -1,0 +1,140 @@
+{
+  "_id": "c75c1557f41d4943a7469f40f94d0174",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14985",
+    "fac_key": "FAC-2025-14985--d88aa4b6f779",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-12T01:56:25Z",
+    "Montant_TTC": 19893.78,
+    "Montant_HT": 19893.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "285616105"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "993527998"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-12T02:52:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 814
+      },
+      {
+        "date_retour": "2025-08-12T03:51:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 807
+      }
+    ],
+    "date_derniere_decision": "2025-08-12T03:51:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-15T13:00:35Z",
+      "date_enregistrement": "2025-08-15T13:00:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-12T04:06:25Z",
+        "date_fin": "2025-08-13T19:19:54Z",
+        "duree_traitement_sec": 141209,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T19:19:54Z",
+        "date_fin": "2025-08-14T09:37:12Z",
+        "duree_traitement_sec": 51438,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-14T09:37:12Z",
+        "date_fin": "2025-08-15T13:00:35Z",
+        "duree_traitement_sec": 98603,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-15T13:00:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-16T23:52:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.7,
+      "prix_unitaire_ht": 3588.5,
+      "montant_ligne_ht": 11932.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.28,
+      "prix_unitaire_ht": 2040.8,
+      "montant_ligne_ht": 7961.37,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "PORTAIL"
+}

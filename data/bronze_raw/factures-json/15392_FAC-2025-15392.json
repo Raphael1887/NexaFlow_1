@@ -1,0 +1,119 @@
+{
+  "_id": "1d5eb7b7a56645759e645c2fa210e560",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15392",
+    "fac_key": "FAC-2025-15392--6434b09777c1",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-17T21:27:00Z",
+    "Montant_TTC": 7946.61,
+    "Montant_HT": 7532.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "265760224"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "574597455"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-17T21:50:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 826
+      },
+      {
+        "date_retour": "2025-02-18T00:24:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 396
+      },
+      {
+        "date_retour": "2025-02-18T00:31:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 25
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T00:31:00Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 8.96,
+      "prix_unitaire_ht": 1358.66,
+      "montant_ligne_ht": 2115.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.73,
+      "prix_unitaire_ht": 246.27,
+      "montant_ligne_ht": 286.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 3.18,
+      "prix_unitaire_ht": 904.96,
+      "montant_ligne_ht": 1943.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 16.99,
+      "prix_unitaire_ht": 1226.51,
+      "montant_ligne_ht": 3187.87,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-17T21:27:26Z",
+    "date_maj_technique": "2025-02-20T03:44:53Z",
+    "trace_id": "bc07fd00-e98d-41ce-9976-c4abef00b5b2",
+    "correlation_id": "88314354-48f7-4ca0-b580-337bd9c2ad78"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-02-17T21:27:00Z",
+    "updated_at": "2025-02-18T06:39:00Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 36406,
+    "depassement_sla": true,
+    "score_confiance": 0.822,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

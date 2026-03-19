@@ -1,0 +1,169 @@
+{
+  "_id": "0fb12bb2a6bf4ea28d971fcd24e8d1f2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03682",
+    "fac_key": "FAC-2025-03682--6223fc7ad04a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-27T02:25:31Z",
+    "Montant_TTC": 22348.95,
+    "Montant_HT": 20317.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "735265990"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "516279081"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-27T03:12:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 724
+      }
+    ],
+    "date_derniere_decision": "2025-09-27T03:12:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-28T16:16:38Z",
+      "date_enregistrement": "2025-09-28T16:16:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-27T03:35:31Z",
+        "date_fin": "2025-09-28T12:23:49Z",
+        "duree_traitement_sec": 118098,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-28T12:23:49Z",
+        "date_fin": "2025-09-28T16:16:38Z",
+        "duree_traitement_sec": 13969,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-28T16:16:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-29T01:08:26Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-71814"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 20.0,
+      "prix_unitaire_ht": 2086.12,
+      "montant_ligne_ht": 8869.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 5.98,
+      "prix_unitaire_ht": 2931.04,
+      "montant_ligne_ht": 6796.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.15,
+      "prix_unitaire_ht": 38.3,
+      "montant_ligne_ht": 80.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 12.54,
+      "prix_unitaire_ht": 766.25,
+      "montant_ligne_ht": 1122.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 17.27,
+      "prix_unitaire_ht": 1146.28,
+      "montant_ligne_ht": 3448.43,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-27T02:25:50Z",
+    "date_maj_technique": "2025-10-12T02:38:03Z",
+    "trace_id": "b847201b-0858-4b48-9689-2259be7ff783",
+    "correlation_id": "389415f3-a9a5-4b1f-9bc9-e999aa0e49db"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-27T02:25:31Z",
+    "updated_at": "2025-10-04T05:28:31Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 2086010,
+    "depassement_sla": false,
+    "score_confiance": 0.548,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

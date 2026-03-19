@@ -1,0 +1,186 @@
+{
+  "_id": "d6864df6ef33447aa7a548c54cdb41fb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12575",
+    "fac_key": "FAC-2025-12575--43abd1fc8f20",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-09T08:54:05Z",
+    "Montant_TTC": 24707.2,
+    "Montant_HT": 23419.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "935962874"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "470621146"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-09T09:10:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 862
+      }
+    ],
+    "date_derniere_decision": "2025-05-09T09:10:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-10T13:42:11Z",
+      "date_enregistrement": "2025-05-10T13:42:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-09T09:23:05Z",
+        "date_fin": "2025-05-10T00:13:07Z",
+        "duree_traitement_sec": 53402,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-10T00:13:07Z",
+        "date_fin": "2025-05-10T02:02:21Z",
+        "duree_traitement_sec": 6554,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-10T02:02:21Z",
+        "date_fin": "2025-05-10T13:42:11Z",
+        "duree_traitement_sec": 41990,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-10T13:42:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-12T14:09:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.5,
+      "prix_unitaire_ht": 10405.48,
+      "montant_ligne_ht": 23419.15,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-05-09T08:54:05Z",
+    "updated_at": "2025-05-15T18:23:05Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8641.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3753506,
+      "checksum": "15188c9dfc5f4984943804e2c38c2b72"
+    },
+    {
+      "nom_fichier": "piece_2_6392.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3534662,
+      "checksum": "a3052b2edd6b4f38881517d0b734f2d0"
+    },
+    {
+      "nom_fichier": "piece_3_6652.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 437746,
+      "checksum": "d6106001820d4a07b4b2d60bf57835f1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2330625,
+    "depassement_sla": true,
+    "score_confiance": 0.816,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-12T01:54:05Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-11T21:54:05Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-10T15:54:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-943",
+    "contrat_ref": "CTR-137138",
+    "commande_ref": "CMD-541565"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

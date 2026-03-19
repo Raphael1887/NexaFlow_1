@@ -1,0 +1,114 @@
+{
+  "_id": "7755a0b03e6c407dad26b506e8706210",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03814",
+    "fac_key": "FAC-2026-03814--8c7352d7d095",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-07T06:46:25Z",
+    "Montant_TTC": 4372.84,
+    "Montant_HT": 4372.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "108815822"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "554730868"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T07:11:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 12
+      },
+      {
+        "date_retour": "2026-03-07T08:01:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 888
+      },
+      {
+        "date_retour": "2026-03-07T09:05:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 714
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T09:05:25Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.9,
+      "prix_unitaire_ht": 2125.07,
+      "montant_ligne_ht": 2400.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 17.78,
+      "montant_ligne_ht": 88.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.24,
+      "prix_unitaire_ht": 1342.92,
+      "montant_ligne_ht": 1884.4,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-03-07T06:46:29Z",
+    "date_maj_technique": "2026-03-11T09:15:42Z",
+    "trace_id": "6c2e954e-17be-4518-b3aa-b9ce8035afa9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2278003,
+    "depassement_sla": true,
+    "score_confiance": 0.603,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "228cf4e067bf45cc8342166697f97a94",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06776",
+    "fac_key": "FAC-2025-06776--f00ba88a40b1",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-18T18:34:08Z",
+    "Montant_TTC": 21692.66,
+    "Montant_HT": 19720.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "841934928"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-18T19:27:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 378
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T19:27:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-22T11:52:52Z",
+      "date_enregistrement": "2025-02-22T11:52:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-18T19:46:08Z",
+        "date_fin": "2025-02-19T13:14:05Z",
+        "duree_traitement_sec": 62877,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-19T13:14:05Z",
+        "date_fin": "2025-02-21T10:46:55Z",
+        "duree_traitement_sec": 163970,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-21T10:46:55Z",
+        "date_fin": "2025-02-22T11:52:52Z",
+        "duree_traitement_sec": 90357,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-22T11:52:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-23T01:58:35Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.87,
+      "prix_unitaire_ht": 1157.05,
+      "montant_ligne_ht": 4820.88,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.75,
+      "prix_unitaire_ht": 4818.26,
+      "montant_ligne_ht": 9317.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.56,
+      "prix_unitaire_ht": 247.6,
+      "montant_ligne_ht": 778.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.93,
+      "prix_unitaire_ht": 685.91,
+      "montant_ligne_ht": 2040.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 16.51,
+      "prix_unitaire_ht": 751.62,
+      "montant_ligne_ht": 2762.48,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-20T08:34:08Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-19T16:34:08Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-21T16:34:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

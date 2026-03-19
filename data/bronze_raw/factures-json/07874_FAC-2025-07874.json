@@ -1,0 +1,151 @@
+{
+  "_id": "17339f62b67c46bd80ad6a126464f68a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07874",
+    "fac_key": "FAC-2025-07874--d4c1ee659e6f",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-12T20:39:46Z",
+    "Montant_TTC": 24519.31,
+    "Montant_HT": 22290.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "644696562"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "924812639"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-12T21:27:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 108
+      }
+    ],
+    "date_derniere_decision": "2025-05-12T21:27:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-15T15:39:21Z",
+      "date_enregistrement": "2025-05-15T15:39:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-12T21:43:46Z",
+        "date_fin": "2025-05-13T22:39:35Z",
+        "duree_traitement_sec": 89749,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-13T22:39:35Z",
+        "date_fin": "2025-05-15T05:54:54Z",
+        "duree_traitement_sec": 112519,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-15T05:54:54Z",
+        "date_fin": "2025-05-15T15:39:21Z",
+        "duree_traitement_sec": 35067,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-15T15:39:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-17T22:53:48Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.43,
+      "prix_unitaire_ht": 3632.29,
+      "montant_ligne_ht": 14788.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.35,
+      "prix_unitaire_ht": 1589.82,
+      "montant_ligne_ht": 7502.19,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-12T20:40:16Z",
+    "date_maj_technique": "2025-06-01T13:46:22Z",
+    "trace_id": "44933585-e041-4565-bcd8-1dbda0bfbf7c",
+    "correlation_id": "5277c03b-f407-4cb7-b79e-25aecd5ea73e"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-12T20:39:46Z",
+    "updated_at": "2025-05-18T21:14:46Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 340180,
+    "depassement_sla": true,
+    "score_confiance": 0.649,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-13T08:39:46Z"
+    }
+  ]
+}

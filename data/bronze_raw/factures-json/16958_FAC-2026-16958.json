@@ -1,0 +1,169 @@
+{
+  "_id": "329ac6d3f4ee43de91f9666338b91ba6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-16958",
+    "fac_key": "FAC-2026-16958--02ea68bc5d8e",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-11T15:29:55Z",
+    "Montant_TTC": 22504.36,
+    "Montant_HT": 20458.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "741798692"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "591489546"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T16:06:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 399
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T16:06:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-16T00:46:08Z",
+      "date_enregistrement": "2026-01-16T00:46:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T16:35:55Z",
+        "date_fin": "2026-01-13T01:30:35Z",
+        "duree_traitement_sec": 118480,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-13T01:30:35Z",
+        "date_fin": "2026-01-15T01:08:55Z",
+        "duree_traitement_sec": 171500,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-15T01:08:55Z",
+        "date_fin": "2026-01-16T00:46:08Z",
+        "duree_traitement_sec": 85033,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-16T00:46:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-18T04:46:30Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.26,
+      "prix_unitaire_ht": 2329.88,
+      "montant_ligne_ht": 10633.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 13.52,
+      "prix_unitaire_ht": 241.76,
+      "montant_ligne_ht": 840.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.1,
+      "prix_unitaire_ht": 175.86,
+      "montant_ligne_ht": 822.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.08,
+      "prix_unitaire_ht": 1648.65,
+      "montant_ligne_ht": 8161.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-11T15:29:55Z",
+    "updated_at": "2026-01-16T16:44:55Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-14T06:29:55Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-14T14:29:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE"
+}

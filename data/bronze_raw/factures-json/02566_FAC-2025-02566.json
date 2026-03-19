@@ -1,0 +1,168 @@
+{
+  "_id": "8ed309a1cefa4e1f8e04f3fe45856675",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02566",
+    "fac_key": "FAC-2025-02566--d1cf32dc51e7",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-11T00:18:39Z",
+    "Montant_TTC": 26740.0,
+    "Montant_HT": 24309.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "623764565"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "216207497"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T01:00:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 738
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T01:00:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-13T16:04:55Z",
+      "date_enregistrement": "2025-03-13T16:04:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T01:30:39Z",
+        "date_fin": "2025-03-11T08:26:44Z",
+        "duree_traitement_sec": 24965,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-11T08:26:44Z",
+        "date_fin": "2025-03-12T09:30:35Z",
+        "duree_traitement_sec": 90231,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-12T09:30:35Z",
+        "date_fin": "2025-03-13T16:04:55Z",
+        "duree_traitement_sec": 110060,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-13T16:04:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-16T06:04:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.43,
+      "prix_unitaire_ht": 4609.56,
+      "montant_ligne_ht": 8394.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.45,
+      "prix_unitaire_ht": 5471.73,
+      "montant_ligne_ht": 15914.92,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-11T00:19:01Z",
+    "date_maj_technique": "2025-03-28T13:35:48Z",
+    "trace_id": "2aba8347-0d06-4585-9f89-ce2aadc89fc6",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7682.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2291490,
+      "checksum": "894060cefa6f4b11849c2435e4a7f035"
+    },
+    {
+      "nom_fichier": "piece_2_5926.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1207699,
+      "checksum": "b9b98e678edc42c59db6d26218f8d996"
+    },
+    {
+      "nom_fichier": "piece_3_3964.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3916218,
+      "checksum": "6c019c2f868c4be8a40dc5dcf82b64eb"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 391567,
+    "depassement_sla": false,
+    "score_confiance": 0.523,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-794",
+    "contrat_ref": "CTR-311779",
+    "commande_ref": "CMD-869248"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

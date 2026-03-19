@@ -1,0 +1,110 @@
+{
+  "_id": "e79abc8577b84861a6c4c44277b4e1dd",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13241",
+    "fac_key": "FAC-2025-13241--5b44c90988b0",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-25T00:24:58Z",
+    "Montant_TTC": 14279.66,
+    "Montant_HT": 12981.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "242813636"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "694286854"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-25T01:15:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 382
+      },
+      {
+        "date_retour": "2025-04-25T02:05:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 536
+      },
+      {
+        "date_retour": "2025-04-25T03:49:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 131
+      }
+    ],
+    "date_derniere_decision": "2025-04-25T03:49:58Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.51,
+      "prix_unitaire_ht": 10460.02,
+      "montant_ligne_ht": 12981.51,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-25T00:25:25Z",
+    "date_maj_technique": "2025-05-03T21:37:10Z",
+    "trace_id": "6092d67b-9e87-4805-ae9c-9dd2d1a5eb44",
+    "correlation_id": "474d390c-a3ae-4191-8e1d-ecf8ee46cb3d"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2404124,
+    "depassement_sla": true,
+    "score_confiance": 0.563,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-972",
+    "contrat_ref": "CTR-301163",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

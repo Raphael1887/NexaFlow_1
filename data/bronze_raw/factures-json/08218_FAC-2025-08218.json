@@ -1,0 +1,165 @@
+{
+  "_id": "761fa798ba4d482ba587ebd92245222a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08218",
+    "fac_key": "FAC-2025-08218--df076112a303",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-02T03:17:02Z",
+    "Montant_TTC": 7474.55,
+    "Montant_HT": 7474.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "769114357"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "936814778"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T04:13:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 130
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T04:13:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-03T23:07:46Z",
+      "date_enregistrement": "2025-03-03T23:07:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-02T04:20:02Z",
+        "date_fin": "2025-03-02T23:43:59Z",
+        "duree_traitement_sec": 69837,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-02T23:43:59Z",
+        "date_fin": "2025-03-03T13:59:13Z",
+        "duree_traitement_sec": 51314,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-03T13:59:13Z",
+        "date_fin": "2025-03-03T23:07:46Z",
+        "duree_traitement_sec": 32913,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-03T23:07:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-06T07:55:19Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.62,
+      "prix_unitaire_ht": 1168.47,
+      "montant_ligne_ht": 4085.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.93,
+      "prix_unitaire_ht": 330.18,
+      "montant_ligne_ht": 357.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.29,
+      "prix_unitaire_ht": 274.75,
+      "montant_ligne_ht": 1070.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 16.16,
+      "prix_unitaire_ht": 326.27,
+      "montant_ligne_ht": 975.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 15.61,
+      "prix_unitaire_ht": 327.78,
+      "montant_ligne_ht": 985.44,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-02T03:17:28Z",
+    "date_maj_technique": "2025-03-22T09:09:48Z",
+    "trace_id": "a471fa84-f4ec-414c-b6dc-f3845543c723",
+    "correlation_id": "bf450b07-380f-485a-88c4-abbff1b14c49"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-810",
+    "contrat_ref": "CTR-103041",
+    "commande_ref": "CMD-147916"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

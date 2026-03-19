@@ -1,0 +1,176 @@
+{
+  "_id": "0bc55e921dea4f6892ae3d1a6dc66261",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08712",
+    "fac_key": "FAC-2025-08712--961a6a0532e1",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-05T05:17:52Z",
+    "Montant_TTC": 8998.13,
+    "Montant_HT": 7498.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "934871372"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "471431106"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-05T05:18:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 794
+      },
+      {
+        "date_retour": "2025-10-05T07:28:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 261
+      },
+      {
+        "date_retour": "2025-10-05T08:55:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 478
+      }
+    ],
+    "date_derniere_decision": "2025-10-05T08:55:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-07T18:44:30Z",
+      "date_enregistrement": "2025-10-07T18:44:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-05T09:14:52Z",
+        "date_fin": "2025-10-06T04:47:56Z",
+        "duree_traitement_sec": 70384,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-06T04:47:56Z",
+        "date_fin": "2025-10-07T18:44:30Z",
+        "duree_traitement_sec": 136594,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-07T18:44:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-09T09:46:32Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.72,
+      "prix_unitaire_ht": 831.05,
+      "montant_ligne_ht": 2664.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 1001.68,
+      "montant_ligne_ht": 3019.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.98,
+      "prix_unitaire_ht": 1105.94,
+      "montant_ligne_ht": 1815.1,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-05T05:17:56Z",
+    "date_maj_technique": "2025-10-24T20:36:44Z",
+    "trace_id": "21f1e8be-973a-4002-8e0a-ba5e11a745a1",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-05T05:17:52Z",
+    "updated_at": "2025-10-08T10:50:52Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-06T18:17:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-07T12:17:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-07T00:17:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE"
+}

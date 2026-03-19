@@ -1,0 +1,109 @@
+{
+  "_id": "f97e3a4378514b65819f51a29e7eaf23",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19047",
+    "fac_key": "FAC-2025-19047--7e89b52aaf47",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-28T13:40:29Z",
+    "Montant_TTC": 666.03,
+    "Montant_HT": 605.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "104000698"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "195089171"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-28T13:52:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 336
+      },
+      {
+        "date_retour": "2025-02-28T14:35:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 318
+      },
+      {
+        "date_retour": "2025-02-28T16:52:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 510
+      }
+    ],
+    "date_derniere_decision": "2025-02-28T16:52:29Z"
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-28T13:40:55Z",
+    "date_maj_technique": "2025-03-01T17:35:43Z",
+    "trace_id": "9144016a-d3f2-4caa-a8bb-6829b9aded20",
+    "correlation_id": "bd8b9c02-13f3-4b0c-b69e-d8e8668f3655"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-02-28T13:40:29Z",
+    "updated_at": "2025-03-05T13:43:29Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-02T20:40:29Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-01T10:40:29Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-01T11:40:29Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

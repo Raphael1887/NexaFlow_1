@@ -1,0 +1,109 @@
+{
+  "_id": "2c306db6f0d949d7921dd4694370bb95",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01699",
+    "fac_key": "FAC-2025-01699--0aced4dd75cc",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-25T07:20:51Z",
+    "Montant_TTC": 15636.75,
+    "Montant_HT": 15636.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "107508604"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "886128398"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-25T07:56:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 88
+      },
+      {
+        "date_retour": "2025-06-25T08:29:51Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 249
+      },
+      {
+        "date_retour": "2025-06-25T09:37:51Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 299
+      }
+    ],
+    "date_derniere_decision": "2025-06-25T09:37:51Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.67,
+      "prix_unitaire_ht": 3169.02,
+      "montant_ligne_ht": 15636.75,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5195.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2775782,
+      "checksum": "f92bfaff5c494fcd91102a149bc4d702"
+    },
+    {
+      "nom_fichier": "piece_2_6348.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1524436,
+      "checksum": "883037a01e72446d81e51502a9dabe06"
+    },
+    {
+      "nom_fichier": "piece_3_6096.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2520170,
+      "checksum": "cd6e08f9283c4e1db93a7081bb922f48"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2169966,
+    "depassement_sla": true,
+    "score_confiance": 0.536,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-376",
+    "contrat_ref": "CTR-877452",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

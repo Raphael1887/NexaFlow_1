@@ -1,0 +1,147 @@
+{
+  "_id": "acfdf1c2dffa4672ab3656a01a3e0574",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01059",
+    "fac_key": "FAC-2025-01059--ed0bba24d667",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-20T10:35:44Z",
+    "Montant_TTC": 1377.89,
+    "Montant_HT": 1377.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "470348993"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "649928982"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-20T11:25:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 302
+      }
+    ],
+    "date_derniere_decision": "2025-03-20T11:25:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T17:22:56Z",
+      "date_enregistrement": "2025-03-23T17:23:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-20T11:42:44Z",
+        "date_fin": "2025-03-21T16:34:18Z",
+        "duree_traitement_sec": 103894,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-21T16:34:18Z",
+        "date_fin": "2025-03-23T10:17:48Z",
+        "duree_traitement_sec": 150210,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-23T10:17:48Z",
+        "date_fin": "2025-03-23T17:22:56Z",
+        "duree_traitement_sec": 25508,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T17:22:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-24T17:27:05Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.39,
+      "prix_unitaire_ht": 480.41,
+      "montant_ligne_ht": 1377.89,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-20T10:35:56Z",
+    "date_maj_technique": "2025-04-04T23:07:32Z",
+    "trace_id": "042b1ae0-34c6-4405-ae95-cdb07b2cc073",
+    "correlation_id": "b20e332c-b234-440f-9cf5-0206484398fe"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-03-20T10:35:44Z",
+    "updated_at": "2025-03-21T12:52:44Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 456018,
+    "depassement_sla": false,
+    "score_confiance": 0.541,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-22T06:35:44Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-22T18:35:44Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-21T01:35:44Z"
+    }
+  ]
+}

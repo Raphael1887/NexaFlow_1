@@ -1,0 +1,97 @@
+{
+  "_id": "054d1a54d0e245f991b6dbbddf103e55",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08787",
+    "fac_key": "FAC-2025-08787--6bcf667152aa",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-13T04:41:44Z",
+    "Montant_TTC": 2832.53,
+    "Montant_HT": 2575.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "379903237"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "266846080"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-13T05:15:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 511
+      }
+    ],
+    "date_derniere_decision": "2025-08-13T05:15:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-15T12:03:40Z",
+      "date_enregistrement": "2025-08-15T12:03:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-13T05:18:44Z",
+        "date_fin": "2025-08-14T21:00:36Z",
+        "duree_traitement_sec": 142912,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-14T21:00:36Z",
+        "date_fin": "2025-08-15T12:03:40Z",
+        "duree_traitement_sec": 54184,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-15T12:03:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-17T19:16:11Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-63407"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "source": "GED"
+}

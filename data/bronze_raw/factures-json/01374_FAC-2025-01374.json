@@ -1,0 +1,159 @@
+{
+  "_id": "5d6f69b768d1485fb0fc3463fbd1817a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01374",
+    "fac_key": "FAC-2025-01374--71a13b04f44e",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-21T02:04:05Z",
+    "Montant_TTC": 22353.2,
+    "Montant_HT": 22353.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "394061648"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "874315772"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-21T02:13:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 780
+      }
+    ],
+    "date_derniere_decision": "2025-03-21T02:13:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-25T03:18:22Z",
+      "date_enregistrement": "2025-03-25T03:18:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-21T02:15:05Z",
+        "date_fin": "2025-03-22T07:41:53Z",
+        "duree_traitement_sec": 106008,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-22T07:41:53Z",
+        "date_fin": "2025-03-24T02:58:52Z",
+        "duree_traitement_sec": 155819,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-24T02:58:52Z",
+        "date_fin": "2025-03-25T03:18:22Z",
+        "duree_traitement_sec": 87570,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-25T03:18:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-27T00:15:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.31,
+      "prix_unitaire_ht": 1234.94,
+      "montant_ligne_ht": 6059.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.7,
+      "prix_unitaire_ht": 2935.4,
+      "montant_ligne_ht": 8598.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.59,
+      "prix_unitaire_ht": 590.63,
+      "montant_ligne_ht": 2584.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 19.96,
+      "prix_unitaire_ht": 447.72,
+      "montant_ligne_ht": 1742.55,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 19.51,
+      "prix_unitaire_ht": 2172.76,
+      "montant_ligne_ht": 3368.47,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2100120,
+    "depassement_sla": true,
+    "score_confiance": 0.698,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

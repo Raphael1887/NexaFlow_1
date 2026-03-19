@@ -1,0 +1,155 @@
+{
+  "_id": "600a17139c4449fdaf0875f23ec3e755",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01195",
+    "fac_key": "FAC-2025-01195--5f554e437c24",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-04T12:43:53Z",
+    "Montant_TTC": 20892.94,
+    "Montant_HT": 17410.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "922604217"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "014861271"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-04T13:34:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 619
+      }
+    ],
+    "date_derniere_decision": "2025-08-04T13:34:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-05T16:00:18Z",
+      "date_enregistrement": "2025-08-05T16:00:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-04T13:48:53Z",
+        "date_fin": "2025-08-04T18:58:30Z",
+        "duree_traitement_sec": 18577,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-04T18:58:30Z",
+        "date_fin": "2025-08-05T00:59:25Z",
+        "duree_traitement_sec": 21655,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-05T00:59:25Z",
+        "date_fin": "2025-08-05T16:00:18Z",
+        "duree_traitement_sec": 54053,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-05T16:00:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-08T08:08:59Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.79,
+      "prix_unitaire_ht": 1624.81,
+      "montant_ligne_ht": 7293.07,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.59,
+      "prix_unitaire_ht": 50.86,
+      "montant_ligne_ht": 61.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.7,
+      "prix_unitaire_ht": 1107.87,
+      "montant_ligne_ht": 5174.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 7.74,
+      "prix_unitaire_ht": 3701.49,
+      "montant_ligne_ht": 4881.68,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-04T12:44:12Z",
+    "date_maj_technique": "2025-08-22T15:22:07Z",
+    "trace_id": "ef055a82-0194-4617-a28d-f2fb3180d3e9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

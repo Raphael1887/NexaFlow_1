@@ -1,0 +1,142 @@
+{
+  "_id": "96631141af9e4b0889bd331754565ddf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-19977",
+    "fac_key": "FAC-2026-19977--f231b35b48c1",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-05T19:27:39Z",
+    "Montant_TTC": 22233.78,
+    "Montant_HT": 18528.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "279787927"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "822758624"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-05T20:00:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 802
+      }
+    ],
+    "date_derniere_decision": "2026-01-05T20:00:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-09T07:50:28Z",
+      "date_enregistrement": "2026-01-09T07:50:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-05T20:14:39Z",
+        "date_fin": "2026-01-07T12:16:13Z",
+        "duree_traitement_sec": 144094,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-07T12:16:13Z",
+        "date_fin": "2026-01-09T01:08:11Z",
+        "duree_traitement_sec": 132718,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-09T01:08:11Z",
+        "date_fin": "2026-01-09T07:50:28Z",
+        "duree_traitement_sec": 24137,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-09T07:50:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-11T04:44:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 8521.71,
+      "montant_ligne_ht": 11514.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.29,
+      "prix_unitaire_ht": 238.79,
+      "montant_ligne_ht": 635.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 12.2,
+      "prix_unitaire_ht": 833.94,
+      "montant_ligne_ht": 3965.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.07,
+      "prix_unitaire_ht": 635.99,
+      "montant_ligne_ht": 2412.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-06T00:27:39Z"
+    }
+  ]
+}

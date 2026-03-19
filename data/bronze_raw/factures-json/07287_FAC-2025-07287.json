@@ -1,0 +1,185 @@
+{
+  "_id": "b276bf73e08d4d409aff713760045ffe",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07287",
+    "fac_key": "FAC-2025-07287--85bcdc69dec4",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-26T13:07:40Z",
+    "Montant_TTC": 12217.5,
+    "Montant_HT": 10181.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "913109895"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-26T13:25:40Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 807
+      },
+      {
+        "date_retour": "2025-02-26T15:28:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 22
+      }
+    ],
+    "date_derniere_decision": "2025-02-26T15:28:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-28T00:28:33Z",
+      "date_enregistrement": "2025-02-28T00:28:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-26T15:54:40Z",
+        "date_fin": "2025-02-26T17:52:00Z",
+        "duree_traitement_sec": 7040,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-26T17:52:00Z",
+        "date_fin": "2025-02-28T00:28:33Z",
+        "duree_traitement_sec": 110193,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-28T00:28:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-02T13:31:22Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 696.05,
+      "montant_ligne_ht": 3102.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.45,
+      "prix_unitaire_ht": 2438.7,
+      "montant_ligne_ht": 3289.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.33,
+      "prix_unitaire_ht": 419.43,
+      "montant_ligne_ht": 1406.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.24,
+      "prix_unitaire_ht": 1509.68,
+      "montant_ligne_ht": 2382.52,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-26T13:07:58Z",
+    "date_maj_technique": "2025-03-05T01:13:53Z",
+    "trace_id": "6d41816c-7a06-426c-aa68-6e613b9024df",
+    "correlation_id": "b4cf6cc2-79c7-408b-a803-8bf07707b624"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6451.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 778561,
+      "checksum": "99ef6355137c4a1ca03824645e67981e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 328050,
+    "depassement_sla": false,
+    "score_confiance": 0.562,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-28T19:07:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-01T08:07:40Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-536",
+    "contrat_ref": "CTR-229223",
+    "commande_ref": "CMD-657154"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

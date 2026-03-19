@@ -1,0 +1,193 @@
+{
+  "_id": "31ff66eb56134082a45578004349b54b",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-11615",
+    "fac_key": "FAC-2025-11615--523db888c4bf",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-13T00:24:56Z",
+    "Montant_TTC": 20831.32,
+    "Montant_HT": 19745.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "329717112"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "333762501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-13T01:17:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 166
+      }
+    ],
+    "date_derniere_decision": "2025-08-13T01:17:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-14T13:21:57Z",
+      "date_enregistrement": "2025-08-14T13:21:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-13T01:19:56Z",
+        "date_fin": "2025-08-13T13:09:12Z",
+        "duree_traitement_sec": 42556,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T13:09:12Z",
+        "date_fin": "2025-08-14T13:21:57Z",
+        "duree_traitement_sec": 87165,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-14T13:21:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-16T07:05:35Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.69,
+      "prix_unitaire_ht": 1252.53,
+      "montant_ligne_ht": 3760.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.02,
+      "prix_unitaire_ht": 129.3,
+      "montant_ligne_ht": 469.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.18,
+      "prix_unitaire_ht": 531.46,
+      "montant_ligne_ht": 2129.64,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.17,
+      "prix_unitaire_ht": 1235.74,
+      "montant_ligne_ht": 5915.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 16.26,
+      "prix_unitaire_ht": 29.03,
+      "montant_ligne_ht": 63.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 13.73,
+      "prix_unitaire_ht": 1755.55,
+      "montant_ligne_ht": 7406.89,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-13T00:25:21Z",
+    "date_maj_technique": "2025-08-28T07:18:27Z",
+    "trace_id": "401f71b0-6f65-4eb1-b84a-4dafc713adbe",
+    "correlation_id": "aa9515d4-ccba-494f-b08e-907b882f1611"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1002343,
+    "depassement_sla": true,
+    "score_confiance": 0.963,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-15T04:24:56Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-15T01:24:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-15T13:24:56Z"
+    }
+  ],
+  "fac_id": "FAC-2025-11615",
+  "fac_key": "FAC-2025-11615--523db888c4bf",
+  "fac_type": "P2P",
+  "fac_emet": "NEXA",
+  "fac_nom": "Facture télécom entreprise",
+  "fac_assu": true,
+  "fac_sdate": "2025-08-13T00:24:56Z",
+  "montant_ttc": 20831.32,
+  "montant_ht": 19745.33,
+  "emetteur_nom": "Luna Digital",
+  "emetteur_siren": "329717112",
+  "recepteur_nom": "Nova Logistics",
+  "recepteur_siren": "333762501"
+}

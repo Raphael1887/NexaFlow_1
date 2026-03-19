@@ -1,0 +1,151 @@
+{
+  "_id": "924c742ac09543768c4ac64e76753e55",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16302",
+    "fac_key": "FAC-2025-16302--5850c1407419",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-27T21:23:35Z",
+    "Montant_TTC": 11381.78,
+    "Montant_HT": 10347.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "917828299"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-27T22:15:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 162
+      }
+    ],
+    "date_derniere_decision": "2025-03-27T22:15:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-01T01:30:50Z",
+      "date_enregistrement": "2025-04-01T01:30:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-27T22:24:35Z",
+        "date_fin": "2025-03-29T12:12:59Z",
+        "duree_traitement_sec": 136104,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-29T12:12:59Z",
+        "date_fin": "2025-03-30T22:58:04Z",
+        "duree_traitement_sec": 125105,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-30T22:58:04Z",
+        "date_fin": "2025-04-01T01:30:50Z",
+        "duree_traitement_sec": 95566,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-01T01:30:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-03T00:15:55Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.61,
+      "prix_unitaire_ht": 2112.01,
+      "montant_ligne_ht": 5143.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 2455.45,
+      "montant_ligne_ht": 2522.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 11.82,
+      "prix_unitaire_ht": 876.04,
+      "montant_ligne_ht": 1632.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 1.26,
+      "prix_unitaire_ht": 392.22,
+      "montant_ligne_ht": 1048.46,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 733427,
+    "depassement_sla": false,
+    "score_confiance": 0.614,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

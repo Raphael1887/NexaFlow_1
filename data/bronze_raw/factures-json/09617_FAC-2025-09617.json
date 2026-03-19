@@ -1,0 +1,163 @@
+{
+  "_id": "0f1278e45f194ca598567e3dddde0e54",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09617",
+    "fac_key": "FAC-2025-09617--a95cd6c3ee9d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-04T06:29:54Z",
+    "Montant_TTC": 15585.45,
+    "Montant_HT": 14168.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "133825678"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "677728571"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-04T06:30:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 773
+      }
+    ],
+    "date_derniere_decision": "2025-06-04T06:30:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-07T16:28:53Z",
+      "date_enregistrement": "2025-06-07T16:28:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-04T06:50:54Z",
+        "date_fin": "2025-06-06T03:11:22Z",
+        "duree_traitement_sec": 159628,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T03:11:22Z",
+        "date_fin": "2025-06-07T16:28:53Z",
+        "duree_traitement_sec": 134251,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-07T16:28:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-09T17:22:00Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 16.11,
+      "prix_unitaire_ht": 5041.06,
+      "montant_ligne_ht": 9517.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 15.15,
+      "prix_unitaire_ht": 2160.96,
+      "montant_ligne_ht": 3015.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.47,
+      "prix_unitaire_ht": 661.15,
+      "montant_ligne_ht": 1636.25,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-06-04T06:29:54Z",
+    "updated_at": "2025-06-06T11:34:54Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8752.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 89178,
+      "checksum": "855083b3872641139fd56c3864b3c766"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-05T14:29:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-05T03:29:54Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-06T01:29:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

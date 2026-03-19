@@ -1,0 +1,113 @@
+{
+  "_id": "d7ea5b2036c04ddcb0c6611b1a88468b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02978",
+    "fac_key": "FAC-2025-02978--24358e313fe9",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-14T01:17:19Z",
+    "Montant_TTC": 32.84,
+    "Montant_HT": 27.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "759921700"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "912763088"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-14T01:26:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 368
+      },
+      {
+        "date_retour": "2025-03-14T03:31:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 551
+      }
+    ],
+    "date_derniere_decision": "2025-03-14T03:31:19Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.05,
+      "prix_unitaire_ht": 2.93,
+      "montant_ligne_ht": 12.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.55,
+      "prix_unitaire_ht": 6.54,
+      "montant_ligne_ht": 15.24,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-14T01:17:34Z",
+    "date_maj_technique": "2025-04-01T19:10:23Z",
+    "trace_id": "c88a4e81-e455-4d17-b132-1801df2356f1",
+    "correlation_id": "cb5b02fd-95b0-4ad9-b803-be24d79b197e"
+  },
+  "kpi": {
+    "delai_total_sec": 2248630,
+    "depassement_sla": true,
+    "score_confiance": 0.694,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-14T22:17:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-16T19:17:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-15T10:17:19Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-697",
+    "contrat_ref": "CTR-593909",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

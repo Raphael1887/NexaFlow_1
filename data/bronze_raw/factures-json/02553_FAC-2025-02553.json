@@ -1,0 +1,98 @@
+{
+  "_id": "0e5500bc24414d13afabb74bf28e89fd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02553",
+    "fac_key": "FAC-2025-02553--b7c3ca0c28b7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-18T13:42:34Z",
+    "Montant_TTC": 22945.7,
+    "Montant_HT": 19121.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "087273513"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "116515823"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-18T14:28:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 675
+      },
+      {
+        "date_retour": "2025-03-18T15:01:34Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 393
+      },
+      {
+        "date_retour": "2025-03-18T17:43:34Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 229
+      }
+    ],
+    "date_derniere_decision": "2025-03-18T17:43:34Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-18T13:43:03Z",
+    "date_maj_technique": "2025-03-26T23:11:51Z",
+    "trace_id": "873876ea-5ebb-4ca2-9c85-d91ba7c9066d",
+    "correlation_id": "a0a77691-b39f-4089-a673-3a2c953883ff"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-18T13:42:34Z",
+    "updated_at": "2025-03-24T18:29:34Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-20T13:42:34Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-18T20:42:34Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-18T17:42:34Z"
+    }
+  ]
+}

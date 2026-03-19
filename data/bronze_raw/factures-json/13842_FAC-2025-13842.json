@@ -1,0 +1,140 @@
+{
+  "_id": "314db1818d1d484e848bcd3e19f20402",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13842",
+    "fac_key": "FAC-2025-13842--32e88cd9be00",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-31T15:31:40Z",
+    "Montant_TTC": 11580.89,
+    "Montant_HT": 9650.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "696326606"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "654851206"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-31T16:02:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 751
+      }
+    ],
+    "date_derniere_decision": "2025-08-31T16:02:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-01T19:37:00Z",
+      "date_enregistrement": "2025-09-01T19:37:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-31T16:04:40Z",
+        "date_fin": "2025-09-01T09:05:37Z",
+        "duree_traitement_sec": 61257,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-01T09:05:37Z",
+        "date_fin": "2025-09-01T12:26:44Z",
+        "duree_traitement_sec": 12067,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-01T12:26:44Z",
+        "date_fin": "2025-09-01T19:37:00Z",
+        "duree_traitement_sec": 25816,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-01T19:37:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-03T11:59:41Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 16.25,
+      "prix_unitaire_ht": 2553.48,
+      "montant_ligne_ht": 9650.74,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-31T15:32:08Z",
+    "date_maj_technique": "2025-09-04T15:22:32Z",
+    "trace_id": "1d24ed90-88b8-498b-b7f1-c7ea8b1b2184",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 910441,
+    "depassement_sla": false,
+    "score_confiance": 0.792,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-13842"
+}

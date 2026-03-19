@@ -1,0 +1,149 @@
+{
+  "_id": "7fe71aa45131494e9f82334d491d948c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13517",
+    "fac_key": "FAC-2026-13517--39205f1ae5a2",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-17T06:22:11Z",
+    "Montant_TTC": 12625.42,
+    "Montant_HT": 11477.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "043672118"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "377728449"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-17T06:51:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 177
+      }
+    ],
+    "date_derniere_decision": "2026-01-17T06:51:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-17T14:05:02Z",
+      "date_enregistrement": "2026-01-17T14:05:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-17T07:16:11Z",
+        "date_fin": "2026-01-17T08:03:05Z",
+        "duree_traitement_sec": 2814,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-17T08:03:05Z",
+        "date_fin": "2026-01-17T13:16:31Z",
+        "duree_traitement_sec": 18806,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-17T13:16:31Z",
+        "date_fin": "2026-01-17T14:05:02Z",
+        "duree_traitement_sec": 2911,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-17T14:05:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-18T16:11:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.74,
+      "prix_unitaire_ht": 1552.91,
+      "montant_ligne_ht": 3574.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.73,
+      "prix_unitaire_ht": 84.57,
+      "montant_ligne_ht": 129.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.36,
+      "prix_unitaire_ht": 63.09,
+      "montant_ligne_ht": 267.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 4.85,
+      "prix_unitaire_ht": 1571.69,
+      "montant_ligne_ht": 2852.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 15.7,
+      "prix_unitaire_ht": 1618.77,
+      "montant_ligne_ht": 4654.07,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-17T06:22:11Z",
+    "updated_at": "2026-01-26T11:37:11Z",
+    "events_count": 7
+  }
+}

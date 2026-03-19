@@ -1,0 +1,145 @@
+{
+  "_id": "75a17689dfa34e03b7494def4d6255f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05975",
+    "fac_key": "FAC-2026-05975--3f55db549f93",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-11T11:54:45Z",
+    "Montant_TTC": 1957.58,
+    "Montant_HT": 1855.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "786456277"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "919200592"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-11T12:07:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 324
+      }
+    ],
+    "date_derniere_decision": "2026-02-11T12:07:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-13T14:02:56Z",
+      "date_enregistrement": "2026-02-13T14:02:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-11T12:19:45Z",
+        "date_fin": "2026-02-12T04:15:43Z",
+        "duree_traitement_sec": 57358,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-12T04:15:43Z",
+        "date_fin": "2026-02-13T02:27:39Z",
+        "duree_traitement_sec": 79916,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-13T02:27:39Z",
+        "date_fin": "2026-02-13T14:02:56Z",
+        "duree_traitement_sec": 41717,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-13T14:02:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-16T03:38:24Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.65,
+      "prix_unitaire_ht": 173.46,
+      "montant_ligne_ht": 789.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.71,
+      "prix_unitaire_ht": 75.47,
+      "montant_ligne_ht": 186.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.05,
+      "prix_unitaire_ht": 115.01,
+      "montant_ligne_ht": 310.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 154.54,
+      "montant_ligne_ht": 568.55,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1350204,
+    "depassement_sla": true,
+    "score_confiance": 0.861,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

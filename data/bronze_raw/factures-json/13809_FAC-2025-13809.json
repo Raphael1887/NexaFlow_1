@@ -1,0 +1,150 @@
+{
+  "_id": "9654205a258143e38c657bea32106f55",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13809",
+    "fac_key": "FAC-2025-13809--471c5bd7052e",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-07T19:55:20Z",
+    "Montant_TTC": 17011.99,
+    "Montant_HT": 16125.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "933467905"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "222798817"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-07T20:28:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 30
+      }
+    ],
+    "date_derniere_decision": "2025-12-07T20:28:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-10T09:28:32Z",
+      "date_enregistrement": "2025-12-10T09:28:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-07T20:49:20Z",
+        "date_fin": "2025-12-08T14:17:52Z",
+        "duree_traitement_sec": 62912,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-08T14:17:52Z",
+        "date_fin": "2025-12-09T07:01:21Z",
+        "duree_traitement_sec": 60209,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-09T07:01:21Z",
+        "date_fin": "2025-12-10T09:28:32Z",
+        "duree_traitement_sec": 95231,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-10T09:28:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-11T00:08:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.08,
+      "prix_unitaire_ht": 1092.16,
+      "montant_ligne_ht": 4570.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.04,
+      "prix_unitaire_ht": 533.73,
+      "montant_ligne_ht": 2390.48,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.82,
+      "prix_unitaire_ht": 1015.6,
+      "montant_ligne_ht": 3241.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 6.33,
+      "prix_unitaire_ht": 1775.5,
+      "montant_ligne_ht": 5922.77,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-10T08:55:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-08T12:55:20Z"
+    }
+  ],
+  "source": "EDI",
+  "fac_id": "FAC-2025-13809"
+}

@@ -1,0 +1,140 @@
+{
+  "_id": "9a47214a4c2842ec9078c4394c9ee326",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-16809",
+    "fac_key": "FAC-2026-16809--d0deb1c11491",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-20T22:31:32Z",
+    "Montant_TTC": 24716.38,
+    "Montant_HT": 20596.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "186641615"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "014203338"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T23:12:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 91
+      },
+      {
+        "date_retour": "2026-01-21T00:17:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 541
+      },
+      {
+        "date_retour": "2026-01-21T01:00:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 846
+      }
+    ],
+    "date_derniere_decision": "2026-01-21T01:00:32Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.38,
+      "prix_unitaire_ht": 1475.18,
+      "montant_ligne_ht": 1728.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.41,
+      "prix_unitaire_ht": 2532.62,
+      "montant_ligne_ht": 8866.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.24,
+      "prix_unitaire_ht": 1169.81,
+      "montant_ligne_ht": 5525.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 3.76,
+      "prix_unitaire_ht": 1109.98,
+      "montant_ligne_ht": 4476.65,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-20T22:31:32Z",
+    "updated_at": "2026-01-29T03:23:32Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8475.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2361299,
+      "checksum": "d294e29327494fad8ed554ad117406df"
+    },
+    {
+      "nom_fichier": "piece_2_6786.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 395555,
+      "checksum": "99ccdff2e779455d9538d620e4fed6ba"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1184643,
+    "depassement_sla": false,
+    "score_confiance": 0.884,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-21T16:31:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-21T15:31:32Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-858",
+    "contrat_ref": "CTR-193267",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

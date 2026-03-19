@@ -1,0 +1,141 @@
+{
+  "_id": "a7d27c0ffe414102ad7a948542f0c787",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15453",
+    "fac_key": "FAC-2025-15453--1d8389ab1dcb",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-15T21:54:52Z",
+    "Montant_TTC": 1331.58,
+    "Montant_HT": 1210.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "861493025"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-15T22:45:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 23
+      }
+    ],
+    "date_derniere_decision": "2025-01-15T22:45:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-18T03:46:29Z",
+      "date_enregistrement": "2025-01-18T03:46:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-15T23:00:52Z",
+        "date_fin": "2025-01-16T18:50:31Z",
+        "duree_traitement_sec": 71379,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-16T18:50:31Z",
+        "date_fin": "2025-01-18T03:46:29Z",
+        "duree_traitement_sec": 118558,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-18T03:46:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-20T16:24:55Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.77,
+      "prix_unitaire_ht": 16.3,
+      "montant_ligne_ht": 29.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.84,
+      "prix_unitaire_ht": 243.93,
+      "montant_ligne_ht": 1181.08,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-15T21:54:59Z",
+    "date_maj_technique": "2025-01-28T23:56:35Z",
+    "trace_id": "d942b22a-00c4-499f-bb0b-8d2566347a4c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1069710,
+    "depassement_sla": true,
+    "score_confiance": 0.866,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-16T19:54:52Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "source": "PORTAIL"
+}

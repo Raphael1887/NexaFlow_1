@@ -1,0 +1,136 @@
+{
+  "_id": "73f5264fab8b4cdfa20081e388e97c75",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08437",
+    "fac_key": "FAC-2025-08437--19fecab1c3e7",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-05T03:56:14Z",
+    "Montant_TTC": 12806.74,
+    "Montant_HT": 11642.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "377679742"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "675281906"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-05T04:36:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 831
+      }
+    ],
+    "date_derniere_decision": "2025-01-05T04:36:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T11:07:43Z",
+      "date_enregistrement": "2025-01-08T11:07:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-05T05:01:14Z",
+        "date_fin": "2025-01-05T16:01:07Z",
+        "duree_traitement_sec": 39593,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-05T16:01:07Z",
+        "date_fin": "2025-01-07T01:31:13Z",
+        "duree_traitement_sec": 120606,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-07T01:31:13Z",
+        "date_fin": "2025-01-08T11:07:43Z",
+        "duree_traitement_sec": 120990,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T11:07:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-10T13:26:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.47,
+      "prix_unitaire_ht": 3909.33,
+      "montant_ligne_ht": 6442.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.01,
+      "prix_unitaire_ht": 4641.18,
+      "montant_ligne_ht": 5199.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-05T03:56:16Z",
+    "date_maj_technique": "2025-01-12T03:07:52Z",
+    "trace_id": "d9d57262-c6f6-49fb-b2e3-bccc4deaa26d",
+    "correlation_id": "14dcffb2-4611-4a8a-864a-1f1df5a6598d"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-05T03:56:14Z",
+    "updated_at": "2025-01-12T05:43:14Z",
+    "events_count": 8
+  }
+}

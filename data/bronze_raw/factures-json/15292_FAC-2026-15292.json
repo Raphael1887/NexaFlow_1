@@ -1,0 +1,155 @@
+{
+  "_id": "c93397bda08c47c49fd1938411c8722d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-15292",
+    "fac_key": "FAC-2026-15292--d6b9b1fa50c9",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-18T00:07:16Z",
+    "Montant_TTC": 18066.83,
+    "Montant_HT": 15055.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "174196963"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "097729629"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-18T00:51:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 380
+      }
+    ],
+    "date_derniere_decision": "2026-01-18T00:51:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-21T01:35:27Z",
+      "date_enregistrement": "2026-01-21T01:35:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-18T01:06:16Z",
+        "date_fin": "2026-01-19T11:20:55Z",
+        "duree_traitement_sec": 123279,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-19T11:20:55Z",
+        "date_fin": "2026-01-21T01:35:27Z",
+        "duree_traitement_sec": 137672,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-21T01:35:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-23T05:13:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-15336"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.99,
+      "prix_unitaire_ht": 1807.36,
+      "montant_ligne_ht": 3155.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.41,
+      "prix_unitaire_ht": 2948.77,
+      "montant_ligne_ht": 11900.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-18T00:07:43Z",
+    "date_maj_technique": "2026-01-23T14:05:39Z",
+    "trace_id": "b608b1bd-5663-4513-b474-96028cd89759",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9116.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2008115,
+      "checksum": "82cd9fbc943a4f0daafad24f5935529e"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-18T15:07:16Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-20T19:07:16Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-370",
+    "contrat_ref": "CTR-735386",
+    "commande_ref": "CMD-221812"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

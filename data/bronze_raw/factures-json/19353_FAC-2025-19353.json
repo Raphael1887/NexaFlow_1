@@ -1,0 +1,130 @@
+{
+  "_id": "c237908976b9433aa8c9dfe58cf99f8f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19353",
+    "fac_key": "FAC-2025-19353--1972d29a9704",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-24T09:46:05Z",
+    "Montant_TTC": 105.75,
+    "Montant_HT": 96.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "930387828"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "766554096"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-24T10:36:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 542
+      }
+    ],
+    "date_derniere_decision": "2025-07-24T10:36:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-27T07:59:37Z",
+      "date_enregistrement": "2025-07-27T07:59:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-24T11:05:05Z",
+        "date_fin": "2025-07-25T09:27:44Z",
+        "duree_traitement_sec": 80559,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-25T09:27:44Z",
+        "date_fin": "2025-07-25T10:07:37Z",
+        "duree_traitement_sec": 2393,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-25T10:07:37Z",
+        "date_fin": "2025-07-27T07:59:37Z",
+        "duree_traitement_sec": 165120,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-27T07:59:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-28T22:00:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-24T09:46:06Z",
+    "date_maj_technique": "2025-07-25T23:29:01Z",
+    "trace_id": "57e96788-ac86-4e40-8f94-932e272518c0",
+    "correlation_id": "2772a6bf-b283-4eb6-b88a-0fa17fd3ad69"
+  },
+  "kpi": {
+    "delai_total_sec": 1823989,
+    "depassement_sla": true,
+    "score_confiance": 0.788,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-25T10:46:05Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-24T20:46:05Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-24T22:46:05Z"
+    }
+  ]
+}

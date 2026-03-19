@@ -1,0 +1,161 @@
+{
+  "_id": "c39c15c0bbad4a1dac5fb3743c80c994",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01253",
+    "fac_key": "FAC-2025-01253--7cd1df925ad0",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-16T09:44:00Z",
+    "Montant_TTC": 23478.53,
+    "Montant_HT": 23478.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "938761473"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T10:10:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 770
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T10:10:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-18T23:56:54Z",
+      "date_enregistrement": "2025-03-18T23:56:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T10:29:00Z",
+        "date_fin": "2025-03-18T06:55:30Z",
+        "duree_traitement_sec": 159990,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-18T06:55:30Z",
+        "date_fin": "2025-03-18T23:25:17Z",
+        "duree_traitement_sec": 59387,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-18T23:25:17Z",
+        "date_fin": "2025-03-18T23:56:54Z",
+        "duree_traitement_sec": 1897,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-18T23:56:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-20T06:44:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.16,
+      "prix_unitaire_ht": 920.84,
+      "montant_ligne_ht": 3363.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 19.66,
+      "prix_unitaire_ht": 7608.48,
+      "montant_ligne_ht": 9176.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 3.55,
+      "prix_unitaire_ht": 2593.51,
+      "montant_ligne_ht": 10938.29,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-16T09:44:10Z",
+    "date_maj_technique": "2025-03-27T23:10:04Z",
+    "trace_id": "5cab5eb3-1d9e-44ff-83c6-f580538fec70",
+    "correlation_id": "d914234c-0433-400f-8689-d5962fc3bf3f"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-16T09:44:00Z",
+    "updated_at": "2025-03-23T15:39:00Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 750516,
+    "depassement_sla": true,
+    "score_confiance": 0.86,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

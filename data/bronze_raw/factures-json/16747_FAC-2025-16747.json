@@ -1,0 +1,104 @@
+{
+  "_id": "fbc5d47cb88b44ab8348202c890332f4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16747",
+    "fac_key": "FAC-2025-16747--455b3dd9cf89",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-01T03:49:41Z",
+    "Montant_TTC": 17795.58,
+    "Montant_HT": 14829.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "999751173"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "709237740"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T04:17:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 143
+      },
+      {
+        "date_retour": "2025-06-01T05:29:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 476
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T05:29:41Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.69,
+      "prix_unitaire_ht": 3676.97,
+      "montant_ligne_ht": 14829.65,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-01T03:49:44Z",
+    "date_maj_technique": "2025-06-08T06:03:11Z",
+    "trace_id": "b989b8c0-3db9-4f9a-94f5-d02cf798b60a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-03T20:49:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-150",
+    "contrat_ref": "CTR-743004",
+    "commande_ref": "CMD-834618"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

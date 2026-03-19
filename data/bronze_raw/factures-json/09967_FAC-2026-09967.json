@@ -1,0 +1,194 @@
+{
+  "_id": "7902c32a5ea74dffb1273107ecaa7c1c",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-09967",
+    "fac_key": "FAC-2026-09967--e725f68c1f17",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-01T15:17:14Z",
+    "Montant_TTC": 17065.95,
+    "Montant_HT": 15514.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "498951215"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "721323210"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-01T16:05:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 538
+      }
+    ],
+    "date_derniere_decision": "2026-02-01T16:05:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-05T02:45:25Z",
+      "date_enregistrement": "2026-02-05T02:45:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-01T16:27:14Z",
+        "date_fin": "2026-02-03T04:54:03Z",
+        "duree_traitement_sec": 131209,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-03T04:54:03Z",
+        "date_fin": "2026-02-03T22:57:25Z",
+        "duree_traitement_sec": 65002,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-03T22:57:25Z",
+        "date_fin": "2026-02-05T02:45:25Z",
+        "duree_traitement_sec": 100080,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-05T02:45:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-07T00:55:23Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.68,
+      "prix_unitaire_ht": 2630.38,
+      "montant_ligne_ht": 8471.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 10.96,
+      "prix_unitaire_ht": 845.99,
+      "montant_ligne_ht": 1802.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 11.94,
+      "prix_unitaire_ht": 1751.02,
+      "montant_ligne_ht": 2704.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 13.74,
+      "prix_unitaire_ht": 749.06,
+      "montant_ligne_ht": 2535.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7084.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3185626,
+      "checksum": "ccd9afda5786480db4554c8808e07bac"
+    },
+    {
+      "nom_fichier": "piece_2_6506.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 534326,
+      "checksum": "0d2da7c02d57470b87fea159857bc475"
+    },
+    {
+      "nom_fichier": "piece_3_4358.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 218174,
+      "checksum": "14da43e593914249b8c7c24b999e884c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 443016,
+    "depassement_sla": true,
+    "score_confiance": 0.514,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-03T21:17:14Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-04T09:17:14Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-03T16:17:14Z"
+    }
+  ],
+  "fac_id": "FAC-2026-09967",
+  "fac_key": "FAC-2026-09967--e725f68c1f17",
+  "fac_type": "O2C",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": true,
+  "fac_sdate": "2026-02-01T15:17:14Z",
+  "montant_ttc": 17065.95,
+  "montant_ht": 15514.5,
+  "emetteur_nom": "Alpha Logistics",
+  "emetteur_siren": "498951215",
+  "recepteur_nom": "Omega Industrie",
+  "recepteur_siren": "721323210"
+}

@@ -1,0 +1,194 @@
+{
+  "_id": "6acc9995aaac4e44bde610b4bc19929f",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-04159",
+    "fac_key": "FAC-2025-04159--104f66547f4e",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-20T13:24:23Z",
+    "Montant_TTC": 4161.67,
+    "Montant_HT": 3468.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "773411547"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T14:00:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 402
+      },
+      {
+        "date_retour": "2025-09-20T15:06:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 250
+      },
+      {
+        "date_retour": "2025-09-20T18:00:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 487
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T18:00:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-23T11:00:29Z",
+      "date_enregistrement": "2025-09-23T11:00:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T18:26:23Z",
+        "date_fin": "2025-09-21T11:17:37Z",
+        "duree_traitement_sec": 60674,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-21T11:17:37Z",
+        "date_fin": "2025-09-21T21:15:34Z",
+        "duree_traitement_sec": 35877,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-21T21:15:34Z",
+        "date_fin": "2025-09-23T11:00:29Z",
+        "duree_traitement_sec": 135895,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-23T11:00:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-24T20:04:55Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.13,
+      "prix_unitaire_ht": 448.46,
+      "montant_ligne_ht": 1575.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.59,
+      "prix_unitaire_ht": 73.71,
+      "montant_ligne_ht": 208.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 19.3,
+      "prix_unitaire_ht": 148.28,
+      "montant_ligne_ht": 404.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 8.08,
+      "prix_unitaire_ht": 806.28,
+      "montant_ligne_ht": 1279.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-20T13:24:52Z",
+    "date_maj_technique": "2025-10-09T05:14:20Z",
+    "trace_id": "34fd832e-e2f5-4745-8ce5-2e16acbbd580",
+    "correlation_id": "3b5708ce-b639-40aa-bcbe-7259d3dc06b3"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-09-20T13:24:23Z",
+    "updated_at": "2025-09-25T20:40:23Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1416805,
+    "depassement_sla": true,
+    "score_confiance": 0.668,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-20T16:24:23Z"
+    }
+  ],
+  "fac_id": "FAC-2025-04159",
+  "fac_key": "FAC-2025-04159--104f66547f4e",
+  "fac_type": "O2C",
+  "fac_emet": "OCTAVE",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": false,
+  "fac_sdate": "2025-09-20T13:24:23Z",
+  "montant_ttc": 4161.67,
+  "montant_ht": 3468.06,
+  "emetteur_nom": "Gamma Groupe",
+  "emetteur_siren": "773411547",
+  "recepteur_nom": "Sigma Retail",
+  "recepteur_siren": null
+}

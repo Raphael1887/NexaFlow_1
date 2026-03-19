@@ -1,0 +1,163 @@
+{
+  "_id": "f7cec0cb42844fcb9f05b5b0ab060ad2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04512",
+    "fac_key": "FAC-2025-04512--90e7913e5598",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-17T09:05:33Z",
+    "Montant_TTC": 1469.0,
+    "Montant_HT": 1469.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "403318877"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "911136203"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-17T09:36:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 629
+      }
+    ],
+    "date_derniere_decision": "2025-06-17T09:36:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-20T17:33:40Z",
+      "date_enregistrement": "2025-06-20T17:33:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-17T09:54:33Z",
+        "date_fin": "2025-06-18T21:30:58Z",
+        "duree_traitement_sec": 128185,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T21:30:58Z",
+        "date_fin": "2025-06-19T11:20:23Z",
+        "duree_traitement_sec": 49765,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-19T11:20:23Z",
+        "date_fin": "2025-06-20T17:33:40Z",
+        "duree_traitement_sec": 108797,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-20T17:33:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-21T07:21:39Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.41,
+      "prix_unitaire_ht": 127.73,
+      "montant_ligne_ht": 582.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.34,
+      "prix_unitaire_ht": 114.67,
+      "montant_ligne_ht": 186.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 11.62,
+      "prix_unitaire_ht": 159.17,
+      "montant_ligne_ht": 700.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-17T09:05:44Z",
+    "date_maj_technique": "2025-07-02T19:59:50Z",
+    "trace_id": "557e8aa5-fb55-4084-91ec-9c3296313fc8",
+    "correlation_id": "045f141d-f558-4d9b-9e87-9f904c6ffa28"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-06-17T09:05:33Z",
+    "updated_at": "2025-06-25T16:45:33Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2207750,
+    "depassement_sla": false,
+    "score_confiance": 0.642,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-841",
+    "contrat_ref": "CTR-797698",
+    "commande_ref": "CMD-687244"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

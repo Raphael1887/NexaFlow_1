@@ -1,0 +1,146 @@
+{
+  "_id": "461f3eca4cd04872933bfb3bbc1424fc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08184",
+    "fac_key": "FAC-2025-08184--686bb9373d49",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-23T04:54:43Z",
+    "Montant_TTC": 21773.25,
+    "Montant_HT": 20638.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "209246539"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "944635725"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T05:12:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 790
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T05:12:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-25T21:38:15Z",
+      "date_enregistrement": "2025-02-25T21:38:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T05:26:43Z",
+        "date_fin": "2025-02-24T17:09:15Z",
+        "duree_traitement_sec": 128552,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-24T17:09:15Z",
+        "date_fin": "2025-02-25T17:28:21Z",
+        "duree_traitement_sec": 87546,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-25T17:28:21Z",
+        "date_fin": "2025-02-25T21:38:15Z",
+        "duree_traitement_sec": 14994,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-25T21:38:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-28T08:59:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.12,
+      "prix_unitaire_ht": 2099.37,
+      "montant_ligne_ht": 4118.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.45,
+      "prix_unitaire_ht": 1620.89,
+      "montant_ligne_ht": 8079.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 1.29,
+      "prix_unitaire_ht": 2620.71,
+      "montant_ligne_ht": 8440.44,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-24T14:54:43Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-631",
+    "contrat_ref": "CTR-192934",
+    "commande_ref": "CMD-792135"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

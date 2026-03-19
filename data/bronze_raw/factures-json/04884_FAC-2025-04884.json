@@ -1,0 +1,160 @@
+{
+  "_id": "5032d1c630a546aead09b859b5f35a99",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04884",
+    "fac_key": "FAC-2025-04884--9395473738bd",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-01T12:03:36Z",
+    "Montant_TTC": 28542.0,
+    "Montant_HT": 23785.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "208139079"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-01T12:56:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 250
+      }
+    ],
+    "date_derniere_decision": "2025-04-01T12:56:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-04T08:56:39Z",
+      "date_enregistrement": "2025-04-04T08:56:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-01T13:06:36Z",
+        "date_fin": "2025-04-01T20:05:59Z",
+        "duree_traitement_sec": 25163,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T20:05:59Z",
+        "date_fin": "2025-04-02T21:25:18Z",
+        "duree_traitement_sec": 91159,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-02T21:25:18Z",
+        "date_fin": "2025-04-04T08:56:39Z",
+        "duree_traitement_sec": 127881,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-04T08:56:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-06T12:13:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.33,
+      "prix_unitaire_ht": 403.1,
+      "montant_ligne_ht": 1699.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.83,
+      "prix_unitaire_ht": 11526.33,
+      "montant_ligne_ht": 15455.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.27,
+      "prix_unitaire_ht": 803.78,
+      "montant_ligne_ht": 3551.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 11.65,
+      "prix_unitaire_ht": 635.64,
+      "montant_ligne_ht": 3079.15,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-01T12:03:44Z",
+    "date_maj_technique": "2025-04-11T00:13:49Z",
+    "trace_id": "a57f4c37-16b7-4e65-a661-975e47d446ea",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-04-01T12:03:36Z",
+    "updated_at": "2025-04-08T15:25:36Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-04T03:03:36Z"
+    }
+  ]
+}

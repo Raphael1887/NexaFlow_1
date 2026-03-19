@@ -1,0 +1,141 @@
+{
+  "_id": "c4b9c5e8b9df4971a353aca7c0e20647",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19635",
+    "fac_key": "FAC-2025-19635--36fef467eb22",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-23T07:34:08Z",
+    "Montant_TTC": 17904.72,
+    "Montant_HT": 16971.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "056993875"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "353369707"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T07:41:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 487
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T07:41:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-25T13:33:50Z",
+      "date_enregistrement": "2025-08-25T13:33:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-23T07:54:08Z",
+        "date_fin": "2025-08-23T22:53:09Z",
+        "duree_traitement_sec": 53941,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-23T22:53:09Z",
+        "date_fin": "2025-08-25T13:33:50Z",
+        "duree_traitement_sec": 139241,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-25T13:33:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-25T21:37:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-23T07:34:38Z",
+    "date_maj_technique": "2025-08-30T10:42:19Z",
+    "trace_id": "0af749a1-a66f-4d6f-ac80-9b99f2d255f2",
+    "correlation_id": "461c5e53-469e-44e4-98c8-c500f2ffb03b"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-23T07:34:08Z",
+    "updated_at": "2025-08-26T17:30:08Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8057.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1664578,
+      "checksum": "5ea01e860ba94939b9ce6473440569f2"
+    },
+    {
+      "nom_fichier": "piece_2_1065.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2948423,
+      "checksum": "94e27236cfde47c082a52209faf7fd7e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 942620,
+    "depassement_sla": true,
+    "score_confiance": 0.678,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

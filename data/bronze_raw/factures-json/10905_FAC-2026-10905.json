@@ -1,0 +1,178 @@
+{
+  "_id": "1fe3a2e20b664313b2719e01066f3b71",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-10905",
+    "fac_key": "FAC-2026-10905--f01f7baa5a2e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-02T09:38:20Z",
+    "Montant_TTC": 5812.31,
+    "Montant_HT": 4843.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "707111522"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "658657227"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-02T09:58:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 854
+      }
+    ],
+    "date_derniere_decision": "2026-01-02T09:58:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-04T04:58:43Z",
+      "date_enregistrement": "2026-01-04T04:58:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-02T10:00:20Z",
+        "date_fin": "2026-01-02T18:42:02Z",
+        "duree_traitement_sec": 31302,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-02T18:42:02Z",
+        "date_fin": "2026-01-03T15:14:28Z",
+        "duree_traitement_sec": 73946,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-03T15:14:28Z",
+        "date_fin": "2026-01-04T04:58:43Z",
+        "duree_traitement_sec": 49455,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-04T04:58:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-05T17:59:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.87,
+      "prix_unitaire_ht": 1184.62,
+      "montant_ligne_ht": 3196.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 2.72,
+      "prix_unitaire_ht": 30.25,
+      "montant_ligne_ht": 122.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.16,
+      "prix_unitaire_ht": 363.5,
+      "montant_ligne_ht": 1525.47,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-02T09:38:21Z",
+    "date_maj_technique": "2026-01-12T12:29:51Z",
+    "trace_id": "f03d586e-acbe-4f9e-af48-a80656ebc6fb",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-02T09:38:20Z",
+    "updated_at": "2026-01-12T17:33:20Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-04T12:38:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-03T10:38:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-03T00:38:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-671",
+    "contrat_ref": "CTR-158073",
+    "commande_ref": "CMD-424311"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

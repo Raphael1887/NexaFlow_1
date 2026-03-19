@@ -1,0 +1,151 @@
+{
+  "_id": "a0dd4d68c4b24ef5a2137aa348f0fb2a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04236",
+    "fac_key": "FAC-2025-04236--0aa31b604d2a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-19T11:10:04Z",
+    "Montant_TTC": 5990.54,
+    "Montant_HT": 5678.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "037786591"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "201556727"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T11:51:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 568
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T11:51:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-22T14:05:27Z",
+      "date_enregistrement": "2025-05-22T14:05:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-19T11:53:04Z",
+        "date_fin": "2025-05-19T18:51:35Z",
+        "duree_traitement_sec": 25111,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-19T18:51:35Z",
+        "date_fin": "2025-05-21T01:05:36Z",
+        "duree_traitement_sec": 108841,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-21T01:05:36Z",
+        "date_fin": "2025-05-22T14:05:27Z",
+        "duree_traitement_sec": 133191,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-22T14:05:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-23T06:02:07Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.93,
+      "prix_unitaire_ht": 312.74,
+      "montant_ligne_ht": 1419.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.12,
+      "prix_unitaire_ht": 71.23,
+      "montant_ligne_ht": 191.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.26,
+      "prix_unitaire_ht": 1134.07,
+      "montant_ligne_ht": 4067.09,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-05-19T11:10:04Z",
+    "updated_at": "2025-05-24T20:03:04Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-21T02:10:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-21T22:10:04Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE"
+}

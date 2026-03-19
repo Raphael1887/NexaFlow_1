@@ -1,0 +1,151 @@
+{
+  "_id": "af826e00094a44adba26b3c76b9a1cdc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-17940",
+    "fac_key": "FAC-2026-17940--561130329300",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-11T17:16:27Z",
+    "Montant_TTC": 5047.72,
+    "Montant_HT": 4784.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "211753031"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T18:15:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 830
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T18:15:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-14T20:47:13Z",
+      "date_enregistrement": "2026-01-14T20:47:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T18:22:27Z",
+        "date_fin": "2026-01-12T12:49:38Z",
+        "duree_traitement_sec": 66431,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-12T12:49:38Z",
+        "date_fin": "2026-01-13T21:59:30Z",
+        "duree_traitement_sec": 119392,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-13T21:59:30Z",
+        "date_fin": "2026-01-14T20:47:13Z",
+        "duree_traitement_sec": 82063,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-14T20:47:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-15T20:23:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.75,
+      "prix_unitaire_ht": 481.01,
+      "montant_ligne_ht": 2265.71,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 9.81,
+      "prix_unitaire_ht": 836.2,
+      "montant_ligne_ht": 2518.86,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-11T17:16:36Z",
+    "date_maj_technique": "2026-01-26T13:45:34Z",
+    "trace_id": "222020f7-a302-471d-90c8-579b3be83139",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-01-11T17:16:27Z",
+    "updated_at": "2026-01-20T02:55:27Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1651558,
+    "depassement_sla": false,
+    "score_confiance": 0.707,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-12T12:16:27Z"
+    }
+  ]
+}

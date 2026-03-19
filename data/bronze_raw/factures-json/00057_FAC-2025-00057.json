@@ -1,0 +1,137 @@
+{
+  "_id": "43b8c7346ea54d76bdea9d51779e6713",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00057",
+    "fac_key": "FAC-2025-00057--967d1fcb0686",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-06T08:32:33Z",
+    "Montant_TTC": 16557.32,
+    "Montant_HT": 16557.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "780068114"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "643347228"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-06T09:15:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 375
+      }
+    ],
+    "date_derniere_decision": "2025-03-06T09:15:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-11T00:48:07Z",
+      "date_enregistrement": "2025-03-11T00:48:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-06T09:43:33Z",
+        "date_fin": "2025-03-08T01:06:23Z",
+        "duree_traitement_sec": 141770,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-08T01:06:23Z",
+        "date_fin": "2025-03-09T09:30:56Z",
+        "duree_traitement_sec": 116673,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-09T09:30:56Z",
+        "date_fin": "2025-03-11T00:48:07Z",
+        "duree_traitement_sec": 141431,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-11T00:48:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-13T18:12:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-06T08:32:46Z",
+    "date_maj_technique": "2025-03-14T14:12:43Z",
+    "trace_id": "53cf1589-3563-4a51-8445-be24ff8dbe06",
+    "correlation_id": "6a0a1bf1-ee83-466a-b43b-9ad232853a1f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-06T09:32:33Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-09T08:32:33Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-948",
+    "contrat_ref": "CTR-496737",
+    "commande_ref": "CMD-183057"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

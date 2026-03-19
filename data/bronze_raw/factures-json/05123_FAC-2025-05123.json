@@ -1,0 +1,135 @@
+{
+  "_id": "8f8e273f5b8340f7aa693637b1a45875",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05123",
+    "fac_key": "FAC-2025-05123--c57ef897c9ee",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-29T05:59:38Z",
+    "Montant_TTC": 24394.38,
+    "Montant_HT": 20328.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "554791693"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-29T06:22:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-01-29T06:22:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-01T01:16:22Z",
+      "date_enregistrement": "2025-02-01T01:16:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-29T06:29:38Z",
+        "date_fin": "2025-01-30T09:57:57Z",
+        "duree_traitement_sec": 98899,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T09:57:57Z",
+        "date_fin": "2025-01-30T13:21:30Z",
+        "duree_traitement_sec": 12213,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-30T13:21:30Z",
+        "date_fin": "2025-02-01T01:16:22Z",
+        "duree_traitement_sec": 129292,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-01T01:16:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-01T06:57:43Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 12.53,
+      "prix_unitaire_ht": 7052.92,
+      "montant_ligne_ht": 20328.65,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-01-29T05:59:38Z",
+    "updated_at": "2025-02-03T13:14:38Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-29T20:59:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

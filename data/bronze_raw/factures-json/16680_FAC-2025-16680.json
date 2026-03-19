@@ -1,0 +1,153 @@
+{
+  "_id": "515d1f9b948a468584dd9a1a67fd6572",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16680",
+    "fac_key": "FAC-2025-16680--51623cde65a3",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-26T08:12:10Z",
+    "Montant_TTC": 1803.94,
+    "Montant_HT": 1803.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "700517463"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "100238255"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T08:54:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 474
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T08:54:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-28T15:07:15Z",
+      "date_enregistrement": "2025-12-28T15:07:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-26T09:17:10Z",
+        "date_fin": "2025-12-27T17:37:30Z",
+        "duree_traitement_sec": 116420,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-27T17:37:30Z",
+        "date_fin": "2025-12-28T12:46:30Z",
+        "duree_traitement_sec": 68940,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-28T12:46:30Z",
+        "date_fin": "2025-12-28T15:07:15Z",
+        "duree_traitement_sec": 8445,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-28T15:07:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-30T16:54:50Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.53,
+      "prix_unitaire_ht": 547.45,
+      "montant_ligne_ht": 1004.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.98,
+      "prix_unitaire_ht": 161.03,
+      "montant_ligne_ht": 799.46,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-26T08:12:14Z",
+    "date_maj_technique": "2025-12-30T07:04:26Z",
+    "trace_id": "14903260-9198-444d-882a-668c7185e6c4",
+    "correlation_id": "6f175c3b-08f7-49fa-b445-54ee3a8ef5d4"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-12-26T08:12:10Z",
+    "updated_at": "2025-12-27T16:22:10Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 2393276,
+    "depassement_sla": false,
+    "score_confiance": 0.522,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

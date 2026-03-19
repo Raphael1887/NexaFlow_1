@@ -1,0 +1,148 @@
+{
+  "_id": "0f87a5ecdb64406fb5d518297c9d5c94",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-07610",
+    "fac_key": "FAC-2025-07610--df99221a16b9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-28T08:04:24Z",
+    "Montant_TTC": 17910.72,
+    "Montant_HT": 17910.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "753380912"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-28T08:49:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 628
+      }
+    ],
+    "date_derniere_decision": "2025-10-28T08:49:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-28T23:49:02Z",
+      "date_enregistrement": "2025-10-28T23:49:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-28T09:19:24Z",
+        "date_fin": "2025-10-28T10:20:27Z",
+        "duree_traitement_sec": 3663,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T10:20:27Z",
+        "date_fin": "2025-10-28T22:01:47Z",
+        "duree_traitement_sec": 42080,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-28T22:01:47Z",
+        "date_fin": "2025-10-28T23:49:02Z",
+        "duree_traitement_sec": 6435,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-28T23:49:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-29T20:41:52Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-28T08:04:46Z",
+    "date_maj_technique": "2025-11-12T09:09:43Z",
+    "trace_id": "6af6818b-1480-4ac9-90ae-4f73141e4263",
+    "correlation_id": "b72555d4-d033-4154-bccd-54efb9db3171"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4033.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 312478,
+      "checksum": "fcaedfafe2384574b553250251e08220"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-28T14:04:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-29T04:04:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-31T04:04:24Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-07610",
+    "invoiceDate": "2025-10-28T08:04:24Z",
+    "issuerName": "Atlas Services"
+  }
+}

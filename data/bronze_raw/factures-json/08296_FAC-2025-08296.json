@@ -1,0 +1,182 @@
+{
+  "_id": "ac04140f46664355b820f51f27e157d8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08296",
+    "fac_key": "FAC-2025-08296--601f69ad7006",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-29T11:58:45Z",
+    "Montant_TTC": 20068.42,
+    "Montant_HT": 18244.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "664250383"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "381983558"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-29T12:48:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 858
+      }
+    ],
+    "date_derniere_decision": "2025-12-29T12:48:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-31T12:24:02Z",
+      "date_enregistrement": "2025-12-31T12:24:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-29T13:05:45Z",
+        "date_fin": "2025-12-30T13:42:29Z",
+        "duree_traitement_sec": 88604,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-30T13:42:29Z",
+        "date_fin": "2025-12-31T04:01:30Z",
+        "duree_traitement_sec": 51541,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-31T04:01:30Z",
+        "date_fin": "2025-12-31T12:24:02Z",
+        "duree_traitement_sec": 30152,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-31T12:24:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T18:28:26Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.15,
+      "prix_unitaire_ht": 65.58,
+      "montant_ligne_ht": 140.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 4444.28,
+      "montant_ligne_ht": 18103.63,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-12-29T11:58:45Z",
+    "updated_at": "2026-01-07T15:29:45Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6627.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1735017,
+      "checksum": "d5c5e5ddeb794f6a88b03f98df79ee61"
+    },
+    {
+      "nom_fichier": "piece_2_1606.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 91435,
+      "checksum": "70cef2be0c4843c1963f7d059646720a"
+    },
+    {
+      "nom_fichier": "piece_3_9688.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3522056,
+      "checksum": "35fdc523b8b54650a41d1aa003e6541f"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1574129,
+    "depassement_sla": true,
+    "score_confiance": 0.759,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-31T22:58:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-31T22:58:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-01T02:58:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

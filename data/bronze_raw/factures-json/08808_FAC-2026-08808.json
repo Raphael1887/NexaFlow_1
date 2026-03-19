@@ -1,0 +1,142 @@
+{
+  "_id": "378570786de943a188c5f82d92d280f5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-08808",
+    "fac_key": "FAC-2026-08808--df3c72bfdfcc",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-01T17:08:27Z",
+    "Montant_TTC": 12824.59,
+    "Montant_HT": 11658.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "983377139"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-01T17:55:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 127
+      },
+      {
+        "date_retour": "2026-03-01T20:18:27Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 216
+      }
+    ],
+    "date_derniere_decision": "2026-03-01T20:18:27Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.94,
+      "prix_unitaire_ht": 1340.93,
+      "montant_ligne_ht": 5418.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 1965.02,
+      "montant_ligne_ht": 6240.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-01T17:08:31Z",
+    "date_maj_technique": "2026-03-19T10:09:55Z",
+    "trace_id": "a544ed5f-a563-49bf-971d-80a08164fd3e",
+    "correlation_id": "6b3d76fa-5897-4d95-9b9c-05cf803592a4"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-03-01T17:08:27Z",
+    "updated_at": "2026-03-07T02:11:27Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1787344,
+    "depassement_sla": true,
+    "score_confiance": 0.583,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-02T09:08:27Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-03T21:08:27Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-04T16:08:27Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-371",
+    "contrat_ref": "CTR-996517",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

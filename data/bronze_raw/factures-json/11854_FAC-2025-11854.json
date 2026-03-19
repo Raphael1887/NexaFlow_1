@@ -1,0 +1,172 @@
+{
+  "_id": "830febcc26c34ff5aa274bbd20bda22e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11854",
+    "fac_key": "FAC-2025-11854--639493285229",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-26T07:08:01Z",
+    "Montant_TTC": 29327.11,
+    "Montant_HT": 24439.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "911757036"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "078864085"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-26T07:12:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 482
+      }
+    ],
+    "date_derniere_decision": "2025-03-26T07:12:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-28T07:21:27Z",
+      "date_enregistrement": "2025-03-28T07:21:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-26T07:26:01Z",
+        "date_fin": "2025-03-26T15:04:14Z",
+        "duree_traitement_sec": 27493,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-26T15:04:14Z",
+        "date_fin": "2025-03-26T20:57:58Z",
+        "duree_traitement_sec": 21224,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-26T20:57:58Z",
+        "date_fin": "2025-03-28T07:21:27Z",
+        "duree_traitement_sec": 123809,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-28T07:21:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-28T22:01:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.7,
+      "prix_unitaire_ht": 377.12,
+      "montant_ligne_ht": 1689.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.65,
+      "prix_unitaire_ht": 3430.33,
+      "montant_ligne_ht": 12232.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 14.88,
+      "prix_unitaire_ht": 2132.25,
+      "montant_ligne_ht": 6282.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.63,
+      "prix_unitaire_ht": 600.13,
+      "montant_ligne_ht": 1403.1,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 18.32,
+      "prix_unitaire_ht": 912.57,
+      "montant_ligne_ht": 2832.4,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-26T07:08:10Z",
+    "date_maj_technique": "2025-04-09T20:54:10Z",
+    "trace_id": "5bb6b228-9998-43d4-96f6-0322545809c9",
+    "correlation_id": "9480bd2e-d84d-405b-8d3f-9d79e3fbfaa8"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2121796,
+    "depassement_sla": false,
+    "score_confiance": 0.778,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-251",
+    "contrat_ref": "CTR-136820",
+    "commande_ref": "CMD-663416"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

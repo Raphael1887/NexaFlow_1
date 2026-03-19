@@ -1,0 +1,156 @@
+{
+  "_id": "f739d13c6b7f4adaa05323791adf172d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11724",
+    "fac_key": "FAC-2025-11724--d138b854eda9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-29T23:20:09Z",
+    "Montant_TTC": 26128.95,
+    "Montant_HT": 23753.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "240367076"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "566416244"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-29T23:24:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 664
+      }
+    ],
+    "date_derniere_decision": "2025-09-29T23:24:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-05T02:07:10Z",
+      "date_enregistrement": "2025-10-05T02:07:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-29T23:34:09Z",
+        "date_fin": "2025-10-01T09:25:38Z",
+        "duree_traitement_sec": 121889,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-01T09:25:38Z",
+        "date_fin": "2025-10-03T06:39:19Z",
+        "duree_traitement_sec": 162821,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-03T06:39:19Z",
+        "date_fin": "2025-10-05T02:07:10Z",
+        "duree_traitement_sec": 156471,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-05T02:07:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-07T00:18:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.9,
+      "prix_unitaire_ht": 1245.18,
+      "montant_ligne_ht": 5751.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.97,
+      "prix_unitaire_ht": 4369.58,
+      "montant_ligne_ht": 18001.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-29T23:20:36Z",
+    "date_maj_technique": "2025-10-18T10:57:28Z",
+    "trace_id": "218e16ac-a46a-4248-82f9-c4230a0736d0",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4969.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3599940,
+      "checksum": "0739694ad133487eb475c168d08b6bd9"
+    },
+    {
+      "nom_fichier": "piece_2_6771.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1906113,
+      "checksum": "72c280bcb1b742ae8b820d3525cb4820"
+    },
+    {
+      "nom_fichier": "piece_3_9351.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3702399,
+      "checksum": "2aadea5fc1bd4e74886e44e0b1ed5dbe"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2208296,
+    "depassement_sla": false,
+    "score_confiance": 0.918,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "1b2d102295494584918d62f8fc58aa8a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17270",
+    "fac_key": "FAC-2025-17270--14e4e23c9695",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-17T12:51:14Z",
+    "Montant_TTC": 29686.03,
+    "Montant_HT": 24738.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "119644029"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "798895955"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-17T13:13:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 747
+      }
+    ],
+    "date_derniere_decision": "2025-02-17T13:13:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-20T08:43:00Z",
+      "date_enregistrement": "2025-02-20T08:43:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-17T13:29:14Z",
+        "date_fin": "2025-02-18T07:47:44Z",
+        "duree_traitement_sec": 65910,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T07:47:44Z",
+        "date_fin": "2025-02-18T13:25:24Z",
+        "duree_traitement_sec": 20260,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-18T13:25:24Z",
+        "date_fin": "2025-02-20T08:43:00Z",
+        "duree_traitement_sec": 155856,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-20T08:43:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-21T12:16:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.12,
+      "prix_unitaire_ht": 4385.8,
+      "montant_ligne_ht": 13893.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.54,
+      "prix_unitaire_ht": 5165.84,
+      "montant_ligne_ht": 10844.96,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-17T12:51:37Z",
+    "date_maj_technique": "2025-02-22T06:58:20Z",
+    "trace_id": "69b65137-0fdb-4402-bead-aa1a633b2b0b",
+    "correlation_id": "c0b8b4c9-8638-4a7c-b3ab-f648817c7280"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 215821,
+    "depassement_sla": true,
+    "score_confiance": 0.936,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-19T06:51:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-17270"
+}

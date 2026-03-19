@@ -1,0 +1,155 @@
+{
+  "_id": "b1ac6ab605d74aafb6cff00c5ed64d2a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19318",
+    "fac_key": "FAC-2025-19318--642d785ef76d",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-12T13:07:42Z",
+    "Montant_TTC": 16670.3,
+    "Montant_HT": 15154.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "078920410"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": "554374468"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-12T13:50:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 107
+      }
+    ],
+    "date_derniere_decision": "2025-06-12T13:50:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-14T23:21:44Z",
+      "date_enregistrement": "2025-06-14T23:21:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-12T13:54:42Z",
+        "date_fin": "2025-06-13T10:55:18Z",
+        "duree_traitement_sec": 75636,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-13T10:55:18Z",
+        "date_fin": "2025-06-13T15:29:43Z",
+        "duree_traitement_sec": 16465,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-13T15:29:43Z",
+        "date_fin": "2025-06-14T23:21:44Z",
+        "duree_traitement_sec": 114721,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-14T23:21:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-16T23:22:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.3,
+      "prix_unitaire_ht": 1463.98,
+      "montant_ligne_ht": 3395.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.18,
+      "prix_unitaire_ht": 3834.23,
+      "montant_ligne_ht": 11759.7,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-12T13:07:44Z",
+    "date_maj_technique": "2025-06-22T08:09:01Z",
+    "trace_id": "c0edf66d-c08a-4576-8cc0-a4bc9381c161",
+    "correlation_id": "5864e5e7-7d36-4c9f-afae-caaea530a4b8"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-12T13:07:42Z",
+    "updated_at": "2025-06-19T19:38:42Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 137516,
+    "depassement_sla": true,
+    "score_confiance": 0.734,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-19318"
+}

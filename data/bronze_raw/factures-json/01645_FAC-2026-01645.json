@@ -1,0 +1,116 @@
+{
+  "_id": "36992b280cdd4cafadbd15c6e25abe8a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01645",
+    "fac_key": "FAC-2026-01645--599d9aab885a",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-07T10:46:33Z",
+    "Montant_TTC": 10877.24,
+    "Montant_HT": 10877.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "754484058"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T11:00:33Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 336
+      },
+      {
+        "date_retour": "2026-03-07T13:22:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 593
+      },
+      {
+        "date_retour": "2026-03-07T14:55:33Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 735
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T14:55:33Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.98,
+      "prix_unitaire_ht": 1526.62,
+      "montant_ligne_ht": 6106.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 12.8,
+      "prix_unitaire_ht": 1580.78,
+      "montant_ligne_ht": 4770.87,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-07T10:46:54Z",
+    "date_maj_technique": "2026-03-15T16:34:35Z",
+    "trace_id": "c28971be-af5f-4a25-a633-61b57e850f8b",
+    "correlation_id": "a82f5adc-fc84-4fed-b27d-a59370d48361"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7313.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2113667,
+      "checksum": "40c5a7fe214f4902bfe4d984298a002d"
+    },
+    {
+      "nom_fichier": "piece_2_3457.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2645689,
+      "checksum": "38d37c1a34bd4c07bcf9e8576874cacf"
+    },
+    {
+      "nom_fichier": "piece_3_5861.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1725782,
+      "checksum": "aa642e3c31dc425cbedfc1a1612298b4"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1821764,
+    "depassement_sla": true,
+    "score_confiance": 0.733,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

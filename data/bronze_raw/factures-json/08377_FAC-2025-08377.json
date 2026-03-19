@@ -1,0 +1,106 @@
+{
+  "_id": "898566d6225d4f98b01807f4aa29b3fc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08377",
+    "fac_key": "FAC-2025-08377--321b533b7407",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-13T19:55:46Z",
+    "Montant_TTC": 25393.06,
+    "Montant_HT": 24069.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "843957795"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "396282533"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-13T20:30:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 748
+      },
+      {
+        "date_retour": "2025-05-13T21:57:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 31
+      },
+      {
+        "date_retour": "2025-05-14T00:43:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 282
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T00:43:46Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.12,
+      "prix_unitaire_ht": 3725.57,
+      "montant_ligne_ht": 10134.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.35,
+      "prix_unitaire_ht": 3097.34,
+      "montant_ligne_ht": 13934.35,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-15T16:55:46Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-14T09:55:46Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE"
+}

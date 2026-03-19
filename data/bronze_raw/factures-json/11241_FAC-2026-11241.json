@@ -1,0 +1,117 @@
+{
+  "_id": "7fd2476bc6654024b4857df148b93ba0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11241",
+    "fac_key": "FAC-2026-11241--4fc53e98613c",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-28T14:11:09Z",
+    "Montant_TTC": 1443.12,
+    "Montant_HT": 1202.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "219167700"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "720644158"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-28T14:39:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 713
+      }
+    ],
+    "date_derniere_decision": "2026-01-28T14:39:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-31T00:33:51Z",
+      "date_enregistrement": "2026-01-31T00:33:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-28T15:02:09Z",
+        "date_fin": "2026-01-30T14:14:00Z",
+        "duree_traitement_sec": 169911,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-30T14:14:00Z",
+        "date_fin": "2026-01-30T21:56:08Z",
+        "duree_traitement_sec": 27728,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-30T21:56:08Z",
+        "date_fin": "2026-01-31T00:33:51Z",
+        "duree_traitement_sec": 9463,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-31T00:33:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-01T21:49:53Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.39,
+      "prix_unitaire_ht": 244.16,
+      "montant_ligne_ht": 1202.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1502193,
+    "depassement_sla": false,
+    "score_confiance": 0.862,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "_id": "f492c52eb97047d8a45380c59720b182",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-16954",
+    "fac_key": "FAC-2025-16954--255ade77a58e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-08T07:32:14Z",
+    "Montant_TTC": 15172.8,
+    "Montant_HT": 12644.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "099002208"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "869538571"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-08T07:40:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 95
+      }
+    ],
+    "date_derniere_decision": "2025-12-08T07:40:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-10T03:38:09Z",
+      "date_enregistrement": "2025-12-10T03:38:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-08T07:49:14Z",
+        "date_fin": "2025-12-08T12:55:10Z",
+        "duree_traitement_sec": 18356,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-08T12:55:10Z",
+        "date_fin": "2025-12-08T22:24:00Z",
+        "duree_traitement_sec": 34130,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-08T22:24:00Z",
+        "date_fin": "2025-12-10T03:38:09Z",
+        "duree_traitement_sec": 105249,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-10T03:38:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-12T06:29:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.5,
+      "prix_unitaire_ht": 1261.65,
+      "montant_ligne_ht": 3398.66,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.64,
+      "prix_unitaire_ht": 4914.89,
+      "montant_ligne_ht": 4951.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 11.03,
+      "prix_unitaire_ht": 687.86,
+      "montant_ligne_ht": 1674.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 4.52,
+      "prix_unitaire_ht": 198.28,
+      "montant_ligne_ht": 795.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 12.11,
+      "prix_unitaire_ht": 785.23,
+      "montant_ligne_ht": 1824.59,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-08T07:32:36Z",
+    "date_maj_technique": "2025-12-20T22:22:16Z",
+    "trace_id": "76476be5-e497-453d-be73-aa5afd48bacc",
+    "correlation_id": "0d9ec48e-5e98-457a-9465-d6c8f511ae0d"
+  },
+  "kpi": {
+    "delai_total_sec": 901542,
+    "depassement_sla": false,
+    "score_confiance": 0.914,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-10T11:32:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-08T13:32:14Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-09T07:32:14Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

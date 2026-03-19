@@ -1,0 +1,161 @@
+{
+  "_id": "bbb6aa8bd7d04ebeb7f0e2c9b7acb80f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06851",
+    "fac_key": "FAC-2025-06851--32294b043a72",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-10T08:50:02Z",
+    "Montant_TTC": 11629.29,
+    "Montant_HT": 10572.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "673772402"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "579702031"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-10T09:23:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 194
+      }
+    ],
+    "date_derniere_decision": "2025-03-10T09:23:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-12T21:27:18Z",
+      "date_enregistrement": "2025-03-12T21:27:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-10T09:27:02Z",
+        "date_fin": "2025-03-10T18:03:23Z",
+        "duree_traitement_sec": 30981,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-10T18:03:23Z",
+        "date_fin": "2025-03-12T15:39:26Z",
+        "duree_traitement_sec": 164163,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-12T15:39:26Z",
+        "date_fin": "2025-03-12T21:27:18Z",
+        "duree_traitement_sec": 20872,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-12T21:27:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-13T18:52:25Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.66,
+      "prix_unitaire_ht": 1150.77,
+      "montant_ligne_ht": 2489.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.75,
+      "prix_unitaire_ht": 439.5,
+      "montant_ligne_ht": 1144.14,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 2386.33,
+      "montant_ligne_ht": 6938.19,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-10T08:50:11Z",
+    "date_maj_technique": "2025-03-14T20:17:02Z",
+    "trace_id": "2f1b0f19-35c4-4f9b-a31d-d066057897df",
+    "correlation_id": "cd21d179-e77b-4a71-a43e-2beba1baeab5"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-10T08:50:02Z",
+    "updated_at": "2025-03-19T11:57:02Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 2522768,
+    "depassement_sla": false,
+    "score_confiance": 0.862,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

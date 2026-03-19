@@ -1,0 +1,145 @@
+{
+  "_id": "8885b404ec41450dadc2fb0260a0a10f",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-11880",
+    "fac_key": "FAC-2026-11880--4a6343cdac35",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-08T06:11:04Z",
+    "Montant_TTC": 26669.42,
+    "Montant_HT": 24244.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "821124797"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "255058162"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-08T06:13:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 55
+      }
+    ],
+    "date_derniere_decision": "2026-02-08T06:13:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-10T20:18:14Z",
+      "date_enregistrement": "2026-02-10T20:18:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-08T06:32:04Z",
+        "date_fin": "2026-02-10T03:02:05Z",
+        "duree_traitement_sec": 160201,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-10T03:02:05Z",
+        "date_fin": "2026-02-10T20:18:14Z",
+        "duree_traitement_sec": 62169,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-10T20:18:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-13T00:32:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.6,
+      "prix_unitaire_ht": 1245.57,
+      "montant_ligne_ht": 4329.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.07,
+      "prix_unitaire_ht": 7328.98,
+      "montant_ligne_ht": 19915.63,
+      "taux_tva": 0.1
+    }
+  ],
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-08T06:11:04Z",
+    "updated_at": "2026-02-08T12:04:04Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 461453,
+    "depassement_sla": false,
+    "score_confiance": 0.848,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-08T09:11:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-10T16:11:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-09T19:11:04Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-11880",
+    "invoiceDate": "2026-02-08T06:11:04Z",
+    "issuerName": "Omega Consulting"
+  }
+}

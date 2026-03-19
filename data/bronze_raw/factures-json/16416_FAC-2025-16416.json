@@ -1,0 +1,160 @@
+{
+  "_id": "382a05a39ce94bb48a473574110535a8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16416",
+    "fac_key": "FAC-2025-16416--b73e83bf9422",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-06T20:53:13Z",
+    "Montant_TTC": 9389.52,
+    "Montant_HT": 7824.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "696976772"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": "330141532"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-06T21:27:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 897
+      }
+    ],
+    "date_derniere_decision": "2025-06-06T21:27:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-09T04:10:22Z",
+      "date_enregistrement": "2025-06-09T04:10:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-06T21:32:13Z",
+        "date_fin": "2025-06-06T22:14:31Z",
+        "duree_traitement_sec": 2538,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T22:14:31Z",
+        "date_fin": "2025-06-08T05:03:18Z",
+        "duree_traitement_sec": 110927,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-08T05:03:18Z",
+        "date_fin": "2025-06-09T04:10:22Z",
+        "duree_traitement_sec": 83224,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-09T04:10:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-11T19:35:03Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-06T20:53:13Z",
+    "updated_at": "2025-06-12T03:32:13Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 353394,
+    "depassement_sla": true,
+    "score_confiance": 0.508,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-07T16:53:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-09T20:53:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-09T04:53:13Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-744",
+    "contrat_ref": "CTR-794232",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

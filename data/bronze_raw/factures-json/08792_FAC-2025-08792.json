@@ -1,0 +1,165 @@
+{
+  "_id": "a955637cd9394ef780e2f9cd0c1cb568",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08792",
+    "fac_key": "FAC-2025-08792--013424a33b04",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-11T00:45:55Z",
+    "Montant_TTC": 20744.24,
+    "Montant_HT": 19662.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "738883979"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "188603832"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-11T00:50:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 367
+      }
+    ],
+    "date_derniere_decision": "2025-09-11T00:50:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-13T02:24:13Z",
+      "date_enregistrement": "2025-09-13T02:24:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-11T01:10:55Z",
+        "date_fin": "2025-09-11T06:44:08Z",
+        "duree_traitement_sec": 19993,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-11T06:44:08Z",
+        "date_fin": "2025-09-13T02:24:13Z",
+        "duree_traitement_sec": 157205,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-13T02:24:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-14T23:30:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.62,
+      "prix_unitaire_ht": 8301.95,
+      "montant_ligne_ht": 19662.79,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-11T00:46:23Z",
+    "date_maj_technique": "2025-09-22T11:30:04Z",
+    "trace_id": "f0cc78e0-2ddf-49f5-959a-132fd4457c49",
+    "correlation_id": "19db0faa-4784-422b-ba25-c600c357946c"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-11T00:45:55Z",
+    "updated_at": "2025-09-18T01:12:55Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3993.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2837847,
+      "checksum": "c21e9a12b0964efe891f95cbe43ff3ad"
+    },
+    {
+      "nom_fichier": "piece_2_2827.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1414043,
+      "checksum": "41f4dd8594f345efbebdc114604eafc0"
+    },
+    {
+      "nom_fichier": "piece_3_4319.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1308152,
+      "checksum": "11fd3ec4e5174120946edf3ddfe67e90"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-13T05:45:55Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-13T15:45:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "GED"
+}

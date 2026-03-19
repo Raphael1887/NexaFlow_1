@@ -1,0 +1,151 @@
+{
+  "_id": "24ac5d3b15394ad6b57a886ea5f9e960",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17549",
+    "fac_key": "FAC-2025-17549--bd6043574b08",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-27T00:15:47Z",
+    "Montant_TTC": 13107.19,
+    "Montant_HT": 10922.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "941954020"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "239810476"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-27T00:39:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 551
+      }
+    ],
+    "date_derniere_decision": "2025-08-27T00:39:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-31T12:04:23Z",
+      "date_enregistrement": "2025-08-31T12:04:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-27T00:59:47Z",
+        "date_fin": "2025-08-27T20:25:29Z",
+        "duree_traitement_sec": 69942,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-27T20:25:29Z",
+        "date_fin": "2025-08-29T14:33:05Z",
+        "duree_traitement_sec": 151656,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-29T14:33:05Z",
+        "date_fin": "2025-08-31T12:04:23Z",
+        "duree_traitement_sec": 163878,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-31T12:04:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-01T22:01:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.11,
+      "prix_unitaire_ht": 25.49,
+      "montant_ligne_ht": 92.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 2.03,
+      "prix_unitaire_ht": 2753.21,
+      "montant_ligne_ht": 10830.09,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-27T00:15:52Z",
+    "date_maj_technique": "2025-08-31T12:15:19Z",
+    "trace_id": "4502c13b-2112-480f-980f-c113b0c21551",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-27T00:15:47Z",
+    "updated_at": "2025-08-30T09:26:47Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3812.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 756562,
+      "checksum": "9c0e3910c07e4b288060d70d52b1b301"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2336400,
+    "depassement_sla": false,
+    "score_confiance": 0.569,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

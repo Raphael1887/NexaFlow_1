@@ -1,0 +1,155 @@
+{
+  "_id": "089d94f42225466088fd598c5a5a5bae",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15839",
+    "fac_key": "FAC-2025-15839--310692afd8df",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-21T22:04:51Z",
+    "Montant_TTC": 6201.21,
+    "Montant_HT": 6201.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "441519366"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "067075136"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-21T22:22:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 734
+      }
+    ],
+    "date_derniere_decision": "2025-08-21T22:22:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-22T22:56:40Z",
+      "date_enregistrement": "2025-08-22T22:56:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-21T22:28:51Z",
+        "date_fin": "2025-08-22T11:44:06Z",
+        "duree_traitement_sec": 47715,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-22T11:44:06Z",
+        "date_fin": "2025-08-22T22:56:40Z",
+        "duree_traitement_sec": 40354,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-22T22:56:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-25T10:40:06Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-14121"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.08,
+      "prix_unitaire_ht": 173.07,
+      "montant_ligne_ht": 443.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.48,
+      "prix_unitaire_ht": 513.6,
+      "montant_ligne_ht": 2544.15,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.78,
+      "prix_unitaire_ht": 329.31,
+      "montant_ligne_ht": 542.02,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 7.23,
+      "prix_unitaire_ht": 962.08,
+      "montant_ligne_ht": 1866.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 2.54,
+      "prix_unitaire_ht": 429.34,
+      "montant_ligne_ht": 805.49,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-21T22:05:12Z",
+    "date_maj_technique": "2025-09-10T23:21:19Z",
+    "trace_id": "dfe198b4-ebf4-4a2a-9c99-2c50753c4384",
+    "correlation_id": "5f46ae17-7e70-46ea-9144-b1d1766a3d56"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

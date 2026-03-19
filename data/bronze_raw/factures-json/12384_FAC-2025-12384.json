@@ -1,0 +1,123 @@
+{
+  "_id": "81dad61dd5a14587968f4a9e095d6a28",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12384",
+    "fac_key": "FAC-2025-12384--ce7093435655",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-06T23:54:18Z",
+    "Montant_TTC": 28481.09,
+    "Montant_HT": 23734.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "461959705"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "101658817"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-07T00:54:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 515
+      }
+    ],
+    "date_derniere_decision": "2025-05-07T00:54:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-10T11:31:02Z",
+      "date_enregistrement": "2025-05-10T11:31:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-07T01:13:18Z",
+        "date_fin": "2025-05-08T14:37:53Z",
+        "duree_traitement_sec": 134675,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-08T14:37:53Z",
+        "date_fin": "2025-05-10T11:31:02Z",
+        "duree_traitement_sec": 161589,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-10T11:31:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-11T06:31:43Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-05610"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-06T23:54:48Z",
+    "date_maj_technique": "2025-05-27T13:30:11Z",
+    "trace_id": "802ff886-6f80-43df-b311-c0bd394bbc76",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-07T22:54:18Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-376",
+    "contrat_ref": "CTR-986990",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

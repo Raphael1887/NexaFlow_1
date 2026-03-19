@@ -1,0 +1,174 @@
+{
+  "_id": "6029ac64b10a48bfbdf83b19eafbb8fa",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11677",
+    "fac_key": "FAC-2025-11677--883a18c87399",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-08T23:36:14Z",
+    "Montant_TTC": 13460.92,
+    "Montant_HT": 11217.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "706863355"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "573806530"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-09T00:08:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 218
+      }
+    ],
+    "date_derniere_decision": "2025-11-09T00:08:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-12T18:55:53Z",
+      "date_enregistrement": "2025-11-12T18:55:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-09T00:20:14Z",
+        "date_fin": "2025-11-10T23:55:04Z",
+        "duree_traitement_sec": 171290,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-10T23:55:04Z",
+        "date_fin": "2025-11-12T02:30:58Z",
+        "duree_traitement_sec": 95754,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-12T02:30:58Z",
+        "date_fin": "2025-11-12T18:55:53Z",
+        "duree_traitement_sec": 59095,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-12T18:55:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-14T14:15:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.34,
+      "prix_unitaire_ht": 2028.49,
+      "montant_ligne_ht": 3959.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.96,
+      "prix_unitaire_ht": 681.84,
+      "montant_ligne_ht": 1092.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.96,
+      "prix_unitaire_ht": 1630.5,
+      "montant_ligne_ht": 6165.3,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-08T23:36:43Z",
+    "date_maj_technique": "2025-11-28T02:22:03Z",
+    "trace_id": "93cfefa9-4e8b-4dbe-a9cf-0edcae0a7349",
+    "correlation_id": "21fbfa7c-159f-4142-a290-5a111fb2f32d"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-08T23:36:14Z",
+    "updated_at": "2025-11-16T03:39:14Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-11T02:36:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-900",
+    "contrat_ref": "CTR-571175",
+    "commande_ref": "CMD-503971"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

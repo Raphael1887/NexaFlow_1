@@ -1,0 +1,132 @@
+{
+  "_id": "668d08479d3d46e797ece5a905d80ada",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12434",
+    "fac_key": "FAC-2025-12434--1bed137f8e71",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-18T22:08:07Z",
+    "Montant_TTC": 7899.95,
+    "Montant_HT": 7488.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "315844159"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "608519908"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-18T22:51:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 446
+      }
+    ],
+    "date_derniere_decision": "2025-01-18T22:51:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-21T08:53:19Z",
+      "date_enregistrement": "2025-01-21T08:53:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-18T23:10:07Z",
+        "date_fin": "2025-01-20T11:07:46Z",
+        "duree_traitement_sec": 129459,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-20T11:07:46Z",
+        "date_fin": "2025-01-20T13:31:57Z",
+        "duree_traitement_sec": 8651,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-20T13:31:57Z",
+        "date_fin": "2025-01-21T08:53:19Z",
+        "duree_traitement_sec": 69682,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-21T08:53:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-23T11:23:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.93,
+      "prix_unitaire_ht": 3979.69,
+      "montant_ligne_ht": 7488.1,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-18T22:08:32Z",
+    "date_maj_technique": "2025-02-01T17:03:42Z",
+    "trace_id": "5333394b-d731-4957-9851-12107b16d3b8",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

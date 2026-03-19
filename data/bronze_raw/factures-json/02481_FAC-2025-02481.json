@@ -1,0 +1,159 @@
+{
+  "_id": "31cbf2f696334702819d9583dacf7eb7",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02481",
+    "fac_key": "FAC-2025-02481--6d6ccb885fda",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-11T06:26:34Z",
+    "Montant_TTC": 11114.51,
+    "Montant_HT": 10535.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "969930526"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "278566341"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-11T06:31:34Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 428
+      },
+      {
+        "date_retour": "2025-08-11T07:11:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 210
+      }
+    ],
+    "date_derniere_decision": "2025-08-11T07:11:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-15T19:09:46Z",
+      "date_enregistrement": "2025-08-15T19:09:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-11T07:28:34Z",
+        "date_fin": "2025-08-13T05:07:35Z",
+        "duree_traitement_sec": 164341,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T05:07:35Z",
+        "date_fin": "2025-08-14T06:21:00Z",
+        "duree_traitement_sec": 90805,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-14T06:21:00Z",
+        "date_fin": "2025-08-15T19:09:46Z",
+        "duree_traitement_sec": 132526,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-15T19:09:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-16T15:43:59Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.06,
+      "prix_unitaire_ht": 2597.3,
+      "montant_ligne_ht": 10535.08,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-11T06:26:42Z",
+    "date_maj_technique": "2025-08-28T23:34:36Z",
+    "trace_id": "9389cfa2-050a-4b5b-9099-0bc17a1d1308",
+    "correlation_id": "de227d3d-cfbb-4124-a41f-ad400fc1565a"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-08-11T06:26:34Z",
+    "updated_at": "2025-08-14T15:29:34Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 26510,
+    "depassement_sla": false,
+    "score_confiance": 0.935,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-13T16:26:34Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02481",
+    "invoiceDate": "2025-08-11T06:26:34Z",
+    "issuerName": "Hexa Industrie"
+  }
+}

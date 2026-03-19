@@ -1,0 +1,149 @@
+{
+  "_id": "5432665cb27d4717a13188206682a8f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13274",
+    "fac_key": "FAC-2026-13274--d5cc48a16e91",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-13T22:15:04Z",
+    "Montant_TTC": 13105.45,
+    "Montant_HT": 10921.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "186540697"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "203347601"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-13T23:14:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 737
+      }
+    ],
+    "date_derniere_decision": "2026-01-13T23:14:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-16T13:36:18Z",
+      "date_enregistrement": "2026-01-16T13:36:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-13T23:39:04Z",
+        "date_fin": "2026-01-15T06:36:07Z",
+        "duree_traitement_sec": 111423,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-15T06:36:07Z",
+        "date_fin": "2026-01-15T22:24:56Z",
+        "duree_traitement_sec": 56929,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-15T22:24:56Z",
+        "date_fin": "2026-01-16T13:36:18Z",
+        "duree_traitement_sec": 54682,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-16T13:36:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-17T00:28:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.49,
+      "prix_unitaire_ht": 3403.64,
+      "montant_ligne_ht": 10921.21,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3996.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3363302,
+      "checksum": "7f8f8d76248345a59435d2ea46943cb7"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 465498,
+    "depassement_sla": true,
+    "score_confiance": 0.884,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-16T21:15:04Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-15T01:15:04Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

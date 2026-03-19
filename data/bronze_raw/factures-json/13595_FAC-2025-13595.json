@@ -1,0 +1,104 @@
+{
+  "_id": "d924e05acd2145f8a624ca8ce840e681",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13595",
+    "fac_key": "FAC-2025-13595--fabe2314c291",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-28T21:13:52Z",
+    "Montant_TTC": 7294.54,
+    "Montant_HT": 6631.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "699303849"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "970193723"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-28T22:12:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 366
+      },
+      {
+        "date_retour": "2025-03-01T00:58:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 328
+      },
+      {
+        "date_retour": "2025-03-01T01:07:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 717
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T01:07:52Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.39,
+      "prix_unitaire_ht": 1140.1,
+      "montant_ligne_ht": 1984.54,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 13.85,
+      "prix_unitaire_ht": 1499.78,
+      "montant_ligne_ht": 4646.86,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-28T21:14:22Z",
+    "date_maj_technique": "2025-03-15T18:54:49Z",
+    "trace_id": "f35540f0-5161-4b2f-8184-871808fafb11",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2878.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3196947,
+      "checksum": "cd85a8b1cf58487691f4195259e4ecbf"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2450955,
+    "depassement_sla": true,
+    "score_confiance": 0.811,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

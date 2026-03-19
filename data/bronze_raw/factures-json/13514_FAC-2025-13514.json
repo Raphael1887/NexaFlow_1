@@ -1,0 +1,140 @@
+{
+  "_id": "b8309c634c044b77a2188b1be4846f54",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13514",
+    "fac_key": "FAC-2025-13514--d4f4197cd1e9",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-10T18:06:56Z",
+    "Montant_TTC": 10446.82,
+    "Montant_HT": 9497.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "156739231"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "548844438"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T19:00:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 761
+      },
+      {
+        "date_retour": "2025-12-10T21:51:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 456
+      },
+      {
+        "date_retour": "2025-12-10T22:48:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 759
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T22:48:56Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.9,
+      "prix_unitaire_ht": 117.67,
+      "montant_ligne_ht": 356.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.95,
+      "prix_unitaire_ht": 746.38,
+      "montant_ligne_ht": 1908.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 1.4,
+      "prix_unitaire_ht": 5799.56,
+      "montant_ligne_ht": 7232.86,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-10T18:07:14Z",
+    "date_maj_technique": "2025-12-19T09:36:04Z",
+    "trace_id": "b41e3776-a228-4cc7-854f-fc17a11fd129",
+    "correlation_id": "d35d911c-a422-44cb-8e00-02ca14584862"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1760263,
+    "depassement_sla": false,
+    "score_confiance": 0.767,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-12T16:06:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-11T09:06:56Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-11T20:06:56Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-429",
+    "contrat_ref": "CTR-223554",
+    "commande_ref": "CMD-549647"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

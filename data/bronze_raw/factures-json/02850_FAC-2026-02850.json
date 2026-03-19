@@ -1,0 +1,168 @@
+{
+  "_id": "753c0ce4a1e1452cb5bf78b67b187027",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02850",
+    "fac_key": "FAC-2026-02850--4b44e4834cd1",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-18T01:31:04Z",
+    "Montant_TTC": 19918.51,
+    "Montant_HT": 18107.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "915468367"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "561292949"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-18T02:23:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 123
+      }
+    ],
+    "date_derniere_decision": "2026-01-18T02:23:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-21T02:21:38Z",
+      "date_enregistrement": "2026-01-21T02:21:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-18T02:31:04Z",
+        "date_fin": "2026-01-19T00:26:02Z",
+        "duree_traitement_sec": 78898,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-19T00:26:02Z",
+        "date_fin": "2026-01-19T17:44:52Z",
+        "duree_traitement_sec": 62330,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-19T17:44:52Z",
+        "date_fin": "2026-01-21T02:21:38Z",
+        "duree_traitement_sec": 117406,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-21T02:21:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-23T10:12:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.42,
+      "prix_unitaire_ht": 764.58,
+      "montant_ligne_ht": 1948.27,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 2.99,
+      "prix_unitaire_ht": 2518.55,
+      "montant_ligne_ht": 5577.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.61,
+      "prix_unitaire_ht": 220.2,
+      "montant_ligne_ht": 442.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.1,
+      "prix_unitaire_ht": 1361.03,
+      "montant_ligne_ht": 5815.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 296.31,
+      "montant_ligne_ht": 1364.73,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 18.65,
+      "prix_unitaire_ht": 1166.13,
+      "montant_ligne_ht": 2959.07,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-18T01:31:14Z",
+    "date_maj_technique": "2026-01-31T14:00:10Z",
+    "trace_id": "ad1f19cb-6dd7-4726-856d-5cb368056e50",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2341009,
+    "depassement_sla": false,
+    "score_confiance": 0.726,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

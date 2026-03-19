@@ -1,0 +1,114 @@
+{
+  "_id": "c6420ff9292c4503b2e6c77e05c6b287",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07134",
+    "fac_key": "FAC-2025-07134--81a44b3a2d85",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-27T13:07:06Z",
+    "Montant_TTC": 14369.91,
+    "Montant_HT": 14369.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "087658713"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "989652622"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-27T13:42:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 813
+      },
+      {
+        "date_retour": "2025-06-27T15:43:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 50
+      }
+    ],
+    "date_derniere_decision": "2025-06-27T15:43:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-30T04:50:31Z",
+      "date_enregistrement": "2025-06-30T04:50:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-27T15:56:06Z",
+        "date_fin": "2025-06-27T22:22:58Z",
+        "duree_traitement_sec": 23212,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T22:22:58Z",
+        "date_fin": "2025-06-28T10:11:37Z",
+        "duree_traitement_sec": 42519,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-28T10:11:37Z",
+        "date_fin": "2025-06-30T04:50:31Z",
+        "duree_traitement_sec": 153534,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-30T04:50:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-01T03:05:49Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-27T13:07:06Z",
+    "updated_at": "2025-07-04T15:42:06Z",
+    "events_count": 13
+  }
+}

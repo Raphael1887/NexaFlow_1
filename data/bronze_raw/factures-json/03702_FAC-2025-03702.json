@@ -1,0 +1,164 @@
+{
+  "_id": "e3ed1512f20e4aea886b54ac880b1628",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03702",
+    "fac_key": "FAC-2025-03702--8c53886b1593",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-04T15:41:39Z",
+    "Montant_TTC": 13495.79,
+    "Montant_HT": 11246.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "552119348"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "731577976"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-04T16:01:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 465
+      }
+    ],
+    "date_derniere_decision": "2025-08-04T16:01:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-05T21:00:54Z",
+      "date_enregistrement": "2025-08-05T21:00:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-04T16:06:39Z",
+        "date_fin": "2025-08-04T17:01:27Z",
+        "duree_traitement_sec": 3288,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-04T17:01:27Z",
+        "date_fin": "2025-08-04T22:28:20Z",
+        "duree_traitement_sec": 19613,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-04T22:28:20Z",
+        "date_fin": "2025-08-05T21:00:54Z",
+        "duree_traitement_sec": 81154,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-05T21:00:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-07T03:28:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-04T15:42:08Z",
+    "date_maj_technique": "2025-08-05T21:34:49Z",
+    "trace_id": "529fe8cd-a789-4ac1-a965-3757729232fa",
+    "correlation_id": "8d406114-734e-4c30-a2df-17464ba52b53"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-04T15:41:39Z",
+    "updated_at": "2025-08-12T19:55:39Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6549.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1313610,
+      "checksum": "56c8bdbd8dc140b094fdc0e0dc7cf317"
+    },
+    {
+      "nom_fichier": "piece_2_5551.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3997061,
+      "checksum": "fb9d131dc6d3490c9764e0964c8f1892"
+    },
+    {
+      "nom_fichier": "piece_3_6963.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1170673,
+      "checksum": "c069f0df58b0448bbb9bdf8279b8f703"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-04T18:41:39Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-05T08:41:39Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-182",
+    "contrat_ref": "CTR-762178",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

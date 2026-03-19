@@ -1,0 +1,155 @@
+{
+  "_id": "0f702798d03342b8a446937f1351871a",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06755",
+    "fac_key": "FAC-2025-06755--4f2b0954a5d9",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-12T06:08:28Z",
+    "Montant_TTC": 7436.74,
+    "Montant_HT": 6197.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "865746192"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "673293440"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-12T06:20:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 306
+      }
+    ],
+    "date_derniere_decision": "2025-08-12T06:20:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-14T20:59:29Z",
+      "date_enregistrement": "2025-08-14T20:59:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-12T06:21:28Z",
+        "date_fin": "2025-08-13T17:26:28Z",
+        "duree_traitement_sec": 126300,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T17:26:28Z",
+        "date_fin": "2025-08-14T20:59:29Z",
+        "duree_traitement_sec": 99181,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-14T20:59:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-17T08:34:22Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.22,
+      "prix_unitaire_ht": 1432.78,
+      "montant_ligne_ht": 2816.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.36,
+      "prix_unitaire_ht": 976.93,
+      "montant_ligne_ht": 1965.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 375.02,
+      "montant_ligne_ht": 1415.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-12T06:08:42Z",
+    "date_maj_technique": "2025-08-29T21:45:34Z",
+    "trace_id": "541c7d92-441f-48cd-8351-2e741fbc3f12",
+    "correlation_id": "597242a4-a8fd-4954-957c-5ba270d9f245"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1111595,
+    "depassement_sla": true,
+    "score_confiance": 0.912,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06755",
+    "invoiceDate": "2025-08-12T06:08:28Z",
+    "issuerName": "Hexa Logistics"
+  }
+}

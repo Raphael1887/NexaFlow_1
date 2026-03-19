@@ -1,0 +1,114 @@
+{
+  "_id": "cdaa5b87f0e648288d9f8ad1561e0cf6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-09241",
+    "fac_key": "FAC-2026-09241--8cd45ba0df3d",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-06T02:25:03Z",
+    "Montant_TTC": 17962.74,
+    "Montant_HT": 17026.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "033934037"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "476800836"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-06T03:01:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 861
+      }
+    ],
+    "date_derniere_decision": "2026-02-06T03:01:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-09T05:39:30Z",
+      "date_enregistrement": "2026-02-09T05:39:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-06T03:14:03Z",
+        "date_fin": "2026-02-07T03:21:58Z",
+        "duree_traitement_sec": 86875,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-07T03:21:58Z",
+        "date_fin": "2026-02-08T17:10:32Z",
+        "duree_traitement_sec": 136114,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-08T17:10:32Z",
+        "date_fin": "2026-02-09T05:39:30Z",
+        "duree_traitement_sec": 44938,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-09T05:39:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-09T16:18:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-06T02:25:03Z",
+    "updated_at": "2026-02-14T06:36:03Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2102954,
+    "depassement_sla": true,
+    "score_confiance": 0.755,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

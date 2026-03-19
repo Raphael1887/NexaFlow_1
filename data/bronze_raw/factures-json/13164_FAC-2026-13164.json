@@ -1,0 +1,169 @@
+{
+  "_id": "7ed0c3d41fa5467b9ceed59968545b61",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13164",
+    "fac_key": "FAC-2026-13164--9a1f0bbf89b6",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-26T12:10:30Z",
+    "Montant_TTC": 11498.35,
+    "Montant_HT": 10898.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "246235454"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "402574253"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-26T12:59:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 349
+      }
+    ],
+    "date_derniere_decision": "2026-01-26T12:59:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-28T16:52:06Z",
+      "date_enregistrement": "2026-01-28T16:52:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-26T13:29:30Z",
+        "date_fin": "2026-01-26T19:11:58Z",
+        "duree_traitement_sec": 20548,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T19:11:58Z",
+        "date_fin": "2026-01-27T15:39:37Z",
+        "duree_traitement_sec": 73659,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-27T15:39:37Z",
+        "date_fin": "2026-01-28T16:52:06Z",
+        "duree_traitement_sec": 90749,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-28T16:52:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-29T11:25:22Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.51,
+      "prix_unitaire_ht": 3600.64,
+      "montant_ligne_ht": 10898.91,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-26T12:10:47Z",
+    "date_maj_technique": "2026-02-02T05:53:02Z",
+    "trace_id": "e7058dcf-f3a4-4b02-81d6-f9dac8e43856",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-26T12:10:30Z",
+    "updated_at": "2026-02-01T17:39:30Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1860555,
+    "depassement_sla": true,
+    "score_confiance": 0.612,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-27T01:10:30Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-728",
+    "contrat_ref": "CTR-484241",
+    "commande_ref": "CMD-513090"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

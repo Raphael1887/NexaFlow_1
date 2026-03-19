@@ -1,0 +1,126 @@
+{
+  "_id": "fbc7a3f5eebb4fdeb838f674bd80bc83",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02434",
+    "fac_key": "FAC-2025-02434--79e632d2fa73",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-05T16:23:09Z",
+    "Montant_TTC": 11060.5,
+    "Montant_HT": 10483.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "251492066"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "139129598"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-05T16:43:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 752
+      }
+    ],
+    "date_derniere_decision": "2025-12-05T16:43:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-07T03:25:31Z",
+      "date_enregistrement": "2025-12-07T03:25:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-05T17:07:09Z",
+        "date_fin": "2025-12-05T23:07:58Z",
+        "duree_traitement_sec": 21649,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-05T23:07:58Z",
+        "date_fin": "2025-12-07T03:25:31Z",
+        "duree_traitement_sec": 101853,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-07T03:25:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-08T05:24:57Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-05T16:23:09Z",
+    "updated_at": "2025-12-11T16:59:09Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 824075,
+    "depassement_sla": false,
+    "score_confiance": 0.664,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-06T18:23:09Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-852",
+    "contrat_ref": "CTR-674811",
+    "commande_ref": "CMD-811285"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

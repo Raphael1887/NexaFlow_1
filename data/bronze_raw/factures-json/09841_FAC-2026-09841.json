@@ -1,0 +1,117 @@
+{
+  "_id": "d37f86e58d0c4d2db6a7966bbdd49f0b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-09841",
+    "fac_key": "FAC-2026-09841--b47d1c07bf94",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-10T09:15:53Z",
+    "Montant_TTC": 25967.82,
+    "Montant_HT": 24614.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "593028817"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "879952899"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-10T09:50:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 601
+      }
+    ],
+    "date_derniere_decision": "2026-02-10T09:50:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-12T08:45:54Z",
+      "date_enregistrement": "2026-02-12T08:45:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-10T10:13:53Z",
+        "date_fin": "2026-02-11T00:29:09Z",
+        "duree_traitement_sec": 51316,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-11T00:29:09Z",
+        "date_fin": "2026-02-11T13:13:15Z",
+        "duree_traitement_sec": 45846,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-11T13:13:15Z",
+        "date_fin": "2026-02-12T08:45:54Z",
+        "duree_traitement_sec": 70359,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-12T08:45:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-13T04:55:11Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.8,
+      "prix_unitaire_ht": 20528.88,
+      "montant_ligne_ht": 24614.05,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2214369,
+    "depassement_sla": true,
+    "score_confiance": 0.777,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

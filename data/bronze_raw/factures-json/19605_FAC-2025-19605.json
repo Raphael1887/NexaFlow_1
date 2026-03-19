@@ -1,0 +1,110 @@
+{
+  "_id": "00aa4b9ffe694f8492b62d5d8bf51b41",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-19605",
+    "fac_key": "FAC-2025-19605--cab2c9030fd5",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-26T10:11:17Z",
+    "Montant_TTC": 24234.13,
+    "Montant_HT": 24234.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "320299228"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "630130126"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-26T10:24:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 422
+      },
+      {
+        "date_retour": "2025-03-26T12:50:17Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 719
+      }
+    ],
+    "date_derniere_decision": "2025-03-26T12:50:17Z"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-03-26T10:11:17Z",
+    "updated_at": "2025-03-29T19:55:17Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6424.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2173916,
+      "checksum": "9075a226625741cfa39eca090abd4d2a"
+    },
+    {
+      "nom_fichier": "piece_2_2176.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3739071,
+      "checksum": "32f69e14b40e424a9de7bf5a1aa6e1d1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1859581,
+    "depassement_sla": false,
+    "score_confiance": 0.725,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-26T15:11:17Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-27T23:11:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-27T22:11:17Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-19605",
+    "invoiceDate": "2025-03-26T10:11:17Z",
+    "issuerName": "Beta Énergie"
+  }
+}

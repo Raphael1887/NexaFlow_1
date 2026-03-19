@@ -1,0 +1,158 @@
+{
+  "_id": "206fbc7fa2df466b86c60cf96cc5c9de",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-00038",
+    "fac_key": "FAC-2026-00038--e88dd89aacb0",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-02T08:05:35Z",
+    "Montant_TTC": 3942.32,
+    "Montant_HT": 3285.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "137215107"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-02T08:37:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 40
+      }
+    ],
+    "date_derniere_decision": "2026-03-02T08:37:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-06T03:36:58Z",
+      "date_enregistrement": "2026-03-06T03:37:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-02T08:44:35Z",
+        "date_fin": "2026-03-02T22:23:15Z",
+        "duree_traitement_sec": 49120,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-02T22:23:15Z",
+        "date_fin": "2026-03-04T06:52:54Z",
+        "duree_traitement_sec": 116979,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-04T06:52:54Z",
+        "date_fin": "2026-03-06T03:36:58Z",
+        "duree_traitement_sec": 161044,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-06T03:36:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-07T17:38:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.81,
+      "prix_unitaire_ht": 311.61,
+      "montant_ligne_ht": 967.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.89,
+      "prix_unitaire_ht": 730.25,
+      "montant_ligne_ht": 2318.26,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-03-02T08:06:04Z",
+    "date_maj_technique": "2026-03-21T02:23:04Z",
+    "trace_id": "022bc6cb-d15f-4932-814c-8df6d9608e1b",
+    "correlation_id": "c267848c-c88c-4878-904a-2e026f995332"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2449487,
+    "depassement_sla": true,
+    "score_confiance": 0.987,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-280",
+    "contrat_ref": "CTR-348041",
+    "commande_ref": "CMD-945372"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

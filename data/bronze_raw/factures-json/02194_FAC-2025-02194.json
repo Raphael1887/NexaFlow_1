@@ -1,0 +1,94 @@
+{
+  "_id": "f5ea7fc3ee67433ebb56d3957ef3ada4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02194",
+    "fac_key": "FAC-2025-02194--1fad32501164",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-15T00:45:23Z",
+    "Montant_TTC": 9867.83,
+    "Montant_HT": 9353.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "681165354"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "928828221"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 8.05,
+      "prix_unitaire_ht": 575.04,
+      "montant_ligne_ht": 1406.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.34,
+      "prix_unitaire_ht": 7200.66,
+      "montant_ligne_ht": 7946.93,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-15T00:45:43Z",
+    "date_maj_technique": "2025-11-24T02:02:52Z",
+    "trace_id": "86a5efa4-158e-4848-b256-596bb21857a9",
+    "correlation_id": "00717e28-5260-4794-800b-8bfd55c20fd5"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1679091,
+    "depassement_sla": false,
+    "score_confiance": 0.746,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-17T20:45:23Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-17T11:45:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-16T03:45:23Z"
+    }
+  ]
+}

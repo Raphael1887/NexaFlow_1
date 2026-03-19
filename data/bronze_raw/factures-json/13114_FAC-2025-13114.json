@@ -1,0 +1,164 @@
+{
+  "_id": "a8b42d2531d6492bb793f22cebc7036e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13114",
+    "fac_key": "FAC-2025-13114--d60620d60531",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-11T11:12:19Z",
+    "Montant_TTC": 1857.67,
+    "Montant_HT": 1688.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "651350709"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "486129516"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T11:48:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 506
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T11:48:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-14T09:45:10Z",
+      "date_enregistrement": "2025-03-14T09:45:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T11:56:19Z",
+        "date_fin": "2025-03-13T06:27:20Z",
+        "duree_traitement_sec": 153061,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-13T06:27:20Z",
+        "date_fin": "2025-03-13T12:17:36Z",
+        "duree_traitement_sec": 21016,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T12:17:36Z",
+        "date_fin": "2025-03-14T09:45:10Z",
+        "duree_traitement_sec": 77254,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-14T09:45:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-15T01:13:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.0,
+      "prix_unitaire_ht": 62.38,
+      "montant_ligne_ht": 150.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.96,
+      "prix_unitaire_ht": 138.41,
+      "montant_ligne_ht": 644.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.39,
+      "prix_unitaire_ht": 212.43,
+      "montant_ligne_ht": 610.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 8.63,
+      "prix_unitaire_ht": 72.34,
+      "montant_ligne_ht": 282.57,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-11T11:12:22Z",
+    "date_maj_technique": "2025-03-17T08:47:59Z",
+    "trace_id": "ad7bd342-e82f-4190-a9e8-5f51ff4430a9",
+    "correlation_id": "9bb9bac4-6fdb-4d19-a2b5-973e3340fb2b"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-11T11:12:19Z",
+    "updated_at": "2025-03-15T18:08:19Z",
+    "events_count": 11
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-496",
+    "contrat_ref": "CTR-619580",
+    "commande_ref": "CMD-474437"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

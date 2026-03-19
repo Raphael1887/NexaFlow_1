@@ -1,0 +1,108 @@
+{
+  "_id": "133954f64d8a4cc2be63f0195e1df27c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17925",
+    "fac_key": "FAC-2025-17925--e478475341c4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-26T19:43:53Z",
+    "Montant_TTC": 1768.68,
+    "Montant_HT": 1676.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "799844615"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "634412819"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T20:19:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 384
+      },
+      {
+        "date_retour": "2025-12-26T22:24:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 316
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T22:24:53Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.31,
+      "prix_unitaire_ht": 758.76,
+      "montant_ligne_ht": 1676.47,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1836.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 56019,
+      "checksum": "0cb87c9079aa4d24b4adc539e723632c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1233566,
+    "depassement_sla": false,
+    "score_confiance": 0.98,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-29T11:43:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-27T00:43:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-29T05:43:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  }
+}

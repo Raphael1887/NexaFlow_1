@@ -1,0 +1,147 @@
+{
+  "_id": "3b0cbf48e94d43268b4477ff8be1896d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17853",
+    "fac_key": "FAC-2025-17853--cc47aa519a66",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-22T19:27:38Z",
+    "Montant_TTC": 1219.07,
+    "Montant_HT": 1155.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "683745008"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "277585990"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-22T19:47:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 644
+      }
+    ],
+    "date_derniere_decision": "2025-08-22T19:47:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-26T22:00:34Z",
+      "date_enregistrement": "2025-08-26T22:00:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-22T20:14:38Z",
+        "date_fin": "2025-08-22T22:47:00Z",
+        "duree_traitement_sec": 9142,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-22T22:47:00Z",
+        "date_fin": "2025-08-24T22:09:36Z",
+        "duree_traitement_sec": 170556,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-24T22:09:36Z",
+        "date_fin": "2025-08-26T22:00:34Z",
+        "duree_traitement_sec": 172258,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-26T22:00:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-28T22:19:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.63,
+      "prix_unitaire_ht": 319.74,
+      "montant_ligne_ht": 1155.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-22T19:27:38Z",
+    "updated_at": "2025-08-23T21:39:38Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1745.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1253957,
+      "checksum": "028c1f273b824ffcb867e5d06defc5c1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 560048,
+    "depassement_sla": true,
+    "score_confiance": 0.671,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "source": "EDI"
+}

@@ -1,0 +1,187 @@
+{
+  "_id": "8d0b6952570349eab9b2d250160bd317",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01890",
+    "fac_key": "FAC-2025-01890--9ad9d492825e",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-03T05:18:16Z",
+    "Montant_TTC": 24003.06,
+    "Montant_HT": 24003.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "197813491"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "664462271"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-03T05:54:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 595
+      },
+      {
+        "date_retour": "2025-03-03T06:44:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 760
+      },
+      {
+        "date_retour": "2025-03-03T09:32:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 139
+      }
+    ],
+    "date_derniere_decision": "2025-03-03T09:32:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-05T18:35:28Z",
+      "date_enregistrement": "2025-03-05T18:35:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-03T09:50:16Z",
+        "date_fin": "2025-03-04T07:54:56Z",
+        "duree_traitement_sec": 79480,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-04T07:54:56Z",
+        "date_fin": "2025-03-04T15:25:18Z",
+        "duree_traitement_sec": 27022,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-04T15:25:18Z",
+        "date_fin": "2025-03-05T18:35:28Z",
+        "duree_traitement_sec": 97810,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-05T18:35:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-07T07:32:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.72,
+      "prix_unitaire_ht": 1819.53,
+      "montant_ligne_ht": 1820.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.14,
+      "prix_unitaire_ht": 1932.79,
+      "montant_ligne_ht": 7018.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 1429.32,
+      "montant_ligne_ht": 4060.63,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.96,
+      "prix_unitaire_ht": 2272.51,
+      "montant_ligne_ht": 11103.04,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-03T05:18:16Z",
+    "updated_at": "2025-03-12T07:11:16Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5856.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2507312,
+      "checksum": "020fbfcf9b4b4f8ca9c4e2e5c298a35f"
+    },
+    {
+      "nom_fichier": "piece_2_4616.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3100985,
+      "checksum": "95a124bd09c941bd9885c4fd241e14b5"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-06T00:18:16Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

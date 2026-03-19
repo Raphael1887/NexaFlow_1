@@ -1,0 +1,167 @@
+{
+  "_id": "1ccac285ee59438cb770f80eeb1b3f6f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03511",
+    "fac_key": "FAC-2025-03511--fdbfa543989a",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-30T22:00:16Z",
+    "Montant_TTC": 23976.05,
+    "Montant_HT": 19980.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "653124584"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "836469263"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T22:06:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 140
+      },
+      {
+        "date_retour": "2025-03-31T00:09:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 703
+      }
+    ],
+    "date_derniere_decision": "2025-03-31T00:09:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-03T16:32:23Z",
+      "date_enregistrement": "2025-04-03T16:32:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-31T00:30:16Z",
+        "date_fin": "2025-03-31T03:39:28Z",
+        "duree_traitement_sec": 11352,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-31T03:39:28Z",
+        "date_fin": "2025-04-01T17:34:03Z",
+        "duree_traitement_sec": 136475,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-01T17:34:03Z",
+        "date_fin": "2025-04-03T16:32:23Z",
+        "duree_traitement_sec": 169100,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-03T16:32:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-06T13:22:40Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.48,
+      "prix_unitaire_ht": 3039.89,
+      "montant_ligne_ht": 8334.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 15.88,
+      "prix_unitaire_ht": 1622.97,
+      "montant_ligne_ht": 8099.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 4.22,
+      "prix_unitaire_ht": 92.19,
+      "montant_ligne_ht": 451.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 2.26,
+      "prix_unitaire_ht": 630.05,
+      "montant_ligne_ht": 3095.05,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-30T22:00:26Z",
+    "date_maj_technique": "2025-04-17T13:42:01Z",
+    "trace_id": "b430143a-55ae-46eb-a8e0-4aa8dd95af42",
+    "correlation_id": "048f5895-d185-4cdd-9e39-4db0f5243b30"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-03-30T22:00:16Z",
+    "updated_at": "2025-04-03T06:17:16Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1336280,
+    "depassement_sla": true,
+    "score_confiance": 0.715,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "source": "EDI"
+}

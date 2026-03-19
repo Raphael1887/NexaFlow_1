@@ -1,0 +1,165 @@
+{
+  "_id": "fefeef43ab8848ac8671b79f5140ce4b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05680",
+    "fac_key": "FAC-2026-05680--b887aa9f36cd",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-05T05:05:55Z",
+    "Montant_TTC": 25556.57,
+    "Montant_HT": 21297.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "060143494"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "298035582"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-05T05:46:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 41
+      }
+    ],
+    "date_derniere_decision": "2026-03-05T05:46:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-07T21:44:32Z",
+      "date_enregistrement": "2026-03-07T21:44:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-05T06:08:55Z",
+        "date_fin": "2026-03-05T15:45:45Z",
+        "duree_traitement_sec": 34610,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-05T15:45:45Z",
+        "date_fin": "2026-03-06T04:42:04Z",
+        "duree_traitement_sec": 46579,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-06T04:42:04Z",
+        "date_fin": "2026-03-07T21:44:32Z",
+        "duree_traitement_sec": 147748,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-07T21:44:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-09T14:40:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.85,
+      "prix_unitaire_ht": 900.85,
+      "montant_ligne_ht": 3182.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.49,
+      "prix_unitaire_ht": 216.73,
+      "montant_ligne_ht": 630.79,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.2,
+      "prix_unitaire_ht": 549.84,
+      "montant_ligne_ht": 2293.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.96,
+      "prix_unitaire_ht": 3071.37,
+      "montant_ligne_ht": 15190.9,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-05T05:06:06Z",
+    "date_maj_technique": "2026-03-23T07:34:17Z",
+    "trace_id": "2292277f-13df-427e-aa30-258ae915c119",
+    "correlation_id": "11b07793-c862-48a5-b990-7dcbdeb922bb"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-07T16:05:55Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-06T12:05:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-06T12:05:55Z"
+    }
+  ]
+}

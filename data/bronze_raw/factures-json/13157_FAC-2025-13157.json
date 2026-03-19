@@ -1,0 +1,142 @@
+{
+  "_id": "a56fa25fd8c94b598e1f9be93e28d144",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13157",
+    "fac_key": "FAC-2025-13157--bfa58f7e2e91",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-28T14:01:42Z",
+    "Montant_TTC": 23072.94,
+    "Montant_HT": 20975.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "152336747"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-28T14:45:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 797
+      },
+      {
+        "date_retour": "2025-11-28T15:19:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 625
+      }
+    ],
+    "date_derniere_decision": "2025-11-28T15:19:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-30T18:36:30Z",
+      "date_enregistrement": "2025-11-30T18:36:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-28T15:38:42Z",
+        "date_fin": "2025-11-29T17:34:58Z",
+        "duree_traitement_sec": 93376,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-29T17:34:58Z",
+        "date_fin": "2025-11-30T18:36:30Z",
+        "duree_traitement_sec": 90092,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-30T18:36:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-01T20:24:25Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.03,
+      "prix_unitaire_ht": 3190.09,
+      "montant_ligne_ht": 3965.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.91,
+      "prix_unitaire_ht": 9459.68,
+      "montant_ligne_ht": 17010.35,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-28T14:02:05Z",
+    "date_maj_technique": "2025-12-05T09:15:44Z",
+    "trace_id": "f7f71a34-a0a2-4629-9ea8-20ea878e9e9d",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7289.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3056237,
+      "checksum": "7a42227876a44d90bda1943682a938d1"
+    },
+    {
+      "nom_fichier": "piece_2_1494.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3312611,
+      "checksum": "a9df5c5e03904330ba4dee27e9273bbd"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 850149,
+    "depassement_sla": true,
+    "score_confiance": 0.849,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "source": "EMAIL"
+}

@@ -1,0 +1,125 @@
+{
+  "_id": "8594d566ba3a400daec5123a67984d87",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06011",
+    "fac_key": "FAC-2025-06011--a3007a460b3e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-30T00:43:30Z",
+    "Montant_TTC": 8528.49,
+    "Montant_HT": 8083.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "518148911"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "991718546"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-30T00:57:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 323
+      }
+    ],
+    "date_derniere_decision": "2025-07-30T00:57:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-30T22:36:13Z",
+      "date_enregistrement": "2025-07-30T22:36:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-30T01:04:30Z",
+        "date_fin": "2025-07-30T17:15:20Z",
+        "duree_traitement_sec": 58250,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-30T17:15:20Z",
+        "date_fin": "2025-07-30T22:36:13Z",
+        "duree_traitement_sec": 19253,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-30T22:36:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-01T01:11:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.44,
+      "prix_unitaire_ht": 43.79,
+      "montant_ligne_ht": 66.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 4133.26,
+      "montant_ligne_ht": 8017.69,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-07-30T00:43:30Z",
+    "updated_at": "2025-08-06T10:26:30Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-31T11:43:30Z"
+    }
+  ]
+}

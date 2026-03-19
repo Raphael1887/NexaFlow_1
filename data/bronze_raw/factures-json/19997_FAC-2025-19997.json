@@ -1,0 +1,142 @@
+{
+  "_id": "a350377c3cb14ebdb579b95d342f6380",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19997",
+    "fac_key": "FAC-2025-19997--234db3be222c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-08T09:00:34Z",
+    "Montant_TTC": 8733.35,
+    "Montant_HT": 8733.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "990214388"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "103124739"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-08T09:05:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      }
+    ],
+    "date_derniere_decision": "2025-06-08T09:05:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-10T02:00:17Z",
+      "date_enregistrement": "2025-06-10T02:00:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-08T09:13:34Z",
+        "date_fin": "2025-06-08T21:00:36Z",
+        "duree_traitement_sec": 42422,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-08T21:00:36Z",
+        "date_fin": "2025-06-09T10:37:31Z",
+        "duree_traitement_sec": 49015,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-09T10:37:31Z",
+        "date_fin": "2025-06-10T02:00:17Z",
+        "duree_traitement_sec": 55366,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-10T02:00:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-12T09:38:56Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.47,
+      "prix_unitaire_ht": 912.19,
+      "montant_ligne_ht": 2895.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.83,
+      "prix_unitaire_ht": 1383.6,
+      "montant_ligne_ht": 3246.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.47,
+      "prix_unitaire_ht": 534.18,
+      "montant_ligne_ht": 1191.44,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 6.7,
+      "prix_unitaire_ht": 263.67,
+      "montant_ligne_ht": 667.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 8.56,
+      "prix_unitaire_ht": 384.73,
+      "montant_ligne_ht": 731.57,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  }
+}

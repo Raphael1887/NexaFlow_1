@@ -1,0 +1,135 @@
+{
+  "_id": "b8c9097aa44f40909c50b1b23c72f73d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-19259",
+    "fac_key": "FAC-2026-19259--979fbd06bfd4",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-21T18:58:34Z",
+    "Montant_TTC": 3658.97,
+    "Montant_HT": 3658.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "251947833"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-21T19:39:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 524
+      }
+    ],
+    "date_derniere_decision": "2026-02-21T19:39:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-23T18:58:07Z",
+      "date_enregistrement": "2026-02-23T18:58:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-21T19:46:34Z",
+        "date_fin": "2026-02-21T22:25:47Z",
+        "duree_traitement_sec": 9553,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-21T22:25:47Z",
+        "date_fin": "2026-02-22T20:29:53Z",
+        "duree_traitement_sec": 79446,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-22T20:29:53Z",
+        "date_fin": "2026-02-23T18:58:07Z",
+        "duree_traitement_sec": 80894,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-23T18:58:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-25T07:02:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.43,
+      "prix_unitaire_ht": 336.06,
+      "montant_ligne_ht": 1551.77,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.79,
+      "prix_unitaire_ht": 209.87,
+      "montant_ligne_ht": 987.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.19,
+      "prix_unitaire_ht": 75.3,
+      "montant_ligne_ht": 373.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.52,
+      "prix_unitaire_ht": 202.34,
+      "montant_ligne_ht": 746.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "source": "SFTP"
+}

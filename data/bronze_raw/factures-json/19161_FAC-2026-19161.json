@@ -1,0 +1,111 @@
+{
+  "_id": "eec4a5567dd049458a1387f09421c3da",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-19161",
+    "fac_key": "FAC-2026-19161--a08135258f20",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-02T20:58:45Z",
+    "Montant_TTC": 20648.76,
+    "Montant_HT": 20648.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "811728719"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-02T21:17:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 505
+      },
+      {
+        "date_retour": "2026-03-02T23:32:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 638
+      },
+      {
+        "date_retour": "2026-03-03T00:44:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 788
+      }
+    ],
+    "date_derniere_decision": "2026-03-03T00:44:45Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-02T20:59:01Z",
+    "date_maj_technique": "2026-03-04T15:44:46Z",
+    "trace_id": "5241f6bd-8d5c-4015-b675-0563e43834e7",
+    "correlation_id": "615d5ecf-247a-4165-afa1-61fe1a74bb35"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-03-02T20:58:45Z",
+    "updated_at": "2026-03-12T01:35:45Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-05T10:58:45Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-05T17:58:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-19161",
+    "invoiceDate": "2026-03-02T20:58:45Z",
+    "issuerName": "Alpha Santé"
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "_id": "6fef62eb8de549b6bb07d0125ce754fc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12648",
+    "fac_key": "FAC-2025-12648--b1564fe8809f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-31T03:01:08Z",
+    "Montant_TTC": 18384.68,
+    "Montant_HT": 18384.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "110367727"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "988216459"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-31T03:10:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 67
+      }
+    ],
+    "date_derniere_decision": "2025-08-31T03:10:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-01T22:51:51Z",
+      "date_enregistrement": "2025-09-01T22:51:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-31T03:31:08Z",
+        "date_fin": "2025-09-01T14:39:05Z",
+        "duree_traitement_sec": 126477,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-01T14:39:05Z",
+        "date_fin": "2025-09-01T22:51:51Z",
+        "duree_traitement_sec": 29566,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-01T22:51:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-02T02:20:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-62669"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.21,
+      "prix_unitaire_ht": 4170.76,
+      "montant_ligne_ht": 6930.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.08,
+      "prix_unitaire_ht": 1885.26,
+      "montant_ligne_ht": 7687.8,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 9.68,
+      "prix_unitaire_ht": 563.41,
+      "montant_ligne_ht": 1839.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.52,
+      "prix_unitaire_ht": 573.89,
+      "montant_ligne_ht": 1193.03,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 13.19,
+      "prix_unitaire_ht": 157.74,
+      "montant_ligne_ht": 733.91,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2349276,
+    "depassement_sla": false,
+    "score_confiance": 0.892,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-937",
+    "contrat_ref": "CTR-145359",
+    "commande_ref": "CMD-394950"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "_id": "e094b9d868924b3c92010f78c9c55620",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-18112",
+    "fac_key": "FAC-2025-18112--e8d8dadd3f80",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-15T11:52:03Z",
+    "Montant_TTC": 19039.24,
+    "Montant_HT": 15866.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "834805274"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T11:53:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 735
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T11:53:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T23:25:36Z",
+      "date_enregistrement": "2025-05-18T23:25:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-15T11:59:03Z",
+        "date_fin": "2025-05-16T14:12:56Z",
+        "duree_traitement_sec": 94433,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T14:12:56Z",
+        "date_fin": "2025-05-18T07:13:18Z",
+        "duree_traitement_sec": 147622,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-18T07:13:18Z",
+        "date_fin": "2025-05-18T23:25:36Z",
+        "duree_traitement_sec": 58338,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T23:25:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-19T05:00:04Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.61,
+      "prix_unitaire_ht": 415.44,
+      "montant_ligne_ht": 1178.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.86,
+      "prix_unitaire_ht": 1765.27,
+      "montant_ligne_ht": 7755.54,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.75,
+      "prix_unitaire_ht": 92.87,
+      "montant_ligne_ht": 439.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 17.18,
+      "prix_unitaire_ht": 2754.88,
+      "montant_ligne_ht": 3855.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 16.07,
+      "prix_unitaire_ht": 161.36,
+      "montant_ligne_ht": 626.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 16.69,
+      "prix_unitaire_ht": 483.06,
+      "montant_ligne_ht": 2010.53,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-05-15T11:52:03Z",
+    "updated_at": "2025-05-18T17:03:03Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-18T03:52:03Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-16T04:52:03Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-16T15:52:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-18112",
+  "fac_key": "FAC-2025-18112--e8d8dadd3f80",
+  "fac_type": "P2P",
+  "fac_emet": "ISIE",
+  "fac_nom": "Avoir correctif",
+  "fac_assu": false,
+  "fac_sdate": "2025-05-15T11:52:03Z",
+  "montant_ttc": 19039.24,
+  "montant_ht": 15866.03,
+  "emetteur_nom": "Luna Industrie",
+  "emetteur_siren": "834805274",
+  "recepteur_nom": "Sigma Services",
+  "recepteur_siren": null
+}

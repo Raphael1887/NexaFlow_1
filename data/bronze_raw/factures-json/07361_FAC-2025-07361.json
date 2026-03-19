@@ -1,0 +1,182 @@
+{
+  "_id": "90d9e5b8f1a845f6b8459fd05f654bd7",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-07361",
+    "fac_key": "FAC-2025-07361--681d09bab227",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-30T13:42:26Z",
+    "Montant_TTC": 2267.62,
+    "Montant_HT": 2267.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "011196769"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "516565870"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-30T14:20:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 501
+      }
+    ],
+    "date_derniere_decision": "2025-04-30T14:20:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-02T14:40:00Z",
+      "date_enregistrement": "2025-05-02T14:40:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-30T14:22:26Z",
+        "date_fin": "2025-04-30T21:00:20Z",
+        "duree_traitement_sec": 23874,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-30T21:00:20Z",
+        "date_fin": "2025-05-01T12:33:05Z",
+        "duree_traitement_sec": 55965,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-01T12:33:05Z",
+        "date_fin": "2025-05-02T14:40:00Z",
+        "duree_traitement_sec": 94015,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-02T14:40:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-03T20:53:22Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 10.12,
+      "prix_unitaire_ht": 549.91,
+      "montant_ligne_ht": 2267.62,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-30T13:42:53Z",
+    "date_maj_technique": "2025-05-08T13:58:10Z",
+    "trace_id": "ccc89366-4f4d-4b84-ac21-13fccd7c220a",
+    "correlation_id": "0286aeb4-fd3d-49cc-a14f-150ce0df8623"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-04-30T13:42:26Z",
+    "updated_at": "2025-05-05T18:23:26Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9984.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3518845,
+      "checksum": "aef21db2983044d5950bf1f47941aee0"
+    },
+    {
+      "nom_fichier": "piece_2_4219.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1383256,
+      "checksum": "0de8cfc86bb540bcaa508ff2d3ffeb44"
+    },
+    {
+      "nom_fichier": "piece_3_6203.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1756409,
+      "checksum": "fda90815438d4764a4588ba07ee4df44"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2013517,
+    "depassement_sla": false,
+    "score_confiance": 0.611,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-02T11:42:26Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-30T22:42:26Z"
+    }
+  ],
+  "fac_id": "FAC-2025-07361",
+  "fac_key": "FAC-2025-07361--681d09bab227",
+  "fac_type": "P2P",
+  "fac_emet": "SAT1",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": false,
+  "fac_sdate": "2025-04-30T13:42:26Z",
+  "montant_ttc": 2267.62,
+  "montant_ht": 2267.62,
+  "emetteur_nom": "Hexa Santé",
+  "emetteur_siren": "011196769",
+  "recepteur_nom": "Sigma Holding",
+  "recepteur_siren": "516565870"
+}

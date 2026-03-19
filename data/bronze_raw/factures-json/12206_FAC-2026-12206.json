@@ -1,0 +1,92 @@
+{
+  "_id": "57db6cb7f36b4480a2bd1fe43da12461",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12206",
+    "fac_key": "FAC-2026-12206--6117a7ddd43b",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T05:34:47Z",
+    "Montant_TTC": 19718.32,
+    "Montant_HT": 16431.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "458355880"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "418016334"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T06:06:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 629
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T06:06:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-25T22:15:31Z",
+      "date_enregistrement": "2026-01-25T22:15:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T06:27:47Z",
+        "date_fin": "2026-01-24T16:06:04Z",
+        "duree_traitement_sec": 34697,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-24T16:06:04Z",
+        "date_fin": "2026-01-25T22:15:31Z",
+        "duree_traitement_sec": 108567,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-25T22:15:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-27T12:26:42Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  }
+}

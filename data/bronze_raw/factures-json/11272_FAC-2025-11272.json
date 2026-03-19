@@ -1,0 +1,155 @@
+{
+  "_id": "446a5efac7814a7daa16579136362097",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-11272",
+    "fac_key": "FAC-2025-11272--1ac12ec1f535",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-28T15:50:48Z",
+    "Montant_TTC": 2290.84,
+    "Montant_HT": 2082.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "648134498"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-28T16:11:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 168
+      }
+    ],
+    "date_derniere_decision": "2025-12-28T16:11:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-30T18:03:38Z",
+      "date_enregistrement": "2025-12-30T18:03:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-28T16:31:48Z",
+        "date_fin": "2025-12-28T18:07:24Z",
+        "duree_traitement_sec": 5736,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T18:07:24Z",
+        "date_fin": "2025-12-28T22:25:51Z",
+        "duree_traitement_sec": 15507,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-28T22:25:51Z",
+        "date_fin": "2025-12-30T18:03:38Z",
+        "duree_traitement_sec": 157067,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-30T18:03:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-01T20:59:37Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.24,
+      "prix_unitaire_ht": 83.41,
+      "montant_ligne_ht": 295.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.41,
+      "prix_unitaire_ht": 563.97,
+      "montant_ligne_ht": 1787.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-28T15:51:13Z",
+    "date_maj_technique": "2026-01-03T06:50:36Z",
+    "trace_id": "423dc905-f17b-4e9b-ae65-e9a95387564d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-12-28T15:50:48Z",
+    "updated_at": "2026-01-04T16:38:48Z",
+    "events_count": 15
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-11272",
+    "invoiceDate": "2025-12-28T15:50:48Z",
+    "issuerName": "Delta Santé"
+  }
+}

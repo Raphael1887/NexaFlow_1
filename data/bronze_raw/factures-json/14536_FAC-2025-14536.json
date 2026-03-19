@@ -1,0 +1,166 @@
+{
+  "_id": "1f4bf3d0f3eb43d7854311a214610c95",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14536",
+    "fac_key": "FAC-2025-14536--119cbb880dbc",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-05T00:35:26Z",
+    "Montant_TTC": 23286.57,
+    "Montant_HT": 23286.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "327805052"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "512924143"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-05T01:02:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 860
+      }
+    ],
+    "date_derniere_decision": "2025-12-05T01:02:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-08T15:47:27Z",
+      "date_enregistrement": "2025-12-08T15:47:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-05T01:07:26Z",
+        "date_fin": "2025-12-06T22:58:07Z",
+        "duree_traitement_sec": 165041,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-06T22:58:07Z",
+        "date_fin": "2025-12-08T05:14:13Z",
+        "duree_traitement_sec": 108966,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-08T05:14:13Z",
+        "date_fin": "2025-12-08T15:47:27Z",
+        "duree_traitement_sec": 37994,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-08T15:47:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-09T22:29:41Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.85,
+      "prix_unitaire_ht": 2398.98,
+      "montant_ligne_ht": 11981.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.46,
+      "prix_unitaire_ht": 986.92,
+      "montant_ligne_ht": 3525.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.95,
+      "prix_unitaire_ht": 5219.26,
+      "montant_ligne_ht": 7779.58,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-05T00:35:27Z",
+    "date_maj_technique": "2025-12-07T04:53:40Z",
+    "trace_id": "38243dd5-9279-42d7-98a8-e444cfcc59f2",
+    "correlation_id": "51827506-b47d-4842-afa3-b478d7d4624b"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5082.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1953790,
+      "checksum": "6e02fb07261645ad8c7e38ef706a92f3"
+    },
+    {
+      "nom_fichier": "piece_2_8199.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3582426,
+      "checksum": "e8e4bca707de4f3ea77b2556853b14e9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2404771,
+    "depassement_sla": true,
+    "score_confiance": 0.657,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-07T11:35:26Z"
+    }
+  ]
+}

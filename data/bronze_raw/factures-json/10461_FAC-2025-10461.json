@@ -1,0 +1,86 @@
+{
+  "_id": "9bd733ea4f48477599659c12380a4095",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10461",
+    "fac_key": "FAC-2025-10461--481bd273d05a",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-24T18:21:03Z",
+    "Montant_TTC": 22548.35,
+    "Montant_HT": 21372.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "666726599"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "603453979"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-24T18:45:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 802
+      },
+      {
+        "date_retour": "2025-07-24T20:01:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 851
+      },
+      {
+        "date_retour": "2025-07-24T21:35:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 651
+      }
+    ],
+    "date_derniere_decision": "2025-07-24T21:35:03Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.54,
+      "prix_unitaire_ht": 4098.59,
+      "montant_ligne_ht": 10685.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.19,
+      "prix_unitaire_ht": 820.67,
+      "montant_ligne_ht": 2138.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.06,
+      "prix_unitaire_ht": 5246.17,
+      "montant_ligne_ht": 8548.7,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  }
+}

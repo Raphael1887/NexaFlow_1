@@ -1,0 +1,123 @@
+{
+  "_id": "a0d0b9b43aa94edd8465ce2f17a3c83b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03056",
+    "fac_key": "FAC-2025-03056--73ae7fd6c78b",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-06T12:37:50Z",
+    "Montant_TTC": 13134.56,
+    "Montant_HT": 10945.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "691769317"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "551948049"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T13:20:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 656
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T13:20:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T06:59:08Z",
+      "date_enregistrement": "2025-01-08T06:59:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T13:49:50Z",
+        "date_fin": "2025-01-06T17:20:46Z",
+        "duree_traitement_sec": 12656,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-06T17:20:46Z",
+        "date_fin": "2025-01-07T19:29:00Z",
+        "duree_traitement_sec": 94094,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-07T19:29:00Z",
+        "date_fin": "2025-01-08T06:59:08Z",
+        "duree_traitement_sec": 41408,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T06:59:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-10T05:29:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-06T12:38:07Z",
+    "date_maj_technique": "2025-01-18T11:49:35Z",
+    "trace_id": "5931add1-58c3-4e86-94a7-2ec7de6bd5b1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-626",
+    "contrat_ref": "CTR-452430",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

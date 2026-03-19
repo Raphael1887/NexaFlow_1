@@ -1,0 +1,157 @@
+{
+  "_id": "0c03f83938274e49b81498a1aad78a2d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10406",
+    "fac_key": "FAC-2026-10406--02ff8db9b5a7",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-11T10:02:20Z",
+    "Montant_TTC": 18026.33,
+    "Montant_HT": 17086.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "323833196"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "791385648"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T10:56:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 88
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T10:56:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-15T01:57:50Z",
+      "date_enregistrement": "2026-01-15T01:57:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T11:20:20Z",
+        "date_fin": "2026-01-13T03:20:05Z",
+        "duree_traitement_sec": 143985,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-13T03:20:05Z",
+        "date_fin": "2026-01-15T01:57:50Z",
+        "duree_traitement_sec": 167865,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-15T01:57:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-16T14:05:27Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.12,
+      "prix_unitaire_ht": 3826.68,
+      "montant_ligne_ht": 17086.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-11T10:02:31Z",
+    "date_maj_technique": "2026-01-24T07:42:31Z",
+    "trace_id": "703846cb-acfe-4502-b44c-ece3119731e2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2026-01-11T10:02:20Z",
+    "updated_at": "2026-01-16T18:53:20Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 523367,
+    "depassement_sla": true,
+    "score_confiance": 0.931,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-11T16:02:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-12T11:02:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-14T02:02:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

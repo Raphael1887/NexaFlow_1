@@ -1,0 +1,178 @@
+{
+  "_id": "add8e39e837549059ca6c552305844e3",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08283",
+    "fac_key": "FAC-2025-08283--5b24130c88ad",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-03T19:46:21Z",
+    "Montant_TTC": 20483.99,
+    "Montant_HT": 20483.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "579160019"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "000488970"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-03T19:50:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 230
+      }
+    ],
+    "date_derniere_decision": "2025-04-03T19:50:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-06T12:36:00Z",
+      "date_enregistrement": "2025-04-06T12:36:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-03T20:08:21Z",
+        "date_fin": "2025-04-05T07:27:31Z",
+        "duree_traitement_sec": 127150,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-05T07:27:31Z",
+        "date_fin": "2025-04-06T12:36:00Z",
+        "duree_traitement_sec": 104909,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-06T12:36:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-09T00:51:44Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.57,
+      "prix_unitaire_ht": 576.01,
+      "montant_ligne_ht": 2421.3,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.26,
+      "prix_unitaire_ht": 684.11,
+      "montant_ligne_ht": 2813.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.51,
+      "prix_unitaire_ht": 786.57,
+      "montant_ligne_ht": 3837.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 18.42,
+      "prix_unitaire_ht": 765.11,
+      "montant_ligne_ht": 3069.05,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 10.94,
+      "prix_unitaire_ht": 1031.1,
+      "montant_ligne_ht": 1886.55,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 8.0,
+      "prix_unitaire_ht": 1349.55,
+      "montant_ligne_ht": 6456.6,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-03T19:46:46Z",
+    "date_maj_technique": "2025-04-12T11:14:55Z",
+    "trace_id": "eafae333-9c3f-430c-aa83-bbaabbe576d4",
+    "correlation_id": "ac70a3ea-986b-4350-9f5c-007afe4a3a40"
+  },
+  "kpi": {
+    "delai_total_sec": 500520,
+    "depassement_sla": true,
+    "score_confiance": 0.608,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-04T15:46:21Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-06T05:46:21Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-06T03:46:21Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "source": "EDI",
+  "fac_id": "FAC-2025-08283"
+}

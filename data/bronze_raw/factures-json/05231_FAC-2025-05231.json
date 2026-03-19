@@ -1,0 +1,181 @@
+{
+  "_id": "952f88ccb0a14dba90b5341e7b6151f1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05231",
+    "fac_key": "FAC-2025-05231--56781e11d0c6",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-14T11:39:41Z",
+    "Montant_TTC": 20303.32,
+    "Montant_HT": 19244.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "491944522"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "821664958"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-14T11:42:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 549
+      }
+    ],
+    "date_derniere_decision": "2025-01-14T11:42:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-17T01:42:39Z",
+      "date_enregistrement": "2025-01-17T01:42:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-14T12:01:41Z",
+        "date_fin": "2025-01-14T16:28:42Z",
+        "duree_traitement_sec": 16021,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-14T16:28:42Z",
+        "date_fin": "2025-01-15T02:50:27Z",
+        "duree_traitement_sec": 37305,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-15T02:50:27Z",
+        "date_fin": "2025-01-17T01:42:39Z",
+        "duree_traitement_sec": 168732,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-17T01:42:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-18T01:28:36Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.47,
+      "prix_unitaire_ht": 2500.56,
+      "montant_ligne_ht": 7235.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.56,
+      "prix_unitaire_ht": 1770.92,
+      "montant_ligne_ht": 8158.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 16.02,
+      "prix_unitaire_ht": 266.31,
+      "montant_ligne_ht": 990.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 17.73,
+      "prix_unitaire_ht": 13.85,
+      "montant_ligne_ht": 68.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 13.22,
+      "prix_unitaire_ht": 549.74,
+      "montant_ligne_ht": 1398.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 5.09,
+      "prix_unitaire_ht": 543.34,
+      "montant_ligne_ht": 1393.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-14T11:40:07Z",
+    "date_maj_technique": "2025-01-20T04:31:28Z",
+    "trace_id": "cb784769-64dc-4049-aa71-5f6493e3bb8b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-15T16:39:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-15T15:39:41Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-14T21:39:41Z"
+    }
+  ]
+}

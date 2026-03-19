@@ -1,0 +1,78 @@
+{
+  "_id": "341d1bee94d94e919ff04566df4b6418",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02784",
+    "fac_key": "FAC-2025-02784--0255cc07bf8a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-04T15:25:48Z",
+    "Montant_TTC": 6480.14,
+    "Montant_HT": 6142.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "938474807"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "875689270"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-04T16:00:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 751
+      },
+      {
+        "date_retour": "2025-06-04T18:48:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 401
+      },
+      {
+        "date_retour": "2025-06-04T18:51:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 423
+      }
+    ],
+    "date_derniere_decision": "2025-06-04T18:51:48Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 102.68,
+      "montant_ligne_ht": 465.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.18,
+      "prix_unitaire_ht": 1191.14,
+      "montant_ligne_ht": 5677.23,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  }
+}

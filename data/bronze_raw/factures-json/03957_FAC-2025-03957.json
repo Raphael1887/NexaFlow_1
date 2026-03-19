@@ -1,0 +1,144 @@
+{
+  "_id": "cbfdd82e48ba45d7aee145c17f3193ce",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03957",
+    "fac_key": "FAC-2025-03957--2e44b1165083",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-08T20:14:28Z",
+    "Montant_TTC": 18238.17,
+    "Montant_HT": 18238.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "529346319"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "110006771"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-08T20:56:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 640
+      }
+    ],
+    "date_derniere_decision": "2025-07-08T20:56:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-11T15:51:41Z",
+      "date_enregistrement": "2025-07-11T15:51:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-08T21:01:28Z",
+        "date_fin": "2025-07-10T00:16:08Z",
+        "duree_traitement_sec": 98080,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-10T00:16:08Z",
+        "date_fin": "2025-07-10T14:26:26Z",
+        "duree_traitement_sec": 51018,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-10T14:26:26Z",
+        "date_fin": "2025-07-11T15:51:41Z",
+        "duree_traitement_sec": 91515,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-11T15:51:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-12T04:38:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.07,
+      "prix_unitaire_ht": 652.28,
+      "montant_ligne_ht": 2415.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 3078.03,
+      "montant_ligne_ht": 7289.47,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 14.34,
+      "prix_unitaire_ht": 4938.16,
+      "montant_ligne_ht": 8533.14,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-08T20:14:33Z",
+    "date_maj_technique": "2025-07-23T11:47:52Z",
+    "trace_id": "a72ae206-e2cf-4ab9-a336-243bd305e2eb",
+    "correlation_id": "a17e5e6d-a7a7-41a0-be1b-f53969bbc387"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-07-08T20:14:28Z",
+    "updated_at": "2025-07-11T03:34:28Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-11T15:14:28Z"
+    }
+  ]
+}

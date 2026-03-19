@@ -1,0 +1,153 @@
+{
+  "_id": "5e4d9b07eaaa418b81db5667c584a7b7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01538",
+    "fac_key": "FAC-2025-01538--245c965c6226",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-15T12:51:16Z",
+    "Montant_TTC": 10068.04,
+    "Montant_HT": 9543.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "337497378"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "803197784"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-15T13:41:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 721
+      }
+    ],
+    "date_derniere_decision": "2025-08-15T13:41:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-18T23:22:47Z",
+      "date_enregistrement": "2025-08-18T23:22:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-15T13:44:16Z",
+        "date_fin": "2025-08-16T06:12:34Z",
+        "duree_traitement_sec": 59298,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-16T06:12:34Z",
+        "date_fin": "2025-08-17T18:37:34Z",
+        "duree_traitement_sec": 131100,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-17T18:37:34Z",
+        "date_fin": "2025-08-18T23:22:47Z",
+        "duree_traitement_sec": 103513,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-18T23:22:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-21T05:10:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5673.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3724277,
+      "checksum": "45ba6c9c451149598064a7d390580c4a"
+    },
+    {
+      "nom_fichier": "piece_2_8124.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 266178,
+      "checksum": "60353f3f151a48e18d4586261f41981e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1710127,
+    "depassement_sla": false,
+    "score_confiance": 0.736,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-16T13:51:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T08:51:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T04:51:16Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-350",
+    "contrat_ref": "CTR-915530",
+    "commande_ref": "CMD-992479"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

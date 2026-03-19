@@ -1,0 +1,165 @@
+{
+  "_id": "4baaa4ff7c024a6685923a5172a86ab9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14295",
+    "fac_key": "FAC-2025-14295--dc8a5fa3f248",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-05T05:30:16Z",
+    "Montant_TTC": 4466.09,
+    "Montant_HT": 4466.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "525211567"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "519731092"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-05T05:42:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 486
+      }
+    ],
+    "date_derniere_decision": "2025-11-05T05:42:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-07T14:37:25Z",
+      "date_enregistrement": "2025-11-07T14:37:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-05T05:45:16Z",
+        "date_fin": "2025-11-05T18:51:28Z",
+        "duree_traitement_sec": 47172,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-05T18:51:28Z",
+        "date_fin": "2025-11-06T01:45:03Z",
+        "duree_traitement_sec": 24815,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-06T01:45:03Z",
+        "date_fin": "2025-11-07T14:37:25Z",
+        "duree_traitement_sec": 132742,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-07T14:37:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-09T02:45:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.82,
+      "prix_unitaire_ht": 850.71,
+      "montant_ligne_ht": 2100.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 13.28,
+      "prix_unitaire_ht": 436.2,
+      "montant_ligne_ht": 1149.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 9.92,
+      "prix_unitaire_ht": 177.37,
+      "montant_ligne_ht": 406.85,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 6.8,
+      "prix_unitaire_ht": 153.5,
+      "montant_ligne_ht": 194.18,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 2.5,
+      "prix_unitaire_ht": 53.89,
+      "montant_ligne_ht": 182.7,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 2.59,
+      "prix_unitaire_ht": 241.5,
+      "montant_ligne_ht": 432.58,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-05T05:30:16Z",
+    "updated_at": "2025-11-14T08:47:16Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-05T15:30:16Z"
+    }
+  ]
+}

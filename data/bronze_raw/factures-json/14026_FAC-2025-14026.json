@@ -1,0 +1,152 @@
+{
+  "_id": "674335bfbfc4498e99d70276ee331f08",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14026",
+    "fac_key": "FAC-2025-14026--de9f5eafb64d",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-07T16:13:33Z",
+    "Montant_TTC": 12425.88,
+    "Montant_HT": 10354.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "085563762"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-07T16:20:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 461
+      }
+    ],
+    "date_derniere_decision": "2025-09-07T16:20:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-09T23:37:35Z",
+      "date_enregistrement": "2025-09-09T23:37:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-07T16:47:33Z",
+        "date_fin": "2025-09-08T15:18:04Z",
+        "duree_traitement_sec": 81031,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-08T15:18:04Z",
+        "date_fin": "2025-09-09T23:37:35Z",
+        "duree_traitement_sec": 116371,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-09T23:37:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-11T20:17:54Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-52310"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.81,
+      "prix_unitaire_ht": 105.13,
+      "montant_ligne_ht": 438.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.36,
+      "prix_unitaire_ht": 211.0,
+      "montant_ligne_ht": 384.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.22,
+      "prix_unitaire_ht": 609.53,
+      "montant_ligne_ht": 1391.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.43,
+      "prix_unitaire_ht": 4159.2,
+      "montant_ligne_ht": 5603.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 17.08,
+      "prix_unitaire_ht": 813.45,
+      "montant_ligne_ht": 2535.97,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1598699,
+    "depassement_sla": true,
+    "score_confiance": 0.852,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

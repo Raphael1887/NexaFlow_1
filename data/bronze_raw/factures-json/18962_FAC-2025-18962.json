@@ -1,0 +1,143 @@
+{
+  "_id": "e2972cbb3530488f98ec4d95ed890cd6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18962",
+    "fac_key": "FAC-2025-18962--fc10728271e3",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-23T21:45:50Z",
+    "Montant_TTC": 14592.14,
+    "Montant_HT": 13265.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "548503989"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T21:46:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 602
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T21:46:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-26T11:28:23Z",
+      "date_enregistrement": "2025-02-26T11:28:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T21:57:50Z",
+        "date_fin": "2025-02-25T10:02:03Z",
+        "duree_traitement_sec": 129853,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-25T10:02:03Z",
+        "date_fin": "2025-02-26T05:53:08Z",
+        "duree_traitement_sec": 71465,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-26T05:53:08Z",
+        "date_fin": "2025-02-26T11:28:23Z",
+        "duree_traitement_sec": 20115,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-26T11:28:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-27T06:44:52Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.11,
+      "prix_unitaire_ht": 2059.93,
+      "montant_ligne_ht": 4620.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.79,
+      "prix_unitaire_ht": 750.79,
+      "montant_ligne_ht": 3302.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.62,
+      "prix_unitaire_ht": 1875.63,
+      "montant_ligne_ht": 5342.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-23T21:45:59Z",
+    "date_maj_technique": "2025-03-09T01:08:38Z",
+    "trace_id": "bdcb34e2-daec-4d77-be84-0146e65595fc",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-24T23:45:50Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-26T03:45:50Z"
+    }
+  ]
+}

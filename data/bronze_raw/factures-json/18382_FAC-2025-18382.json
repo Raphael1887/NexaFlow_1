@@ -1,0 +1,147 @@
+{
+  "_id": "67e22843d50d4e74a056625527ff2902",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18382",
+    "fac_key": "FAC-2025-18382--5392e7d3863f",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-19T13:08:31Z",
+    "Montant_TTC": 23052.15,
+    "Montant_HT": 23052.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "449330079"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "670227522"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-19T13:45:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 333
+      }
+    ],
+    "date_derniere_decision": "2025-01-19T13:45:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-23T00:04:04Z",
+      "date_enregistrement": "2025-01-23T00:04:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-19T13:54:31Z",
+        "date_fin": "2025-01-21T02:39:31Z",
+        "duree_traitement_sec": 132300,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-21T02:39:31Z",
+        "date_fin": "2025-01-22T17:48:43Z",
+        "duree_traitement_sec": 140952,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-22T17:48:43Z",
+        "date_fin": "2025-01-23T00:04:04Z",
+        "duree_traitement_sec": 22521,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-23T00:04:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-24T09:28:04Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.16,
+      "prix_unitaire_ht": 12732.38,
+      "montant_ligne_ht": 12899.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.77,
+      "prix_unitaire_ht": 4110.18,
+      "montant_ligne_ht": 10152.16,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-01-19T13:08:31Z",
+    "updated_at": "2025-01-25T13:49:31Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-20T20:08:31Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-19T18:08:31Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-20T04:08:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

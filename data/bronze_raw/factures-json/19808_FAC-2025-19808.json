@@ -1,0 +1,136 @@
+{
+  "_id": "7d3b40eacd2744d2bcd7540fc1144f93",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19808",
+    "fac_key": "FAC-2025-19808--c84c7e570766",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-29T08:44:04Z",
+    "Montant_TTC": 19153.34,
+    "Montant_HT": 15961.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "372344648"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "624992122"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-29T09:30:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 795
+      }
+    ],
+    "date_derniere_decision": "2025-05-29T09:30:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-30T18:19:36Z",
+      "date_enregistrement": "2025-05-30T18:19:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-29T09:38:04Z",
+        "date_fin": "2025-05-30T02:24:39Z",
+        "duree_traitement_sec": 60395,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-30T02:24:39Z",
+        "date_fin": "2025-05-30T16:53:20Z",
+        "duree_traitement_sec": 52121,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-30T16:53:20Z",
+        "date_fin": "2025-05-30T18:19:36Z",
+        "duree_traitement_sec": 5176,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-30T18:19:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-01T05:59:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-01T06:44:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-30T00:44:04Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-775",
+    "contrat_ref": "CTR-544975",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

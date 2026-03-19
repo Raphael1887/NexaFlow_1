@@ -1,0 +1,95 @@
+{
+  "_id": "6685a4abc5fc43fc95369bd15ce1eda3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09578",
+    "fac_key": "FAC-2025-09578--b59246e8ab5d",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-18T10:44:55Z",
+    "Montant_TTC": 16192.43,
+    "Montant_HT": 16192.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "511353626"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "403268418"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T11:14:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 589
+      },
+      {
+        "date_retour": "2025-10-18T11:31:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 451
+      },
+      {
+        "date_retour": "2025-10-18T12:39:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 888
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T12:39:55Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.32,
+      "prix_unitaire_ht": 4163.2,
+      "montant_ligne_ht": 16192.43,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-18T10:45:24Z",
+    "date_maj_technique": "2025-11-07T09:11:26Z",
+    "trace_id": "07ffef87-0687-42e7-8743-65100dd881fe",
+    "correlation_id": "3111ca4b-97d9-4274-b382-37cf468def2e"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-18T10:44:55Z",
+    "updated_at": "2025-10-23T14:27:55Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 2211112,
+    "depassement_sla": false,
+    "score_confiance": 0.509,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "_id": "72dba48120704b2f969506b775b970ba",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-04305",
+    "fac_key": "FAC-2025-04305--2e474d04485f",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-11T09:52:27Z",
+    "Montant_TTC": 4432.41,
+    "Montant_HT": 4201.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "111404315"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "807864501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-11T10:29:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 580
+      }
+    ],
+    "date_derniere_decision": "2025-06-11T10:29:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-13T16:02:40Z",
+      "date_enregistrement": "2025-06-13T16:02:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-11T10:55:27Z",
+        "date_fin": "2025-06-13T04:31:38Z",
+        "duree_traitement_sec": 149771,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-13T04:31:38Z",
+        "date_fin": "2025-06-13T16:02:40Z",
+        "duree_traitement_sec": 41462,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-13T16:02:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-14T06:05:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-83289"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.32,
+      "prix_unitaire_ht": 796.69,
+      "montant_ligne_ht": 1455.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.34,
+      "prix_unitaire_ht": 208.13,
+      "montant_ligne_ht": 780.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.5,
+      "prix_unitaire_ht": 229.6,
+      "montant_ligne_ht": 398.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.92,
+      "prix_unitaire_ht": 200.52,
+      "montant_ligne_ht": 951.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 18.57,
+      "prix_unitaire_ht": 195.75,
+      "montant_ligne_ht": 278.02,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 2.48,
+      "prix_unitaire_ht": 144.4,
+      "montant_ligne_ht": 337.38,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-11T09:52:39Z",
+    "date_maj_technique": "2025-06-29T13:43:35Z",
+    "trace_id": "b65aa133-7b0b-4f1b-ac58-2935eeef8a52",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-11T09:52:27Z",
+    "updated_at": "2025-06-12T19:20:27Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-13T11:52:27Z"
+    }
+  ],
+  "fac_id": "FAC-2025-04305",
+  "fac_key": "FAC-2025-04305--2e474d04485f",
+  "fac_type": "O2C",
+  "fac_emet": "NEXA",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": true,
+  "fac_sdate": "2025-06-11T09:52:27Z",
+  "montant_ttc": 4432.41,
+  "montant_ht": 4201.34,
+  "emetteur_nom": "Alpha Retail",
+  "emetteur_siren": "111404315",
+  "recepteur_nom": "Beta Services",
+  "recepteur_siren": "807864501"
+}

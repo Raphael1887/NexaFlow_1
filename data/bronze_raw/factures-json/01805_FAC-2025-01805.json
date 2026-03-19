@@ -1,0 +1,143 @@
+{
+  "_id": "d62b5f8326df415a9c4788a5d6c2d177",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01805",
+    "fac_key": "FAC-2025-01805--797bd8e79d39",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-11T17:20:47Z",
+    "Montant_TTC": 21357.35,
+    "Montant_HT": 17797.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "595756146"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "261488085"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T17:56:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 173
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T17:56:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-12T05:04:44Z",
+      "date_enregistrement": "2025-07-12T05:04:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T17:57:47Z",
+        "date_fin": "2025-07-11T22:08:02Z",
+        "duree_traitement_sec": 15015,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T22:08:02Z",
+        "date_fin": "2025-07-12T05:04:44Z",
+        "duree_traitement_sec": 25002,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-12T05:04:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-12T21:43:46Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-46174"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-11T17:21:04Z",
+    "date_maj_technique": "2025-07-12T15:48:40Z",
+    "trace_id": "0190e7ab-8783-4325-9dd2-49587c6a657d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-13T01:20:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-14T12:20:47Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-612",
+    "contrat_ref": "CTR-571479",
+    "commande_ref": "CMD-232125"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "048a4f81c6d24cf1938bb0a67f1ac162",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14159",
+    "fac_key": "FAC-2025-14159--15e1ca36ae46",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-11T08:09:03Z",
+    "Montant_TTC": 13238.05,
+    "Montant_HT": 12547.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "084410544"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "651640290"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-11T08:13:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 303
+      }
+    ],
+    "date_derniere_decision": "2025-08-11T08:13:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-14T21:28:08Z",
+      "date_enregistrement": "2025-08-14T21:28:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-11T08:25:03Z",
+        "date_fin": "2025-08-13T01:37:14Z",
+        "duree_traitement_sec": 148331,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T01:37:14Z",
+        "date_fin": "2025-08-14T21:28:08Z",
+        "duree_traitement_sec": 157854,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-14T21:28:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-16T14:19:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-88991"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.79,
+      "prix_unitaire_ht": 123.1,
+      "montant_ligne_ht": 415.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.19,
+      "prix_unitaire_ht": 624.0,
+      "montant_ligne_ht": 2817.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.53,
+      "prix_unitaire_ht": 1008.38,
+      "montant_ligne_ht": 1310.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.83,
+      "prix_unitaire_ht": 2599.47,
+      "montant_ligne_ht": 4179.37,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 13.28,
+      "prix_unitaire_ht": 2362.94,
+      "montant_ligne_ht": 3825.95,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-11T08:09:03Z",
+    "updated_at": "2025-08-13T17:13:03Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2847.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 683072,
+      "checksum": "1a14cd79a57442a483bf3d8aa708fac2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1904906,
+    "depassement_sla": false,
+    "score_confiance": 0.867,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-13T18:09:03Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-13T13:09:03Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-12T21:09:03Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE"
+}

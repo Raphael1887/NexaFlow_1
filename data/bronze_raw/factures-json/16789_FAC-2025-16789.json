@@ -1,0 +1,163 @@
+{
+  "_id": "98bb8e86bd724892b0c7b964eb02cb44",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16789",
+    "fac_key": "FAC-2025-16789--132d8527176d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-17T16:23:43Z",
+    "Montant_TTC": 11516.66,
+    "Montant_HT": 10469.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "613914026"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-17T16:49:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 457
+      }
+    ],
+    "date_derniere_decision": "2025-08-17T16:49:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-21T00:35:39Z",
+      "date_enregistrement": "2025-08-21T00:35:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-17T17:15:43Z",
+        "date_fin": "2025-08-17T22:47:56Z",
+        "duree_traitement_sec": 19933,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-17T22:47:56Z",
+        "date_fin": "2025-08-19T12:22:43Z",
+        "duree_traitement_sec": 135287,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-19T12:22:43Z",
+        "date_fin": "2025-08-21T00:35:39Z",
+        "duree_traitement_sec": 130376,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-21T00:35:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-22T22:15:39Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.76,
+      "prix_unitaire_ht": 330.97,
+      "montant_ligne_ht": 939.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.37,
+      "prix_unitaire_ht": 651.61,
+      "montant_ligne_ht": 2605.26,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.09,
+      "prix_unitaire_ht": 1854.48,
+      "montant_ligne_ht": 6925.38,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-17T16:24:06Z",
+    "date_maj_technique": "2025-08-19T18:44:40Z",
+    "trace_id": "dffad208-4b07-4ff1-922f-b109582e2a5b",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-19T15:23:43Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-124",
+    "contrat_ref": "CTR-881809",
+    "commande_ref": "CMD-466952"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

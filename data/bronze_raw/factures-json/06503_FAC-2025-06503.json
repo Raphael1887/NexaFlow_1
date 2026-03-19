@@ -1,0 +1,135 @@
+{
+  "_id": "b42b3c59b9e049b78fea8c2ce82af81b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06503",
+    "fac_key": "FAC-2025-06503--5bc80eaab135",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-25T21:50:22Z",
+    "Montant_TTC": 2142.98,
+    "Montant_HT": 2142.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "810025601"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "875257420"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-25T22:06:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 475
+      }
+    ],
+    "date_derniere_decision": "2025-04-25T22:06:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-27T16:58:23Z",
+      "date_enregistrement": "2025-04-27T16:58:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-25T22:08:22Z",
+        "date_fin": "2025-04-26T04:17:11Z",
+        "duree_traitement_sec": 22129,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-26T04:17:11Z",
+        "date_fin": "2025-04-27T15:40:40Z",
+        "duree_traitement_sec": 127409,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-27T15:40:40Z",
+        "date_fin": "2025-04-27T16:58:23Z",
+        "duree_traitement_sec": 4663,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-27T16:58:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-29T18:50:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.11,
+      "prix_unitaire_ht": 1458.06,
+      "montant_ligne_ht": 2142.98,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-25T21:50:34Z",
+    "date_maj_technique": "2025-05-13T19:42:24Z",
+    "trace_id": "f710fd81-d9fa-465c-aeba-b700c0eddf54",
+    "correlation_id": "268b3459-88f2-4505-b188-8a66c2daa64f"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-27T05:50:22Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-28T21:50:22Z"
+    }
+  ]
+}

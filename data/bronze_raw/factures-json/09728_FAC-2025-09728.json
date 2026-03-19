@@ -1,0 +1,125 @@
+{
+  "_id": "a9e17939afa34e90936ce560e337a829",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09728",
+    "fac_key": "FAC-2025-09728--f1950bfcdab2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-18T08:31:44Z",
+    "Montant_TTC": 24778.43,
+    "Montant_HT": 20648.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "438693044"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "893726194"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-18T08:32:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 660
+      }
+    ],
+    "date_derniere_decision": "2025-01-18T08:32:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-20T15:44:58Z",
+      "date_enregistrement": "2025-01-20T15:44:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-18T09:00:44Z",
+        "date_fin": "2025-01-18T18:39:38Z",
+        "duree_traitement_sec": 34734,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T18:39:38Z",
+        "date_fin": "2025-01-20T07:22:58Z",
+        "duree_traitement_sec": 132200,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-20T07:22:58Z",
+        "date_fin": "2025-01-20T15:44:58Z",
+        "duree_traitement_sec": 30120,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-20T15:44:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-22T22:00:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-18T08:31:46Z",
+    "date_maj_technique": "2025-01-27T20:47:47Z",
+    "trace_id": "19c239df-3001-4d89-8635-318292a2168f",
+    "correlation_id": "31db96d6-bc2c-4db7-aa67-556c45ca1eff"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-01-18T08:31:44Z",
+    "updated_at": "2025-01-25T18:09:44Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 146845,
+    "depassement_sla": true,
+    "score_confiance": 0.901,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

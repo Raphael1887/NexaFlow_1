@@ -1,0 +1,139 @@
+{
+  "_id": "c5b1c36573e142ab87152b12e7bd264f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-19013",
+    "fac_key": "FAC-2026-19013--bb15b65de4f8",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-03T13:16:11Z",
+    "Montant_TTC": 14659.12,
+    "Montant_HT": 14659.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "014420142"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "592639050"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-03T14:09:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 612
+      }
+    ],
+    "date_derniere_decision": "2026-02-03T14:09:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-05T06:59:27Z",
+      "date_enregistrement": "2026-02-05T06:59:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-03T14:13:11Z",
+        "date_fin": "2026-02-04T02:23:09Z",
+        "duree_traitement_sec": 43798,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-04T02:23:09Z",
+        "date_fin": "2026-02-05T06:59:27Z",
+        "duree_traitement_sec": 102978,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-05T06:59:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-07T09:04:35Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.89,
+      "prix_unitaire_ht": 380.91,
+      "montant_ligne_ht": 1202.51,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 13.29,
+      "prix_unitaire_ht": 4002.71,
+      "montant_ligne_ht": 13456.61,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-03T13:16:11Z",
+    "updated_at": "2026-02-05T18:55:11Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-04T05:16:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-06T00:16:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-05T15:16:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

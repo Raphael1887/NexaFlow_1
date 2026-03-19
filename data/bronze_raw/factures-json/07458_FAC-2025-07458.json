@@ -1,0 +1,152 @@
+{
+  "_id": "0e15c671128c40548f1541cb22cbafe1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07458",
+    "fac_key": "FAC-2025-07458--c91d2cb4c72c",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-19T15:32:52Z",
+    "Montant_TTC": 11205.7,
+    "Montant_HT": 10621.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "129835195"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "816166997"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-19T16:29:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 773
+      }
+    ],
+    "date_derniere_decision": "2025-06-19T16:29:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-20T08:05:20Z",
+      "date_enregistrement": "2025-06-20T08:05:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-19T16:31:52Z",
+        "date_fin": "2025-06-20T00:23:26Z",
+        "duree_traitement_sec": 28294,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-20T00:23:26Z",
+        "date_fin": "2025-06-20T08:05:20Z",
+        "duree_traitement_sec": 27714,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-20T08:05:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-22T12:33:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-61583"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.42,
+      "prix_unitaire_ht": 3358.76,
+      "montant_ligne_ht": 7421.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.57,
+      "prix_unitaire_ht": 452.13,
+      "montant_ligne_ht": 1153.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.34,
+      "prix_unitaire_ht": 1756.56,
+      "montant_ligne_ht": 2046.68,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-19T15:33:10Z",
+    "date_maj_technique": "2025-07-01T08:02:48Z",
+    "trace_id": "6ea016aa-4648-434c-b793-ca62a2ee47b2",
+    "correlation_id": "ca5e52f5-7181-4adf-a4f0-bff430bbfdfd"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6761.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 418026,
+      "checksum": "c87ba448c69e4ba3ae41fe5f18712015"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1546570,
+    "depassement_sla": true,
+    "score_confiance": 0.844,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-21T22:32:52Z"
+    }
+  ]
+}

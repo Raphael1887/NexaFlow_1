@@ -1,0 +1,158 @@
+{
+  "_id": "34c6558a901541eaacd7bae35881c612",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03594",
+    "fac_key": "FAC-2025-03594--9c87faef451f",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-27T15:19:14Z",
+    "Montant_TTC": 9685.56,
+    "Montant_HT": 9685.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "045777558"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "763573150"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-27T16:11:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 188
+      }
+    ],
+    "date_derniere_decision": "2025-02-27T16:11:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-03T17:30:18Z",
+      "date_enregistrement": "2025-03-03T17:30:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-27T16:34:14Z",
+        "date_fin": "2025-02-28T10:52:51Z",
+        "duree_traitement_sec": 65917,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-28T10:52:51Z",
+        "date_fin": "2025-03-01T19:22:36Z",
+        "duree_traitement_sec": 116985,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-01T19:22:36Z",
+        "date_fin": "2025-03-03T17:30:18Z",
+        "duree_traitement_sec": 166062,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-03T17:30:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-05T01:38:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.74,
+      "prix_unitaire_ht": 2579.38,
+      "montant_ligne_ht": 3567.11,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.89,
+      "prix_unitaire_ht": 3769.16,
+      "montant_ligne_ht": 3924.84,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 17.56,
+      "prix_unitaire_ht": 605.22,
+      "montant_ligne_ht": 2193.61,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-27T15:19:14Z",
+    "updated_at": "2025-03-02T18:24:14Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2375393,
+    "depassement_sla": true,
+    "score_confiance": 0.924,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-28T23:19:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

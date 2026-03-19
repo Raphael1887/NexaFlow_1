@@ -1,0 +1,180 @@
+{
+  "_id": "611654d58f80433591d074b3256b85cd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04521",
+    "fac_key": "FAC-2025-04521--5825d29c6655",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-17T00:07:08Z",
+    "Montant_TTC": 24348.09,
+    "Montant_HT": 22134.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "973532953"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "164177682"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-17T01:07:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 436
+      }
+    ],
+    "date_derniere_decision": "2025-11-17T01:07:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-20T20:03:11Z",
+      "date_enregistrement": "2025-11-20T20:03:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-17T01:14:08Z",
+        "date_fin": "2025-11-18T01:30:21Z",
+        "duree_traitement_sec": 87373,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-18T01:30:21Z",
+        "date_fin": "2025-11-18T23:34:45Z",
+        "duree_traitement_sec": 79464,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-18T23:34:45Z",
+        "date_fin": "2025-11-20T20:03:11Z",
+        "duree_traitement_sec": 160106,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-20T20:03:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-21T18:40:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.02,
+      "prix_unitaire_ht": 4562.98,
+      "montant_ligne_ht": 10734.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.73,
+      "prix_unitaire_ht": 2927.34,
+      "montant_ligne_ht": 7923.83,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 413.06,
+      "montant_ligne_ht": 2038.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.44,
+      "prix_unitaire_ht": 870.84,
+      "montant_ligne_ht": 1437.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-17T00:07:20Z",
+    "date_maj_technique": "2025-11-24T23:44:28Z",
+    "trace_id": "05d43c2e-30c2-4308-bf4d-44a97747fe1c",
+    "correlation_id": "5ee8149f-2b78-4574-b162-770c9079ea82"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3107.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1904168,
+      "checksum": "cdfe71c048e1422b958ef619b47f3dda"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 170540,
+    "depassement_sla": true,
+    "score_confiance": 0.505,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-19T11:07:08Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-18T06:07:08Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-19T18:07:08Z"
+    }
+  ]
+}

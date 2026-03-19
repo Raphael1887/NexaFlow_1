@@ -1,0 +1,177 @@
+{
+  "_id": "45322f5f1dc4484d8d703632f0751160",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14956",
+    "fac_key": "FAC-2025-14956--6b016de42dbb",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-19T08:45:14Z",
+    "Montant_TTC": 25334.49,
+    "Montant_HT": 24013.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "138460702"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "196553464"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-19T09:28:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 449
+      }
+    ],
+    "date_derniere_decision": "2025-09-19T09:28:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-20T10:49:08Z",
+      "date_enregistrement": "2025-09-20T10:49:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-19T09:32:14Z",
+        "date_fin": "2025-09-20T09:35:05Z",
+        "duree_traitement_sec": 86571,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T09:35:05Z",
+        "date_fin": "2025-09-20T10:49:08Z",
+        "duree_traitement_sec": 4443,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-20T10:49:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-22T07:57:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.12,
+      "prix_unitaire_ht": 2163.24,
+      "montant_ligne_ht": 7215.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 15.32,
+      "prix_unitaire_ht": 3596.02,
+      "montant_ligne_ht": 9972.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.07,
+      "prix_unitaire_ht": 1413.17,
+      "montant_ligne_ht": 3883.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 6.08,
+      "prix_unitaire_ht": 611.15,
+      "montant_ligne_ht": 1786.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 9.8,
+      "prix_unitaire_ht": 238.69,
+      "montant_ligne_ht": 1156.89,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-19T08:45:32Z",
+    "date_maj_technique": "2025-10-08T20:37:34Z",
+    "trace_id": "5ed997d0-cdd1-44ee-93a4-dcc45ed10d5e",
+    "correlation_id": "5d2ed616-19d7-4e91-86b0-b4f4ef6c57d7"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-19T08:45:14Z",
+    "updated_at": "2025-09-21T13:08:14Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-19T21:45:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-22T01:45:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

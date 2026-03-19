@@ -1,0 +1,146 @@
+{
+  "_id": "0f645c2676df4fae8dfcb1b87a1b6eee",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14930",
+    "fac_key": "FAC-2025-14930--12b07af6f851",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-13T03:41:06Z",
+    "Montant_TTC": 12962.02,
+    "Montant_HT": 11783.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "902198709"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "483481713"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-13T03:56:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 500
+      }
+    ],
+    "date_derniere_decision": "2025-06-13T03:56:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-14T05:48:49Z",
+      "date_enregistrement": "2025-06-14T05:48:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-13T04:17:06Z",
+        "date_fin": "2025-06-13T11:45:40Z",
+        "duree_traitement_sec": 26914,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-13T11:45:40Z",
+        "date_fin": "2025-06-14T05:48:49Z",
+        "duree_traitement_sec": 64989,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-14T05:48:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-16T00:50:22Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.03,
+      "prix_unitaire_ht": 4049.82,
+      "montant_ligne_ht": 6126.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.67,
+      "prix_unitaire_ht": 3558.65,
+      "montant_ligne_ht": 5657.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-06-13T03:41:06Z",
+    "updated_at": "2025-06-14T08:20:06Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 266065,
+    "depassement_sla": true,
+    "score_confiance": 0.911,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-936",
+    "contrat_ref": "CTR-295492",
+    "commande_ref": "CMD-469630"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

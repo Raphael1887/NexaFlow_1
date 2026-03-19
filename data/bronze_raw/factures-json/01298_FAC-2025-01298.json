@@ -1,0 +1,137 @@
+{
+  "_id": "0ae93019f2c0497a85dade5f1e383142",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01298",
+    "fac_key": "FAC-2025-01298--731bbebd58b8",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-11T00:06:15Z",
+    "Montant_TTC": 14731.02,
+    "Montant_HT": 13391.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "510868385"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "990650015"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T00:42:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 629
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T00:42:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-13T07:23:32Z",
+      "date_enregistrement": "2025-07-13T07:23:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T00:56:15Z",
+        "date_fin": "2025-07-11T05:13:20Z",
+        "duree_traitement_sec": 15425,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T05:13:20Z",
+        "date_fin": "2025-07-11T17:47:33Z",
+        "duree_traitement_sec": 45253,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-11T17:47:33Z",
+        "date_fin": "2025-07-13T07:23:32Z",
+        "duree_traitement_sec": 135359,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-13T07:23:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-14T18:43:06Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.73,
+      "prix_unitaire_ht": 2480.85,
+      "montant_ligne_ht": 9004.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.5,
+      "prix_unitaire_ht": 1226.61,
+      "montant_ligne_ht": 4387.27,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-11T00:06:31Z",
+    "date_maj_technique": "2025-07-18T11:11:58Z",
+    "trace_id": "5ee03c1c-2337-48bb-b64c-ad3be64856ec",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-11T00:06:15Z",
+    "updated_at": "2025-07-16T09:38:15Z",
+    "events_count": 13
+  },
+  "source": "API"
+}

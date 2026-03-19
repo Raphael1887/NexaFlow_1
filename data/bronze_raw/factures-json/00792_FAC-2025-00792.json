@@ -1,0 +1,176 @@
+{
+  "_id": "ecf2cde7fa0f419b95a390e64835fe51",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-00792",
+    "fac_key": "FAC-2025-00792--1fdfcb5f60b0",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-20T08:59:43Z",
+    "Montant_TTC": 2228.34,
+    "Montant_HT": 2228.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "933585151"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "074672397"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-20T09:59:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 544
+      }
+    ],
+    "date_derniere_decision": "2025-08-20T09:59:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-21T02:36:22Z",
+      "date_enregistrement": "2025-08-21T02:36:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-20T10:16:43Z",
+        "date_fin": "2025-08-20T20:48:49Z",
+        "duree_traitement_sec": 37926,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-20T20:48:49Z",
+        "date_fin": "2025-08-21T00:15:02Z",
+        "duree_traitement_sec": 12373,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-21T00:15:02Z",
+        "date_fin": "2025-08-21T02:36:22Z",
+        "duree_traitement_sec": 8480,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-21T02:36:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-23T19:20:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.27,
+      "prix_unitaire_ht": 134.17,
+      "montant_ligne_ht": 352.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 10.09,
+      "prix_unitaire_ht": 471.36,
+      "montant_ligne_ht": 941.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.09,
+      "prix_unitaire_ht": 448.09,
+      "montant_ligne_ht": 934.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-20T09:00:03Z",
+    "date_maj_technique": "2025-09-04T16:48:45Z",
+    "trace_id": "16443dd8-6233-4d18-ae0e-827ea740357d",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6910.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 499786,
+      "checksum": "e09d02c5d3a84ec8b9c895e2c10bd2e6"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-22T10:59:43Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-21T18:59:43Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-21T18:59:43Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-00792",
+    "invoiceDate": "2025-08-20T08:59:43Z",
+    "issuerName": "Hexa Santé"
+  }
+}

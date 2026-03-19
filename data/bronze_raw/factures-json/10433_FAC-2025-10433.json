@@ -1,0 +1,119 @@
+{
+  "_id": "d416d3739bcc41988e02d50ace921755",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10433",
+    "fac_key": "FAC-2025-10433--478ce950b2f8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-16T12:19:17Z",
+    "Montant_TTC": 108.67,
+    "Montant_HT": 98.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "192297126"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "594887871"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T12:20:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 304
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T12:20:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-18T21:53:56Z",
+      "date_enregistrement": "2025-03-18T21:53:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T12:23:17Z",
+        "date_fin": "2025-03-18T11:46:23Z",
+        "duree_traitement_sec": 170586,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-18T11:46:23Z",
+        "date_fin": "2025-03-18T21:53:56Z",
+        "duree_traitement_sec": 36453,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-18T21:53:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-03-19T05:24:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-58105"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.6,
+      "prix_unitaire_ht": 10.59,
+      "montant_ligne_ht": 17.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 4.81,
+      "prix_unitaire_ht": 2.89,
+      "montant_ligne_ht": 8.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.98,
+      "prix_unitaire_ht": 17.1,
+      "montant_ligne_ht": 73.46,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "source": "PORTAIL"
+}

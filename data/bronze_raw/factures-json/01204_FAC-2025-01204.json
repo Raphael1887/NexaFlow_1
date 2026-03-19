@@ -1,0 +1,161 @@
+{
+  "_id": "4ca63d177d614e4ab46f6bc6b2ddee9b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01204",
+    "fac_key": "FAC-2025-01204--82a1c21c6518",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-21T06:46:25Z",
+    "Montant_TTC": 7377.93,
+    "Montant_HT": 7377.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "352622898"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "000919765"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-21T06:50:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 814
+      }
+    ],
+    "date_derniere_decision": "2025-12-21T06:50:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-24T09:57:34Z",
+      "date_enregistrement": "2025-12-24T09:57:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-21T07:06:25Z",
+        "date_fin": "2025-12-21T13:09:10Z",
+        "duree_traitement_sec": 21765,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-21T13:09:10Z",
+        "date_fin": "2025-12-22T22:23:34Z",
+        "duree_traitement_sec": 119664,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-22T22:23:34Z",
+        "date_fin": "2025-12-24T09:57:34Z",
+        "duree_traitement_sec": 128040,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-24T09:57:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-25T07:46:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-21T06:46:52Z",
+    "date_maj_technique": "2025-12-23T05:57:31Z",
+    "trace_id": "fe678763-12f6-40b6-a393-a4f6210f78fe",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-12-21T06:46:25Z",
+    "updated_at": "2025-12-30T11:24:25Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5299.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2017207,
+      "checksum": "89f7376861c04d24bceb72267de28007"
+    },
+    {
+      "nom_fichier": "piece_2_7654.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1186558,
+      "checksum": "5c42013bc22b4f25ac119ff81b6e52a1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 491476,
+    "depassement_sla": true,
+    "score_confiance": 0.95,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-22T01:46:25Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-24T04:46:25Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-23T16:46:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

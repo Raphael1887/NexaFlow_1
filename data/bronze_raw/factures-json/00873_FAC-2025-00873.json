@@ -1,0 +1,153 @@
+{
+  "_id": "1f9b1c346f3048b49d443be0d15db847",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00873",
+    "fac_key": "FAC-2025-00873--14bb2e69e5b6",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-01T00:50:30Z",
+    "Montant_TTC": 1836.49,
+    "Montant_HT": 1530.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "227911074"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "065302006"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T01:13:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 677
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T01:13:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-01T14:27:23Z",
+      "date_enregistrement": "2025-06-01T14:27:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T01:18:30Z",
+        "date_fin": "2025-06-01T02:56:19Z",
+        "duree_traitement_sec": 5869,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T02:56:19Z",
+        "date_fin": "2025-06-01T13:44:26Z",
+        "duree_traitement_sec": 38887,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-01T13:44:26Z",
+        "date_fin": "2025-06-01T14:27:23Z",
+        "duree_traitement_sec": 2577,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-01T14:27:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-03T06:17:46Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.65,
+      "prix_unitaire_ht": 164.41,
+      "montant_ligne_ht": 320.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.01,
+      "prix_unitaire_ht": 1112.27,
+      "montant_ligne_ht": 1210.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-01T00:50:37Z",
+    "date_maj_technique": "2025-06-06T14:47:34Z",
+    "trace_id": "87dc7e20-7508-4b7e-8f82-658f2f2a8fc7",
+    "correlation_id": "5a2b800b-8c1c-4f18-9c50-0aed5f2e0589"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-03T19:50:30Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-03T16:50:30Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

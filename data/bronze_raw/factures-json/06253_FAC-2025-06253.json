@@ -1,0 +1,154 @@
+{
+  "_id": "50ae2adf0c2e4225abd794150a6da5ad",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06253",
+    "fac_key": "FAC-2025-06253--f1ac946f5370",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-17T00:20:30Z",
+    "Montant_TTC": 21381.96,
+    "Montant_HT": 17818.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "755281523"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "854634812"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-17T00:33:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 662
+      }
+    ],
+    "date_derniere_decision": "2025-11-17T00:33:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-18T23:28:06Z",
+      "date_enregistrement": "2025-11-18T23:28:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-17T00:49:30Z",
+        "date_fin": "2025-11-17T09:04:42Z",
+        "duree_traitement_sec": 29712,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-17T09:04:42Z",
+        "date_fin": "2025-11-17T15:00:23Z",
+        "duree_traitement_sec": 21341,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-17T15:00:23Z",
+        "date_fin": "2025-11-18T23:28:06Z",
+        "duree_traitement_sec": 116863,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-18T23:28:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-19T06:02:16Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.68,
+      "prix_unitaire_ht": 3793.0,
+      "montant_ligne_ht": 7953.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 14.99,
+      "prix_unitaire_ht": 686.84,
+      "montant_ligne_ht": 692.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.36,
+      "prix_unitaire_ht": 2370.79,
+      "montant_ligne_ht": 9171.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-17T00:20:30Z",
+    "updated_at": "2025-11-19T07:57:30Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-19T22:20:30Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-17T06:20:30Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-19T10:20:30Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06253",
+    "invoiceDate": "2025-11-17T00:20:30Z",
+    "issuerName": "Delta Holding"
+  }
+}

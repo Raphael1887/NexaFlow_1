@@ -1,0 +1,200 @@
+{
+  "_id": "adf679932381485e9de073fff49acde2",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-14419",
+    "fac_key": "FAC-2025-14419--29b2b2456964",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-26T05:49:46Z",
+    "Montant_TTC": 3128.54,
+    "Montant_HT": 2965.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "808444951"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T06:29:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 159
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T06:29:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-29T07:19:56Z",
+      "date_enregistrement": "2025-12-29T07:20:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-26T06:54:46Z",
+        "date_fin": "2025-12-27T01:43:03Z",
+        "duree_traitement_sec": 67697,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-27T01:43:03Z",
+        "date_fin": "2025-12-28T13:21:26Z",
+        "duree_traitement_sec": 128303,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-28T13:21:26Z",
+        "date_fin": "2025-12-29T07:19:56Z",
+        "duree_traitement_sec": 64710,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-29T07:19:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-31T11:31:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.77,
+      "prix_unitaire_ht": 972.58,
+      "montant_ligne_ht": 1602.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.32,
+      "prix_unitaire_ht": 348.38,
+      "montant_ligne_ht": 897.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 12.61,
+      "prix_unitaire_ht": 66.72,
+      "montant_ligne_ht": 300.94,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 5.97,
+      "prix_unitaire_ht": 20.83,
+      "montant_ligne_ht": 87.86,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 11.12,
+      "prix_unitaire_ht": 4.85,
+      "montant_ligne_ht": 17.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 18.1,
+      "prix_unitaire_ht": 19.06,
+      "montant_ligne_ht": 58.28,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-26T05:50:12Z",
+    "date_maj_technique": "2026-01-04T00:17:48Z",
+    "trace_id": "d23e49e2-76d5-4634-be4f-2a4a7fc99991",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-26T08:49:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-29T05:49:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-27T02:49:46Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-14419",
+    "invoiceDate": "2025-12-26T05:49:46Z",
+    "issuerName": "Delta Services"
+  }
+}

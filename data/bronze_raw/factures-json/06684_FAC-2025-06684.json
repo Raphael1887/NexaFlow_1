@@ -1,0 +1,106 @@
+{
+  "_id": "47129debf42148b7983131cac91efbda",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06684",
+    "fac_key": "FAC-2025-06684--f8f05c13aeca",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-27T20:32:55Z",
+    "Montant_TTC": 24901.56,
+    "Montant_HT": 23603.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "587488565"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "175576788"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-27T20:34:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 275
+      },
+      {
+        "date_retour": "2025-03-27T22:37:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 517
+      }
+    ],
+    "date_derniere_decision": "2025-03-27T22:37:55Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.31,
+      "prix_unitaire_ht": 7082.44,
+      "montant_ligne_ht": 16155.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 13.62,
+      "prix_unitaire_ht": 866.77,
+      "montant_ligne_ht": 1211.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.83,
+      "prix_unitaire_ht": 789.66,
+      "montant_ligne_ht": 2172.58,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 16.97,
+      "prix_unitaire_ht": 1244.65,
+      "montant_ligne_ht": 4064.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-27T20:32:55Z",
+    "updated_at": "2025-03-31T04:10:55Z",
+    "events_count": 3
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-500",
+    "contrat_ref": "CTR-714241",
+    "commande_ref": "CMD-185734"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

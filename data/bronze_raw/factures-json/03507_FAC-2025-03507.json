@@ -1,0 +1,166 @@
+{
+  "_id": "80ebb56f15d94591a18179f79ad7b33c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03507",
+    "fac_key": "FAC-2025-03507--c2f5c688c465",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-01T22:28:20Z",
+    "Montant_TTC": 6817.48,
+    "Montant_HT": 6462.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "056909584"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "507696964"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-01T23:26:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 345
+      }
+    ],
+    "date_derniere_decision": "2025-11-01T23:26:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-04T18:12:41Z",
+      "date_enregistrement": "2025-11-04T18:12:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-01T23:35:20Z",
+        "date_fin": "2025-11-03T19:16:34Z",
+        "duree_traitement_sec": 157274,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-03T19:16:34Z",
+        "date_fin": "2025-11-04T18:12:41Z",
+        "duree_traitement_sec": 82567,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-04T18:12:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-07T11:09:48Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-77932"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.29,
+      "prix_unitaire_ht": 233.77,
+      "montant_ligne_ht": 807.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 11.05,
+      "prix_unitaire_ht": 1683.2,
+      "montant_ligne_ht": 3640.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.96,
+      "prix_unitaire_ht": 147.88,
+      "montant_ligne_ht": 619.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 4.03,
+      "prix_unitaire_ht": 34.28,
+      "montant_ligne_ht": 119.15,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 19.22,
+      "prix_unitaire_ht": 347.87,
+      "montant_ligne_ht": 1274.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-01T22:28:34Z",
+    "date_maj_technique": "2025-11-14T22:07:47Z",
+    "trace_id": "5deba0f5-fdcb-4fff-854f-60a21cb2e154",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-03T09:28:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-04T21:28:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-04T17:28:20Z"
+    }
+  ],
+  "source": "EMAIL"
+}

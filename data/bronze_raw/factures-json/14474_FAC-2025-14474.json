@@ -1,0 +1,185 @@
+{
+  "_id": "34ae5c1d8dcf44fb912e2e922cb055be",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-14474",
+    "fac_key": "FAC-2025-14474--00b7f7047620",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-17T03:51:50Z",
+    "Montant_TTC": 704.54,
+    "Montant_HT": 587.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "687360446"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "231973006"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-17T04:46:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 804
+      }
+    ],
+    "date_derniere_decision": "2025-10-17T04:46:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-19T21:16:43Z",
+      "date_enregistrement": "2025-10-19T21:16:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-17T04:54:50Z",
+        "date_fin": "2025-10-18T00:38:07Z",
+        "duree_traitement_sec": 70997,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-18T00:38:07Z",
+        "date_fin": "2025-10-19T21:16:43Z",
+        "duree_traitement_sec": 160716,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-19T21:16:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-21T02:26:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-70075"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.79,
+      "prix_unitaire_ht": 112.46,
+      "montant_ligne_ht": 151.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.77,
+      "prix_unitaire_ht": 91.18,
+      "montant_ligne_ht": 152.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 12.8,
+      "prix_unitaire_ht": 19.05,
+      "montant_ligne_ht": 92.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 13.13,
+      "prix_unitaire_ht": 22.77,
+      "montant_ligne_ht": 50.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 7.69,
+      "prix_unitaire_ht": 79.17,
+      "montant_ligne_ht": 140.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-17T03:52:01Z",
+    "date_maj_technique": "2025-10-19T10:51:14Z",
+    "trace_id": "6cf79811-0931-46d0-902c-1123780fa66d",
+    "correlation_id": "f36e965d-2a1e-4b28-a9d4-f305ad4e612c"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-10-17T03:51:50Z",
+    "updated_at": "2025-10-19T05:24:50Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-17T19:51:50Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-17T10:51:50Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-18T23:51:50Z"
+    }
+  ],
+  "fac_id": "FAC-2025-14474",
+  "fac_key": "FAC-2025-14474--00b7f7047620",
+  "fac_type": "O2C",
+  "fac_emet": "SAT2",
+  "fac_nom": "Avoir correctif",
+  "fac_assu": true,
+  "fac_sdate": "2025-10-17T03:51:50Z",
+  "montant_ttc": 704.54,
+  "montant_ht": 587.12,
+  "emetteur_nom": "Beta Digital",
+  "emetteur_siren": "687360446",
+  "recepteur_nom": "Alpha Retail",
+  "recepteur_siren": "231973006"
+}

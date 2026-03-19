@@ -1,0 +1,149 @@
+{
+  "_id": "b4bc3bbf80444e5a970ad442d57b9864",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09115",
+    "fac_key": "FAC-2025-09115--b186e32b748c",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-29T06:40:19Z",
+    "Montant_TTC": 15214.58,
+    "Montant_HT": 14421.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "427047745"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "292514136"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-29T06:52:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 793
+      }
+    ],
+    "date_derniere_decision": "2025-10-29T06:52:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-01T09:43:27Z",
+      "date_enregistrement": "2025-11-01T09:43:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-29T06:59:19Z",
+        "date_fin": "2025-10-30T08:01:38Z",
+        "duree_traitement_sec": 90139,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-30T08:01:38Z",
+        "date_fin": "2025-10-30T16:33:02Z",
+        "duree_traitement_sec": 30684,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-30T16:33:02Z",
+        "date_fin": "2025-11-01T09:43:27Z",
+        "duree_traitement_sec": 148225,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-01T09:43:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-03T07:39:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.11,
+      "prix_unitaire_ht": 456.94,
+      "montant_ligne_ht": 1649.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.82,
+      "prix_unitaire_ht": 4241.15,
+      "montant_ligne_ht": 7298.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.21,
+      "prix_unitaire_ht": 682.04,
+      "montant_ligne_ht": 1319.33,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 2.12,
+      "prix_unitaire_ht": 1000.81,
+      "montant_ligne_ht": 1681.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 1.66,
+      "prix_unitaire_ht": 592.96,
+      "montant_ligne_ht": 2473.25,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-29T06:40:19Z",
+    "updated_at": "2025-11-07T16:20:19Z",
+    "events_count": 4
+  }
+}

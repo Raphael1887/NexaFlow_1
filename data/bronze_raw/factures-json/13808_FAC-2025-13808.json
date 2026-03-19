@@ -1,0 +1,133 @@
+{
+  "_id": "b7911a627fde4060a1dac34386167e30",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13808",
+    "fac_key": "FAC-2025-13808--428c92a989b5",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-29T01:32:52Z",
+    "Montant_TTC": 29171.42,
+    "Montant_HT": 24309.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "840168430"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "751954205"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-29T02:25:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 730
+      },
+      {
+        "date_retour": "2025-06-29T02:58:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 369
+      }
+    ],
+    "date_derniere_decision": "2025-06-29T02:58:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-01T02:54:11Z",
+      "date_enregistrement": "2025-07-01T02:54:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-29T03:12:52Z",
+        "date_fin": "2025-06-30T08:35:32Z",
+        "duree_traitement_sec": 105760,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T08:35:32Z",
+        "date_fin": "2025-07-01T02:54:11Z",
+        "duree_traitement_sec": 65919,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-01T02:54:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-03T05:17:58Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-17380"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.57,
+      "prix_unitaire_ht": 4918.13,
+      "montant_ligne_ht": 24309.52,
+      "taux_tva": 0.2
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-29T03:32:52Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-30T11:32:52Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-29T08:32:52Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-261",
+    "contrat_ref": "CTR-991576",
+    "commande_ref": "CMD-634472"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

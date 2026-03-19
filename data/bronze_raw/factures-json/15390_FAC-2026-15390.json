@@ -1,0 +1,155 @@
+{
+  "_id": "e841507694bd42fba034e4f09dcba913",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-15390",
+    "fac_key": "FAC-2026-15390--60c4f30ea0b0",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T22:25:27Z",
+    "Montant_TTC": 17855.15,
+    "Montant_HT": 16231.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "478501732"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "344656410"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T23:18:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 66
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T23:18:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-27T04:56:33Z",
+      "date_enregistrement": "2026-01-27T04:56:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T23:47:27Z",
+        "date_fin": "2026-01-26T10:55:22Z",
+        "duree_traitement_sec": 126475,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T10:55:22Z",
+        "date_fin": "2026-01-27T04:56:33Z",
+        "duree_traitement_sec": 64871,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-27T04:56:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-28T23:45:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-89542"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.1,
+      "prix_unitaire_ht": 5031.5,
+      "montant_ligne_ht": 6499.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 4.06,
+      "prix_unitaire_ht": 1154.76,
+      "montant_ligne_ht": 4670.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.28,
+      "prix_unitaire_ht": 1482.66,
+      "montant_ligne_ht": 5062.34,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-24T22:25:40Z",
+    "date_maj_technique": "2026-01-31T13:19:38Z",
+    "trace_id": "fdf36421-6fa3-41b4-98a8-0cdc6ee542a8",
+    "correlation_id": "ef293972-3a39-4a96-92d6-da59395d7f2b"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-26T21:25:27Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-25T13:25:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-103",
+    "contrat_ref": "CTR-755756",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

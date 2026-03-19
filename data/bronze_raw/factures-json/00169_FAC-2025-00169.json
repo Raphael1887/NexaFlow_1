@@ -1,0 +1,179 @@
+{
+  "_id": "44ee578767644d44a1282477a4a2e84b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00169",
+    "fac_key": "FAC-2025-00169--2a97cf711997",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-28T13:11:38Z",
+    "Montant_TTC": 24555.06,
+    "Montant_HT": 23274.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "512294621"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "159709962"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-28T13:44:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 296
+      }
+    ],
+    "date_derniere_decision": "2025-10-28T13:44:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-31T04:12:30Z",
+      "date_enregistrement": "2025-10-31T04:12:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-28T13:55:38Z",
+        "date_fin": "2025-10-29T02:05:45Z",
+        "duree_traitement_sec": 43807,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-29T02:05:45Z",
+        "date_fin": "2025-10-29T19:30:06Z",
+        "duree_traitement_sec": 62661,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-29T19:30:06Z",
+        "date_fin": "2025-10-31T04:12:30Z",
+        "duree_traitement_sec": 117744,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-31T04:12:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-31T22:58:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 1.2,
+      "prix_unitaire_ht": 4312.59,
+      "montant_ligne_ht": 14208.32,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.23,
+      "prix_unitaire_ht": 1963.26,
+      "montant_ligne_ht": 9066.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-28T13:11:49Z",
+    "date_maj_technique": "2025-11-14T04:38:59Z",
+    "trace_id": "b7f7ae87-2f72-474e-b1fa-aa55c4ed57c8",
+    "correlation_id": "81696755-7913-40c5-b6b6-60038b3cdc0a"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-10-28T13:11:38Z",
+    "updated_at": "2025-11-07T18:37:38Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 539136,
+    "depassement_sla": true,
+    "score_confiance": 0.621,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-28T15:11:38Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-28T23:11:38Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-30T08:11:38Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-290",
+    "contrat_ref": "CTR-196158",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

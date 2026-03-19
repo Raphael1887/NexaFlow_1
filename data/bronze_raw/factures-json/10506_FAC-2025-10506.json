@@ -1,0 +1,143 @@
+{
+  "_id": "dd6f966d9f354715bc5881a6bba5dab3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10506",
+    "fac_key": "FAC-2025-10506--e2c73632e2ca",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-11T01:46:35Z",
+    "Montant_TTC": 24482.21,
+    "Montant_HT": 24482.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "459071269"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T02:33:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 161
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T02:33:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-14T03:26:02Z",
+      "date_enregistrement": "2025-03-14T03:26:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T03:03:35Z",
+        "date_fin": "2025-03-12T18:25:24Z",
+        "duree_traitement_sec": 141709,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-12T18:25:24Z",
+        "date_fin": "2025-03-13T08:59:01Z",
+        "duree_traitement_sec": 52417,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T08:59:01Z",
+        "date_fin": "2025-03-14T03:26:02Z",
+        "duree_traitement_sec": 66421,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-14T03:26:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-14T16:56:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.18,
+      "prix_unitaire_ht": 13030.11,
+      "montant_ligne_ht": 24482.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-11T01:46:35Z",
+    "updated_at": "2025-03-15T04:09:35Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7298.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1037207,
+      "checksum": "af20727e84ff42c88239a1fbfee3997c"
+    },
+    {
+      "nom_fichier": "piece_2_1991.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3228200,
+      "checksum": "f560010744644c1c96f1e26828fe13ed"
+    },
+    {
+      "nom_fichier": "piece_3_5887.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3240088,
+      "checksum": "18dc4a9aa602462fa6057874502dae5c"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-13T12:46:35Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-11T10:46:35Z"
+    }
+  ]
+}

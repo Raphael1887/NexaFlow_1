@@ -1,0 +1,100 @@
+{
+  "_id": "2c9bf44429ba458ea75238bdb4905952",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03600",
+    "fac_key": "FAC-2025-03600--229de0eea3ba",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-10T17:39:29Z",
+    "Montant_TTC": 4726.35,
+    "Montant_HT": 4726.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "750099738"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": "512348352"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T18:31:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 181
+      },
+      {
+        "date_retour": "2025-12-10T18:59:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 76
+      },
+      {
+        "date_retour": "2025-12-10T20:16:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 108
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T20:16:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.64,
+      "prix_unitaire_ht": 1243.86,
+      "montant_ligne_ht": 4726.35,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4443.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 244084,
+      "checksum": "aa6791050d3d4aa9993f7e2e537490fa"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-387",
+    "contrat_ref": "CTR-506001",
+    "commande_ref": "CMD-799687"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "_id": "c93ef1b034a244e491143d2f558debf0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08210",
+    "fac_key": "FAC-2025-08210--65c0943bd108",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-17T02:56:09Z",
+    "Montant_TTC": 7426.34,
+    "Montant_HT": 7426.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "332393679"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "656563184"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-17T03:02:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 509
+      }
+    ],
+    "date_derniere_decision": "2025-10-17T03:02:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-19T16:10:30Z",
+      "date_enregistrement": "2025-10-19T16:10:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-17T03:09:09Z",
+        "date_fin": "2025-10-19T01:03:54Z",
+        "duree_traitement_sec": 165285,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T01:03:54Z",
+        "date_fin": "2025-10-19T16:10:30Z",
+        "duree_traitement_sec": 54396,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-19T16:10:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-22T09:12:01Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-61994"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-17T02:56:38Z",
+    "date_maj_technique": "2025-11-05T22:23:08Z",
+    "trace_id": "0af89c85-4fcc-40ac-84b3-8e4b7af49420",
+    "correlation_id": "13c8447d-e4d3-4985-848e-502454f23b85"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-10-17T02:56:09Z",
+    "updated_at": "2025-10-19T10:29:09Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3570.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2604277,
+      "checksum": "440a085a87d64f6f9f10caa393e8f309"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 727288,
+    "depassement_sla": true,
+    "score_confiance": 0.966,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-17T09:56:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-20T00:56:09Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-18T12:56:09Z"
+    }
+  ]
+}

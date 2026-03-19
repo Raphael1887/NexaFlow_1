@@ -1,0 +1,161 @@
+{
+  "_id": "6ff7a7dadbb24d0493fac839a01c724e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13697",
+    "fac_key": "FAC-2025-13697--7744532ba71e",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-31T08:58:47Z",
+    "Montant_TTC": 21988.75,
+    "Montant_HT": 18323.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "692575529"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "217993078"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-31T09:23:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 372
+      }
+    ],
+    "date_derniere_decision": "2025-05-31T09:23:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-02T10:44:13Z",
+      "date_enregistrement": "2025-06-02T10:44:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-31T09:32:47Z",
+        "date_fin": "2025-06-01T04:59:12Z",
+        "duree_traitement_sec": 69985,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T04:59:12Z",
+        "date_fin": "2025-06-02T10:44:13Z",
+        "duree_traitement_sec": 107101,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-02T10:44:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-05T07:38:00Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-86873"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 9.57,
+      "prix_unitaire_ht": 1224.19,
+      "montant_ligne_ht": 2502.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.91,
+      "prix_unitaire_ht": 999.26,
+      "montant_ligne_ht": 3832.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 204.94,
+      "montant_ligne_ht": 576.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.86,
+      "prix_unitaire_ht": 1232.25,
+      "montant_ligne_ht": 4217.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 15.67,
+      "prix_unitaire_ht": 6360.75,
+      "montant_ligne_ht": 7195.37,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2233707,
+    "depassement_sla": true,
+    "score_confiance": 0.814,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-03T02:58:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-02T01:58:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-03T08:58:47Z"
+    }
+  ]
+}

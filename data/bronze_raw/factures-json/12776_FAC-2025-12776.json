@@ -1,0 +1,115 @@
+{
+  "_id": "6eddf7a9cf0a4ab3951b4cafe4e766fe",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12776",
+    "fac_key": "FAC-2025-12776--22f684d9b2ee",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-30T02:26:39Z",
+    "Montant_TTC": 22991.93,
+    "Montant_HT": 19159.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "437401919"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "740240735"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T02:38:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 869
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T02:38:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-01T03:04:13Z",
+      "date_enregistrement": "2025-07-01T03:04:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-30T03:01:39Z",
+        "date_fin": "2025-06-30T04:40:05Z",
+        "duree_traitement_sec": 5906,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T04:40:05Z",
+        "date_fin": "2025-07-01T02:55:27Z",
+        "duree_traitement_sec": 80122,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-01T02:55:27Z",
+        "date_fin": "2025-07-01T03:04:13Z",
+        "duree_traitement_sec": 526,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-01T03:04:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-03T02:54:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2424436,
+    "depassement_sla": true,
+    "score_confiance": 0.976,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-02T13:26:39Z"
+    }
+  ]
+}

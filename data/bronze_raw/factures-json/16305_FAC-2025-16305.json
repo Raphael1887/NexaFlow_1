@@ -1,0 +1,122 @@
+{
+  "_id": "e55b3147c84547679341ee62e8b2d596",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16305",
+    "fac_key": "FAC-2025-16305--f15ff7385800",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-03T08:10:00Z",
+    "Montant_TTC": 14982.89,
+    "Montant_HT": 12485.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "935676258"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-03T08:12:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 144
+      }
+    ],
+    "date_derniere_decision": "2025-11-03T08:12:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-04T14:26:05Z",
+      "date_enregistrement": "2025-11-04T14:26:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-03T08:29:00Z",
+        "date_fin": "2025-11-04T11:16:47Z",
+        "duree_traitement_sec": 96467,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-04T11:16:47Z",
+        "date_fin": "2025-11-04T14:26:05Z",
+        "duree_traitement_sec": 11358,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-04T14:26:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-07T02:27:16Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-03T08:10:12Z",
+    "date_maj_technique": "2025-11-08T08:46:27Z",
+    "trace_id": "2c9c6e98-16fa-4229-bf18-fa832a9af61f",
+    "correlation_id": "8bfe909d-3a46-4d5c-8205-2521ba1ddb79"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-03T08:10:00Z",
+    "updated_at": "2025-11-10T13:02:00Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-05T14:10:00Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-03T18:10:00Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-04T18:10:00Z"
+    }
+  ]
+}

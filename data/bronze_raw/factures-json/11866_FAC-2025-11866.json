@@ -1,0 +1,131 @@
+{
+  "_id": "3d6ffcaa30d04c8183904517ee151063",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11866",
+    "fac_key": "FAC-2025-11866--a9b60fc72e5c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-13T11:58:23Z",
+    "Montant_TTC": 15771.7,
+    "Montant_HT": 14337.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "217322356"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "949157461"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-13T12:41:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 231
+      }
+    ],
+    "date_derniere_decision": "2025-09-13T12:41:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-14T01:26:04Z",
+      "date_enregistrement": "2025-09-14T01:26:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-13T12:50:23Z",
+        "date_fin": "2025-09-13T12:52:04Z",
+        "duree_traitement_sec": 101,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-13T12:52:04Z",
+        "date_fin": "2025-09-14T01:26:04Z",
+        "duree_traitement_sec": 45240,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-14T01:26:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-15T19:14:00Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 70233,
+    "depassement_sla": true,
+    "score_confiance": 0.702,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-14T09:58:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-15T21:58:23Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-14T06:58:23Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-739",
+    "contrat_ref": "CTR-517122",
+    "commande_ref": "CMD-776250"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

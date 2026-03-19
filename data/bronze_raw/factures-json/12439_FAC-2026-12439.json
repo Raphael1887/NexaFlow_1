@@ -1,0 +1,136 @@
+{
+  "_id": "051e330d64cf4537a16adce8a1d41e88",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-12439",
+    "fac_key": "FAC-2026-12439--9af91cd456d1",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-09T05:09:45Z",
+    "Montant_TTC": 24969.65,
+    "Montant_HT": 22699.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "052600079"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "785563091"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-09T06:08:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 807
+      }
+    ],
+    "date_derniere_decision": "2026-01-09T06:08:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-11T18:49:49Z",
+      "date_enregistrement": "2026-01-11T18:49:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-09T06:17:45Z",
+        "date_fin": "2026-01-10T03:17:51Z",
+        "duree_traitement_sec": 75606,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-10T03:17:51Z",
+        "date_fin": "2026-01-11T10:22:46Z",
+        "duree_traitement_sec": 111895,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-11T10:22:46Z",
+        "date_fin": "2026-01-11T18:49:49Z",
+        "duree_traitement_sec": 30423,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-11T18:49:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-12T17:34:56Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.35,
+      "prix_unitaire_ht": 4849.66,
+      "montant_ligne_ht": 22699.68,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9308.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2605789,
+      "checksum": "476e9262014444bc9350f34e61183eab"
+    },
+    {
+      "nom_fichier": "piece_2_2233.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 961769,
+      "checksum": "8a82d222b4b945a190a5a489d7e20dd8"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-757",
+    "contrat_ref": "CTR-729282",
+    "commande_ref": "CMD-616459"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

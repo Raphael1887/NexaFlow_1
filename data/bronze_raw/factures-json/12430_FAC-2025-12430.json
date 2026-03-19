@@ -1,0 +1,173 @@
+{
+  "_id": "31d03d5962344ca6971c3cf1ad544b20",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12430",
+    "fac_key": "FAC-2025-12430--c942640a9fde",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-14T14:37:17Z",
+    "Montant_TTC": 29055.48,
+    "Montant_HT": 24212.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "321541229"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-14T15:25:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 355
+      }
+    ],
+    "date_derniere_decision": "2025-08-14T15:25:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-17T12:29:40Z",
+      "date_enregistrement": "2025-08-17T12:29:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-14T15:32:17Z",
+        "date_fin": "2025-08-15T00:14:38Z",
+        "duree_traitement_sec": 31341,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-15T00:14:38Z",
+        "date_fin": "2025-08-15T19:26:16Z",
+        "duree_traitement_sec": 69098,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-15T19:26:16Z",
+        "date_fin": "2025-08-17T12:29:40Z",
+        "duree_traitement_sec": 147804,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-17T12:29:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-18T20:11:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.14,
+      "prix_unitaire_ht": 6796.97,
+      "montant_ligne_ht": 7215.16,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.51,
+      "prix_unitaire_ht": 6573.15,
+      "montant_ligne_ht": 7501.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.79,
+      "prix_unitaire_ht": 2212.69,
+      "montant_ligne_ht": 2528.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 9.15,
+      "prix_unitaire_ht": 602.0,
+      "montant_ligne_ht": 2300.74,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 17.15,
+      "prix_unitaire_ht": 95.02,
+      "montant_ligne_ht": 416.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 1.76,
+      "prix_unitaire_ht": 1557.46,
+      "montant_ligne_ht": 4250.38,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-14T14:37:28Z",
+    "date_maj_technique": "2025-08-24T11:52:18Z",
+    "trace_id": "1c0899d3-ff06-49c4-a577-dac0ff5b53f7",
+    "correlation_id": "e55b6bd2-e70c-4ec0-8b93-4af4b609dc3a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2682.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2605077,
+      "checksum": "117a5149db364e098cd5b1ce5632eff2"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE"
+}

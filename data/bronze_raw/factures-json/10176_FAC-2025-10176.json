@@ -1,0 +1,140 @@
+{
+  "_id": "7532e273cce14e5fa214324e5f112001",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10176",
+    "fac_key": "FAC-2025-10176--7a262250fde9",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-14T16:12:41Z",
+    "Montant_TTC": 13729.62,
+    "Montant_HT": 13013.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "103833973"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "831333916"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-14T17:02:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 859
+      }
+    ],
+    "date_derniere_decision": "2025-08-14T17:02:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-16T06:46:15Z",
+      "date_enregistrement": "2025-08-16T06:46:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-14T17:27:41Z",
+        "date_fin": "2025-08-15T07:22:16Z",
+        "duree_traitement_sec": 50075,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-15T07:22:16Z",
+        "date_fin": "2025-08-16T06:46:15Z",
+        "duree_traitement_sec": 84239,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-16T06:46:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-18T08:20:46Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-68523"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.21,
+      "prix_unitaire_ht": 2360.41,
+      "montant_ligne_ht": 5328.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.72,
+      "prix_unitaire_ht": 1505.7,
+      "montant_ligne_ht": 4591.45,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.29,
+      "prix_unitaire_ht": 720.21,
+      "montant_ligne_ht": 3093.63,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-14T16:12:47Z",
+    "date_maj_technique": "2025-08-31T14:39:42Z",
+    "trace_id": "0cb0abe0-3362-47e4-ab03-c84e58eed6cb",
+    "correlation_id": "60805dd2-7a4e-4265-ab6c-46c2f4464d67"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-08-14T16:12:41Z",
+    "updated_at": "2025-08-20T18:56:41Z",
+    "events_count": 14
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE"
+}

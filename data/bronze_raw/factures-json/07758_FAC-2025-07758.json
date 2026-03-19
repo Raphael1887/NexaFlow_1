@@ -1,0 +1,169 @@
+{
+  "_id": "0d4dc792716f4b55852d50111bda642f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07758",
+    "fac_key": "FAC-2025-07758--a279232d5068",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-15T12:27:57Z",
+    "Montant_TTC": 13893.2,
+    "Montant_HT": 13168.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "433881990"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T13:07:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 495
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T13:07:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T15:20:24Z",
+      "date_enregistrement": "2025-05-18T15:20:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-15T13:21:57Z",
+        "date_fin": "2025-05-16T22:22:42Z",
+        "duree_traitement_sec": 118845,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T22:22:42Z",
+        "date_fin": "2025-05-17T13:09:04Z",
+        "duree_traitement_sec": 53182,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-17T13:09:04Z",
+        "date_fin": "2025-05-18T15:20:24Z",
+        "duree_traitement_sec": 94280,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T15:20:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-20T06:15:41Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 4.88,
+      "montant_ligne_ht": 21.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.49,
+      "prix_unitaire_ht": 3402.94,
+      "montant_ligne_ht": 4712.5,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.27,
+      "prix_unitaire_ht": 1278.09,
+      "montant_ligne_ht": 3321.13,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 15.22,
+      "prix_unitaire_ht": 1364.42,
+      "montant_ligne_ht": 1405.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 5.52,
+      "prix_unitaire_ht": 806.54,
+      "montant_ligne_ht": 3708.55,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-15T12:27:57Z",
+    "updated_at": "2025-05-21T20:49:57Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-15T21:27:57Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-158",
+    "contrat_ref": "CTR-880026",
+    "commande_ref": "CMD-950774"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

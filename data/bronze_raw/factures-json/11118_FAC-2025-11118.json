@@ -1,0 +1,172 @@
+{
+  "_id": "3de1a7e8270242899e3db9f315beb56d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11118",
+    "fac_key": "FAC-2025-11118--961b758e8b22",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-03T10:48:24Z",
+    "Montant_TTC": 13233.8,
+    "Montant_HT": 12543.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "963557343"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-03T11:45:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 353
+      }
+    ],
+    "date_derniere_decision": "2025-03-03T11:45:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-05T13:23:30Z",
+      "date_enregistrement": "2025-03-05T13:23:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-03T11:54:24Z",
+        "date_fin": "2025-03-03T14:04:30Z",
+        "duree_traitement_sec": 7806,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-03T14:04:30Z",
+        "date_fin": "2025-03-04T19:26:06Z",
+        "duree_traitement_sec": 105696,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-04T19:26:06Z",
+        "date_fin": "2025-03-05T13:23:30Z",
+        "duree_traitement_sec": 64644,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-05T13:23:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-07T16:53:02Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.26,
+      "prix_unitaire_ht": 1783.75,
+      "montant_ligne_ht": 7342.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.48,
+      "prix_unitaire_ht": 536.33,
+      "montant_ligne_ht": 2559.91,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.02,
+      "prix_unitaire_ht": 442.42,
+      "montant_ligne_ht": 1246.42,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 408.37,
+      "montant_ligne_ht": 1394.9,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-03T10:48:31Z",
+    "date_maj_technique": "2025-03-23T21:01:45Z",
+    "trace_id": "68d16aeb-7367-416d-9763-9523bb0bda9d",
+    "correlation_id": "9492e079-5beb-4d2f-a05b-f558d5d66fa8"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 719512,
+    "depassement_sla": false,
+    "score_confiance": 0.835,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-03T14:48:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-05T08:48:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-05T02:48:24Z"
+    }
+  ]
+}

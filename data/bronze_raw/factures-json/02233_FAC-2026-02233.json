@@ -1,0 +1,130 @@
+{
+  "_id": "513b62a729bc4ef39c7fcc6f0c4bf139",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-02233",
+    "fac_key": "FAC-2026-02233--eeb078d8896c",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-10T07:52:48Z",
+    "Montant_TTC": 27056.35,
+    "Montant_HT": 22546.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "330908832"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "512999366"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-10T08:47:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 725
+      }
+    ],
+    "date_derniere_decision": "2026-02-10T08:47:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-12T13:58:11Z",
+      "date_enregistrement": "2026-02-12T13:58:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-10T08:56:48Z",
+        "date_fin": "2026-02-10T21:55:43Z",
+        "duree_traitement_sec": 46735,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-10T21:55:43Z",
+        "date_fin": "2026-02-12T13:58:11Z",
+        "duree_traitement_sec": 144148,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-12T13:58:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-12T21:20:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.3,
+      "prix_unitaire_ht": 5376.8,
+      "montant_ligne_ht": 22546.96,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-10T07:53:16Z",
+    "date_maj_technique": "2026-02-25T19:02:54Z",
+    "trace_id": "261709f0-695c-434b-a009-246d1039464c",
+    "correlation_id": "e344dd22-9861-4811-922e-af479e11ecfe"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5181.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1162603,
+      "checksum": "9c069752647a4b56b5e8d862c0918caf"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 871341,
+    "depassement_sla": true,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2026-02233"
+}

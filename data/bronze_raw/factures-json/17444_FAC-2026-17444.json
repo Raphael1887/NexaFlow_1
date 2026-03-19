@@ -1,0 +1,186 @@
+{
+  "_id": "8dc9ec738384431ba73b12b4e9bb909c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-17444",
+    "fac_key": "FAC-2026-17444--facb6387f661",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-09T17:17:32Z",
+    "Montant_TTC": 9076.57,
+    "Montant_HT": 8251.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "115244641"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "037946213"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-09T17:23:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 474
+      }
+    ],
+    "date_derniere_decision": "2026-01-09T17:23:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-12T04:03:20Z",
+      "date_enregistrement": "2026-01-12T04:03:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-09T17:49:32Z",
+        "date_fin": "2026-01-10T17:31:06Z",
+        "duree_traitement_sec": 85294,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-10T17:31:06Z",
+        "date_fin": "2026-01-10T21:51:56Z",
+        "duree_traitement_sec": 15650,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-10T21:51:56Z",
+        "date_fin": "2026-01-12T04:03:20Z",
+        "duree_traitement_sec": 108684,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-12T04:03:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-13T00:57:56Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.71,
+      "prix_unitaire_ht": 1518.14,
+      "montant_ligne_ht": 3306.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.58,
+      "prix_unitaire_ht": 211.29,
+      "montant_ligne_ht": 1033.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.02,
+      "prix_unitaire_ht": 16.8,
+      "montant_ligne_ht": 74.98,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 11.04,
+      "prix_unitaire_ht": 478.74,
+      "montant_ligne_ht": 2011.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 7.6,
+      "prix_unitaire_ht": 628.33,
+      "montant_ligne_ht": 1823.54,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-09T17:17:32Z",
+    "updated_at": "2026-01-19T17:40:32Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 564056,
+    "depassement_sla": true,
+    "score_confiance": 0.591,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-11T10:17:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-12T00:17:32Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-11T20:17:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

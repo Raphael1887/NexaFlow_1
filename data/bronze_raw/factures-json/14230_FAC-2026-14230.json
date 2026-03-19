@@ -1,0 +1,155 @@
+{
+  "_id": "483a4d19d01b4bd4a2a7606237be76a4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-14230",
+    "fac_key": "FAC-2026-14230--7eb93b7475cf",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-27T11:07:29Z",
+    "Montant_TTC": 6891.61,
+    "Montant_HT": 6532.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "197820404"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "720917065"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-27T11:15:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 784
+      }
+    ],
+    "date_derniere_decision": "2026-01-27T11:15:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-29T23:29:56Z",
+      "date_enregistrement": "2026-01-29T23:30:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-27T11:32:29Z",
+        "date_fin": "2026-01-28T07:39:24Z",
+        "duree_traitement_sec": 72415,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-28T07:39:24Z",
+        "date_fin": "2026-01-28T21:16:09Z",
+        "duree_traitement_sec": 49005,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-28T21:16:09Z",
+        "date_fin": "2026-01-29T23:29:56Z",
+        "duree_traitement_sec": 94427,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-29T23:29:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-30T16:05:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.79,
+      "prix_unitaire_ht": 813.47,
+      "montant_ligne_ht": 3760.77,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.54,
+      "prix_unitaire_ht": 267.1,
+      "montant_ligne_ht": 1126.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.8,
+      "prix_unitaire_ht": 746.97,
+      "montant_ligne_ht": 1012.58,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 1.9,
+      "prix_unitaire_ht": 253.43,
+      "montant_ligne_ht": 632.29,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6096.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2931841,
+      "checksum": "e358daee8c3b491489360b27baad97e9"
+    },
+    {
+      "nom_fichier": "piece_2_7601.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3248573,
+      "checksum": "ca62fa64811047c697f43db18c3eae9e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 827805,
+    "depassement_sla": false,
+    "score_confiance": 0.654,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

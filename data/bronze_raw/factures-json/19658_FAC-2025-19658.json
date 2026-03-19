@@ -1,0 +1,92 @@
+{
+  "_id": "23e0ab24f7814f2387985bff33924b5f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19658",
+    "fac_key": "FAC-2025-19658--9c0701862f4d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-27T03:51:41Z",
+    "Montant_TTC": 20330.76,
+    "Montant_HT": 20330.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "169433604"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "384550743"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-27T04:27:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 584
+      },
+      {
+        "date_retour": "2025-02-27T06:47:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 673
+      },
+      {
+        "date_retour": "2025-02-27T07:05:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 525
+      }
+    ],
+    "date_derniere_decision": "2025-02-27T07:05:41Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.08,
+      "prix_unitaire_ht": 4538.78,
+      "montant_ligne_ht": 4929.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.46,
+      "prix_unitaire_ht": 4143.13,
+      "montant_ligne_ht": 15401.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-01T21:51:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-27T04:51:41Z"
+    }
+  ]
+}

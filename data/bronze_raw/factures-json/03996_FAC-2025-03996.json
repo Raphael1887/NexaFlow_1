@@ -1,0 +1,151 @@
+{
+  "_id": "f6c28beebb0f40e8b71fb97a996a95e8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03996",
+    "fac_key": "FAC-2025-03996--407186529533",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-11T21:37:10Z",
+    "Montant_TTC": 22269.56,
+    "Montant_HT": 18557.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "376229817"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "001040530"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T22:06:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 261
+      }
+    ],
+    "date_derniere_decision": "2025-11-11T22:06:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-13T09:08:43Z",
+      "date_enregistrement": "2025-11-13T09:08:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-11T22:34:10Z",
+        "date_fin": "2025-11-12T00:33:44Z",
+        "duree_traitement_sec": 7174,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-12T00:33:44Z",
+        "date_fin": "2025-11-13T09:08:43Z",
+        "duree_traitement_sec": 117299,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-13T09:08:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-14T02:10:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.6,
+      "prix_unitaire_ht": 8845.51,
+      "montant_ligne_ht": 18557.97,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-11T21:37:11Z",
+    "date_maj_technique": "2025-11-28T03:45:34Z",
+    "trace_id": "24732a52-b682-45fa-8690-fca37224f903",
+    "correlation_id": "c0ac70d5-c363-43a5-857b-a9ec59e05bb8"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-11-11T21:37:10Z",
+    "updated_at": "2025-11-17T22:26:10Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4665.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1978042,
+      "checksum": "a589178085c9426f932f75c2a7906e46"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 284295,
+    "depassement_sla": true,
+    "score_confiance": 0.914,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-548",
+    "contrat_ref": "CTR-367983",
+    "commande_ref": "CMD-855657"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

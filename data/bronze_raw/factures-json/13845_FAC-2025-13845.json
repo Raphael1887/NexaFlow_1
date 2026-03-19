@@ -1,0 +1,140 @@
+{
+  "_id": "156f8dde9fbc4708aefe03836ca0644c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13845",
+    "fac_key": "FAC-2025-13845--35e78774d7f9",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-11T23:00:48Z",
+    "Montant_TTC": 25502.8,
+    "Montant_HT": 23184.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "453602621"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "228764083"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-11T23:12:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 152
+      },
+      {
+        "date_retour": "2025-08-12T01:01:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 379
+      }
+    ],
+    "date_derniere_decision": "2025-08-12T01:01:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-14T02:27:14Z",
+      "date_enregistrement": "2025-08-14T02:27:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-12T01:31:48Z",
+        "date_fin": "2025-08-12T19:53:52Z",
+        "duree_traitement_sec": 66124,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-12T19:53:52Z",
+        "date_fin": "2025-08-13T16:26:41Z",
+        "duree_traitement_sec": 73969,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-13T16:26:41Z",
+        "date_fin": "2025-08-14T02:27:14Z",
+        "duree_traitement_sec": 36033,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-14T02:27:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-15T14:58:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-11T23:01:05Z",
+    "date_maj_technique": "2025-08-26T22:56:27Z",
+    "trace_id": "092a226a-ae56-4957-9231-2c40847fa2c6",
+    "correlation_id": "386dc6d2-6289-4d3e-96f1-2654719d78db"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-825",
+    "contrat_ref": "CTR-985919",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "_id": "fc48021623bd4319886ad0951091b6b4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00779",
+    "fac_key": "FAC-2025-00779--4e857e87077c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-21T06:12:57Z",
+    "Montant_TTC": 5718.18,
+    "Montant_HT": 4765.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "647174265"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-21T06:39:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 455
+      }
+    ],
+    "date_derniere_decision": "2025-03-21T06:39:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T13:55:46Z",
+      "date_enregistrement": "2025-03-23T13:55:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-21T06:40:57Z",
+        "date_fin": "2025-03-21T12:46:22Z",
+        "duree_traitement_sec": 21925,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-21T12:46:22Z",
+        "date_fin": "2025-03-21T15:32:30Z",
+        "duree_traitement_sec": 9968,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-21T15:32:30Z",
+        "date_fin": "2025-03-23T13:55:46Z",
+        "duree_traitement_sec": 166996,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T13:55:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-24T22:01:52Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.1,
+      "prix_unitaire_ht": 579.42,
+      "montant_ligne_ht": 2470.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.34,
+      "prix_unitaire_ht": 591.26,
+      "montant_ligne_ht": 2295.0,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-21T06:13:02Z",
+    "date_maj_technique": "2025-03-21T11:54:46Z",
+    "trace_id": "48e08ab2-64f9-4d00-a000-3605660e912b",
+    "correlation_id": "dff35170-51fa-4669-a648-3315f62b41c5"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-21T06:12:57Z",
+    "updated_at": "2025-03-25T06:16:57Z",
+    "events_count": 11
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-900",
+    "contrat_ref": "CTR-244186",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

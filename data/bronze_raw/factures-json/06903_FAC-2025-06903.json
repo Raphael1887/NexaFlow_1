@@ -1,0 +1,187 @@
+{
+  "_id": "8b5c9b3589dc42ebb6f1fc1779bd0a3d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06903",
+    "fac_key": "FAC-2025-06903--d04af4b30bd9",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-15T15:43:50Z",
+    "Montant_TTC": 26559.1,
+    "Montant_HT": 22132.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "434006186"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "927233527"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-15T16:34:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 665
+      }
+    ],
+    "date_derniere_decision": "2025-12-15T16:34:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-16T18:02:55Z",
+      "date_enregistrement": "2025-12-16T18:02:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-15T16:52:50Z",
+        "date_fin": "2025-12-15T18:11:05Z",
+        "duree_traitement_sec": 4695,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T18:11:05Z",
+        "date_fin": "2025-12-15T22:13:08Z",
+        "duree_traitement_sec": 14523,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-15T22:13:08Z",
+        "date_fin": "2025-12-16T18:02:55Z",
+        "duree_traitement_sec": 71387,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-16T18:02:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-19T02:06:59Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.41,
+      "prix_unitaire_ht": 2681.28,
+      "montant_ligne_ht": 11594.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.75,
+      "prix_unitaire_ht": 658.93,
+      "montant_ligne_ht": 2105.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 17.28,
+      "prix_unitaire_ht": 1092.72,
+      "montant_ligne_ht": 1554.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 18.89,
+      "prix_unitaire_ht": 1436.27,
+      "montant_ligne_ht": 4145.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 10.13,
+      "prix_unitaire_ht": 229.47,
+      "montant_ligne_ht": 1091.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 7.26,
+      "prix_unitaire_ht": 521.26,
+      "montant_ligne_ht": 1641.54,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-15T15:43:56Z",
+    "date_maj_technique": "2026-01-04T06:14:03Z",
+    "trace_id": "c327c0fd-8a55-4a89-a909-fb8b737f1abf",
+    "correlation_id": "7dd246f8-8ff7-471d-b675-9ae76f95c155"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-12-15T15:43:50Z",
+    "updated_at": "2025-12-19T23:54:50Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-16T15:43:50Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-18T05:43:50Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "source": "GED"
+}

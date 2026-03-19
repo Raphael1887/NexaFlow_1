@@ -1,0 +1,168 @@
+{
+  "_id": "d8e58b098cd740ffacfb1b31c175967d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09236",
+    "fac_key": "FAC-2025-09236--8ca6a280e408",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-06T11:18:28Z",
+    "Montant_TTC": 11079.84,
+    "Montant_HT": 10502.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "696381064"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "619336701"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-06T11:19:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 488
+      }
+    ],
+    "date_derniere_decision": "2025-06-06T11:19:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-08T14:30:45Z",
+      "date_enregistrement": "2025-06-08T14:30:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-06T11:27:28Z",
+        "date_fin": "2025-06-07T02:38:04Z",
+        "duree_traitement_sec": 54636,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-07T02:38:04Z",
+        "date_fin": "2025-06-08T10:11:59Z",
+        "duree_traitement_sec": 113635,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-08T10:11:59Z",
+        "date_fin": "2025-06-08T14:30:45Z",
+        "duree_traitement_sec": 15526,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-08T14:30:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-11T07:56:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.65,
+      "prix_unitaire_ht": 2332.42,
+      "montant_ligne_ht": 2548.02,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.3,
+      "prix_unitaire_ht": 151.47,
+      "montant_ligne_ht": 617.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.18,
+      "prix_unitaire_ht": 687.27,
+      "montant_ligne_ht": 2128.36,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.39,
+      "prix_unitaire_ht": 1227.04,
+      "montant_ligne_ht": 5208.76,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-06T11:18:40Z",
+    "date_maj_technique": "2025-06-16T03:12:36Z",
+    "trace_id": "4c7c68dd-54b6-472f-b091-4802181a419e",
+    "correlation_id": "4a2323a5-5258-4e64-8a6b-f940b1dff308"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 670771,
+    "depassement_sla": false,
+    "score_confiance": 0.982,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-09236"
+}

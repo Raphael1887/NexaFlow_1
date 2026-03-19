@@ -1,0 +1,150 @@
+{
+  "_id": "b8fd1732515948cfaec3e15517e213dc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05426",
+    "fac_key": "FAC-2025-05426--106f264a683d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-14T23:48:06Z",
+    "Montant_TTC": 3127.53,
+    "Montant_HT": 3127.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "485427991"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "710562574"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-14T23:59:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 851
+      }
+    ],
+    "date_derniere_decision": "2025-02-14T23:59:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-15T03:03:04Z",
+      "date_enregistrement": "2025-02-15T03:03:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T00:01:06Z",
+        "date_fin": "2025-02-15T02:12:29Z",
+        "duree_traitement_sec": 7883,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-15T02:12:29Z",
+        "date_fin": "2025-02-15T03:03:04Z",
+        "duree_traitement_sec": 3035,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-15T03:03:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-16T08:04:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-45621"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.27,
+      "prix_unitaire_ht": 21.72,
+      "montant_ligne_ht": 56.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.12,
+      "prix_unitaire_ht": 1053.96,
+      "montant_ligne_ht": 3070.8,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-14T23:48:18Z",
+    "date_maj_technique": "2025-02-21T04:00:37Z",
+    "trace_id": "4551ba0d-b04c-439b-9bb1-d860d321252b",
+    "correlation_id": "3ea23908-79e7-49a6-b827-71748793b9ff"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-14T23:48:06Z",
+    "updated_at": "2025-02-20T07:10:06Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-201",
+    "contrat_ref": "CTR-494845",
+    "commande_ref": "CMD-767234"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

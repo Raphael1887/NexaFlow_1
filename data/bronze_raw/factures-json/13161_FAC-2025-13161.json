@@ -1,0 +1,154 @@
+{
+  "_id": "c1b8789414214da68b6f792511ac6b90",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13161",
+    "fac_key": "FAC-2025-13161--7333dac44fde",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-17T14:14:33Z",
+    "Montant_TTC": 1222.43,
+    "Montant_HT": 1111.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "554622724"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "161028763"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-17T14:31:33Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 257
+      },
+      {
+        "date_retour": "2025-04-17T16:20:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 208
+      }
+    ],
+    "date_derniere_decision": "2025-04-17T16:20:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-18T23:46:44Z",
+      "date_enregistrement": "2025-04-18T23:46:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-17T16:34:33Z",
+        "date_fin": "2025-04-18T04:15:11Z",
+        "duree_traitement_sec": 42038,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-18T04:15:11Z",
+        "date_fin": "2025-04-18T23:46:44Z",
+        "duree_traitement_sec": 70293,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-18T23:46:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-19T23:58:23Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-53523"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.57,
+      "prix_unitaire_ht": 86.94,
+      "montant_ligne_ht": 129.88,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.96,
+      "prix_unitaire_ht": 777.48,
+      "montant_ligne_ht": 981.42,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-17T14:14:38Z",
+    "date_maj_technique": "2025-04-25T15:59:44Z",
+    "trace_id": "809f2563-5871-41a3-858a-2f252aeebcf5",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-17T14:14:33Z",
+    "updated_at": "2025-04-18T14:57:33Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1444.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 431166,
+      "checksum": "27392e05e104434c85709be783fc64a8"
+    },
+    {
+      "nom_fichier": "piece_2_2520.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 616591,
+      "checksum": "b2679cbf7ae4425ba272b85c82f50440"
+    },
+    {
+      "nom_fichier": "piece_3_1869.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2581610,
+      "checksum": "22afc9505fa04f8e845cb1298356a90c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1326182,
+    "depassement_sla": true,
+    "score_confiance": 0.522,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

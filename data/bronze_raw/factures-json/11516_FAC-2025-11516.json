@@ -1,0 +1,133 @@
+{
+  "_id": "d4adabc0501543d089f6a58770234c2f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-11516",
+    "fac_key": "FAC-2025-11516--37414b559838",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-20T21:53:17Z",
+    "Montant_TTC": 22900.49,
+    "Montant_HT": 22900.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "820245237"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "607005710"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T22:10:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 73
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T22:10:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-24T13:23:19Z",
+      "date_enregistrement": "2025-09-24T13:23:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T22:39:17Z",
+        "date_fin": "2025-09-22T13:52:13Z",
+        "duree_traitement_sec": 141176,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-22T13:52:13Z",
+        "date_fin": "2025-09-24T13:23:19Z",
+        "duree_traitement_sec": 171066,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-24T13:23:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-25T19:27:49Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.16,
+      "prix_unitaire_ht": 15087.31,
+      "montant_ligne_ht": 22900.49,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-20T21:53:44Z",
+    "date_maj_technique": "2025-10-10T14:01:44Z",
+    "trace_id": "176e99e0-7aa6-43b8-bab4-c264cb6b6ad6",
+    "correlation_id": "36faf6f7-4779-4795-af7c-65818a161eb2"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9041.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3291687,
+      "checksum": "cc2ebfa87bef41f29377128b41a89a9a"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-11516"
+}

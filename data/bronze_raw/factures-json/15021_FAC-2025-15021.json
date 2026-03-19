@@ -1,0 +1,152 @@
+{
+  "_id": "53e0733a73ec4cd4a45633c062be4716",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15021",
+    "fac_key": "FAC-2025-15021--d6bfe875cc9a",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-14T10:16:04Z",
+    "Montant_TTC": 15939.87,
+    "Montant_HT": 15939.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "577881949"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "969704631"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-14T10:21:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 137
+      }
+    ],
+    "date_derniere_decision": "2025-11-14T10:21:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-15T23:11:59Z",
+      "date_enregistrement": "2025-11-15T23:11:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-14T10:46:04Z",
+        "date_fin": "2025-11-14T20:53:05Z",
+        "duree_traitement_sec": 36421,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-14T20:53:05Z",
+        "date_fin": "2025-11-15T08:17:02Z",
+        "duree_traitement_sec": 41037,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-15T08:17:02Z",
+        "date_fin": "2025-11-15T23:11:59Z",
+        "duree_traitement_sec": 53697,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-15T23:11:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-16T00:48:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.69,
+      "prix_unitaire_ht": 1472.04,
+      "montant_ligne_ht": 5062.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.6,
+      "prix_unitaire_ht": 341.11,
+      "montant_ligne_ht": 1668.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 1.86,
+      "prix_unitaire_ht": 1025.48,
+      "montant_ligne_ht": 3461.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.65,
+      "prix_unitaire_ht": 1369.42,
+      "montant_ligne_ht": 5748.09,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-14T10:16:27Z",
+    "date_maj_technique": "2025-11-20T18:18:25Z",
+    "trace_id": "fb2a7145-5534-49e5-9f0f-7a7dc0ef1bf4",
+    "correlation_id": "cae768c7-65a3-4e2b-9141-2e1a83e92f52"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1722692,
+    "depassement_sla": false,
+    "score_confiance": 0.672,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

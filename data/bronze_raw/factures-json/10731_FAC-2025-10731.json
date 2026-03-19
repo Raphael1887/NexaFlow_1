@@ -1,0 +1,156 @@
+{
+  "_id": "adee81f33db04642a8496fea91a85359",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10731",
+    "fac_key": "FAC-2025-10731--be8a868ba648",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-16T14:27:19Z",
+    "Montant_TTC": 12297.19,
+    "Montant_HT": 10247.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "795265483"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "664816466"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-16T15:05:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 813
+      }
+    ],
+    "date_derniere_decision": "2025-01-16T15:05:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-18T20:23:14Z",
+      "date_enregistrement": "2025-01-18T20:23:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-16T15:10:19Z",
+        "date_fin": "2025-01-17T10:17:50Z",
+        "duree_traitement_sec": 68851,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-17T10:17:50Z",
+        "date_fin": "2025-01-18T20:23:14Z",
+        "duree_traitement_sec": 122724,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-18T20:23:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-20T16:19:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-86741"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.63,
+      "prix_unitaire_ht": 5890.82,
+      "montant_ligne_ht": 10247.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-16T14:27:33Z",
+    "date_maj_technique": "2025-01-30T23:21:22Z",
+    "trace_id": "d2b60f54-7b17-4807-afcf-2b7e792c1bd9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1446810,
+    "depassement_sla": false,
+    "score_confiance": 0.934,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-17T06:27:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-17T03:27:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-849",
+    "contrat_ref": "CTR-734929",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

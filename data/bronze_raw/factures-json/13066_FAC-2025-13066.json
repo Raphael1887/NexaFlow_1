@@ -1,0 +1,154 @@
+{
+  "_id": "8211c0588e0944888d229fec8e47d71a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13066",
+    "fac_key": "FAC-2025-13066--1a048d0f2456",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T02:55:32Z",
+    "Montant_TTC": 18053.01,
+    "Montant_HT": 16411.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "406144427"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "784359507"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T03:29:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 256
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T03:29:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-07T11:02:35Z",
+      "date_enregistrement": "2025-02-07T11:02:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T03:36:32Z",
+        "date_fin": "2025-02-05T18:07:16Z",
+        "duree_traitement_sec": 138644,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-05T18:07:16Z",
+        "date_fin": "2025-02-06T13:34:05Z",
+        "duree_traitement_sec": 70009,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-06T13:34:05Z",
+        "date_fin": "2025-02-07T11:02:35Z",
+        "duree_traitement_sec": 77310,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-07T11:02:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-08T13:27:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.55,
+      "prix_unitaire_ht": 3280.26,
+      "montant_ligne_ht": 8365.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.2,
+      "prix_unitaire_ht": 626.4,
+      "montant_ligne_ht": 2562.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.0,
+      "prix_unitaire_ht": 1445.65,
+      "montant_ligne_ht": 5484.19,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-04T02:55:37Z",
+    "date_maj_technique": "2025-02-17T04:38:08Z",
+    "trace_id": "95fc94ed-2d63-4dcc-aedd-6c024835e080",
+    "correlation_id": "7dc80445-5de8-4eff-aa38-3e8fe87debc6"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-04T02:55:32Z",
+    "updated_at": "2025-02-13T10:02:32Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-05T20:55:32Z"
+    }
+  ],
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-13066"
+}

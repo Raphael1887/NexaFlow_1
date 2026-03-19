@@ -1,0 +1,125 @@
+{
+  "_id": "2dd4df1be1fd44899fa27006b58c21d1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-10413",
+    "fac_key": "FAC-2025-10413--ab4cef1191c9",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-18T20:35:50Z",
+    "Montant_TTC": 26548.75,
+    "Montant_HT": 24135.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "644148800"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "282154448"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-18T21:11:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 789
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T21:11:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-20T11:30:03Z",
+      "date_enregistrement": "2025-02-20T11:30:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-18T21:19:50Z",
+        "date_fin": "2025-02-18T21:48:59Z",
+        "duree_traitement_sec": 1749,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T21:48:59Z",
+        "date_fin": "2025-02-20T11:30:03Z",
+        "duree_traitement_sec": 135664,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-20T11:30:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-22T06:15:03Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-18T20:35:50Z",
+    "updated_at": "2025-02-22T02:42:50Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1517115,
+    "depassement_sla": true,
+    "score_confiance": 0.533,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-10413",
+    "invoiceDate": "2025-02-18T20:35:50Z",
+    "issuerName": "Omega Holding"
+  }
+}

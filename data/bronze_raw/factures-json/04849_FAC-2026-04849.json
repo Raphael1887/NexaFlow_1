@@ -1,0 +1,161 @@
+{
+  "_id": "b0d99525566040a5a9a7d5028ffeb28f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04849",
+    "fac_key": "FAC-2026-04849--d6ccf2504460",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-15T09:09:36Z",
+    "Montant_TTC": 21244.58,
+    "Montant_HT": 21244.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "463248667"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-15T09:55:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 628
+      }
+    ],
+    "date_derniere_decision": "2026-01-15T09:55:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-18T06:22:00Z",
+      "date_enregistrement": "2026-01-18T06:22:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-15T10:13:36Z",
+        "date_fin": "2026-01-16T00:22:26Z",
+        "duree_traitement_sec": 50930,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-16T00:22:26Z",
+        "date_fin": "2026-01-16T17:49:58Z",
+        "duree_traitement_sec": 62852,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-16T17:49:58Z",
+        "date_fin": "2026-01-18T06:22:00Z",
+        "duree_traitement_sec": 131522,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-18T06:22:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-20T02:34:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.59,
+      "prix_unitaire_ht": 1624.78,
+      "montant_ligne_ht": 4430.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 9.85,
+      "prix_unitaire_ht": 2574.53,
+      "montant_ligne_ht": 3353.61,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 14.86,
+      "prix_unitaire_ht": 3666.66,
+      "montant_ligne_ht": 13460.61,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-15T09:09:38Z",
+    "date_maj_technique": "2026-01-23T19:48:02Z",
+    "trace_id": "d23838db-7b98-438f-b57a-52c7aa5f1e1b",
+    "correlation_id": "c6e891fd-2db0-4be9-8eb1-708d884d3ae2"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2026-01-15T09:09:36Z",
+    "updated_at": "2026-01-23T13:42:36Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2254905,
+    "depassement_sla": true,
+    "score_confiance": 0.797,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

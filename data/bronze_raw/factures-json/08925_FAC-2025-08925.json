@@ -1,0 +1,133 @@
+{
+  "_id": "892e85ea4f9c4b3aa5a9b2187cdd8e95",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08925",
+    "fac_key": "FAC-2025-08925--b73d420dfb19",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-25T16:26:37Z",
+    "Montant_TTC": 17024.7,
+    "Montant_HT": 16137.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "885379484"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "274157913"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-25T16:28:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 36
+      }
+    ],
+    "date_derniere_decision": "2025-01-25T16:28:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-29T20:16:23Z",
+      "date_enregistrement": "2025-01-29T20:16:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-25T16:29:37Z",
+        "date_fin": "2025-01-27T04:12:15Z",
+        "duree_traitement_sec": 128558,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-27T04:12:15Z",
+        "date_fin": "2025-01-28T18:11:40Z",
+        "duree_traitement_sec": 136765,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-28T18:11:40Z",
+        "date_fin": "2025-01-29T20:16:23Z",
+        "duree_traitement_sec": 93883,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-29T20:16:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-01T00:44:04Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.37,
+      "prix_unitaire_ht": 241.1,
+      "montant_ligne_ht": 899.35,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.63,
+      "prix_unitaire_ht": 223.91,
+      "montant_ligne_ht": 284.39,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 15.76,
+      "prix_unitaire_ht": 3554.75,
+      "montant_ligne_ht": 14953.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 653079,
+    "depassement_sla": false,
+    "score_confiance": 0.875,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

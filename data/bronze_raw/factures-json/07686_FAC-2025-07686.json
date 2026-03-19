@@ -1,0 +1,164 @@
+{
+  "_id": "da2afa4cca4b4e9db3695225639f9f06",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07686",
+    "fac_key": "FAC-2025-07686--d90542e0813d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-07T21:24:51Z",
+    "Montant_TTC": 13386.38,
+    "Montant_HT": 11155.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "215951542"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "339509117"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-07T21:50:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 111
+      }
+    ],
+    "date_derniere_decision": "2025-06-07T21:50:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-10T04:32:52Z",
+      "date_enregistrement": "2025-06-10T04:32:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-07T22:10:51Z",
+        "date_fin": "2025-06-08T15:59:55Z",
+        "duree_traitement_sec": 64144,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-08T15:59:55Z",
+        "date_fin": "2025-06-09T02:02:47Z",
+        "duree_traitement_sec": 36172,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-09T02:02:47Z",
+        "date_fin": "2025-06-10T04:32:52Z",
+        "duree_traitement_sec": 95405,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-10T04:32:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-12T14:09:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.95,
+      "prix_unitaire_ht": 1451.02,
+      "montant_ligne_ht": 4598.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.67,
+      "prix_unitaire_ht": 774.86,
+      "montant_ligne_ht": 1640.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.85,
+      "prix_unitaire_ht": 1378.89,
+      "montant_ligne_ht": 4916.05,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-07T21:24:58Z",
+    "date_maj_technique": "2025-06-12T04:17:09Z",
+    "trace_id": "e99d1c51-3a8c-4366-bb54-f230ebe81ec1",
+    "correlation_id": "bde4bda0-b310-4536-b24b-af970cb99070"
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3521.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3336735,
+      "checksum": "80a4ca2b56d0425296226441dc2d7b8d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1818800,
+    "depassement_sla": false,
+    "score_confiance": 0.682,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-10T03:24:51Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-379",
+    "contrat_ref": "CTR-335297",
+    "commande_ref": "CMD-864371"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

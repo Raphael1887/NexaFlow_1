@@ -1,0 +1,163 @@
+{
+  "_id": "1919b9797c444dd993777a90b5801c55",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07024",
+    "fac_key": "FAC-2025-07024--9b4e07417644",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-12T17:05:09Z",
+    "Montant_TTC": 23014.92,
+    "Montant_HT": 21815.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "381718184"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-12T17:07:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 848
+      }
+    ],
+    "date_derniere_decision": "2025-10-12T17:07:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-15T23:17:14Z",
+      "date_enregistrement": "2025-10-15T23:17:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-12T17:09:09Z",
+        "date_fin": "2025-10-14T07:50:50Z",
+        "duree_traitement_sec": 139301,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-14T07:50:50Z",
+        "date_fin": "2025-10-14T14:03:00Z",
+        "duree_traitement_sec": 22330,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-14T14:03:00Z",
+        "date_fin": "2025-10-15T23:17:14Z",
+        "duree_traitement_sec": 119654,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-15T23:17:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-18T01:55:29Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 3110.76,
+      "montant_ligne_ht": 10516.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.44,
+      "prix_unitaire_ht": 1608.7,
+      "montant_ligne_ht": 6263.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.99,
+      "prix_unitaire_ht": 206.45,
+      "montant_ligne_ht": 851.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.55,
+      "prix_unitaire_ht": 1840.26,
+      "montant_ligne_ht": 4183.34,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3356.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2865531,
+      "checksum": "ed83d33d169f4eb49cc777048ce0bd95"
+    },
+    {
+      "nom_fichier": "piece_2_6542.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2902280,
+      "checksum": "e60dc1058bae4063ad578b86a600b564"
+    },
+    {
+      "nom_fichier": "piece_3_2601.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3367485,
+      "checksum": "038289370ad64e3b9b2ea380439529f2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1189035,
+    "depassement_sla": true,
+    "score_confiance": 0.781,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-07024"
+}

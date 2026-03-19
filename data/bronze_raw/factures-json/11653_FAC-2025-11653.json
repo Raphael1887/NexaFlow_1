@@ -1,0 +1,128 @@
+{
+  "_id": "9f0cf188e09447369f2dfd8551dc2c6b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-11653",
+    "fac_key": "FAC-2025-11653--a5a10739c23f",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-17T16:55:04Z",
+    "Montant_TTC": 25470.9,
+    "Montant_HT": 21225.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "898601039"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-17T17:20:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 386
+      }
+    ],
+    "date_derniere_decision": "2025-01-17T17:20:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-21T10:50:12Z",
+      "date_enregistrement": "2025-01-21T10:50:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-17T17:22:04Z",
+        "date_fin": "2025-01-18T03:33:49Z",
+        "duree_traitement_sec": 36705,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T03:33:49Z",
+        "date_fin": "2025-01-19T13:02:51Z",
+        "duree_traitement_sec": 120542,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-19T13:02:51Z",
+        "date_fin": "2025-01-21T10:50:12Z",
+        "duree_traitement_sec": 164841,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-21T10:50:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-22T07:14:18Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.89,
+      "prix_unitaire_ht": 7881.69,
+      "montant_ligne_ht": 21225.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-17T16:55:04Z",
+    "updated_at": "2025-01-27T17:39:04Z",
+    "events_count": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

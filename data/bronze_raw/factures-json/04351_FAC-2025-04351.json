@@ -1,0 +1,118 @@
+{
+  "_id": "e70ec018aa8242ac8568ff6fff32dd83",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-04351",
+    "fac_key": "FAC-2025-04351--f7b55f144e06",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-10T13:15:22Z",
+    "Montant_TTC": 18818.73,
+    "Montant_HT": 17107.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "538695480"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "402688216"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-10T13:20:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 392
+      }
+    ],
+    "date_derniere_decision": "2025-07-10T13:20:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-13T11:52:59Z",
+      "date_enregistrement": "2025-07-13T11:52:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-10T13:44:22Z",
+        "date_fin": "2025-07-11T16:04:45Z",
+        "duree_traitement_sec": 94823,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T16:04:45Z",
+        "date_fin": "2025-07-13T11:52:59Z",
+        "duree_traitement_sec": 157694,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-13T11:52:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-15T21:44:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.2,
+      "prix_unitaire_ht": 5590.07,
+      "montant_ligne_ht": 17107.94,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1348044,
+    "depassement_sla": true,
+    "score_confiance": 0.935,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-04351",
+    "invoiceDate": "2025-07-10T13:15:22Z",
+    "issuerName": "Hexa Digital"
+  }
+}

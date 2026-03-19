@@ -1,0 +1,152 @@
+{
+  "_id": "3498d29005ce45c59b38ac47419da22f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19910",
+    "fac_key": "FAC-2025-19910--5b23b6415c61",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-14T09:46:33Z",
+    "Montant_TTC": 23056.49,
+    "Montant_HT": 23056.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "237852903"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-14T10:02:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 156
+      }
+    ],
+    "date_derniere_decision": "2025-04-14T10:02:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-16T20:21:13Z",
+      "date_enregistrement": "2025-04-16T20:21:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-14T10:24:33Z",
+        "date_fin": "2025-04-15T05:06:57Z",
+        "duree_traitement_sec": 67344,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T05:06:57Z",
+        "date_fin": "2025-04-15T09:35:21Z",
+        "duree_traitement_sec": 16104,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-15T09:35:21Z",
+        "date_fin": "2025-04-16T20:21:13Z",
+        "duree_traitement_sec": 125152,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-16T20:21:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-18T02:04:12Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.96,
+      "prix_unitaire_ht": 2868.19,
+      "montant_ligne_ht": 4783.19,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.47,
+      "prix_unitaire_ht": 5498.22,
+      "montant_ligne_ht": 18273.3,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-14T09:46:33Z",
+    "updated_at": "2025-04-17T11:47:33Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2591238,
+    "depassement_sla": false,
+    "score_confiance": 0.943,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-14T20:46:33Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-15T20:46:33Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-15T19:46:33Z"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "_id": "8bfccbceb28f4737b5a01d7b8a9dfa80",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15345",
+    "fac_key": "FAC-2025-15345--8c5eb245a961",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-15T03:29:02Z",
+    "Montant_TTC": 10756.36,
+    "Montant_HT": 8963.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "937639559"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "457502784"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T03:43:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 99
+      },
+      {
+        "date_retour": "2025-05-15T04:27:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 446
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T04:27:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-16T19:34:55Z",
+      "date_enregistrement": "2025-05-16T19:34:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-15T04:55:02Z",
+        "date_fin": "2025-05-15T17:41:56Z",
+        "duree_traitement_sec": 46014,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-15T17:41:56Z",
+        "date_fin": "2025-05-16T14:27:12Z",
+        "duree_traitement_sec": 74716,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-16T14:27:12Z",
+        "date_fin": "2025-05-16T19:34:55Z",
+        "duree_traitement_sec": 18463,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-16T19:34:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-19T13:15:15Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.2,
+      "prix_unitaire_ht": 4678.74,
+      "montant_ligne_ht": 8963.63,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-15T03:29:06Z",
+    "date_maj_technique": "2025-05-25T14:46:18Z",
+    "trace_id": "7dddc135-1573-4778-811e-f5c91107cba9",
+    "correlation_id": "af138aa0-6f37-49fa-ad22-efa6e7219f09"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-15T03:29:02Z",
+    "updated_at": "2025-05-24T13:03:02Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7738.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3677617,
+      "checksum": "1cde4daf1ccd45f7b48308a735b35a3e"
+    },
+    {
+      "nom_fichier": "piece_2_8377.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3230375,
+      "checksum": "448142f7867b4ce293d3ce0a9b40adc3"
+    },
+    {
+      "nom_fichier": "piece_3_6624.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1592557,
+      "checksum": "ded84dfd6b864fb58c072b03e4826361"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-17T12:29:02Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-15T10:29:02Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-15T16:29:02Z"
+    }
+  ],
+  "source": "API"
+}

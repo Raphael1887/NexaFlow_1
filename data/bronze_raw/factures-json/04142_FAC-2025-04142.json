@@ -1,0 +1,153 @@
+{
+  "_id": "a53b24c0653f4618a48f4869da4d0827",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04142",
+    "fac_key": "FAC-2025-04142--9c1d45fd8274",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-16T00:42:18Z",
+    "Montant_TTC": 5488.38,
+    "Montant_HT": 4989.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "987520419"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "850713407"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-16T00:50:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 557
+      }
+    ],
+    "date_derniere_decision": "2025-07-16T00:50:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-19T12:04:34Z",
+      "date_enregistrement": "2025-07-19T12:04:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-16T01:17:18Z",
+        "date_fin": "2025-07-16T21:03:28Z",
+        "duree_traitement_sec": 71170,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-16T21:03:28Z",
+        "date_fin": "2025-07-17T20:47:38Z",
+        "duree_traitement_sec": 85450,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-17T20:47:38Z",
+        "date_fin": "2025-07-19T12:04:34Z",
+        "duree_traitement_sec": 141416,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-19T12:04:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-21T11:02:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.0,
+      "prix_unitaire_ht": 560.98,
+      "montant_ligne_ht": 2325.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.95,
+      "prix_unitaire_ht": 43.85,
+      "montant_ligne_ht": 50.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 2.37,
+      "prix_unitaire_ht": 123.97,
+      "montant_ligne_ht": 312.92,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.39,
+      "prix_unitaire_ht": 587.64,
+      "montant_ligne_ht": 2300.39,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-07-16T00:42:18Z",
+    "updated_at": "2025-07-23T02:59:18Z",
+    "events_count": 11
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-168",
+    "contrat_ref": "CTR-387434",
+    "commande_ref": "CMD-140884"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

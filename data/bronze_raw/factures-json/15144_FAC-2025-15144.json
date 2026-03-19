@@ -1,0 +1,154 @@
+{
+  "_id": "60f3c9953faa4560980123fc722cdac6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15144",
+    "fac_key": "FAC-2025-15144--bcbc243b8e25",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-22T13:53:18Z",
+    "Montant_TTC": 22716.55,
+    "Montant_HT": 20651.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "436384956"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "042241541"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-22T14:10:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 761
+      }
+    ],
+    "date_derniere_decision": "2025-12-22T14:10:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-24T01:00:36Z",
+      "date_enregistrement": "2025-12-24T01:00:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-22T14:11:18Z",
+        "date_fin": "2025-12-23T13:01:18Z",
+        "duree_traitement_sec": 82200,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-23T13:01:18Z",
+        "date_fin": "2025-12-24T01:00:36Z",
+        "duree_traitement_sec": 43158,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-24T01:00:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-24T18:47:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.28,
+      "prix_unitaire_ht": 9667.24,
+      "montant_ligne_ht": 20651.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-22T13:53:19Z",
+    "date_maj_technique": "2026-01-02T23:19:40Z",
+    "trace_id": "087c8352-91cc-4bb6-b6b0-7cd9fc3f0926",
+    "correlation_id": "6954f21c-1ed8-4004-bb8d-a32423cc0ab7"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-12-22T13:53:18Z",
+    "updated_at": "2025-12-31T17:07:18Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8825.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 819048,
+      "checksum": "fde9c3db694846b3b7167faedb34e74d"
+    },
+    {
+      "nom_fichier": "piece_2_4265.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2278797,
+      "checksum": "16afdc3641394e479d491a6956d00202"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-22T20:53:18Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-25T00:53:18Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-24T16:53:18Z"
+    }
+  ]
+}

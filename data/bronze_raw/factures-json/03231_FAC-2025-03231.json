@@ -1,0 +1,173 @@
+{
+  "_id": "8bccef8e747347e582e08a9ebb3bf0a7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03231",
+    "fac_key": "FAC-2025-03231--8bb98e87eb82",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-18T16:10:00Z",
+    "Montant_TTC": 18436.69,
+    "Montant_HT": 18436.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "686145336"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "610621190"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-18T16:28:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 167
+      }
+    ],
+    "date_derniere_decision": "2025-11-18T16:28:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-22T05:39:49Z",
+      "date_enregistrement": "2025-11-22T05:39:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-18T16:49:00Z",
+        "date_fin": "2025-11-19T12:55:19Z",
+        "duree_traitement_sec": 72379,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-19T12:55:19Z",
+        "date_fin": "2025-11-21T07:25:04Z",
+        "duree_traitement_sec": 152985,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-21T07:25:04Z",
+        "date_fin": "2025-11-22T05:39:49Z",
+        "duree_traitement_sec": 80085,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-22T05:39:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-23T02:21:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 6.11,
+      "prix_unitaire_ht": 8147.95,
+      "montant_ligne_ht": 8855.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 4.34,
+      "prix_unitaire_ht": 2292.98,
+      "montant_ligne_ht": 4660.55,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.18,
+      "prix_unitaire_ht": 987.15,
+      "montant_ligne_ht": 1988.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 2.51,
+      "prix_unitaire_ht": 167.72,
+      "montant_ligne_ht": 827.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 446.59,
+      "montant_ligne_ht": 2104.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-18T16:10:04Z",
+    "date_maj_technique": "2025-11-19T01:07:32Z",
+    "trace_id": "7a61924f-9549-4503-83b9-70d907b5226b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-19T20:10:00Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-352",
+    "contrat_ref": "CTR-980273",
+    "commande_ref": "CMD-782373"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

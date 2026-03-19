@@ -1,0 +1,105 @@
+{
+  "_id": "4816c74402e847c4b94a564fc7e36092",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03740",
+    "fac_key": "FAC-2025-03740--5e653673529b",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-15T09:44:02Z",
+    "Montant_TTC": 23034.52,
+    "Montant_HT": 19195.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "997684526"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-15T09:50:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 388
+      },
+      {
+        "date_retour": "2025-10-15T12:03:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 18
+      },
+      {
+        "date_retour": "2025-10-15T13:04:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 632
+      }
+    ],
+    "date_derniere_decision": "2025-10-15T13:04:02Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.15,
+      "prix_unitaire_ht": 5065.84,
+      "montant_ligne_ht": 9450.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.95,
+      "prix_unitaire_ht": 1146.86,
+      "montant_ligne_ht": 3248.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 6.59,
+      "prix_unitaire_ht": 455.52,
+      "montant_ligne_ht": 2146.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 2.88,
+      "prix_unitaire_ht": 1131.32,
+      "montant_ligne_ht": 4349.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-15T09:44:29Z",
+    "date_maj_technique": "2025-10-19T20:15:18Z",
+    "trace_id": "91f2034a-7ca8-4e33-83c7-20ed8606bca8",
+    "correlation_id": "4376c330-7043-47a7-9955-e2f00006dbe7"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  }
+}

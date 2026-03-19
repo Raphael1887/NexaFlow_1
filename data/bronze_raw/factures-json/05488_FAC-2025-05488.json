@@ -1,0 +1,174 @@
+{
+  "_id": "0e07c1116833455dba874d878e00cd58",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-05488",
+    "fac_key": "FAC-2025-05488--c5f82978ab9a",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T07:16:10Z",
+    "Montant_TTC": 11271.32,
+    "Montant_HT": 9392.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "514558181"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "226846412"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T07:21:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 182
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T07:21:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-17T19:11:37Z",
+      "date_enregistrement": "2025-02-17T19:11:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T07:33:10Z",
+        "date_fin": "2025-02-16T09:20:34Z",
+        "duree_traitement_sec": 92844,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-16T09:20:34Z",
+        "date_fin": "2025-02-17T09:47:48Z",
+        "duree_traitement_sec": 88034,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-17T09:47:48Z",
+        "date_fin": "2025-02-17T19:11:37Z",
+        "duree_traitement_sec": 33829,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-17T19:11:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-19T01:41:39Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.98,
+      "prix_unitaire_ht": 4607.68,
+      "montant_ligne_ht": 4863.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.42,
+      "prix_unitaire_ht": 816.74,
+      "montant_ligne_ht": 3009.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.05,
+      "prix_unitaire_ht": 452.1,
+      "montant_ligne_ht": 1519.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-15T07:16:10Z",
+    "updated_at": "2025-02-25T15:40:10Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2533.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2357867,
+      "checksum": "3d2518f6ad8244fc8e1355f3cd003716"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-15T11:16:10Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-17T03:16:10Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-05488",
+    "invoiceDate": "2025-02-15T07:16:10Z",
+    "issuerName": "Delta Logistics"
+  }
+}

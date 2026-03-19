@@ -1,0 +1,131 @@
+{
+  "_id": "f06ca4be70294bee9a063ead5945e2b6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01327",
+    "fac_key": "FAC-2025-01327--9046d7872bf7",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-01T13:55:19Z",
+    "Montant_TTC": 196.38,
+    "Montant_HT": 186.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "159564609"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "532822864"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-01T14:03:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 277
+      }
+    ],
+    "date_derniere_decision": "2025-12-01T14:03:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-04T05:15:31Z",
+      "date_enregistrement": "2025-12-04T05:15:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-01T14:27:19Z",
+        "date_fin": "2025-12-02T09:40:36Z",
+        "duree_traitement_sec": 69197,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-02T09:40:36Z",
+        "date_fin": "2025-12-04T03:31:56Z",
+        "duree_traitement_sec": 150680,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-04T03:31:56Z",
+        "date_fin": "2025-12-04T05:15:31Z",
+        "duree_traitement_sec": 6215,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-04T05:15:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-04T21:03:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.33,
+      "prix_unitaire_ht": 6.76,
+      "montant_ligne_ht": 28.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 4.96,
+      "prix_unitaire_ht": 46.51,
+      "montant_ligne_ht": 51.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.55,
+      "prix_unitaire_ht": 22.18,
+      "montant_ligne_ht": 106.25,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "fac_region": "GES",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "source": "EMAIL"
+}

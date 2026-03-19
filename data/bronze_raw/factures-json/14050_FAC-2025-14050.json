@@ -1,0 +1,178 @@
+{
+  "_id": "9514e8aa7f274a2b8a93071b034b8666",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14050",
+    "fac_key": "FAC-2025-14050--aaf3e5f8e7f4",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-17T06:37:35Z",
+    "Montant_TTC": 3083.2,
+    "Montant_HT": 2922.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "785291859"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "178319609"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-17T07:14:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 34
+      }
+    ],
+    "date_derniere_decision": "2025-06-17T07:14:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-20T01:48:10Z",
+      "date_enregistrement": "2025-06-20T01:48:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-17T07:15:35Z",
+        "date_fin": "2025-06-19T02:20:00Z",
+        "duree_traitement_sec": 155065,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-19T02:20:00Z",
+        "date_fin": "2025-06-20T01:48:10Z",
+        "duree_traitement_sec": 84490,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-20T01:48:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-21T00:13:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-00882"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.31,
+      "prix_unitaire_ht": 211.05,
+      "montant_ligne_ht": 825.45,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.92,
+      "prix_unitaire_ht": 332.84,
+      "montant_ligne_ht": 1082.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.47,
+      "prix_unitaire_ht": 176.21,
+      "montant_ligne_ht": 502.72,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 19.12,
+      "prix_unitaire_ht": 15.14,
+      "montant_ligne_ht": 65.42,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 12.67,
+      "prix_unitaire_ht": 34.03,
+      "montant_ligne_ht": 81.35,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 15.59,
+      "prix_unitaire_ht": 77.77,
+      "montant_ligne_ht": 364.54,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-17T06:37:45Z",
+    "date_maj_technique": "2025-06-22T05:50:21Z",
+    "trace_id": "8b2865a5-f963-479f-b893-013d43cd2497",
+    "correlation_id": "905ba852-5824-428f-80a5-3ea6dc8a8478"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-06-17T06:37:35Z",
+    "updated_at": "2025-06-19T11:56:35Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-19T15:37:35Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-18T15:37:35Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

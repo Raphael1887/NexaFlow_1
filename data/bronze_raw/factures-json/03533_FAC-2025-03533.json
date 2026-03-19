@@ -1,0 +1,162 @@
+{
+  "_id": "d8b600c3698a472381e1f97ee6232b75",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03533",
+    "fac_key": "FAC-2025-03533--4392183fcb8b",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-07T21:19:47Z",
+    "Montant_TTC": 22493.57,
+    "Montant_HT": 22493.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "081010945"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "255314491"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-07T21:27:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 69
+      }
+    ],
+    "date_derniere_decision": "2025-08-07T21:27:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-09T23:59:27Z",
+      "date_enregistrement": "2025-08-09T23:59:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-07T21:34:47Z",
+        "date_fin": "2025-08-09T12:10:13Z",
+        "duree_traitement_sec": 138926,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-09T12:10:13Z",
+        "date_fin": "2025-08-09T23:59:27Z",
+        "duree_traitement_sec": 42554,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-09T23:59:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-11T13:40:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-36132"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.99,
+      "prix_unitaire_ht": 5156.34,
+      "montant_ligne_ht": 10621.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.82,
+      "prix_unitaire_ht": 3108.5,
+      "montant_ligne_ht": 11871.78,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-07T21:20:07Z",
+    "date_maj_technique": "2025-08-27T02:49:42Z",
+    "trace_id": "7bb1958a-e2c9-4f9a-8543-ad1fccd55b1d",
+    "correlation_id": "4f4849b3-ac8f-4f1f-9da4-dca0fd6135f8"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-07T21:19:47Z",
+    "updated_at": "2025-08-14T00:23:47Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1367.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2879319,
+      "checksum": "ec08df379bb142c7a29d61c16bfe3eb1"
+    },
+    {
+      "nom_fichier": "piece_2_2825.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 685256,
+      "checksum": "203a760733f64df08755ca846db89aed"
+    },
+    {
+      "nom_fichier": "piece_3_7231.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2088362,
+      "checksum": "65d82926679945898a3d9276c024bee4"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-09T03:19:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-10T09:19:47Z"
+    }
+  ]
+}

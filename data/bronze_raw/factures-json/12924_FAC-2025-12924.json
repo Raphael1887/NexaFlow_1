@@ -1,0 +1,151 @@
+{
+  "_id": "8edec4e57b314f04be3f92eb84c006cf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12924",
+    "fac_key": "FAC-2025-12924--19b1259df57f",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-01T14:20:05Z",
+    "Montant_TTC": 23086.24,
+    "Montant_HT": 21882.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "441644617"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "615381598"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-01T14:57:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 443
+      }
+    ],
+    "date_derniere_decision": "2025-11-01T14:57:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-05T16:52:48Z",
+      "date_enregistrement": "2025-11-05T16:52:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-01T15:13:05Z",
+        "date_fin": "2025-11-02T08:21:56Z",
+        "duree_traitement_sec": 61731,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T08:21:56Z",
+        "date_fin": "2025-11-04T00:37:26Z",
+        "duree_traitement_sec": 144930,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-04T00:37:26Z",
+        "date_fin": "2025-11-05T16:52:48Z",
+        "duree_traitement_sec": 144922,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-05T16:52:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-07T07:50:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.61,
+      "prix_unitaire_ht": 731.04,
+      "montant_ligne_ht": 2117.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.77,
+      "prix_unitaire_ht": 2881.9,
+      "montant_ligne_ht": 8534.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.89,
+      "prix_unitaire_ht": 3172.67,
+      "montant_ligne_ht": 11231.68,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-01T14:20:14Z",
+    "date_maj_technique": "2025-11-02T10:55:41Z",
+    "trace_id": "4cae6164-bae6-4e6a-adce-71abad4c9876",
+    "correlation_id": "32d36f50-8bea-4b5f-9dfb-280fb51601e8"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-01T14:20:05Z",
+    "updated_at": "2025-11-07T21:33:05Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1015694,
+    "depassement_sla": true,
+    "score_confiance": 0.549,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "ba6df92cecd240cea9a56a70eb7a865b",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02053",
+    "fac_key": "FAC-2025-02053--9646521b0080",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-19T18:22:03Z",
+    "Montant_TTC": 6830.87,
+    "Montant_HT": 6830.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "939761307"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "592526704"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-19T18:57:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 576
+      }
+    ],
+    "date_derniere_decision": "2025-07-19T18:57:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-22T12:37:28Z",
+      "date_enregistrement": "2025-07-22T12:37:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-19T19:10:03Z",
+        "date_fin": "2025-07-20T15:44:18Z",
+        "duree_traitement_sec": 74055,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-20T15:44:18Z",
+        "date_fin": "2025-07-22T01:59:08Z",
+        "duree_traitement_sec": 123290,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-22T01:59:08Z",
+        "date_fin": "2025-07-22T12:37:28Z",
+        "duree_traitement_sec": 38300,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-22T12:37:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-23T23:19:35Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.9,
+      "prix_unitaire_ht": 937.77,
+      "montant_ligne_ht": 3141.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.54,
+      "prix_unitaire_ht": 1428.07,
+      "montant_ligne_ht": 3689.87,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1379161,
+    "depassement_sla": false,
+    "score_confiance": 0.859,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02053",
+    "invoiceDate": "2025-07-19T18:22:03Z",
+    "issuerName": "Hexa Logistics"
+  }
+}

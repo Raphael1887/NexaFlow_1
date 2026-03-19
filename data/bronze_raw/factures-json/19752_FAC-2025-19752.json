@@ -1,0 +1,184 @@
+{
+  "_id": "7f9ccb26fbbb46a88d133173b823180c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19752",
+    "fac_key": "FAC-2025-19752--802705fd93fa",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-02T12:53:52Z",
+    "Montant_TTC": 25873.19,
+    "Montant_HT": 23521.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "470277734"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "682852865"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-02T13:28:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 201
+      }
+    ],
+    "date_derniere_decision": "2025-09-02T13:28:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-06T01:40:02Z",
+      "date_enregistrement": "2025-09-06T01:40:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-02T13:42:52Z",
+        "date_fin": "2025-09-04T02:10:20Z",
+        "duree_traitement_sec": 131248,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-04T02:10:20Z",
+        "date_fin": "2025-09-04T08:02:06Z",
+        "duree_traitement_sec": 21106,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-04T08:02:06Z",
+        "date_fin": "2025-09-06T01:40:02Z",
+        "duree_traitement_sec": 149876,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-06T01:40:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-07T15:06:41Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.6,
+      "prix_unitaire_ht": 3076.11,
+      "montant_ligne_ht": 8194.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.01,
+      "prix_unitaire_ht": 2936.6,
+      "montant_ligne_ht": 6742.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.0,
+      "prix_unitaire_ht": 1505.83,
+      "montant_ligne_ht": 4043.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.6,
+      "prix_unitaire_ht": 2579.18,
+      "montant_ligne_ht": 4540.24,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-09-02T12:53:52Z",
+    "updated_at": "2025-09-03T16:34:52Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 155478,
+    "depassement_sla": true,
+    "score_confiance": 0.625,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-04T18:53:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-04T07:53:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-03T08:53:52Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-927",
+    "contrat_ref": "CTR-267435",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

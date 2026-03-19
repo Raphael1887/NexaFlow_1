@@ -1,0 +1,135 @@
+{
+  "_id": "0ed3e0bba7754b5ea0abb07155376e71",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04568",
+    "fac_key": "FAC-2026-04568--d854bc4fa477",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-04T09:31:02Z",
+    "Montant_TTC": 22789.26,
+    "Montant_HT": 18991.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "338969513"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "104647509"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-04T09:46:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 468
+      }
+    ],
+    "date_derniere_decision": "2026-02-04T09:46:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-08T00:59:03Z",
+      "date_enregistrement": "2026-02-08T00:59:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-04T09:51:02Z",
+        "date_fin": "2026-02-06T04:46:41Z",
+        "duree_traitement_sec": 154539,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-06T04:46:41Z",
+        "date_fin": "2026-02-07T09:32:04Z",
+        "duree_traitement_sec": 103523,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-07T09:32:04Z",
+        "date_fin": "2026-02-08T00:59:03Z",
+        "duree_traitement_sec": 55619,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-08T00:59:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-10T01:24:40Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.37,
+      "prix_unitaire_ht": 9030.96,
+      "montant_ligne_ht": 18991.05,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-04T09:31:11Z",
+    "date_maj_technique": "2026-02-25T02:28:57Z",
+    "trace_id": "d07fe7fc-f056-4d4b-b160-eb115346c646",
+    "correlation_id": "06991042-995f-41b1-981a-2be59809dd49"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-04T09:31:02Z",
+    "updated_at": "2026-02-12T10:49:02Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 738341,
+    "depassement_sla": false,
+    "score_confiance": 0.765,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

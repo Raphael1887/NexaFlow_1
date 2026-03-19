@@ -1,0 +1,151 @@
+{
+  "_id": "a7ce82b669164c6ebf44cfdfb42c4e85",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08005",
+    "fac_key": "FAC-2025-08005--cd8243550496",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-09T09:07:41Z",
+    "Montant_TTC": 17737.09,
+    "Montant_HT": 14780.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "717835152"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "546385261"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-09T10:05:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 90
+      }
+    ],
+    "date_derniere_decision": "2025-09-09T10:05:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-10T17:18:54Z",
+      "date_enregistrement": "2025-09-10T17:18:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-09T10:17:41Z",
+        "date_fin": "2025-09-09T12:53:10Z",
+        "duree_traitement_sec": 9329,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-09T12:53:10Z",
+        "date_fin": "2025-09-10T00:34:04Z",
+        "duree_traitement_sec": 42054,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-10T00:34:04Z",
+        "date_fin": "2025-09-10T17:18:54Z",
+        "duree_traitement_sec": 60290,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-10T17:18:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-11T22:22:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.96,
+      "prix_unitaire_ht": 310.96,
+      "montant_ligne_ht": 1461.02,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.44,
+      "prix_unitaire_ht": 7912.44,
+      "montant_ligne_ht": 13319.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-09T09:08:09Z",
+    "date_maj_technique": "2025-09-21T19:16:45Z",
+    "trace_id": "14743f7c-34a0-48a9-8f8d-7af81ef60ef0",
+    "correlation_id": "3d925ecb-68fb-4a73-af89-2c97b6174b94"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-869",
+    "contrat_ref": "CTR-733674",
+    "commande_ref": "CMD-369684"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

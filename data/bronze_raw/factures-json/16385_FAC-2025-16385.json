@@ -1,0 +1,168 @@
+{
+  "_id": "1d1ca21e16ec4a36970125b9ce4b1cbf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16385",
+    "fac_key": "FAC-2025-16385--c1848eafb9ff",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-14T01:21:25Z",
+    "Montant_TTC": 10151.18,
+    "Montant_HT": 8459.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "661504590"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T01:30:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 455
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T01:30:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-18T00:28:45Z",
+      "date_enregistrement": "2025-10-18T00:28:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T01:37:25Z",
+        "date_fin": "2025-10-15T21:44:24Z",
+        "duree_traitement_sec": 158819,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T21:44:24Z",
+        "date_fin": "2025-10-16T01:47:39Z",
+        "duree_traitement_sec": 14595,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T01:47:39Z",
+        "date_fin": "2025-10-18T00:28:45Z",
+        "duree_traitement_sec": 168066,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-18T00:28:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-20T03:57:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.14,
+      "prix_unitaire_ht": 376.94,
+      "montant_ligne_ht": 820.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.43,
+      "prix_unitaire_ht": 675.99,
+      "montant_ligne_ht": 2609.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 9.02,
+      "prix_unitaire_ht": 4319.4,
+      "montant_ligne_ht": 5029.01,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-14T01:21:43Z",
+    "date_maj_technique": "2025-10-24T17:16:36Z",
+    "trace_id": "0af8adb8-a4f0-4305-ac27-34cb0b055732",
+    "correlation_id": "48ff4c5d-a39c-4ccc-b39d-4363907772b5"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2520800,
+    "depassement_sla": true,
+    "score_confiance": 0.849,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-15T12:21:25Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-15T00:21:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

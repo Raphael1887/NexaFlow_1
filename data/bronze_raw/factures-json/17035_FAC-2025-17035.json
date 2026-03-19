@@ -1,0 +1,138 @@
+{
+  "_id": "65ec58421f2a496285f9edfe4e4dcd3c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17035",
+    "fac_key": "FAC-2025-17035--6702522d7d3d",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-06T15:45:32Z",
+    "Montant_TTC": 1738.04,
+    "Montant_HT": 1738.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "753556330"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T16:15:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 50
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T16:15:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-11T02:38:47Z",
+      "date_enregistrement": "2025-01-11T02:38:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T16:31:32Z",
+        "date_fin": "2025-01-08T08:20:44Z",
+        "duree_traitement_sec": 143352,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-08T08:20:44Z",
+        "date_fin": "2025-01-09T17:15:49Z",
+        "duree_traitement_sec": 118505,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-09T17:15:49Z",
+        "date_fin": "2025-01-11T02:38:47Z",
+        "duree_traitement_sec": 120178,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-11T02:38:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-11T21:24:07Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-01-06T15:45:32Z",
+    "updated_at": "2025-01-07T16:57:32Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 615804,
+    "depassement_sla": false,
+    "score_confiance": 0.834,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-08T09:45:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-07T16:45:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-08T10:45:32Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

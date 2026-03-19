@@ -1,0 +1,98 @@
+{
+  "_id": "b397c8ec0d654a9ea8892976af7c2019",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18707",
+    "fac_key": "FAC-2025-18707--9281cb1ef3e2",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-25T20:46:28Z",
+    "Montant_TTC": 21951.32,
+    "Montant_HT": 21951.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "065119843"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "358873656"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-25T21:20:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 222
+      },
+      {
+        "date_retour": "2025-10-25T23:38:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 890
+      },
+      {
+        "date_retour": "2025-10-26T00:11:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 550
+      }
+    ],
+    "date_derniere_decision": "2025-10-26T00:11:28Z"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1292441,
+    "depassement_sla": true,
+    "score_confiance": 0.797,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-28T04:46:28Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-28T14:46:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-27T06:46:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "3a5e28acec24406e9f385f0fa936cb59",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16412",
+    "fac_key": "FAC-2025-16412--ec8180d8f9c9",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-11T15:48:22Z",
+    "Montant_TTC": 3149.43,
+    "Montant_HT": 2863.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "382615293"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "176957181"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-11T16:04:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 368
+      }
+    ],
+    "date_derniere_decision": "2025-04-11T16:04:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-13T00:02:57Z",
+      "date_enregistrement": "2025-04-13T00:03:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-11T16:30:22Z",
+        "date_fin": "2025-04-11T17:29:57Z",
+        "duree_traitement_sec": 3575,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-11T17:29:57Z",
+        "date_fin": "2025-04-13T00:02:57Z",
+        "duree_traitement_sec": 109980,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-13T00:02:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-04-15T20:03:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-02800"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.38,
+      "prix_unitaire_ht": 883.2,
+      "montant_ligne_ht": 2863.12,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-04-11T15:48:22Z",
+    "updated_at": "2025-04-22T01:03:22Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7817.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3253180,
+      "checksum": "d6904c1c37384153889a3530873df829"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-445",
+    "contrat_ref": "CTR-822208",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_id": "a369f5be38894528a78e125f81bb1560",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05390",
+    "fac_key": "FAC-2025-05390--7c30c933cb95",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-22T06:19:49Z",
+    "Montant_TTC": 6342.6,
+    "Montant_HT": 6342.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "994294584"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "515203309"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-22T06:40:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 559
+      }
+    ],
+    "date_derniere_decision": "2025-01-22T06:40:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-25T02:07:46Z",
+      "date_enregistrement": "2025-01-25T02:07:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-22T06:45:49Z",
+        "date_fin": "2025-01-23T16:46:44Z",
+        "duree_traitement_sec": 122455,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-23T16:46:44Z",
+        "date_fin": "2025-01-25T02:07:46Z",
+        "duree_traitement_sec": 120062,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-25T02:07:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-27T09:37:07Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.54,
+      "prix_unitaire_ht": 629.86,
+      "montant_ligne_ht": 647.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.88,
+      "prix_unitaire_ht": 158.33,
+      "montant_ligne_ht": 327.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.68,
+      "prix_unitaire_ht": 1289.05,
+      "montant_ligne_ht": 2706.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.24,
+      "prix_unitaire_ht": 322.54,
+      "montant_ligne_ht": 1570.11,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 18.52,
+      "prix_unitaire_ht": 237.35,
+      "montant_ligne_ht": 1090.49,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-01-22T06:19:49Z",
+    "updated_at": "2025-01-25T08:51:49Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1380902,
+    "depassement_sla": false,
+    "score_confiance": 0.777,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-23T13:19:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

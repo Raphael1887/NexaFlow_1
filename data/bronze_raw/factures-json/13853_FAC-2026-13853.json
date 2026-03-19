@@ -1,0 +1,181 @@
+{
+  "_id": "068da848d8f646febeb96012fc5bfe2b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13853",
+    "fac_key": "FAC-2026-13853--af49ade3f4db",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-07T16:17:07Z",
+    "Montant_TTC": 5403.03,
+    "Montant_HT": 5121.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "347670804"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "392855440"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T17:06:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 597
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T17:06:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-10T03:28:26Z",
+      "date_enregistrement": "2026-03-10T03:28:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-07T17:30:07Z",
+        "date_fin": "2026-03-08T02:20:25Z",
+        "duree_traitement_sec": 31818,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T02:20:25Z",
+        "date_fin": "2026-03-09T02:02:41Z",
+        "duree_traitement_sec": 85336,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-09T02:02:41Z",
+        "date_fin": "2026-03-10T03:28:26Z",
+        "duree_traitement_sec": 91545,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-10T03:28:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-12T09:25:49Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.35,
+      "prix_unitaire_ht": 309.58,
+      "montant_ligne_ht": 1455.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.91,
+      "prix_unitaire_ht": 517.89,
+      "montant_ligne_ht": 1545.85,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 2.14,
+      "prix_unitaire_ht": 1101.04,
+      "montant_ligne_ht": 2119.71,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-03-07T16:17:32Z",
+    "date_maj_technique": "2026-03-17T06:17:28Z",
+    "trace_id": "d845d54a-bae8-400b-bba8-7d49e6ff3c2f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2973.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2257080,
+      "checksum": "9d3196bcbcd44e61b971ff2faaab3848"
+    },
+    {
+      "nom_fichier": "piece_2_8297.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1520131,
+      "checksum": "c2facd2bcfd64e748dd1779b7fdc3457"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-07T20:17:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-08T05:17:07Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-10T13:17:07Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

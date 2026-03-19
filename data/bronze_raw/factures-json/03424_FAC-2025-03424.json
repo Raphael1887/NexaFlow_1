@@ -1,0 +1,167 @@
+{
+  "_id": "9742e6c6d8e64fb2860ec497dadd13db",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03424",
+    "fac_key": "FAC-2025-03424--1eb1e0a2b81a",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-15T00:06:42Z",
+    "Montant_TTC": 22895.81,
+    "Montant_HT": 20814.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "992367216"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "103569915"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-15T00:52:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 224
+      }
+    ],
+    "date_derniere_decision": "2025-12-15T00:52:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-17T16:29:48Z",
+      "date_enregistrement": "2025-12-17T16:29:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-15T01:13:42Z",
+        "date_fin": "2025-12-16T20:38:21Z",
+        "duree_traitement_sec": 156279,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-16T20:38:21Z",
+        "date_fin": "2025-12-17T16:29:48Z",
+        "duree_traitement_sec": 71487,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-17T16:29:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-18T16:18:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.8,
+      "prix_unitaire_ht": 1189.69,
+      "montant_ligne_ht": 3870.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.68,
+      "prix_unitaire_ht": 149.1,
+      "montant_ligne_ht": 503.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.29,
+      "prix_unitaire_ht": 3096.89,
+      "montant_ligne_ht": 10534.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 9.8,
+      "prix_unitaire_ht": 360.33,
+      "montant_ligne_ht": 1069.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 14.49,
+      "prix_unitaire_ht": 66.93,
+      "montant_ligne_ht": 234.32,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 18.31,
+      "prix_unitaire_ht": 1332.05,
+      "montant_ligne_ht": 4601.84,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8810.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3433068,
+      "checksum": "1e2adc77411d4303983545b871e097a0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 612638,
+    "depassement_sla": true,
+    "score_confiance": 0.951,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-17T13:06:42Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-03424"
+}

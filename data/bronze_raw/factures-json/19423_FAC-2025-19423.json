@@ -1,0 +1,157 @@
+{
+  "_id": "da77fc0b7b3d42b28392353986d87154",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19423",
+    "fac_key": "FAC-2025-19423--8cf0ad7e541d",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-12T20:04:08Z",
+    "Montant_TTC": 3689.02,
+    "Montant_HT": 3689.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "517199479"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "308791318"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-12T20:40:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 347
+      }
+    ],
+    "date_derniere_decision": "2025-04-12T20:40:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-14T15:18:48Z",
+      "date_enregistrement": "2025-04-14T15:18:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-12T20:59:08Z",
+        "date_fin": "2025-04-13T21:17:02Z",
+        "duree_traitement_sec": 87474,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-13T21:17:02Z",
+        "date_fin": "2025-04-14T02:54:43Z",
+        "duree_traitement_sec": 20261,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-14T02:54:43Z",
+        "date_fin": "2025-04-14T15:18:48Z",
+        "duree_traitement_sec": 44645,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-14T15:18:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-17T01:47:46Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.47,
+      "prix_unitaire_ht": 1864.13,
+      "montant_ligne_ht": 3689.02,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-12T20:04:26Z",
+    "date_maj_technique": "2025-04-30T01:58:54Z",
+    "trace_id": "5478a6d6-5983-43dc-a792-995380feb052",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-04-12T20:04:08Z",
+    "updated_at": "2025-04-14T02:47:08Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 302188,
+    "depassement_sla": false,
+    "score_confiance": 0.783,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-651",
+    "contrat_ref": "CTR-930689",
+    "commande_ref": "CMD-447429"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

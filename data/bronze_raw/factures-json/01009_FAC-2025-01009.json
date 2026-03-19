@@ -1,0 +1,163 @@
+{
+  "_id": "4fa90939168043468fcd5001f5ce1bb5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01009",
+    "fac_key": "FAC-2025-01009--8845ebbf926c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-02T06:34:33Z",
+    "Montant_TTC": 9464.61,
+    "Montant_HT": 9464.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "689232171"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "753015705"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-02T07:28:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 115
+      }
+    ],
+    "date_derniere_decision": "2025-06-02T07:28:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-03T22:39:34Z",
+      "date_enregistrement": "2025-06-03T22:39:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-02T07:29:33Z",
+        "date_fin": "2025-06-02T18:08:55Z",
+        "duree_traitement_sec": 38362,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-02T18:08:55Z",
+        "date_fin": "2025-06-03T22:39:34Z",
+        "duree_traitement_sec": 102639,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-03T22:39:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-06T00:20:26Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.44,
+      "prix_unitaire_ht": 2848.6,
+      "montant_ligne_ht": 4775.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.78,
+      "prix_unitaire_ht": 2018.77,
+      "montant_ligne_ht": 4689.44,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-02T06:34:55Z",
+    "date_maj_technique": "2025-06-15T23:49:39Z",
+    "trace_id": "09a895ba-c856-4e50-9300-68647cf39b4f",
+    "correlation_id": "84dd3271-2fa5-4859-a942-21c954eb5624"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-06-02T06:34:33Z",
+    "updated_at": "2025-06-04T14:30:33Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6088.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2986532,
+      "checksum": "226f98a9dfe641b5bdb0f39769115b19"
+    },
+    {
+      "nom_fichier": "piece_2_6447.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 433812,
+      "checksum": "c4407fbcbdc84bb1ba14908acd8dc39e"
+    },
+    {
+      "nom_fichier": "piece_3_8111.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3253443,
+      "checksum": "4036883d5721433784f0a934fea3313d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2537558,
+    "depassement_sla": false,
+    "score_confiance": 0.734,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-03T18:34:33Z"
+    }
+  ]
+}

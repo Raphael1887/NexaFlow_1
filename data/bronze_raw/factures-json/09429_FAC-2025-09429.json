@@ -1,0 +1,119 @@
+{
+  "_id": "699df1f2843a4872aa870f1429ad2a63",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09429",
+    "fac_key": "FAC-2025-09429--1e8d38c1857d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-29T18:56:40Z",
+    "Montant_TTC": 14165.04,
+    "Montant_HT": 12877.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "516439191"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-29T19:08:40Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 705
+      },
+      {
+        "date_retour": "2025-03-29T21:49:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 410
+      }
+    ],
+    "date_derniere_decision": "2025-03-29T21:49:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-01T06:03:23Z",
+      "date_enregistrement": "2025-04-01T06:03:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-29T22:11:40Z",
+        "date_fin": "2025-03-31T10:42:13Z",
+        "duree_traitement_sec": 131433,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-31T10:42:13Z",
+        "date_fin": "2025-04-01T06:03:23Z",
+        "duree_traitement_sec": 69670,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-01T06:03:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-02T20:55:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.87,
+      "prix_unitaire_ht": 2747.85,
+      "montant_ligne_ht": 12877.31,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

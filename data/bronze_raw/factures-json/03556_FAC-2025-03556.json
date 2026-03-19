@@ -1,0 +1,150 @@
+{
+  "_id": "4d07783a944f44b3893efa519c26017d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03556",
+    "fac_key": "FAC-2025-03556--7f00e2272ec7",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-25T02:03:23Z",
+    "Montant_TTC": 12597.29,
+    "Montant_HT": 11940.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "991643413"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "429336483"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-25T02:37:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 635
+      }
+    ],
+    "date_derniere_decision": "2025-05-25T02:37:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-28T03:53:07Z",
+      "date_enregistrement": "2025-05-28T03:53:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-25T02:44:23Z",
+        "date_fin": "2025-05-27T02:20:24Z",
+        "duree_traitement_sec": 171361,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-27T02:20:24Z",
+        "date_fin": "2025-05-27T17:52:36Z",
+        "duree_traitement_sec": 55932,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-27T17:52:36Z",
+        "date_fin": "2025-05-28T03:53:07Z",
+        "duree_traitement_sec": 36031,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-28T03:53:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-29T16:46:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.41,
+      "prix_unitaire_ht": 322.93,
+      "montant_ligne_ht": 1050.03,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.78,
+      "prix_unitaire_ht": 937.22,
+      "montant_ligne_ht": 4261.22,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.26,
+      "prix_unitaire_ht": 2275.93,
+      "montant_ligne_ht": 4127.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 15.29,
+      "prix_unitaire_ht": 1219.72,
+      "montant_ligne_ht": 2501.7,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-25T02:03:23Z",
+    "updated_at": "2025-06-04T03:30:23Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 2488166,
+    "depassement_sla": true,
+    "score_confiance": 0.988,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-03556"
+}

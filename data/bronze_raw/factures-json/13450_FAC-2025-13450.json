@@ -1,0 +1,165 @@
+{
+  "_id": "e9b7fceb49324ebcb9221c9bc3e5cdbe",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13450",
+    "fac_key": "FAC-2025-13450--70a9e1f9055d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-20T23:20:58Z",
+    "Montant_TTC": 3557.44,
+    "Montant_HT": 3557.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "718153230"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "296142846"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-20T23:37:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 17
+      }
+    ],
+    "date_derniere_decision": "2025-10-20T23:37:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-24T17:03:01Z",
+      "date_enregistrement": "2025-10-24T17:03:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-21T00:05:58Z",
+        "date_fin": "2025-10-22T23:00:38Z",
+        "duree_traitement_sec": 168880,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-22T23:00:38Z",
+        "date_fin": "2025-10-23T06:35:58Z",
+        "duree_traitement_sec": 27320,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-23T06:35:58Z",
+        "date_fin": "2025-10-24T17:03:01Z",
+        "duree_traitement_sec": 124023,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-24T17:03:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T05:02:18Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.95,
+      "prix_unitaire_ht": 772.8,
+      "montant_ligne_ht": 1112.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.18,
+      "prix_unitaire_ht": 40.03,
+      "montant_ligne_ht": 181.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 8.28,
+      "prix_unitaire_ht": 612.98,
+      "montant_ligne_ht": 2263.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 72835,
+    "depassement_sla": true,
+    "score_confiance": 0.5,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-21T21:20:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-23T19:20:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-23T07:20:58Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-183",
+    "contrat_ref": "CTR-401814",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

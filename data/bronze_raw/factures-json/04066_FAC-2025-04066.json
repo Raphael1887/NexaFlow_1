@@ -1,0 +1,152 @@
+{
+  "_id": "54c8f6c738024d839faa388f2e79c47e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04066",
+    "fac_key": "FAC-2025-04066--79fc1dbc5edd",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-18T03:58:22Z",
+    "Montant_TTC": 13093.82,
+    "Montant_HT": 12411.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "644859721"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "034755789"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-18T03:59:22Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 747
+      },
+      {
+        "date_retour": "2025-03-18T04:18:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 211
+      }
+    ],
+    "date_derniere_decision": "2025-03-18T04:18:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-19T02:29:06Z",
+      "date_enregistrement": "2025-03-19T02:29:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-18T04:19:22Z",
+        "date_fin": "2025-03-18T17:04:53Z",
+        "duree_traitement_sec": 45931,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-18T17:04:53Z",
+        "date_fin": "2025-03-19T02:29:06Z",
+        "duree_traitement_sec": 33853,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-19T02:29:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-19T09:29:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-73777"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.18,
+      "prix_unitaire_ht": 1774.43,
+      "montant_ligne_ht": 4066.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 4.78,
+      "prix_unitaire_ht": 3335.23,
+      "montant_ligne_ht": 4758.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.59,
+      "prix_unitaire_ht": 965.73,
+      "montant_ligne_ht": 3585.46,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-18T03:58:35Z",
+    "date_maj_technique": "2025-03-27T18:38:00Z",
+    "trace_id": "966bc3e1-2529-4ae6-aeff-572f2c972001",
+    "correlation_id": "713b24f4-545c-440d-aa04-b625e410eaf2"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-20T11:58:22Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-19T05:58:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

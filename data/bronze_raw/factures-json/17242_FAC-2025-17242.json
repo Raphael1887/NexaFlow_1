@@ -1,0 +1,146 @@
+{
+  "_id": "8b3db2cb05824348b18cbb828902e82f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17242",
+    "fac_key": "FAC-2025-17242--30b9433729de",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-12T04:30:39Z",
+    "Montant_TTC": 8491.96,
+    "Montant_HT": 8049.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "127351140"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "510712712"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-12T05:29:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 860
+      }
+    ],
+    "date_derniere_decision": "2025-07-12T05:29:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-12T15:14:35Z",
+      "date_enregistrement": "2025-07-12T15:14:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-12T05:37:39Z",
+        "date_fin": "2025-07-12T06:44:17Z",
+        "duree_traitement_sec": 3998,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-12T06:44:17Z",
+        "date_fin": "2025-07-12T15:14:35Z",
+        "duree_traitement_sec": 30618,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-12T15:14:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-13T09:19:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-36519"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.99,
+      "prix_unitaire_ht": 2814.49,
+      "montant_ligne_ht": 8049.25,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-12T04:31:04Z",
+    "date_maj_technique": "2025-07-29T15:33:03Z",
+    "trace_id": "46f03283-66f7-4806-9e57-fbabfd283802",
+    "correlation_id": "d7fd22a6-767c-4251-9eec-8e2895402134"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-12T04:30:39Z",
+    "updated_at": "2025-07-12T10:05:39Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-14T14:30:39Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-481",
+    "contrat_ref": "CTR-799647",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

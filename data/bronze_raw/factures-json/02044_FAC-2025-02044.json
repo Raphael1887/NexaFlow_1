@@ -1,0 +1,167 @@
+{
+  "_id": "54e4b977ddaf44f18650f9e2f0c690b9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02044",
+    "fac_key": "FAC-2025-02044--4f0a27174985",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-05T22:25:57Z",
+    "Montant_TTC": 2747.08,
+    "Montant_HT": 2289.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "449401672"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "923801627"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T23:04:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 166
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T23:04:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-08T22:31:00Z",
+      "date_enregistrement": "2025-04-08T22:31:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T23:33:57Z",
+        "date_fin": "2025-04-07T13:41:06Z",
+        "duree_traitement_sec": 137229,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-07T13:41:06Z",
+        "date_fin": "2025-04-08T22:31:00Z",
+        "duree_traitement_sec": 118194,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-08T22:31:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-10T16:51:51Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.76,
+      "prix_unitaire_ht": 146.67,
+      "montant_ligne_ht": 448.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.18,
+      "prix_unitaire_ht": 748.05,
+      "montant_ligne_ht": 1840.83,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-05T22:26:20Z",
+    "date_maj_technique": "2025-04-09T05:04:40Z",
+    "trace_id": "174624d1-837a-46d0-a42a-bda98e6c9544",
+    "correlation_id": "ebdf28ce-4782-4ce6-92bb-d2cbc1340777"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-04-05T22:25:57Z",
+    "updated_at": "2025-04-07T07:36:57Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2533308,
+    "depassement_sla": true,
+    "score_confiance": 0.702,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-06T07:25:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-06T10:25:57Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-06T11:25:57Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-203",
+    "contrat_ref": "CTR-828445",
+    "commande_ref": "CMD-286117"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

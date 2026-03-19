@@ -1,0 +1,185 @@
+{
+  "_id": "2db770b22c1244389ed27ea38c6c409d",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-01566",
+    "fac_key": "FAC-2025-01566--577fed7a4354",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-16T08:55:24Z",
+    "Montant_TTC": 1785.0,
+    "Montant_HT": 1785.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "300001807"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": "508051208"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-16T08:57:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 750
+      }
+    ],
+    "date_derniere_decision": "2025-09-16T08:57:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-20T03:12:51Z",
+      "date_enregistrement": "2025-09-20T03:12:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-16T09:14:24Z",
+        "date_fin": "2025-09-17T11:19:38Z",
+        "duree_traitement_sec": 93914,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-17T11:19:38Z",
+        "date_fin": "2025-09-18T14:16:07Z",
+        "duree_traitement_sec": 96989,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-18T14:16:07Z",
+        "date_fin": "2025-09-20T03:12:51Z",
+        "duree_traitement_sec": 133004,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-20T03:12:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-20T16:03:49Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.7,
+      "prix_unitaire_ht": 146.3,
+      "montant_ligne_ht": 535.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.11,
+      "prix_unitaire_ht": 83.78,
+      "montant_ligne_ht": 409.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.5,
+      "prix_unitaire_ht": 656.3,
+      "montant_ligne_ht": 839.96,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-16T08:55:52Z",
+    "date_maj_technique": "2025-09-23T02:17:48Z",
+    "trace_id": "899c18ff-b948-46ee-81e6-92c8a12dc0dd",
+    "correlation_id": "fcb89e16-18f5-4215-ae13-854b97fdf686"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-16T08:55:24Z",
+    "updated_at": "2025-09-19T17:50:24Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-17T21:55:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-17T15:55:24Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "fac_id": "FAC-2025-01566",
+  "fac_key": "FAC-2025-01566--577fed7a4354",
+  "fac_type": "O2C",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": false,
+  "fac_sdate": "2025-09-16T08:55:24Z",
+  "montant_ttc": 1785.0,
+  "montant_ht": 1785.0,
+  "emetteur_nom": "Beta Services",
+  "emetteur_siren": "300001807",
+  "recepteur_nom": "Atlas Consulting",
+  "recepteur_siren": "508051208"
+}

@@ -1,0 +1,120 @@
+{
+  "_id": "f14eefb69bed4123a7e312fa68b8790e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00732",
+    "fac_key": "FAC-2025-00732--64b503f04ca3",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-08T17:03:33Z",
+    "Montant_TTC": 23803.24,
+    "Montant_HT": 19836.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "687296204"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "810141008"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T18:02:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 616
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T18:02:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-11T07:06:50Z",
+      "date_enregistrement": "2025-10-11T07:06:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T18:14:33Z",
+        "date_fin": "2025-10-09T01:17:57Z",
+        "duree_traitement_sec": 25404,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-09T01:17:57Z",
+        "date_fin": "2025-10-10T07:25:51Z",
+        "duree_traitement_sec": 108474,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-10T07:25:51Z",
+        "date_fin": "2025-10-11T07:06:50Z",
+        "duree_traitement_sec": 85259,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-11T07:06:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-11T19:47:52Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-09T00:03:33Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-08T20:03:33Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T12:03:33Z"
+    }
+  ]
+}

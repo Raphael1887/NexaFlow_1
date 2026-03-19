@@ -1,0 +1,88 @@
+{
+  "_id": "dc5e16bcbe074ae4bb63a8f9028a7e7e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02943",
+    "fac_key": "FAC-2025-02943--f66a92d3732f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-07T11:50:27Z",
+    "Montant_TTC": 2618.87,
+    "Montant_HT": 2618.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "496368286"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "231164552"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-07T11:50:36Z",
+    "date_maj_technique": "2025-04-17T07:58:05Z",
+    "trace_id": "1988e9b3-cd54-4a01-9973-68dda03d3028",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-04-07T11:50:27Z",
+    "updated_at": "2025-04-10T15:51:27Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-08T04:50:27Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-07T15:50:27Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-07T22:50:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-522",
+    "contrat_ref": "CTR-961568",
+    "commande_ref": "CMD-431801"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

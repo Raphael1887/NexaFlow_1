@@ -1,0 +1,184 @@
+{
+  "_id": "3c3fb2eb571c447f8b9362f160efc0f0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11759",
+    "fac_key": "FAC-2025-11759--e2f5887615ce",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-05T01:07:44Z",
+    "Montant_TTC": 1208.45,
+    "Montant_HT": 1007.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "956790060"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "178257054"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-05T02:07:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 802
+      }
+    ],
+    "date_derniere_decision": "2025-05-05T02:07:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-07T15:37:01Z",
+      "date_enregistrement": "2025-05-07T15:37:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-05T02:35:44Z",
+        "date_fin": "2025-05-05T22:08:42Z",
+        "duree_traitement_sec": 70378,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-05T22:08:42Z",
+        "date_fin": "2025-05-06T13:50:56Z",
+        "duree_traitement_sec": 56534,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-06T13:50:56Z",
+        "date_fin": "2025-05-07T15:37:01Z",
+        "duree_traitement_sec": 92765,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-07T15:37:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-09T06:34:57Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.56,
+      "prix_unitaire_ht": 17.02,
+      "montant_ligne_ht": 62.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.12,
+      "prix_unitaire_ht": 5.0,
+      "montant_ligne_ht": 24.16,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.43,
+      "prix_unitaire_ht": 186.5,
+      "montant_ligne_ht": 553.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 4.46,
+      "prix_unitaire_ht": 92.37,
+      "montant_ligne_ht": 367.1,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-05T01:07:55Z",
+    "date_maj_technique": "2025-05-07T09:18:31Z",
+    "trace_id": "26a3ff30-1332-4247-83ae-9f81df7284bb",
+    "correlation_id": "facb1b50-b59a-4a55-93e8-80c277a366cf"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 299021,
+    "depassement_sla": true,
+    "score_confiance": 0.66,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-06T07:07:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-06T19:07:44Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-07T06:07:44Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-280",
+    "contrat_ref": "CTR-223697",
+    "commande_ref": "CMD-517948"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

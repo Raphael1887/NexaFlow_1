@@ -1,0 +1,164 @@
+{
+  "_id": "61a2a3b956e9466cb2643ac37da60d43",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06232",
+    "fac_key": "FAC-2025-06232--c9c5a5efabed",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-04T06:33:27Z",
+    "Montant_TTC": 21636.69,
+    "Montant_HT": 19669.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "445345016"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "876646496"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-04T07:13:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 504
+      }
+    ],
+    "date_derniere_decision": "2025-04-04T07:13:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-07T02:03:14Z",
+      "date_enregistrement": "2025-04-07T02:03:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-04T07:32:27Z",
+        "date_fin": "2025-04-05T05:15:12Z",
+        "duree_traitement_sec": 78165,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-05T05:15:12Z",
+        "date_fin": "2025-04-07T02:03:14Z",
+        "duree_traitement_sec": 161282,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-07T02:03:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-09T06:53:52Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.21,
+      "prix_unitaire_ht": 2628.63,
+      "montant_ligne_ht": 5857.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 6.41,
+      "prix_unitaire_ht": 565.84,
+      "montant_ligne_ht": 1303.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.33,
+      "prix_unitaire_ht": 2458.84,
+      "montant_ligne_ht": 7643.37,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.92,
+      "prix_unitaire_ht": 3417.92,
+      "montant_ligne_ht": 4865.74,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-04-04T06:33:27Z",
+    "updated_at": "2025-04-05T06:41:27Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1394259,
+    "depassement_sla": true,
+    "score_confiance": 0.653,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-04T18:33:27Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-06T13:33:27Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

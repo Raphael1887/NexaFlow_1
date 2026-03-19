@@ -1,0 +1,129 @@
+{
+  "_id": "6406c7f90967455cafe2ce3e1db562f7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11450",
+    "fac_key": "FAC-2025-11450--a6f555675ee5",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-13T12:16:46Z",
+    "Montant_TTC": 20925.74,
+    "Montant_HT": 19834.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "138375553"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "781417808"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-13T12:38:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 205
+      }
+    ],
+    "date_derniere_decision": "2025-02-13T12:38:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-15T04:25:21Z",
+      "date_enregistrement": "2025-02-15T04:25:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-13T13:02:46Z",
+        "date_fin": "2025-02-13T16:30:08Z",
+        "duree_traitement_sec": 12442,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-13T16:30:08Z",
+        "date_fin": "2025-02-14T00:32:54Z",
+        "duree_traitement_sec": 28966,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-14T00:32:54Z",
+        "date_fin": "2025-02-15T04:25:21Z",
+        "duree_traitement_sec": 100347,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-15T04:25:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-17T07:37:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.74,
+      "prix_unitaire_ht": 4613.31,
+      "montant_ligne_ht": 19834.82,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-13T12:16:53Z",
+    "date_maj_technique": "2025-03-05T02:43:24Z",
+    "trace_id": "da8f1858-c4b2-403d-854f-b0660992ff06",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-16T03:16:46Z"
+    }
+  ]
+}

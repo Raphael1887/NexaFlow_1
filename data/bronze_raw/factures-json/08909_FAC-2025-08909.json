@@ -1,0 +1,101 @@
+{
+  "_id": "1e25a8c2cdbf444d82d803719defad52",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08909",
+    "fac_key": "FAC-2025-08909--2b6913bd4092",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-06T20:16:18Z",
+    "Montant_TTC": 28033.33,
+    "Montant_HT": 23361.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "395513460"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-06T20:48:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 606
+      }
+    ],
+    "date_derniere_decision": "2025-11-06T20:48:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-11T02:22:51Z",
+      "date_enregistrement": "2025-11-11T02:22:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-06T20:52:18Z",
+        "date_fin": "2025-11-07T23:51:59Z",
+        "duree_traitement_sec": 97181,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-07T23:51:59Z",
+        "date_fin": "2025-11-09T11:59:53Z",
+        "duree_traitement_sec": 130074,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-09T11:59:53Z",
+        "date_fin": "2025-11-11T02:22:51Z",
+        "duree_traitement_sec": 138178,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-11T02:22:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-11T10:55:20Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "source": "EDI"
+}

@@ -1,0 +1,182 @@
+{
+  "_id": "ddcd788b5abc4abf8660ca9d2957de87",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-04371",
+    "fac_key": "FAC-2026-04371--4d2a81208ba7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-12T02:32:24Z",
+    "Montant_TTC": 13744.59,
+    "Montant_HT": 12495.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "636873086"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "954326882"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-12T03:09:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 338
+      },
+      {
+        "date_retour": "2026-02-12T03:50:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 535
+      }
+    ],
+    "date_derniere_decision": "2026-02-12T03:50:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-14T15:31:42Z",
+      "date_enregistrement": "2026-02-14T15:31:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-12T03:52:24Z",
+        "date_fin": "2026-02-12T23:27:42Z",
+        "duree_traitement_sec": 70518,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-12T23:27:42Z",
+        "date_fin": "2026-02-14T04:44:55Z",
+        "duree_traitement_sec": 105433,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-14T04:44:55Z",
+        "date_fin": "2026-02-14T15:31:42Z",
+        "duree_traitement_sec": 38807,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-14T15:31:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-15T05:30:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.38,
+      "prix_unitaire_ht": 598.03,
+      "montant_ligne_ht": 1564.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.47,
+      "prix_unitaire_ht": 263.57,
+      "montant_ligne_ht": 1315.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.6,
+      "prix_unitaire_ht": 1345.43,
+      "montant_ligne_ht": 6705.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 17.33,
+      "prix_unitaire_ht": 1561.21,
+      "montant_ligne_ht": 2909.33,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-12T02:32:29Z",
+    "date_maj_technique": "2026-02-15T23:42:00Z",
+    "trace_id": "acfce367-cdc5-447a-b6db-fc84427381dd",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2026-02-12T02:32:24Z",
+    "updated_at": "2026-02-18T08:46:24Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 1957361,
+    "depassement_sla": false,
+    "score_confiance": 0.645,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-834",
+    "contrat_ref": "CTR-497585",
+    "commande_ref": "CMD-503069"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

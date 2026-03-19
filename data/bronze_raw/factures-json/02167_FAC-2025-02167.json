@@ -1,0 +1,185 @@
+{
+  "_id": "855795de04824ae3b480f6396afc8220",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02167",
+    "fac_key": "FAC-2025-02167--37aec7c2474c",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-09T14:14:22Z",
+    "Montant_TTC": 2526.86,
+    "Montant_HT": 2526.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "587499189"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T14:20:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 76
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T14:20:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-11T21:00:53Z",
+      "date_enregistrement": "2025-10-11T21:00:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T14:43:22Z",
+        "date_fin": "2025-10-10T16:03:00Z",
+        "duree_traitement_sec": 91178,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-10T16:03:00Z",
+        "date_fin": "2025-10-11T21:00:53Z",
+        "duree_traitement_sec": 104273,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-11T21:00:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T00:31:24Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.42,
+      "prix_unitaire_ht": 1056.39,
+      "montant_ligne_ht": 1202.45,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 3.44,
+      "prix_unitaire_ht": 64.52,
+      "montant_ligne_ht": 299.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.29,
+      "prix_unitaire_ht": 531.89,
+      "montant_ligne_ht": 698.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.26,
+      "prix_unitaire_ht": 33.47,
+      "montant_ligne_ht": 53.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 3.83,
+      "prix_unitaire_ht": 32.48,
+      "montant_ligne_ht": 148.32,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 17.15,
+      "prix_unitaire_ht": 73.05,
+      "montant_ligne_ht": 125.23,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-09T14:14:41Z",
+    "date_maj_technique": "2025-10-23T05:10:15Z",
+    "trace_id": "a8124ecd-1abd-4568-896e-09a2ec82174a",
+    "correlation_id": "8f3e422e-2ff7-4726-9129-d1b87e9fa6c0"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-10T16:14:22Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T08:14:22Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-12T12:14:22Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-828",
+    "contrat_ref": "CTR-782783",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "_id": "bced87647af54dd0a8e6bd384d10ce70",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-14452",
+    "fac_key": "FAC-2025-14452--ae19c97abe62",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-15T09:12:34Z",
+    "Montant_TTC": 15843.26,
+    "Montant_HT": 14402.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "435059179"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-15T09:50:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 255
+      }
+    ],
+    "date_derniere_decision": "2025-11-15T09:50:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-17T04:47:33Z",
+      "date_enregistrement": "2025-11-17T04:47:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-15T09:53:34Z",
+        "date_fin": "2025-11-15T12:01:32Z",
+        "duree_traitement_sec": 7678,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-15T12:01:32Z",
+        "date_fin": "2025-11-17T04:47:33Z",
+        "duree_traitement_sec": 146761,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-17T04:47:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-18T11:10:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-98819"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-15T09:12:43Z",
+    "date_maj_technique": "2025-12-02T12:32:30Z",
+    "trace_id": "62c60e7e-bc8d-490c-8f84-b96b04d2d152",
+    "correlation_id": "f032e007-02b2-4a61-b73f-c1ac0d58191f"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1568433,
+    "depassement_sla": false,
+    "score_confiance": 0.893,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-14452",
+    "invoiceDate": "2025-11-15T09:12:34Z",
+    "issuerName": "Omega Industrie"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "f862919ecc1f49a590f8fa90fc8dc36e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07756",
+    "fac_key": "FAC-2025-07756--bdec72594e70",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-24T03:28:19Z",
+    "Montant_TTC": 7913.77,
+    "Montant_HT": 7194.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "874424083"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "409903161"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T04:24:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 410
+      },
+      {
+        "date_retour": "2025-03-24T05:28:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 209
+      },
+      {
+        "date_retour": "2025-03-24T07:34:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 88
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T07:34:19Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-03-24T03:28:38Z",
+    "date_maj_technique": "2025-04-06T08:20:09Z",
+    "trace_id": "d1fb09d0-2627-47a0-9370-6ca6e4a4a82e",
+    "correlation_id": "9d109315-58a7-4b04-b1bd-fb6976f7c021"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1835815,
+    "depassement_sla": true,
+    "score_confiance": 0.999,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-755",
+    "contrat_ref": "CTR-592075",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "_id": "21781e99c0bf42118121627166bb2ece",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19044",
+    "fac_key": "FAC-2025-19044--29abc7afe5a4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-18T07:12:49Z",
+    "Montant_TTC": 13726.86,
+    "Montant_HT": 13726.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "651798151"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "366181395"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-18T07:45:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 16
+      }
+    ],
+    "date_derniere_decision": "2025-11-18T07:45:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-19T20:56:14Z",
+      "date_enregistrement": "2025-11-19T20:56:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-18T08:15:49Z",
+        "date_fin": "2025-11-19T00:13:44Z",
+        "duree_traitement_sec": 57475,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-19T00:13:44Z",
+        "date_fin": "2025-11-19T20:56:14Z",
+        "duree_traitement_sec": 74550,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-19T20:56:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-20T22:22:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-15659"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.03,
+      "prix_unitaire_ht": 2613.44,
+      "montant_ligne_ht": 9251.02,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.83,
+      "prix_unitaire_ht": 307.51,
+      "montant_ligne_ht": 927.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.41,
+      "prix_unitaire_ht": 1197.1,
+      "montant_ligne_ht": 1517.8,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.27,
+      "prix_unitaire_ht": 1570.32,
+      "montant_ligne_ht": 2030.05,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-18T07:12:49Z",
+    "updated_at": "2025-11-26T09:58:49Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6646.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 286062,
+      "checksum": "eae35fbde6f24b4f8a4ec7fe340e4fe4"
+    },
+    {
+      "nom_fichier": "piece_2_6198.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3334360,
+      "checksum": "5d450a0c0e66431aaed93b32cd85fd61"
+    },
+    {
+      "nom_fichier": "piece_3_5569.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3100549,
+      "checksum": "4b87717f6a644f89adb6a59a1038a931"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2396227,
+    "depassement_sla": false,
+    "score_confiance": 0.538,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-20T23:12:49Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-19T16:12:49Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-18T12:12:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

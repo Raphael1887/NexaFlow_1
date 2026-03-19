@@ -1,0 +1,150 @@
+{
+  "_id": "8b7718f7f8ae471bb95c04b16cb8d0c6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01576",
+    "fac_key": "FAC-2026-01576--a840120f1f76",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-08T00:06:59Z",
+    "Montant_TTC": 21052.57,
+    "Montant_HT": 19955.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "081647860"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "530243242"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-08T00:41:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 97
+      }
+    ],
+    "date_derniere_decision": "2026-01-08T00:41:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-10T10:35:35Z",
+      "date_enregistrement": "2026-01-10T10:35:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-08T01:08:59Z",
+        "date_fin": "2026-01-08T23:08:56Z",
+        "duree_traitement_sec": 79197,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-08T23:08:56Z",
+        "date_fin": "2026-01-09T16:52:45Z",
+        "duree_traitement_sec": 63829,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-09T16:52:45Z",
+        "date_fin": "2026-01-10T10:35:35Z",
+        "duree_traitement_sec": 63770,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-10T10:35:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-12T17:19:12Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.31,
+      "prix_unitaire_ht": 5174.36,
+      "montant_ligne_ht": 11047.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 6.68,
+      "prix_unitaire_ht": 1962.83,
+      "montant_ligne_ht": 8907.37,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-08T00:07:21Z",
+    "date_maj_technique": "2026-01-22T04:39:25Z",
+    "trace_id": "a93ff7dd-8a82-4973-9e9e-9747e5496dcd",
+    "correlation_id": "d67c679a-5550-4519-af44-1fb28a9050ab"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 225526,
+    "depassement_sla": false,
+    "score_confiance": 0.536,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-10T18:06:59Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-10T20:06:59Z"
+    }
+  ]
+}

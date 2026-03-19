@@ -1,0 +1,159 @@
+{
+  "_id": "82df16a18b9842e3afcad9383c5d771e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-11474",
+    "fac_key": "FAC-2025-11474--0a74b64685eb",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-12T11:23:49Z",
+    "Montant_TTC": 28934.52,
+    "Montant_HT": 24112.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "259707595"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T12:08:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 80
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T12:08:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-13T14:05:51Z",
+      "date_enregistrement": "2025-01-13T14:05:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T12:19:49Z",
+        "date_fin": "2025-01-13T11:46:50Z",
+        "duree_traitement_sec": 84421,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T11:46:50Z",
+        "date_fin": "2025-01-13T14:05:51Z",
+        "duree_traitement_sec": 8341,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-13T14:05:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-15T21:11:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-73809"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 8452.93,
+      "montant_ligne_ht": 24112.1,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-12T11:23:55Z",
+    "date_maj_technique": "2025-01-29T15:55:24Z",
+    "trace_id": "e30e94e1-cca8-4e57-b56b-d1000743420d",
+    "correlation_id": "20c1174f-6120-4920-98c3-38a5154debb9"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1987714,
+    "depassement_sla": true,
+    "score_confiance": 0.866,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-13T06:23:49Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-13T22:23:49Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-14T10:23:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-11474",
+    "invoiceDate": "2025-01-12T11:23:49Z",
+    "issuerName": "Beta Groupe"
+  }
+}

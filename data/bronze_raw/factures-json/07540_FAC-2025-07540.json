@@ -1,0 +1,170 @@
+{
+  "_id": "5883ca70f7f641b1bb80e1ba793d7c6c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07540",
+    "fac_key": "FAC-2025-07540--b60a19fe1b33",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-29T14:14:11Z",
+    "Montant_TTC": 9350.16,
+    "Montant_HT": 9350.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "280838660"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": "436807386"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-29T14:41:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 193
+      }
+    ],
+    "date_derniere_decision": "2025-05-29T14:41:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-31T02:27:58Z",
+      "date_enregistrement": "2025-05-31T02:27:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-29T14:59:11Z",
+        "date_fin": "2025-05-30T02:41:59Z",
+        "duree_traitement_sec": 42168,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-30T02:41:59Z",
+        "date_fin": "2025-05-30T14:26:25Z",
+        "duree_traitement_sec": 42266,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-30T14:26:25Z",
+        "date_fin": "2025-05-31T02:27:58Z",
+        "duree_traitement_sec": 43293,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-31T02:27:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-01T15:14:50Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.24,
+      "prix_unitaire_ht": 560.03,
+      "montant_ligne_ht": 2161.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 147.84,
+      "montant_ligne_ht": 509.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 10.47,
+      "prix_unitaire_ht": 1014.01,
+      "montant_ligne_ht": 4047.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 10.79,
+      "prix_unitaire_ht": 832.03,
+      "montant_ligne_ht": 2632.62,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8529.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1469869,
+      "checksum": "21ccf724d5a94dcd8df75c425ae07014"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 797285,
+    "depassement_sla": true,
+    "score_confiance": 0.795,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-30T18:14:11Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-30T00:14:11Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-29T15:14:11Z"
+    }
+  ],
+  "source": "API"
+}

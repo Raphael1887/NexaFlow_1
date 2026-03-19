@@ -1,0 +1,141 @@
+{
+  "_id": "362fe10f3f89481598a0384cb89b6972",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08445",
+    "fac_key": "FAC-2025-08445--24b46fbb6714",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-21T02:25:14Z",
+    "Montant_TTC": 20672.22,
+    "Montant_HT": 18792.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "983369652"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "835750299"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-21T03:01:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 608
+      }
+    ],
+    "date_derniere_decision": "2025-07-21T03:01:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-24T20:36:21Z",
+      "date_enregistrement": "2025-07-24T20:36:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-21T03:20:14Z",
+        "date_fin": "2025-07-22T23:20:56Z",
+        "duree_traitement_sec": 158442,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-22T23:20:56Z",
+        "date_fin": "2025-07-23T21:51:35Z",
+        "duree_traitement_sec": 81039,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-23T21:51:35Z",
+        "date_fin": "2025-07-24T20:36:21Z",
+        "duree_traitement_sec": 81886,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-24T20:36:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-26T20:07:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 1419.16,
+      "montant_ligne_ht": 3898.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.48,
+      "prix_unitaire_ht": 2868.57,
+      "montant_ligne_ht": 9348.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.7,
+      "prix_unitaire_ht": 859.47,
+      "montant_ligne_ht": 1583.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.45,
+      "prix_unitaire_ht": 863.99,
+      "montant_ligne_ht": 3962.92,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-21T02:25:14Z",
+    "updated_at": "2025-07-31T08:57:14Z",
+    "events_count": 15
+  }
+}

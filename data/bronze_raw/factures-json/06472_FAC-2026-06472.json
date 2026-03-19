@@ -1,0 +1,116 @@
+{
+  "_id": "8d905b89f28c4022923796af66c0f6e8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-06472",
+    "fac_key": "FAC-2026-06472--9c8af1b6c3c0",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-21T23:06:27Z",
+    "Montant_TTC": 19946.16,
+    "Montant_HT": 18132.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "268995580"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "138206343"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-21T23:40:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 43
+      },
+      {
+        "date_retour": "2026-01-22T01:54:27Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 227
+      }
+    ],
+    "date_derniere_decision": "2026-01-22T01:54:27Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.36,
+      "prix_unitaire_ht": 575.67,
+      "montant_ligne_ht": 2694.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 10.93,
+      "prix_unitaire_ht": 2948.79,
+      "montant_ligne_ht": 8553.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.89,
+      "prix_unitaire_ht": 149.04,
+      "montant_ligne_ht": 705.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.13,
+      "prix_unitaire_ht": 1974.59,
+      "montant_ligne_ht": 6179.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2363873,
+    "depassement_sla": true,
+    "score_confiance": 0.689,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-504",
+    "contrat_ref": "CTR-697183",
+    "commande_ref": "CMD-734041"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

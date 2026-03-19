@@ -1,0 +1,157 @@
+{
+  "_id": "f9af265859c5426b80aa196343a8ac62",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08454",
+    "fac_key": "FAC-2025-08454--9ee2bd22f50a",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-22T17:49:44Z",
+    "Montant_TTC": 4015.07,
+    "Montant_HT": 4015.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "764457582"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "026026990"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-22T18:27:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 276
+      }
+    ],
+    "date_derniere_decision": "2025-08-22T18:27:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-25T08:33:37Z",
+      "date_enregistrement": "2025-08-25T08:33:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-22T18:37:44Z",
+        "date_fin": "2025-08-24T10:49:46Z",
+        "duree_traitement_sec": 144722,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-24T10:49:46Z",
+        "date_fin": "2025-08-25T08:26:25Z",
+        "duree_traitement_sec": 77799,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-25T08:26:25Z",
+        "date_fin": "2025-08-25T08:33:37Z",
+        "duree_traitement_sec": 432,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-25T08:33:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-27T16:50:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.84,
+      "prix_unitaire_ht": 409.66,
+      "montant_ligne_ht": 638.85,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.93,
+      "prix_unitaire_ht": 461.49,
+      "montant_ligne_ht": 1612.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.04,
+      "prix_unitaire_ht": 391.43,
+      "montant_ligne_ht": 1763.87,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-22T17:49:47Z",
+    "date_maj_technique": "2025-09-12T16:55:39Z",
+    "trace_id": "f3d67def-37fe-44f6-bac7-2260c55352ce",
+    "correlation_id": "9e3192e0-d146-4e44-995b-eeaab6a8aa63"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-08-22T17:49:44Z",
+    "updated_at": "2025-08-26T23:55:44Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-24T04:49:44Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-24T10:49:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-24T11:49:44Z"
+    }
+  ],
+  "source": "GED"
+}

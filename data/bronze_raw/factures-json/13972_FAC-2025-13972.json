@@ -1,0 +1,154 @@
+{
+  "_id": "45c154307e5b4af89c1e53b771df93f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13972",
+    "fac_key": "FAC-2025-13972--bafc66194b17",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-01T16:22:21Z",
+    "Montant_TTC": 15382.63,
+    "Montant_HT": 14580.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "893313640"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "213494162"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T16:36:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 720
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T16:36:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-04T14:29:57Z",
+      "date_enregistrement": "2025-02-04T14:30:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T17:02:21Z",
+        "date_fin": "2025-02-02T09:51:02Z",
+        "duree_traitement_sec": 60521,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-02T09:51:02Z",
+        "date_fin": "2025-02-03T23:00:31Z",
+        "duree_traitement_sec": 133769,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-03T23:00:31Z",
+        "date_fin": "2025-02-04T14:29:57Z",
+        "duree_traitement_sec": 55766,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-04T14:29:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-06T07:48:22Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.4,
+      "prix_unitaire_ht": 3682.82,
+      "montant_ligne_ht": 6920.71,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.01,
+      "prix_unitaire_ht": 1212.24,
+      "montant_ligne_ht": 3819.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.63,
+      "prix_unitaire_ht": 2957.26,
+      "montant_ligne_ht": 3840.97,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-01T16:22:37Z",
+    "date_maj_technique": "2025-02-20T23:50:16Z",
+    "trace_id": "b01924a6-5c36-449d-8c11-e271595112fe",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-01T16:22:21Z",
+    "updated_at": "2025-02-06T21:08:21Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-02T15:22:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

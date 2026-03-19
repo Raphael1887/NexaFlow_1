@@ -1,0 +1,157 @@
+{
+  "_id": "aa75bc21265549a8a729e048598da449",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-00135",
+    "fac_key": "FAC-2026-00135--98ce8d0189cc",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-12T02:04:46Z",
+    "Montant_TTC": 24226.52,
+    "Montant_HT": 20188.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "842673204"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-12T02:41:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 414
+      }
+    ],
+    "date_derniere_decision": "2026-01-12T02:41:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-14T08:43:13Z",
+      "date_enregistrement": "2026-01-14T08:43:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-12T03:03:46Z",
+        "date_fin": "2026-01-12T21:19:16Z",
+        "duree_traitement_sec": 65730,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-12T21:19:16Z",
+        "date_fin": "2026-01-13T19:41:06Z",
+        "duree_traitement_sec": 80510,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-13T19:41:06Z",
+        "date_fin": "2026-01-14T08:43:13Z",
+        "duree_traitement_sec": 46927,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-14T08:43:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-14T11:24:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.01,
+      "prix_unitaire_ht": 2338.43,
+      "montant_ligne_ht": 3082.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.97,
+      "prix_unitaire_ht": 8551.43,
+      "montant_ligne_ht": 10742.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 15.95,
+      "prix_unitaire_ht": 395.02,
+      "montant_ligne_ht": 805.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 12.98,
+      "prix_unitaire_ht": 1214.7,
+      "montant_ligne_ht": 1928.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 13.46,
+      "prix_unitaire_ht": 1880.47,
+      "montant_ligne_ht": 3630.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-13T23:04:46Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-12T17:04:46Z"
+    }
+  ],
+  "source": "EMAIL"
+}

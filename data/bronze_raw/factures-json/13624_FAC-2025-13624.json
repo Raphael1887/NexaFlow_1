@@ -1,0 +1,139 @@
+{
+  "_id": "fc26e36e79f247ca95902e778b08437f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13624",
+    "fac_key": "FAC-2025-13624--5f931244c609",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-13T14:54:56Z",
+    "Montant_TTC": 3873.31,
+    "Montant_HT": 3873.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "614559358"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "421688258"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-13T14:55:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 889
+      }
+    ],
+    "date_derniere_decision": "2025-01-13T14:55:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-15T23:22:17Z",
+      "date_enregistrement": "2025-01-15T23:22:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-13T15:18:56Z",
+        "date_fin": "2025-01-14T03:36:38Z",
+        "duree_traitement_sec": 44262,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-14T03:36:38Z",
+        "date_fin": "2025-01-15T19:22:24Z",
+        "duree_traitement_sec": 143146,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-15T19:22:24Z",
+        "date_fin": "2025-01-15T23:22:17Z",
+        "duree_traitement_sec": 14393,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-15T23:22:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-17T18:26:36Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.3,
+      "prix_unitaire_ht": 168.67,
+      "montant_ligne_ht": 692.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.53,
+      "prix_unitaire_ht": 665.83,
+      "montant_ligne_ht": 3180.89,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-13T14:55:25Z",
+    "date_maj_technique": "2025-02-02T21:28:46Z",
+    "trace_id": "0196a4a9-979d-42fb-b9ec-abe038ec4526",
+    "correlation_id": "29b22730-0a45-4e23-bb31-3369a9b0f0dd"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-16T01:54:56Z"
+    }
+  ],
+  "source": "API",
+  "fac_id": "FAC-2025-13624"
+}

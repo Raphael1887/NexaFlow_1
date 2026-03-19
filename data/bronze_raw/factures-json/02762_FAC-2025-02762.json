@@ -1,0 +1,140 @@
+{
+  "_id": "6e16b5657f13433589a93c4be3e7f3b8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02762",
+    "fac_key": "FAC-2025-02762--acd5dd6f036a",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-20T04:34:07Z",
+    "Montant_TTC": 13748.55,
+    "Montant_HT": 13748.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "774084719"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "205915410"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-20T05:30:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 135
+      }
+    ],
+    "date_derniere_decision": "2025-05-20T05:30:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-23T00:57:12Z",
+      "date_enregistrement": "2025-05-23T00:57:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-20T05:32:07Z",
+        "date_fin": "2025-05-22T01:25:13Z",
+        "duree_traitement_sec": 157986,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-22T01:25:13Z",
+        "date_fin": "2025-05-23T00:57:12Z",
+        "duree_traitement_sec": 84719,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-23T00:57:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-24T07:20:13Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.35,
+      "prix_unitaire_ht": 515.9,
+      "montant_ligne_ht": 2454.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.92,
+      "prix_unitaire_ht": 4954.69,
+      "montant_ligne_ht": 11294.38,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-20T04:34:14Z",
+    "date_maj_technique": "2025-05-23T19:49:17Z",
+    "trace_id": "86690f11-2faf-4fe6-8e6e-8bfe1fcdbd79",
+    "correlation_id": "1b4f6c6f-e3ee-4eda-85d0-ccb4e2bf45fe"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1821514,
+    "depassement_sla": true,
+    "score_confiance": 0.924,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-467",
+    "contrat_ref": "CTR-640340",
+    "commande_ref": "CMD-833555"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

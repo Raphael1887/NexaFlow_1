@@ -1,0 +1,128 @@
+{
+  "_id": "65ec29a2f9ce490aaff075e8b6bae507",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07002",
+    "fac_key": "FAC-2025-07002--4a17578f6550",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-03T06:15:00Z",
+    "Montant_TTC": 17704.98,
+    "Montant_HT": 16095.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "535251591"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "063119063"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-03T07:13:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 355
+      }
+    ],
+    "date_derniere_decision": "2025-12-03T07:13:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-04T21:47:58Z",
+      "date_enregistrement": "2025-12-04T21:48:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-03T07:18:00Z",
+        "date_fin": "2025-12-03T14:38:52Z",
+        "duree_traitement_sec": 26452,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-03T14:38:52Z",
+        "date_fin": "2025-12-04T01:24:39Z",
+        "duree_traitement_sec": 38747,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-04T01:24:39Z",
+        "date_fin": "2025-12-04T21:47:58Z",
+        "duree_traitement_sec": 73399,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-04T21:47:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-06T22:22:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.88,
+      "prix_unitaire_ht": 1876.46,
+      "montant_ligne_ht": 2593.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.94,
+      "prix_unitaire_ht": 4004.58,
+      "montant_ligne_ht": 13501.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "_id": "96074ad37dc942428bb9fb3332ba5d4b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-05988",
+    "fac_key": "FAC-2026-05988--13a3189add26",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-04T08:38:57Z",
+    "Montant_TTC": 945.47,
+    "Montant_HT": 859.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "286199995"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "549867205"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-04T09:37:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 460
+      }
+    ],
+    "date_derniere_decision": "2026-03-04T09:37:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-06T10:26:45Z",
+      "date_enregistrement": "2026-03-06T10:26:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-04T10:04:57Z",
+        "date_fin": "2026-03-04T12:30:27Z",
+        "duree_traitement_sec": 8730,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-04T12:30:27Z",
+        "date_fin": "2026-03-04T22:45:51Z",
+        "duree_traitement_sec": 36924,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-04T22:45:51Z",
+        "date_fin": "2026-03-06T10:26:45Z",
+        "duree_traitement_sec": 128454,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-06T10:26:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-08T06:27:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.34,
+      "prix_unitaire_ht": 99.6,
+      "montant_ligne_ht": 481.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.86,
+      "prix_unitaire_ht": 24.57,
+      "montant_ligne_ht": 115.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 6.82,
+      "prix_unitaire_ht": 42.05,
+      "montant_ligne_ht": 118.55,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.72,
+      "prix_unitaire_ht": 52.17,
+      "montant_ligne_ht": 67.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 6.18,
+      "prix_unitaire_ht": 22.3,
+      "montant_ligne_ht": 77.57,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-03-04T08:38:57Z",
+    "updated_at": "2026-03-11T17:25:57Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3593.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3213612,
+      "checksum": "8800440e5aa540dc87c0c69bc4ad2a57"
+    },
+    {
+      "nom_fichier": "piece_2_6145.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 598408,
+      "checksum": "ffd1447970e0434c83167bc6192ee413"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1839305,
+    "depassement_sla": true,
+    "score_confiance": 0.902,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-06T14:38:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-05T10:38:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "source": "EDI",
+  "fac_id": "FAC-2026-05988"
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "1ee6898ec2604f0cacb268635c1e59ea",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10885",
+    "fac_key": "FAC-2025-10885--c5e0eddb4ddd",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-23T00:06:54Z",
+    "Montant_TTC": 25449.31,
+    "Montant_HT": 24122.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "785052548"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "254568256"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-23T00:56:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 813
+      },
+      {
+        "date_retour": "2025-06-23T01:28:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 594
+      }
+    ],
+    "date_derniere_decision": "2025-06-23T01:28:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-24T05:36:45Z",
+      "date_enregistrement": "2025-06-24T05:36:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-23T01:40:54Z",
+        "date_fin": "2025-06-23T03:47:57Z",
+        "duree_traitement_sec": 7623,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-23T03:47:57Z",
+        "date_fin": "2025-06-24T00:52:04Z",
+        "duree_traitement_sec": 75847,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-24T00:52:04Z",
+        "date_fin": "2025-06-24T05:36:45Z",
+        "duree_traitement_sec": 17081,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-24T05:36:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-26T00:30:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.49,
+      "prix_unitaire_ht": 283.7,
+      "montant_ligne_ht": 996.92,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.1,
+      "prix_unitaire_ht": 472.18,
+      "montant_ligne_ht": 1694.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.56,
+      "prix_unitaire_ht": 17.72,
+      "montant_ligne_ht": 26.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 8.81,
+      "prix_unitaire_ht": 2407.25,
+      "montant_ligne_ht": 11394.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 9.0,
+      "prix_unitaire_ht": 2430.86,
+      "montant_ligne_ht": 6222.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 1.09,
+      "prix_unitaire_ht": 2590.03,
+      "montant_ligne_ht": 3788.29,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2052441,
+    "depassement_sla": false,
+    "score_confiance": 0.525,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

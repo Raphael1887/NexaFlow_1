@@ -1,0 +1,104 @@
+{
+  "_id": "6229363f8686435ea9cec5ad38151144",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00163",
+    "fac_key": "FAC-2025-00163--9947516081f1",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-09T04:51:19Z",
+    "Montant_TTC": 26011.49,
+    "Montant_HT": 24655.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "986289509"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "191862339"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-09T04:53:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 516
+      },
+      {
+        "date_retour": "2025-08-09T05:24:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 106
+      }
+    ],
+    "date_derniere_decision": "2025-08-09T05:24:19Z"
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-09T04:51:46Z",
+    "date_maj_technique": "2025-08-19T11:31:03Z",
+    "trace_id": "3d99f85e-6432-49a1-81bd-77be4a328955",
+    "correlation_id": "874b51a3-c4db-4333-85a2-8de713d5aed9"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-09T04:51:19Z",
+    "updated_at": "2025-08-14T06:14:19Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1081216,
+    "depassement_sla": true,
+    "score_confiance": 0.94,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-12T00:51:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-11T06:51:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-00163"
+}

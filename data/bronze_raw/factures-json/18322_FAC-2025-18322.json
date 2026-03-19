@@ -1,0 +1,137 @@
+{
+  "_id": "ebd0ea76aa324cf3a95b7faaf62a4305",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18322",
+    "fac_key": "FAC-2025-18322--b3cf49719292",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-11T15:13:25Z",
+    "Montant_TTC": 21451.92,
+    "Montant_HT": 17876.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "118191787"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "970128355"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T15:56:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 363
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T15:56:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-14T14:45:19Z",
+      "date_enregistrement": "2025-03-14T14:45:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T16:26:25Z",
+        "date_fin": "2025-03-12T15:36:46Z",
+        "duree_traitement_sec": 83421,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-12T15:36:46Z",
+        "date_fin": "2025-03-14T14:45:19Z",
+        "duree_traitement_sec": 169713,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-14T14:45:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-15T14:03:48Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-31052"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-11T15:13:53Z",
+    "date_maj_technique": "2025-03-17T10:51:03Z",
+    "trace_id": "4b562b09-5382-4d9b-8681-be98b6389183",
+    "correlation_id": "cb4d95c0-87b4-4d80-9781-d504f0cb906a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-11T15:13:25Z",
+    "updated_at": "2025-03-16T21:05:25Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 878550,
+    "depassement_sla": true,
+    "score_confiance": 0.634,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-13T05:13:25Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-581",
+    "contrat_ref": "CTR-157682",
+    "commande_ref": "CMD-751023"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

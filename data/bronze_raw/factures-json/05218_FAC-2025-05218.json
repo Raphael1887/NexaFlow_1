@@ -1,0 +1,177 @@
+{
+  "_id": "50e39364ba0c4f0c9913ade82d31efd7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05218",
+    "fac_key": "FAC-2025-05218--5b623def3b9d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-10T14:09:57Z",
+    "Montant_TTC": 22077.64,
+    "Montant_HT": 22077.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "596297052"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "082561443"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-10T14:15:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 89
+      }
+    ],
+    "date_derniere_decision": "2025-08-10T14:15:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-13T18:30:26Z",
+      "date_enregistrement": "2025-08-13T18:30:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-10T14:26:57Z",
+        "date_fin": "2025-08-12T13:36:43Z",
+        "duree_traitement_sec": 169786,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-12T13:36:43Z",
+        "date_fin": "2025-08-13T18:30:26Z",
+        "duree_traitement_sec": 104023,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-13T18:30:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-14T14:40:33Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-68112"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.64,
+      "prix_unitaire_ht": 3324.04,
+      "montant_ligne_ht": 13438.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.94,
+      "prix_unitaire_ht": 179.35,
+      "montant_ligne_ht": 847.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 7.7,
+      "prix_unitaire_ht": 1653.17,
+      "montant_ligne_ht": 7791.86,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-10T14:10:07Z",
+    "date_maj_technique": "2025-08-14T09:25:10Z",
+    "trace_id": "71b62dce-5ca8-4248-b07c-04bb4f291b79",
+    "correlation_id": "b51bed7e-6ccc-49af-b5f0-73757bbab787"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-08-10T14:09:57Z",
+    "updated_at": "2025-08-17T20:40:57Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5749.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1148872,
+      "checksum": "6142582860d14e8d815b8dc55cc4ac01"
+    },
+    {
+      "nom_fichier": "piece_2_7187.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2448017,
+      "checksum": "ffb57560bb214a52bb8326645825c39c"
+    },
+    {
+      "nom_fichier": "piece_3_2657.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 83241,
+      "checksum": "ce028827472049f39c1ebf571052c387"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 108982,
+    "depassement_sla": false,
+    "score_confiance": 0.591,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE"
+}

@@ -1,0 +1,169 @@
+{
+  "_id": "778cc9f3d70744218d36bef8d6cc174c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-00905",
+    "fac_key": "FAC-2026-00905--641888c0d851",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-15T22:43:44Z",
+    "Montant_TTC": 8266.28,
+    "Montant_HT": 7835.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "239675676"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "863787855"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-15T22:51:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 843
+      }
+    ],
+    "date_derniere_decision": "2026-01-15T22:51:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-17T22:28:01Z",
+      "date_enregistrement": "2026-01-17T22:28:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-15T23:07:44Z",
+        "date_fin": "2026-01-16T08:40:48Z",
+        "duree_traitement_sec": 34384,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-16T08:40:48Z",
+        "date_fin": "2026-01-17T22:28:01Z",
+        "duree_traitement_sec": 136033,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-17T22:28:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-19T14:22:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.58,
+      "prix_unitaire_ht": 303.85,
+      "montant_ligne_ht": 842.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.32,
+      "prix_unitaire_ht": 338.24,
+      "montant_ligne_ht": 1040.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.4,
+      "prix_unitaire_ht": 270.06,
+      "montant_ligne_ht": 980.36,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.22,
+      "prix_unitaire_ht": 2225.77,
+      "montant_ligne_ht": 4972.64,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-15T22:43:48Z",
+    "date_maj_technique": "2026-01-16T16:15:49Z",
+    "trace_id": "64902bc0-bace-4dfb-85cd-81651259cba4",
+    "correlation_id": "e5bc073e-d6d3-43a2-90cc-5bf458455122"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-16T17:43:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-16T15:43:44Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-895",
+    "contrat_ref": "CTR-458456",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

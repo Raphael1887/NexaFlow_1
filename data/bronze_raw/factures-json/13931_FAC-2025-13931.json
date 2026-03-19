@@ -1,0 +1,144 @@
+{
+  "_id": "84fdce3662ed41b78c71dc75f2bab136",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13931",
+    "fac_key": "FAC-2025-13931--7fbca05c84ac",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-29T23:32:41Z",
+    "Montant_TTC": 4916.87,
+    "Montant_HT": 4660.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "513814517"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "653704126"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-30T00:20:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 366
+      }
+    ],
+    "date_derniere_decision": "2025-10-30T00:20:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-31T15:17:11Z",
+      "date_enregistrement": "2025-10-31T15:17:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-30T00:42:41Z",
+        "date_fin": "2025-10-30T01:44:21Z",
+        "duree_traitement_sec": 3700,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-30T01:44:21Z",
+        "date_fin": "2025-10-30T12:50:21Z",
+        "duree_traitement_sec": 39960,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-30T12:50:21Z",
+        "date_fin": "2025-10-31T15:17:11Z",
+        "duree_traitement_sec": 95210,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-31T15:17:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-01T13:40:29Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-29T23:33:11Z",
+    "date_maj_technique": "2025-11-15T09:46:17Z",
+    "trace_id": "ba629fde-2e66-4a34-9450-98fb19cd3e34",
+    "correlation_id": "10b065f6-38ba-4c30-903f-d1f4024d344d"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3446.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3619227,
+      "checksum": "a64c037cf7344c21bf420c87f1fa396b"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1794956,
+    "depassement_sla": false,
+    "score_confiance": 0.944,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-31T14:32:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

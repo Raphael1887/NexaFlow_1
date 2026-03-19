@@ -1,0 +1,167 @@
+{
+  "_id": "f9319a85439d4df1b1dd428372b2d6f4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-08759",
+    "fac_key": "FAC-2026-08759--676dc24d3ec4",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-25T04:57:03Z",
+    "Montant_TTC": 3272.89,
+    "Montant_HT": 2975.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "611821233"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "579511361"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-25T05:49:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 340
+      }
+    ],
+    "date_derniere_decision": "2026-01-25T05:49:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-28T07:22:25Z",
+      "date_enregistrement": "2026-01-28T07:22:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-25T05:59:03Z",
+        "date_fin": "2026-01-26T13:01:07Z",
+        "duree_traitement_sec": 111724,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T13:01:07Z",
+        "date_fin": "2026-01-27T23:00:59Z",
+        "duree_traitement_sec": 122392,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-27T23:00:59Z",
+        "date_fin": "2026-01-28T07:22:25Z",
+        "duree_traitement_sec": 30086,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-28T07:22:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-29T18:24:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.26,
+      "prix_unitaire_ht": 1820.39,
+      "montant_ligne_ht": 2975.35,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-25T04:57:20Z",
+    "date_maj_technique": "2026-02-13T23:06:28Z",
+    "trace_id": "cb5f2112-10ea-49b7-b6a6-23ff60c1a7d1",
+    "correlation_id": "60293c7f-8a20-42e3-8d0a-3a664c3f4d5e"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3250.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3225802,
+      "checksum": "7ce215d8d41b456492a54da1df26d316"
+    },
+    {
+      "nom_fichier": "piece_2_9329.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3806116,
+      "checksum": "a567207fc8a745d9aecdc7cc37d54ba5"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-25T09:57:03Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-27T23:57:03Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-27T21:57:03Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-382",
+    "contrat_ref": "CTR-732509",
+    "commande_ref": "CMD-493107"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

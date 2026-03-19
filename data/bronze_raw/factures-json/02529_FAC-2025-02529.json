@@ -1,0 +1,137 @@
+{
+  "_id": "a3e9c53c5cc244bdb6567fa5c5842ff7",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02529",
+    "fac_key": "FAC-2025-02529--23b18d1b7e4a",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-28T16:04:03Z",
+    "Montant_TTC": 10433.54,
+    "Montant_HT": 10433.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "017476848"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "735773846"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-28T17:03:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 503
+      },
+      {
+        "date_retour": "2025-04-28T18:11:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 377
+      }
+    ],
+    "date_derniere_decision": "2025-04-28T18:11:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-02T04:08:55Z",
+      "date_enregistrement": "2025-05-02T04:08:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-28T18:27:03Z",
+        "date_fin": "2025-04-28T23:21:22Z",
+        "duree_traitement_sec": 17659,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-28T23:21:22Z",
+        "date_fin": "2025-04-30T04:23:26Z",
+        "duree_traitement_sec": 104524,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-30T04:23:26Z",
+        "date_fin": "2025-05-02T04:08:55Z",
+        "duree_traitement_sec": 171929,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-02T04:08:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-03T05:20:13Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.81,
+      "prix_unitaire_ht": 7492.89,
+      "montant_ligne_ht": 10433.54,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-28T16:04:11Z",
+    "date_maj_technique": "2025-04-29T13:42:44Z",
+    "trace_id": "147d390c-44f9-4aa4-be73-d5126cf5cb5c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02529",
+    "invoiceDate": "2025-04-28T16:04:03Z",
+    "issuerName": "Nova Logistics"
+  }
+}

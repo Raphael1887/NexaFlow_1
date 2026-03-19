@@ -1,0 +1,149 @@
+{
+  "_id": "eebf690e5b21457784560f082e8c3d89",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03051",
+    "fac_key": "FAC-2025-03051--cde8ce660589",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-30T07:33:15Z",
+    "Montant_TTC": 29760.16,
+    "Montant_HT": 24800.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "876548598"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "205953942"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-30T08:14:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 760
+      }
+    ],
+    "date_derniere_decision": "2025-07-30T08:14:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-31T11:50:47Z",
+      "date_enregistrement": "2025-07-31T11:50:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-30T08:39:15Z",
+        "date_fin": "2025-07-30T14:59:29Z",
+        "duree_traitement_sec": 22814,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-30T14:59:29Z",
+        "date_fin": "2025-07-31T08:10:35Z",
+        "duree_traitement_sec": 61866,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-31T08:10:35Z",
+        "date_fin": "2025-07-31T11:50:47Z",
+        "duree_traitement_sec": 13212,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-31T11:50:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-01T11:45:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-30T07:33:32Z",
+    "date_maj_technique": "2025-08-02T05:40:48Z",
+    "trace_id": "b94e08f7-96ac-4e41-9c09-6cb8102f9415",
+    "correlation_id": "efcdd258-c368-4aab-ac13-23964648af70"
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-30T07:33:15Z",
+    "updated_at": "2025-07-30T12:53:15Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2100104,
+    "depassement_sla": false,
+    "score_confiance": 0.927,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-31T13:33:15Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-01T11:33:15Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-31T12:33:15Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-555",
+    "contrat_ref": "CTR-881819",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

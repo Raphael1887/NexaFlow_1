@@ -1,0 +1,155 @@
+{
+  "_id": "47b5efa95bc1491480aa5e031b409a32",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01062",
+    "fac_key": "FAC-2025-01062--284e5db5a840",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-02T23:31:45Z",
+    "Montant_TTC": 15600.04,
+    "Montant_HT": 14786.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "243801180"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "503066655"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-03T00:07:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 275
+      }
+    ],
+    "date_derniere_decision": "2025-05-03T00:07:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-03T08:28:30Z",
+      "date_enregistrement": "2025-05-03T08:28:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-03T00:34:45Z",
+        "date_fin": "2025-05-03T06:47:10Z",
+        "duree_traitement_sec": 22345,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-03T06:47:10Z",
+        "date_fin": "2025-05-03T08:28:30Z",
+        "duree_traitement_sec": 6080,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-03T08:28:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-04T18:48:34Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.95,
+      "prix_unitaire_ht": 29.63,
+      "montant_ligne_ht": 54.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.06,
+      "prix_unitaire_ht": 1478.24,
+      "montant_ligne_ht": 4918.94,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 574.27,
+      "montant_ligne_ht": 2428.45,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 2198.5,
+      "montant_ligne_ht": 7385.19,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-02T23:32:14Z",
+    "date_maj_technique": "2025-05-22T23:12:07Z",
+    "trace_id": "2145d812-8f2e-427f-baaa-f0b4922e5d00",
+    "correlation_id": "37c8f5ea-2529-4407-900f-61b7f5a61fa0"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-04T05:31:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

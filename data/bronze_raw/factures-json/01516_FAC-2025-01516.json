@@ -1,0 +1,146 @@
+{
+  "_id": "fb5a11d475d449178d8a50c64f11a78a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01516",
+    "fac_key": "FAC-2025-01516--d498b486d7e3",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-06T10:31:16Z",
+    "Montant_TTC": 18562.28,
+    "Montant_HT": 16874.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "882692830"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "293414554"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-06T11:17:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 99
+      }
+    ],
+    "date_derniere_decision": "2025-02-06T11:17:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-07T02:02:22Z",
+      "date_enregistrement": "2025-02-07T02:02:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-06T11:36:16Z",
+        "date_fin": "2025-02-06T19:36:06Z",
+        "duree_traitement_sec": 28790,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-06T19:36:06Z",
+        "date_fin": "2025-02-07T02:02:22Z",
+        "duree_traitement_sec": 23176,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-07T02:02:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-08T07:08:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-66118"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.63,
+      "prix_unitaire_ht": 3787.79,
+      "montant_ligne_ht": 8298.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.62,
+      "prix_unitaire_ht": 1910.29,
+      "montant_ligne_ht": 4332.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.74,
+      "prix_unitaire_ht": 349.97,
+      "montant_ligne_ht": 1385.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 11.27,
+      "prix_unitaire_ht": 865.11,
+      "montant_ligne_ht": 2857.79,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-06T10:31:33Z",
+    "date_maj_technique": "2025-02-15T06:39:11Z",
+    "trace_id": "1cccf81a-59a1-4c2c-bb97-2096c1b8b662",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 399459,
+    "depassement_sla": false,
+    "score_confiance": 0.91,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-01516"
+}

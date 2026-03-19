@@ -1,0 +1,189 @@
+{
+  "_id": "88874c958f67443c9c97a9d05ba872f3",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-05801",
+    "fac_key": "FAC-2025-05801--3bd7ebbf9adb",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-14T22:31:24Z",
+    "Montant_TTC": 10720.76,
+    "Montant_HT": 8933.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "619190043"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "554710843"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T22:34:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 814
+      }
+    ],
+    "date_derniere_decision": "2025-12-14T22:34:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-17T06:37:59Z",
+      "date_enregistrement": "2025-12-17T06:38:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-14T22:40:24Z",
+        "date_fin": "2025-12-15T15:17:22Z",
+        "duree_traitement_sec": 59818,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T15:17:22Z",
+        "date_fin": "2025-12-15T16:33:39Z",
+        "duree_traitement_sec": 4577,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-15T16:33:39Z",
+        "date_fin": "2025-12-17T06:37:59Z",
+        "duree_traitement_sec": 137060,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-17T06:37:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-18T22:04:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.93,
+      "prix_unitaire_ht": 881.82,
+      "montant_ligne_ht": 4361.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.57,
+      "prix_unitaire_ht": 379.31,
+      "montant_ligne_ht": 911.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.64,
+      "prix_unitaire_ht": 1236.37,
+      "montant_ligne_ht": 2069.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 7.28,
+      "prix_unitaire_ht": 179.42,
+      "montant_ligne_ht": 581.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 11.3,
+      "prix_unitaire_ht": 110.66,
+      "montant_ligne_ht": 455.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 17.67,
+      "prix_unitaire_ht": 264.27,
+      "montant_ligne_ht": 555.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-14T22:31:24Z",
+    "updated_at": "2025-12-18T08:01:24Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 260565,
+    "depassement_sla": true,
+    "score_confiance": 0.886,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-16T05:31:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-16T01:31:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-16T12:31:24Z"
+    }
+  ],
+  "fac_id": "FAC-2025-05801",
+  "fac_key": "FAC-2025-05801--3bd7ebbf9adb",
+  "fac_type": "O2C",
+  "fac_emet": "MEWS",
+  "fac_nom": "Facture télécom entreprise",
+  "fac_assu": false,
+  "fac_sdate": "2025-12-14T22:31:24Z",
+  "montant_ttc": 10720.76,
+  "montant_ht": 8933.97,
+  "emetteur_nom": "Luna Logistics",
+  "emetteur_siren": "619190043",
+  "recepteur_nom": "Omega Énergie",
+  "recepteur_siren": "554710843"
+}

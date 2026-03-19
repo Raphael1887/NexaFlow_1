@@ -1,0 +1,184 @@
+{
+  "_id": "150df7b585a04545a29583b1211998ba",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09599",
+    "fac_key": "FAC-2025-09599--a841dcc210ff",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-01T02:35:00Z",
+    "Montant_TTC": 16186.38,
+    "Montant_HT": 16186.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "092257834"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "756935303"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-01T02:45:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 573
+      }
+    ],
+    "date_derniere_decision": "2025-11-01T02:45:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T20:03:36Z",
+      "date_enregistrement": "2025-11-04T20:03:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-01T02:57:00Z",
+        "date_fin": "2025-11-01T21:36:02Z",
+        "duree_traitement_sec": 67142,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-01T21:36:02Z",
+        "date_fin": "2025-11-03T20:15:26Z",
+        "duree_traitement_sec": 167964,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-03T20:15:26Z",
+        "date_fin": "2025-11-04T20:03:36Z",
+        "duree_traitement_sec": 85690,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T20:03:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-06T01:54:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.83,
+      "prix_unitaire_ht": 1590.04,
+      "montant_ligne_ht": 7697.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.52,
+      "prix_unitaire_ht": 673.88,
+      "montant_ligne_ht": 1799.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.32,
+      "prix_unitaire_ht": 1652.89,
+      "montant_ligne_ht": 2267.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 3.82,
+      "prix_unitaire_ht": 916.48,
+      "montant_ligne_ht": 4421.42,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-01T02:35:19Z",
+    "date_maj_technique": "2025-11-18T02:51:18Z",
+    "trace_id": "0560f91f-a26e-41be-a82f-6d10691728de",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-01T02:35:00Z",
+    "updated_at": "2025-11-08T07:36:00Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9095.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 527265,
+      "checksum": "b6e1d7fced2440a68b366d367204a297"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-03T17:35:00Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-02T17:35:00Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": true
+  }
+}

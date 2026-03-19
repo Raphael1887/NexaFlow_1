@@ -1,0 +1,150 @@
+{
+  "_id": "1ce8ffb421f24503b911b5f9c7b1f324",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14507",
+    "fac_key": "FAC-2025-14507--799ee4cc78d9",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-01T04:20:24Z",
+    "Montant_TTC": 20586.15,
+    "Montant_HT": 19512.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "177689180"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "167717542"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T05:07:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 239
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T05:07:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-01T22:17:17Z",
+      "date_enregistrement": "2025-02-01T22:17:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T05:09:24Z",
+        "date_fin": "2025-02-01T09:57:13Z",
+        "duree_traitement_sec": 17269,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-01T09:57:13Z",
+        "date_fin": "2025-02-01T10:15:40Z",
+        "duree_traitement_sec": 1107,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-01T10:15:40Z",
+        "date_fin": "2025-02-01T22:17:17Z",
+        "duree_traitement_sec": 43297,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-01T22:17:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-03T08:07:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.35,
+      "prix_unitaire_ht": 1105.53,
+      "montant_ligne_ht": 3787.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.2,
+      "prix_unitaire_ht": 1594.11,
+      "montant_ligne_ht": 3157.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.04,
+      "prix_unitaire_ht": 2954.82,
+      "montant_ligne_ht": 12567.84,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-01T04:20:31Z",
+    "date_maj_technique": "2025-02-17T18:59:56Z",
+    "trace_id": "108b2120-e8fc-4b65-9148-d87552848b7e",
+    "correlation_id": null
+  },
+  "kpi": {
+    "delai_total_sec": 1907310,
+    "depassement_sla": true,
+    "score_confiance": 0.662,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-03T16:20:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-03T09:20:24Z"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "bf8c2e447e594b5facbd015f1a0209e0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-11853",
+    "fac_key": "FAC-2026-11853--b0d65fc2b4d4",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-25T13:17:56Z",
+    "Montant_TTC": 15650.93,
+    "Montant_HT": 14228.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "413679157"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-25T13:49:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 758
+      }
+    ],
+    "date_derniere_decision": "2026-02-25T13:49:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-28T23:09:49Z",
+      "date_enregistrement": "2026-02-28T23:09:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-25T13:50:56Z",
+        "date_fin": "2026-02-26T08:23:50Z",
+        "duree_traitement_sec": 66774,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-26T08:23:50Z",
+        "date_fin": "2026-02-28T05:22:29Z",
+        "duree_traitement_sec": 161919,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-28T05:22:29Z",
+        "date_fin": "2026-02-28T23:09:49Z",
+        "duree_traitement_sec": 64040,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-28T23:09:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-01T20:03:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.1,
+      "prix_unitaire_ht": 1675.98,
+      "montant_ligne_ht": 1677.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.2,
+      "prix_unitaire_ht": 1823.51,
+      "montant_ligne_ht": 2772.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.02,
+      "prix_unitaire_ht": 810.85,
+      "montant_ligne_ht": 1406.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 5.88,
+      "prix_unitaire_ht": 2869.15,
+      "montant_ligne_ht": 8371.75,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-25T13:17:56Z",
+    "updated_at": "2026-03-02T18:06:56Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1904397,
+    "depassement_sla": false,
+    "score_confiance": 0.973,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-322",
+    "contrat_ref": "CTR-716883",
+    "commande_ref": "CMD-534653"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

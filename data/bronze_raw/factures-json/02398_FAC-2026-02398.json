@@ -1,0 +1,159 @@
+{
+  "_id": "348d6ff2201141ddb607b94b6bc231d2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02398",
+    "fac_key": "FAC-2026-02398--90eb10420a38",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-02T07:02:13Z",
+    "Montant_TTC": 11375.72,
+    "Montant_HT": 10341.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "713562421"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "217135551"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-02T07:22:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 876
+      }
+    ],
+    "date_derniere_decision": "2026-01-02T07:22:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-07T01:15:22Z",
+      "date_enregistrement": "2026-01-07T01:15:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-02T07:38:13Z",
+        "date_fin": "2026-01-03T11:05:14Z",
+        "duree_traitement_sec": 98821,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-03T11:05:14Z",
+        "date_fin": "2026-01-05T10:59:47Z",
+        "duree_traitement_sec": 172473,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-05T10:59:47Z",
+        "date_fin": "2026-01-07T01:15:22Z",
+        "duree_traitement_sec": 137735,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-07T01:15:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-09T03:24:05Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.24,
+      "prix_unitaire_ht": 3045.19,
+      "montant_ligne_ht": 10341.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-02T07:02:14Z",
+    "date_maj_technique": "2026-01-05T02:03:53Z",
+    "trace_id": "73dadf0c-1bdf-4b70-8762-5651df95b801",
+    "correlation_id": "974799c9-215e-408d-bf44-0d4aeff18288"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2026-01-02T07:02:13Z",
+    "updated_at": "2026-01-05T12:42:13Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 637611,
+    "depassement_sla": true,
+    "score_confiance": 0.98,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-04T03:02:13Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-03T00:02:13Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

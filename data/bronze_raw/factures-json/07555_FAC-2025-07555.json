@@ -1,0 +1,138 @@
+{
+  "_id": "6b6584da2d1543389f03a114ba8150a9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07555",
+    "fac_key": "FAC-2025-07555--68f834893e29",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-09T05:58:32Z",
+    "Montant_TTC": 29082.17,
+    "Montant_HT": 24235.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "307472894"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "309994487"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-09T06:36:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 432
+      }
+    ],
+    "date_derniere_decision": "2025-07-09T06:36:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-11T18:17:35Z",
+      "date_enregistrement": "2025-07-11T18:17:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-09T06:49:32Z",
+        "date_fin": "2025-07-09T07:47:47Z",
+        "duree_traitement_sec": 3495,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-09T07:47:47Z",
+        "date_fin": "2025-07-11T05:41:00Z",
+        "duree_traitement_sec": 165193,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-11T05:41:00Z",
+        "date_fin": "2025-07-11T18:17:35Z",
+        "duree_traitement_sec": 45395,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-11T18:17:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-13T23:19:34Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.79,
+      "prix_unitaire_ht": 20970.77,
+      "montant_ligne_ht": 24235.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-07-09T05:58:33Z",
+    "date_maj_technique": "2025-07-18T14:37:10Z",
+    "trace_id": "46bc19c3-8174-4f93-a72d-61bab36fa1d4",
+    "correlation_id": "a514a596-a667-4d9f-8ea6-77aead74152e"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1815489,
+    "depassement_sla": false,
+    "score_confiance": 0.659,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

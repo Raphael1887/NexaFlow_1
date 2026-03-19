@@ -1,0 +1,137 @@
+{
+  "_id": "d6548e689a4d4f77859e213f7b976f4d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-15832",
+    "fac_key": "FAC-2026-15832--39ee09cd2d1e",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T18:28:20Z",
+    "Montant_TTC": 13338.62,
+    "Montant_HT": 12643.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "674564470"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "408779752"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T18:43:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 729
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T18:43:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-08T20:08:10Z",
+      "date_enregistrement": "2026-03-08T20:08:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T19:03:20Z",
+        "date_fin": "2026-03-08T14:33:22Z",
+        "duree_traitement_sec": 156602,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T14:33:22Z",
+        "date_fin": "2026-03-08T20:08:10Z",
+        "duree_traitement_sec": 20088,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-08T20:08:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-11T03:16:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-35129"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.19,
+      "prix_unitaire_ht": 1951.43,
+      "montant_ligne_ht": 6286.03,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.6,
+      "prix_unitaire_ht": 1360.31,
+      "montant_ligne_ht": 6357.21,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1687160,
+    "depassement_sla": false,
+    "score_confiance": 0.554,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-06T23:28:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-07T06:28:20Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2026-15832"
+}

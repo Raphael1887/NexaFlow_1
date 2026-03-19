@@ -1,0 +1,144 @@
+{
+  "_id": "7ec60c291ac548b08e56a0254601736b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-00033",
+    "fac_key": "FAC-2026-00033--bc725afab3b5",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-12T08:01:45Z",
+    "Montant_TTC": 8048.05,
+    "Montant_HT": 7316.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "788191485"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "783613407"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-12T08:30:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 224
+      },
+      {
+        "date_retour": "2026-02-12T11:01:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 715
+      }
+    ],
+    "date_derniere_decision": "2026-02-12T11:01:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-14T16:00:48Z",
+      "date_enregistrement": "2026-02-14T16:00:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-12T11:15:45Z",
+        "date_fin": "2026-02-12T23:21:56Z",
+        "duree_traitement_sec": 43571,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-12T23:21:56Z",
+        "date_fin": "2026-02-13T14:27:04Z",
+        "duree_traitement_sec": 54308,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-13T14:27:04Z",
+        "date_fin": "2026-02-14T16:00:48Z",
+        "duree_traitement_sec": 92024,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-14T16:00:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-16T21:38:30Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-12T08:02:12Z",
+    "date_maj_technique": "2026-03-04T12:38:56Z",
+    "trace_id": "d2acbce2-cc19-4270-b584-52fe419c2f14",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7146.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 326738,
+      "checksum": "1c7bb9364acd42ca9d8725cea1813f96"
+    },
+    {
+      "nom_fichier": "piece_2_2525.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2172639,
+      "checksum": "78cf86bb18c34b8691cce34ff7ac37fb"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-435",
+    "contrat_ref": "CTR-710224",
+    "commande_ref": "CMD-911739"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

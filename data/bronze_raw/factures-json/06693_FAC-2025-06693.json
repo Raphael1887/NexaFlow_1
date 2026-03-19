@@ -1,0 +1,99 @@
+{
+  "_id": "da09e19af30e476eb5893090b04fc40f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06693",
+    "fac_key": "FAC-2025-06693--40963b27be73",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-11T18:58:49Z",
+    "Montant_TTC": 12864.57,
+    "Montant_HT": 11695.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "328676853"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "793865266"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-11T19:36:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 677
+      }
+    ],
+    "date_derniere_decision": "2025-06-11T19:36:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-12T08:23:02Z",
+      "date_enregistrement": "2025-06-12T08:23:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-11T19:46:49Z",
+        "date_fin": "2025-06-11T20:42:41Z",
+        "duree_traitement_sec": 3352,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-11T20:42:41Z",
+        "date_fin": "2025-06-12T08:23:02Z",
+        "duree_traitement_sec": 42021,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-12T08:23:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-12T11:48:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-40801"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2527002,
+    "depassement_sla": true,
+    "score_confiance": 0.909,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

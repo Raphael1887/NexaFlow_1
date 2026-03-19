@@ -1,0 +1,158 @@
+{
+  "_id": "c294de2470c640d8a918621957c6159d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08247",
+    "fac_key": "FAC-2025-08247--731340a576b4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-14T08:21:34Z",
+    "Montant_TTC": 4725.48,
+    "Montant_HT": 4479.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "545867496"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "808119576"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-14T08:57:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 445
+      }
+    ],
+    "date_derniere_decision": "2025-02-14T08:57:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-16T12:40:01Z",
+      "date_enregistrement": "2025-02-16T12:40:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-14T08:58:34Z",
+        "date_fin": "2025-02-15T15:27:50Z",
+        "duree_traitement_sec": 109756,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-15T15:27:50Z",
+        "date_fin": "2025-02-16T12:40:01Z",
+        "duree_traitement_sec": 76331,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-16T12:40:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-18T19:52:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.72,
+      "prix_unitaire_ht": 2010.43,
+      "montant_ligne_ht": 2431.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 7.74,
+      "prix_unitaire_ht": 253.51,
+      "montant_ligne_ht": 628.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.68,
+      "prix_unitaire_ht": 122.15,
+      "montant_ligne_ht": 167.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.65,
+      "prix_unitaire_ht": 30.09,
+      "montant_ligne_ht": 70.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 14.38,
+      "prix_unitaire_ht": 608.54,
+      "montant_ligne_ht": 1181.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-14T08:21:34Z",
+    "updated_at": "2025-02-19T10:40:34Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1410526,
+    "depassement_sla": true,
+    "score_confiance": 0.557,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

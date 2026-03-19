@@ -1,0 +1,169 @@
+{
+  "_id": "1a07e5d23a084727bf88b4981d6942a6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13635",
+    "fac_key": "FAC-2025-13635--45a0e60ae613",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-26T22:43:55Z",
+    "Montant_TTC": 10205.82,
+    "Montant_HT": 8504.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "373803537"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "896715714"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-26T23:37:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 108
+      }
+    ],
+    "date_derniere_decision": "2025-04-26T23:37:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-28T18:42:10Z",
+      "date_enregistrement": "2025-04-28T18:42:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-26T23:44:55Z",
+        "date_fin": "2025-04-27T11:38:18Z",
+        "duree_traitement_sec": 42803,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-27T11:38:18Z",
+        "date_fin": "2025-04-28T00:16:42Z",
+        "duree_traitement_sec": 45504,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-28T00:16:42Z",
+        "date_fin": "2025-04-28T18:42:10Z",
+        "duree_traitement_sec": 66328,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-28T18:42:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-29T06:47:56Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.87,
+      "prix_unitaire_ht": 113.83,
+      "montant_ligne_ht": 411.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 9.11,
+      "prix_unitaire_ht": 147.17,
+      "montant_ligne_ht": 474.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 14.24,
+      "prix_unitaire_ht": 663.2,
+      "montant_ligne_ht": 1030.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 8.43,
+      "prix_unitaire_ht": 5918.04,
+      "montant_ligne_ht": 6588.51,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-04-26T22:44:00Z",
+    "date_maj_technique": "2025-05-10T05:56:41Z",
+    "trace_id": "3a008d1b-0d68-4d03-961a-cf83cc48ed42",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-28T01:43:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-29T20:43:55Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-27T00:43:55Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

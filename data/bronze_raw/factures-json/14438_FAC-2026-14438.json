@@ -1,0 +1,154 @@
+{
+  "_id": "3a58dffcfa7a45bb83668c2b82e709a6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-14438",
+    "fac_key": "FAC-2026-14438--5445bdd8f41a",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-02T08:02:05Z",
+    "Montant_TTC": 1649.75,
+    "Montant_HT": 1499.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "487220735"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "652734208"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-02T08:39:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 294
+      }
+    ],
+    "date_derniere_decision": "2026-01-02T08:39:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-04T10:48:46Z",
+      "date_enregistrement": "2026-01-04T10:48:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-02T08:50:05Z",
+        "date_fin": "2026-01-02T17:51:38Z",
+        "duree_traitement_sec": 32493,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-02T17:51:38Z",
+        "date_fin": "2026-01-04T10:48:46Z",
+        "duree_traitement_sec": 147428,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-04T10:48:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-05T10:36:49Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-71255"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.96,
+      "prix_unitaire_ht": 60.14,
+      "montant_ligne_ht": 186.89,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.78,
+      "prix_unitaire_ht": 66.59,
+      "montant_ligne_ht": 166.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.89,
+      "prix_unitaire_ht": 267.61,
+      "montant_ligne_ht": 1146.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-02T08:02:32Z",
+    "date_maj_technique": "2026-01-06T10:47:19Z",
+    "trace_id": "1e9e8a87-8748-4987-9ea1-f4c3e81592e5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2026-01-02T08:02:05Z",
+    "updated_at": "2026-01-06T15:58:05Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1769780,
+    "depassement_sla": false,
+    "score_confiance": 0.965,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL"
+}

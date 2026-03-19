@@ -1,0 +1,131 @@
+{
+  "_id": "76dafe0f899d4393b7e86a77b2f09ea0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-16035",
+    "fac_key": "FAC-2026-16035--86310c478d23",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-05T09:29:14Z",
+    "Montant_TTC": 19030.4,
+    "Montant_HT": 18038.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "136460788"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "026178350"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-05T09:30:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 735
+      },
+      {
+        "date_retour": "2026-02-05T11:07:14Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 570
+      },
+      {
+        "date_retour": "2026-02-05T11:52:14Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 133
+      }
+    ],
+    "date_derniere_decision": "2026-02-05T11:52:14Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.63,
+      "prix_unitaire_ht": 1078.57,
+      "montant_ligne_ht": 4458.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.01,
+      "prix_unitaire_ht": 3534.5,
+      "montant_ligne_ht": 13579.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-05T09:29:40Z",
+    "date_maj_technique": "2026-02-08T01:40:46Z",
+    "trace_id": "ad01faaf-f501-4659-9c1b-f7099b4ce20b",
+    "correlation_id": "150c4bde-007c-43a5-afaa-c86c8a8621fc"
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-05T09:29:14Z",
+    "updated_at": "2026-02-09T18:23:14Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5947.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3657146,
+      "checksum": "113ec03ef98542b48945508743194ce5"
+    },
+    {
+      "nom_fichier": "piece_2_3149.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 266987,
+      "checksum": "db6f7d4a10c44602ba2633cbab8f64b1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 971534,
+    "depassement_sla": false,
+    "score_confiance": 0.75,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-05T23:29:14Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-07T01:29:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-08T01:29:14Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2026-16035"
+}

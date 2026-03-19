@@ -1,0 +1,159 @@
+{
+  "_id": "1c342a4b76224b11ad418c4a1c55eaf0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15347",
+    "fac_key": "FAC-2025-15347--022a3d1d3723",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-30T06:22:39Z",
+    "Montant_TTC": 20838.18,
+    "Montant_HT": 18943.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "321359676"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-30T07:05:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 22
+      }
+    ],
+    "date_derniere_decision": "2025-11-30T07:05:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-04T03:33:34Z",
+      "date_enregistrement": "2025-12-04T03:33:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-30T07:11:39Z",
+        "date_fin": "2025-12-02T01:53:38Z",
+        "duree_traitement_sec": 153719,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-02T01:53:38Z",
+        "date_fin": "2025-12-03T02:23:52Z",
+        "duree_traitement_sec": 88214,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-03T02:23:52Z",
+        "date_fin": "2025-12-04T03:33:34Z",
+        "duree_traitement_sec": 90582,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-04T03:33:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-05T07:59:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.04,
+      "prix_unitaire_ht": 49.73,
+      "montant_ligne_ht": 157.46,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.78,
+      "prix_unitaire_ht": 4337.75,
+      "montant_ligne_ht": 18786.34,
+      "taux_tva": 0.1
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2480865,
+    "depassement_sla": true,
+    "score_confiance": 0.522,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-03T05:22:39Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-30T23:22:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-01T01:22:39Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-516",
+    "contrat_ref": "CTR-949262",
+    "commande_ref": "CMD-468362"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

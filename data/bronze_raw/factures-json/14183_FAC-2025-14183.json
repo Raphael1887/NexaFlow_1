@@ -1,0 +1,128 @@
+{
+  "_id": "631808bba1dd4914b77d5e67eab3d257",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14183",
+    "fac_key": "FAC-2025-14183--5b0c0d9d1f60",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-08T15:34:52Z",
+    "Montant_TTC": 21169.62,
+    "Montant_HT": 20065.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "264746086"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "226727666"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-08T15:50:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 581
+      },
+      {
+        "date_retour": "2025-11-08T16:58:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 152
+      }
+    ],
+    "date_derniere_decision": "2025-11-08T16:58:52Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 5070.63,
+      "montant_ligne_ht": 13369.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.17,
+      "prix_unitaire_ht": 1456.44,
+      "montant_ligne_ht": 6696.33,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-08T15:35:15Z",
+    "date_maj_technique": "2025-11-25T04:52:19Z",
+    "trace_id": "751db058-74ee-4bc9-b14f-b5e38865419e",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-08T15:34:52Z",
+    "updated_at": "2025-11-14T20:10:52Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8769.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1718769,
+      "checksum": "b9eecf05952c433ba7df06aeaaf469a6"
+    },
+    {
+      "nom_fichier": "piece_2_9291.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2621933,
+      "checksum": "708730f2ac3541bea30496fc3769361e"
+    },
+    {
+      "nom_fichier": "piece_3_6259.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2483303,
+      "checksum": "3eaa0400a3484a3597a567316b316bc4"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2466698,
+    "depassement_sla": false,
+    "score_confiance": 0.707,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-11T14:34:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-09T09:34:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-09T08:34:52Z"
+    }
+  ]
+}

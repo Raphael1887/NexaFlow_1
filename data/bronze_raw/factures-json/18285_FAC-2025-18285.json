@@ -1,0 +1,131 @@
+{
+  "_id": "909b707b717145148b93e392f71a700c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18285",
+    "fac_key": "FAC-2025-18285--d65d290c00d9",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-18T20:41:24Z",
+    "Montant_TTC": 8185.77,
+    "Montant_HT": 8185.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "611941727"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "064950204"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-18T21:28:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 644
+      }
+    ],
+    "date_derniere_decision": "2025-05-18T21:28:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-22T07:49:06Z",
+      "date_enregistrement": "2025-05-22T07:49:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-18T21:39:24Z",
+        "date_fin": "2025-05-20T14:24:21Z",
+        "duree_traitement_sec": 146697,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-20T14:24:21Z",
+        "date_fin": "2025-05-22T07:49:06Z",
+        "duree_traitement_sec": 149085,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-22T07:49:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-24T13:08:37Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-10057"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.45,
+      "prix_unitaire_ht": 740.55,
+      "montant_ligne_ht": 1654.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.84,
+      "prix_unitaire_ht": 1585.28,
+      "montant_ligne_ht": 4367.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.26,
+      "prix_unitaire_ht": 1070.15,
+      "montant_ligne_ht": 2163.37,
+      "taux_tva": 0.0
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-19T12:41:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-19T01:41:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-21T09:41:24Z"
+    }
+  ],
+  "source": "SFTP"
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "aa57ffdb989f433dba7a5375908f187c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18729",
+    "fac_key": "FAC-2026-18729--ed0363f9ad5b",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-06T19:52:48Z",
+    "Montant_TTC": 6842.23,
+    "Montant_HT": 6220.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "197295747"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "835060115"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T20:05:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 699
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T20:05:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-03-09T00:56:40Z",
+      "date_enregistrement": "2026-03-09T00:56:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T20:27:48Z",
+        "date_fin": "2026-03-07T02:40:59Z",
+        "duree_traitement_sec": 22391,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-07T02:40:59Z",
+        "date_fin": "2026-03-09T00:56:40Z",
+        "duree_traitement_sec": 166541,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-03-09T00:56:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-03-10T22:36:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.55,
+      "prix_unitaire_ht": 194.73,
+      "montant_ligne_ht": 815.07,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 6.81,
+      "prix_unitaire_ht": 541.52,
+      "montant_ligne_ht": 1781.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.89,
+      "prix_unitaire_ht": 730.11,
+      "montant_ligne_ht": 3623.93,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1330217,
+    "depassement_sla": false,
+    "score_confiance": 0.983,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL"
+}

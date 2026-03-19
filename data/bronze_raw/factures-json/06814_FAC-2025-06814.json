@@ -1,0 +1,154 @@
+{
+  "_id": "a53047baadf14ce7b61614e1c6cf69ab",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06814",
+    "fac_key": "FAC-2025-06814--786da4986dd8",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-10T16:56:19Z",
+    "Montant_TTC": 15487.39,
+    "Montant_HT": 12906.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "360568310"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T17:25:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 868
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T17:25:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-10T20:29:04Z",
+      "date_enregistrement": "2025-01-10T20:29:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-10T17:38:19Z",
+        "date_fin": "2025-01-10T18:49:07Z",
+        "duree_traitement_sec": 4248,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-10T18:49:07Z",
+        "date_fin": "2025-01-10T20:29:04Z",
+        "duree_traitement_sec": 5997,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-10T20:29:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-12T18:21:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.09,
+      "prix_unitaire_ht": 1956.52,
+      "montant_ligne_ht": 4765.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 7.39,
+      "prix_unitaire_ht": 273.47,
+      "montant_ligne_ht": 523.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.93,
+      "prix_unitaire_ht": 1757.07,
+      "montant_ligne_ht": 7616.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2147.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1683294,
+      "checksum": "e91549b9367c4a47bdbdb1c99b2a12da"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 432409,
+    "depassement_sla": true,
+    "score_confiance": 0.703,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-13T13:56:19Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-12T21:56:19Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-13T13:56:19Z"
+    }
+  ],
+  "source": "EMAIL"
+}

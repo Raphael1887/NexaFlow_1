@@ -1,0 +1,175 @@
+{
+  "_id": "56a87e07bb9c4281b29a081623073b67",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01595",
+    "fac_key": "FAC-2025-01595--30df6f198064",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-24T15:37:14Z",
+    "Montant_TTC": 1705.9,
+    "Montant_HT": 1421.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "702430029"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "145338550"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-24T15:53:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 342
+      }
+    ],
+    "date_derniere_decision": "2025-05-24T15:53:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-27T08:10:33Z",
+      "date_enregistrement": "2025-05-27T08:10:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-24T16:08:14Z",
+        "date_fin": "2025-05-25T21:18:59Z",
+        "duree_traitement_sec": 105045,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-25T21:18:59Z",
+        "date_fin": "2025-05-27T08:10:33Z",
+        "duree_traitement_sec": 125494,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-27T08:10:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-29T03:06:50Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.29,
+      "prix_unitaire_ht": 447.24,
+      "montant_ligne_ht": 795.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.85,
+      "prix_unitaire_ht": 134.53,
+      "montant_ligne_ht": 269.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 25.93,
+      "montant_ligne_ht": 111.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 56.65,
+      "montant_ligne_ht": 245.46,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-24T15:37:44Z",
+    "date_maj_technique": "2025-06-14T00:41:22Z",
+    "trace_id": "f5950f5b-e14c-49c2-82ed-344cf19463ff",
+    "correlation_id": "13043543-b743-4131-b857-99fa8929d7d1"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-05-24T15:37:14Z",
+    "updated_at": "2025-05-25T00:43:14Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2220791,
+    "depassement_sla": true,
+    "score_confiance": 0.57,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-25T16:37:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-26T01:37:14Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-25T18:37:14Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-717",
+    "contrat_ref": "CTR-772207",
+    "commande_ref": "CMD-520003"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

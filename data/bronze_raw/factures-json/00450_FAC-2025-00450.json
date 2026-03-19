@@ -1,0 +1,165 @@
+{
+  "_id": "a834a5651a334bbc99e00cabf4879a61",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00450",
+    "fac_key": "FAC-2025-00450--71e700f1977a",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-07T11:38:11Z",
+    "Montant_TTC": 16722.98,
+    "Montant_HT": 16722.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "009006325"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "775465861"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T11:58:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 483
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T11:58:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-10T10:15:40Z",
+      "date_enregistrement": "2025-10-10T10:15:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-07T12:24:11Z",
+        "date_fin": "2025-10-08T19:05:14Z",
+        "duree_traitement_sec": 110463,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-08T19:05:14Z",
+        "date_fin": "2025-10-09T08:29:18Z",
+        "duree_traitement_sec": 48244,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-09T08:29:18Z",
+        "date_fin": "2025-10-10T10:15:40Z",
+        "duree_traitement_sec": 92782,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-10T10:15:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-11T21:13:03Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.48,
+      "prix_unitaire_ht": 1440.42,
+      "montant_ligne_ht": 5797.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 1506.76,
+      "montant_ligne_ht": 6253.7,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.86,
+      "prix_unitaire_ht": 1808.11,
+      "montant_ligne_ht": 4671.3,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-07T11:38:11Z",
+    "updated_at": "2025-10-14T17:00:11Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5457.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1084945,
+      "checksum": "1de3fd6053a943c9b2da7ce3618dc2bd"
+    },
+    {
+      "nom_fichier": "piece_2_3288.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 46510,
+      "checksum": "9b734dd4c23d445ab7d74e543e14dc86"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-09T07:38:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

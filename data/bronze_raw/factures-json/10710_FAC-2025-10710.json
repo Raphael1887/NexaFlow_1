@@ -1,0 +1,149 @@
+{
+  "_id": "4fa69879a57e489292ee97561fb49060",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10710",
+    "fac_key": "FAC-2025-10710--618f959e15dd",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-03T20:40:36Z",
+    "Montant_TTC": 26486.28,
+    "Montant_HT": 24078.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "453939985"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "785155097"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-03T21:01:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 92
+      }
+    ],
+    "date_derniere_decision": "2025-06-03T21:01:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-05T05:47:01Z",
+      "date_enregistrement": "2025-06-05T05:47:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-03T21:21:36Z",
+        "date_fin": "2025-06-04T09:25:00Z",
+        "duree_traitement_sec": 43404,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-04T09:25:00Z",
+        "date_fin": "2025-06-04T21:38:52Z",
+        "duree_traitement_sec": 44032,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-04T21:38:52Z",
+        "date_fin": "2025-06-05T05:47:01Z",
+        "duree_traitement_sec": 29289,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-05T05:47:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-07T08:56:42Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 6017.65,
+      "montant_ligne_ht": 24078.44,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-03T20:40:58Z",
+    "date_maj_technique": "2025-06-16T17:46:24Z",
+    "trace_id": "23fc52e1-ade3-4fdf-8da4-7b3bc77892fb",
+    "correlation_id": "2dd0555c-71dc-4723-83d8-24f5ac1d0129"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-06-03T20:40:36Z",
+    "updated_at": "2025-06-03T23:38:36Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 878559,
+    "depassement_sla": false,
+    "score_confiance": 0.783,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-05T01:40:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-06T18:40:36Z"
+    }
+  ]
+}

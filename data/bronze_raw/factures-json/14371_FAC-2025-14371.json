@@ -1,0 +1,136 @@
+{
+  "_id": "cabd327e6e9e406bad90e98450eb1d00",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14371",
+    "fac_key": "FAC-2025-14371--8680d8736c3f",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-20T01:26:15Z",
+    "Montant_TTC": 9206.86,
+    "Montant_HT": 8369.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "724835866"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "184841617"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-20T02:07:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2025-03-20T02:07:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T23:31:14Z",
+      "date_enregistrement": "2025-03-23T23:31:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-20T02:12:15Z",
+        "date_fin": "2025-03-20T07:09:39Z",
+        "duree_traitement_sec": 17844,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-20T07:09:39Z",
+        "date_fin": "2025-03-22T05:28:55Z",
+        "duree_traitement_sec": 166756,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-22T05:28:55Z",
+        "date_fin": "2025-03-23T23:31:14Z",
+        "duree_traitement_sec": 151339,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T23:31:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-24T19:14:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.69,
+      "prix_unitaire_ht": 5115.92,
+      "montant_ligne_ht": 5281.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.84,
+      "prix_unitaire_ht": 630.85,
+      "montant_ligne_ht": 3088.62,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-20T01:26:41Z",
+    "date_maj_technique": "2025-03-20T22:43:21Z",
+    "trace_id": "4e9442a2-9711-42e3-b732-7b634019a277",
+    "correlation_id": "801bbe71-8f83-4a1e-a5e4-b1d1838aee1f"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-20T01:26:15Z",
+    "updated_at": "2025-03-28T11:11:15Z",
+    "events_count": 3
+  }
+}

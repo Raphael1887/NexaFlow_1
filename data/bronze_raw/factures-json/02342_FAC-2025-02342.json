@@ -1,0 +1,135 @@
+{
+  "_id": "6c415825b8ed44468276245317af2731",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02342",
+    "fac_key": "FAC-2025-02342--f2589d4089a2",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-20T05:52:29Z",
+    "Montant_TTC": 4066.99,
+    "Montant_HT": 3697.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "409606634"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "457159543"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T06:42:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 754
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T06:42:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-24T02:36:32Z",
+      "date_enregistrement": "2025-06-24T02:36:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T07:09:29Z",
+        "date_fin": "2025-06-21T12:17:52Z",
+        "duree_traitement_sec": 104903,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-21T12:17:52Z",
+        "date_fin": "2025-06-23T06:29:07Z",
+        "duree_traitement_sec": 151875,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-23T06:29:07Z",
+        "date_fin": "2025-06-24T02:36:32Z",
+        "duree_traitement_sec": 72445,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-24T02:36:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-25T09:55:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-06-20T05:52:29Z",
+    "updated_at": "2025-06-24T08:50:29Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2575.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 437486,
+      "checksum": "cc84590707c04488a49161f826922b8e"
+    },
+    {
+      "nom_fichier": "piece_2_5240.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 825019,
+      "checksum": "594312430a0441398eab325eb31d6472"
+    },
+    {
+      "nom_fichier": "piece_3_2827.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 67845,
+      "checksum": "c427279577194f538e5f627a8a2fe021"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-22T19:52:29Z"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "_id": "f7ec61f268ff49cc89457671ea3c17d9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09618",
+    "fac_key": "FAC-2025-09618--00a2bff03d4f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-02T12:30:17Z",
+    "Montant_TTC": 9437.53,
+    "Montant_HT": 8579.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "214317018"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "912001591"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-02T12:46:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 38
+      }
+    ],
+    "date_derniere_decision": "2025-01-02T12:46:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-03T23:23:03Z",
+      "date_enregistrement": "2025-01-03T23:23:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-02T13:05:17Z",
+        "date_fin": "2025-01-02T17:57:33Z",
+        "duree_traitement_sec": 17536,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-02T17:57:33Z",
+        "date_fin": "2025-01-03T17:00:07Z",
+        "duree_traitement_sec": 82954,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-03T17:00:07Z",
+        "date_fin": "2025-01-03T23:23:03Z",
+        "duree_traitement_sec": 22976,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-03T23:23:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-04T16:45:32Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.58,
+      "prix_unitaire_ht": 1221.16,
+      "montant_ligne_ht": 3629.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.99,
+      "prix_unitaire_ht": 359.81,
+      "montant_ligne_ht": 753.87,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.86,
+      "prix_unitaire_ht": 814.4,
+      "montant_ligne_ht": 1545.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.74,
+      "prix_unitaire_ht": 165.92,
+      "montant_ligne_ht": 781.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 8.91,
+      "prix_unitaire_ht": 1322.56,
+      "montant_ligne_ht": 1869.44,
+      "taux_tva": 0.1
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-03T00:30:17Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-03T15:30:17Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-03T03:30:17Z"
+    }
+  ]
+}

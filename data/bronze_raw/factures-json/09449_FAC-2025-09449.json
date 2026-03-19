@@ -1,0 +1,188 @@
+{
+  "_id": "99c793f06e0e41e5aefbea2a22d84624",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09449",
+    "fac_key": "FAC-2025-09449--509cd94f67d0",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-17T05:41:45Z",
+    "Montant_TTC": 19799.35,
+    "Montant_HT": 16499.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "402521772"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-17T06:13:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 593
+      }
+    ],
+    "date_derniere_decision": "2025-08-17T06:13:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-18T04:05:28Z",
+      "date_enregistrement": "2025-08-18T04:05:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-17T06:17:45Z",
+        "date_fin": "2025-08-17T07:43:42Z",
+        "duree_traitement_sec": 5157,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-17T07:43:42Z",
+        "date_fin": "2025-08-17T13:14:59Z",
+        "duree_traitement_sec": 19877,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-17T13:14:59Z",
+        "date_fin": "2025-08-18T04:05:28Z",
+        "duree_traitement_sec": 53429,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-18T04:05:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-20T02:51:56Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.44,
+      "prix_unitaire_ht": 863.39,
+      "montant_ligne_ht": 2251.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.24,
+      "prix_unitaire_ht": 191.75,
+      "montant_ligne_ht": 732.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.92,
+      "prix_unitaire_ht": 1725.82,
+      "montant_ligne_ht": 3714.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 4.28,
+      "prix_unitaire_ht": 1583.05,
+      "montant_ligne_ht": 5085.02,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 5.83,
+      "prix_unitaire_ht": 790.1,
+      "montant_ligne_ht": 1679.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 1.88,
+      "prix_unitaire_ht": 675.86,
+      "montant_ligne_ht": 3036.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-17T05:41:47Z",
+    "date_maj_technique": "2025-08-20T03:58:53Z",
+    "trace_id": "4ce69a41-ca8b-4762-96b0-94987e1e9572",
+    "correlation_id": "57187776-a9d2-4bd2-962d-0047f68a0b6d"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-19T23:41:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T06:41:45Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09449",
+    "invoiceDate": "2025-08-17T05:41:45Z",
+    "issuerName": "Beta Industrie"
+  }
+}

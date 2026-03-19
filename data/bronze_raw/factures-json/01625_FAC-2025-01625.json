@@ -1,0 +1,120 @@
+{
+  "_id": "1efee274a4cd41c3a73661eef6e4e2da",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-01625",
+    "fac_key": "FAC-2025-01625--2efcdf4ac2f0",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-18T11:50:57Z",
+    "Montant_TTC": 8182.73,
+    "Montant_HT": 7756.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "790837316"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "034599886"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-18T12:39:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 308
+      },
+      {
+        "date_retour": "2025-04-18T15:05:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 806
+      },
+      {
+        "date_retour": "2025-04-18T17:21:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 32
+      }
+    ],
+    "date_derniere_decision": "2025-04-18T17:21:57Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.79,
+      "prix_unitaire_ht": 710.28,
+      "montant_ligne_ht": 3138.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 5.43,
+      "prix_unitaire_ht": 873.94,
+      "montant_ligne_ht": 1939.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 11.57,
+      "prix_unitaire_ht": 515.84,
+      "montant_ligne_ht": 777.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 446.17,
+      "montant_ligne_ht": 1899.88,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-18T11:50:59Z",
+    "date_maj_technique": "2025-05-08T15:53:04Z",
+    "trace_id": "c4c07f3f-61fe-493a-9e50-4778daff1055",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-19T18:50:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-21T01:50:57Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-01625",
+    "invoiceDate": "2025-04-18T11:50:57Z",
+    "issuerName": "Beta Holding"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "_id": "808af975950844c1abe4f0ba059ea08e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15696",
+    "fac_key": "FAC-2025-15696--a87abb2869f3",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-19T17:19:00Z",
+    "Montant_TTC": 16314.03,
+    "Montant_HT": 14830.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "360369817"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "620592650"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T17:23:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 246
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T17:23:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-22T05:47:20Z",
+      "date_enregistrement": "2025-05-22T05:47:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-19T17:44:00Z",
+        "date_fin": "2025-05-21T04:37:49Z",
+        "duree_traitement_sec": 125629,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-21T04:37:49Z",
+        "date_fin": "2025-05-22T05:47:20Z",
+        "duree_traitement_sec": 90571,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-22T05:47:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-23T10:27:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-11248"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.85,
+      "prix_unitaire_ht": 1356.72,
+      "montant_ligne_ht": 6571.48,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.97,
+      "prix_unitaire_ht": 2980.07,
+      "montant_ligne_ht": 5575.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.33,
+      "prix_unitaire_ht": 1090.07,
+      "montant_ligne_ht": 1795.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 12.66,
+      "prix_unitaire_ht": 639.61,
+      "montant_ligne_ht": 888.74,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-19T17:19:23Z",
+    "date_maj_technique": "2025-05-29T16:57:44Z",
+    "trace_id": "8de65e85-c4ae-41a7-9929-2e3d8a5b22a8",
+    "correlation_id": "c3fac1b4-bf43-41c8-9f0f-4a4e31f9894c"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-05-19T17:19:00Z",
+    "updated_at": "2025-05-30T02:45:00Z",
+    "events_count": 6
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15696",
+    "invoiceDate": "2025-05-19T17:19:00Z",
+    "issuerName": "Sigma Logistics"
+  }
+}

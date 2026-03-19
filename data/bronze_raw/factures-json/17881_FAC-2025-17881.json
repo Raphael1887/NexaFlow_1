@@ -1,0 +1,118 @@
+{
+  "_id": "0e73f99b7e944ea98ce85088ae831c65",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17881",
+    "fac_key": "FAC-2025-17881--2e8439d189e4",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-02T08:08:08Z",
+    "Montant_TTC": 15808.79,
+    "Montant_HT": 14371.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "719643987"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "610525997"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T09:00:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 665
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T09:00:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-05T05:55:59Z",
+      "date_enregistrement": "2025-03-05T05:55:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-02T09:06:08Z",
+        "date_fin": "2025-03-03T22:11:37Z",
+        "duree_traitement_sec": 133529,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-03T22:11:37Z",
+        "date_fin": "2025-03-04T15:49:45Z",
+        "duree_traitement_sec": 63488,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-04T15:49:45Z",
+        "date_fin": "2025-03-05T05:55:59Z",
+        "duree_traitement_sec": 50774,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-05T05:55:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-06T12:10:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.18,
+      "prix_unitaire_ht": 678.62,
+      "montant_ligne_ht": 2411.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.81,
+      "prix_unitaire_ht": 2594.88,
+      "montant_ligne_ht": 11959.72,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  }
+}

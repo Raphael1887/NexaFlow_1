@@ -1,0 +1,157 @@
+{
+  "_id": "22611ba3863a422399422bdfa7612c28",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08444",
+    "fac_key": "FAC-2025-08444--1699a7ce3a65",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-22T03:34:05Z",
+    "Montant_TTC": 14868.43,
+    "Montant_HT": 14868.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "946870064"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "865469435"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-22T03:39:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 441
+      }
+    ],
+    "date_derniere_decision": "2025-11-22T03:39:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-24T06:25:41Z",
+      "date_enregistrement": "2025-11-24T06:25:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-22T03:52:05Z",
+        "date_fin": "2025-11-22T20:52:28Z",
+        "duree_traitement_sec": 61223,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-22T20:52:28Z",
+        "date_fin": "2025-11-24T06:25:41Z",
+        "duree_traitement_sec": 120793,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-24T06:25:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-26T00:46:26Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.05,
+      "prix_unitaire_ht": 622.45,
+      "montant_ligne_ht": 1369.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.46,
+      "prix_unitaire_ht": 1450.56,
+      "montant_ligne_ht": 5868.47,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.16,
+      "prix_unitaire_ht": 756.62,
+      "montant_ligne_ht": 1881.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 7.16,
+      "prix_unitaire_ht": 349.26,
+      "montant_ligne_ht": 1579.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 11.92,
+      "prix_unitaire_ht": 114.72,
+      "montant_ligne_ht": 287.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 18.99,
+      "prix_unitaire_ht": 2245.44,
+      "montant_ligne_ht": 3881.47,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-11-22T03:34:05Z",
+    "updated_at": "2025-11-30T12:40:05Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1620890,
+    "depassement_sla": true,
+    "score_confiance": 0.591,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "source": "EDI"
+}

@@ -1,0 +1,163 @@
+{
+  "_id": "15c289428db2438f9da2f5e56f63da70",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17197",
+    "fac_key": "FAC-2025-17197--eff408474e9e",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-18T14:53:13Z",
+    "Montant_TTC": 91.9,
+    "Montant_HT": 91.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "124606152"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "866132806"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-18T15:39:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 892
+      },
+      {
+        "date_retour": "2025-03-18T16:38:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 627
+      },
+      {
+        "date_retour": "2025-03-18T19:29:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 399
+      }
+    ],
+    "date_derniere_decision": "2025-03-18T19:29:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-21T02:55:54Z",
+      "date_enregistrement": "2025-03-21T02:55:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-18T19:33:13Z",
+        "date_fin": "2025-03-19T05:47:45Z",
+        "duree_traitement_sec": 36872,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-19T05:47:45Z",
+        "date_fin": "2025-03-21T02:55:54Z",
+        "duree_traitement_sec": 162489,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-21T02:55:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-23T03:38:26Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.83,
+      "prix_unitaire_ht": 21.11,
+      "montant_ligne_ht": 91.9,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-18T14:53:41Z",
+    "date_maj_technique": "2025-03-20T18:57:32Z",
+    "trace_id": "9169d0d2-0737-4efa-bbcf-887d011926bf",
+    "correlation_id": "5b045f63-b298-49cd-a55a-c66c7affe36e"
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-18T14:53:13Z",
+    "updated_at": "2025-03-22T15:15:13Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2476647,
+    "depassement_sla": false,
+    "score_confiance": 0.792,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-21T14:53:13Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-873",
+    "contrat_ref": "CTR-683133",
+    "commande_ref": "CMD-362671"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

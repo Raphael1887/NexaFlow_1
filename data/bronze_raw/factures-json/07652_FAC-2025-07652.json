@@ -1,0 +1,154 @@
+{
+  "_id": "0b8f541973244702905901fc8a943150",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07652",
+    "fac_key": "FAC-2025-07652--08e0637db430",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-06T05:18:50Z",
+    "Montant_TTC": 22275.75,
+    "Montant_HT": 22275.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "946835167"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "983745776"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T05:53:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 765
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T05:53:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T23:00:37Z",
+      "date_enregistrement": "2025-01-08T23:00:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T06:01:50Z",
+        "date_fin": "2025-01-08T00:25:47Z",
+        "duree_traitement_sec": 152637,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-08T00:25:47Z",
+        "date_fin": "2025-01-08T18:38:52Z",
+        "duree_traitement_sec": 65585,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-08T18:38:52Z",
+        "date_fin": "2025-01-08T23:00:37Z",
+        "duree_traitement_sec": 15705,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T23:00:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-09T19:34:12Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.0,
+      "prix_unitaire_ht": 1562.52,
+      "montant_ligne_ht": 6259.55,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.78,
+      "prix_unitaire_ht": 4666.53,
+      "montant_ligne_ht": 16016.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-06T05:18:59Z",
+    "date_maj_technique": "2025-01-13T05:50:09Z",
+    "trace_id": "efc2a611-5374-49e5-b75f-ec933991563e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-06T05:18:50Z",
+    "updated_at": "2025-01-10T12:51:50Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2092856,
+    "depassement_sla": true,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL"
+}

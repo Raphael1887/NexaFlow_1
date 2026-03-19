@@ -1,0 +1,140 @@
+{
+  "_id": "3c5cdf7ea8ad46a18258cdbbb80df35d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07167",
+    "fac_key": "FAC-2025-07167--4f98ce1a328b",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-11T16:04:11Z",
+    "Montant_TTC": 2265.94,
+    "Montant_HT": 2147.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "956078111"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "072063931"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T16:33:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 731
+      }
+    ],
+    "date_derniere_decision": "2025-11-11T16:33:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-14T06:03:10Z",
+      "date_enregistrement": "2025-11-14T06:03:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-11T16:58:11Z",
+        "date_fin": "2025-11-13T08:51:10Z",
+        "duree_traitement_sec": 143579,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-13T08:51:10Z",
+        "date_fin": "2025-11-14T06:03:10Z",
+        "duree_traitement_sec": 76320,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-14T06:03:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-15T21:54:36Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-18176"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-11T16:04:27Z",
+    "date_maj_technique": "2025-11-14T02:53:17Z",
+    "trace_id": "51e23f77-8587-426e-a930-3eace53f6d8f",
+    "correlation_id": "b917dbf3-33d7-4f17-ad4b-bafa7ee3e623"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 557447,
+    "depassement_sla": false,
+    "score_confiance": 0.682,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-12T15:04:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-531",
+    "contrat_ref": "CTR-527755",
+    "commande_ref": "CMD-986512"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

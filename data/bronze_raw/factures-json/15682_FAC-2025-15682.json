@@ -1,0 +1,118 @@
+{
+  "_id": "e6c08b8a9ecd4e00b4b1d98e4f09a031",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15682",
+    "fac_key": "FAC-2025-15682--8c8d6e723b2a",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-02T23:19:46Z",
+    "Montant_TTC": 5403.71,
+    "Montant_HT": 4503.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "465580346"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "208403956"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-03T00:13:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 350
+      },
+      {
+        "date_retour": "2025-08-03T00:53:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 650
+      },
+      {
+        "date_retour": "2025-08-03T01:35:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 258
+      }
+    ],
+    "date_derniere_decision": "2025-08-03T01:35:46Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.45,
+      "prix_unitaire_ht": 3721.68,
+      "montant_ligne_ht": 4503.09,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-02T23:19:48Z",
+    "date_maj_technique": "2025-08-13T03:17:14Z",
+    "trace_id": "b9727d6b-4a11-4668-8305-080d5726c439",
+    "correlation_id": "7e2062da-b972-424a-a51d-c92784e08dc4"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-02T23:19:46Z",
+    "updated_at": "2025-08-13T01:47:46Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2231.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2681067,
+      "checksum": "a190f078247449ceaaed6d90b8555dd2"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-139",
+    "contrat_ref": "CTR-447751",
+    "commande_ref": "CMD-101799"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

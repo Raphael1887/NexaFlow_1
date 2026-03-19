@@ -1,0 +1,67 @@
+{
+  "_id": "e5b87b5499a64dae801fad11192790c5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17464",
+    "fac_key": "FAC-2025-17464--84b895449a45",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-23T09:17:37Z",
+    "Montant_TTC": 10612.75,
+    "Montant_HT": 10059.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "404081151"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "744653628"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-23T09:37:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 433
+      },
+      {
+        "date_retour": "2025-07-23T11:31:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 402
+      },
+      {
+        "date_retour": "2025-07-23T12:21:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 412
+      }
+    ],
+    "date_derniere_decision": "2025-07-23T12:21:37Z"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1439073,
+    "depassement_sla": true,
+    "score_confiance": 0.669,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

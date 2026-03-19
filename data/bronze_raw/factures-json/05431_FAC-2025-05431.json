@@ -1,0 +1,123 @@
+{
+  "_id": "ddd6da36b2224d4da1430ba45ad97ccc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05431",
+    "fac_key": "FAC-2025-05431--3cdf2c985dce",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-26T14:55:42Z",
+    "Montant_TTC": 14177.22,
+    "Montant_HT": 11814.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "264631826"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "306137709"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-26T15:37:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 560
+      },
+      {
+        "date_retour": "2025-11-26T16:59:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 511
+      },
+      {
+        "date_retour": "2025-11-26T18:33:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 371
+      }
+    ],
+    "date_derniere_decision": "2025-11-26T18:33:42Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.06,
+      "prix_unitaire_ht": 1235.8,
+      "montant_ligne_ht": 4850.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.4,
+      "prix_unitaire_ht": 707.72,
+      "montant_ligne_ht": 1389.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.25,
+      "prix_unitaire_ht": 924.57,
+      "montant_ligne_ht": 3418.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 2.38,
+      "prix_unitaire_ht": 156.03,
+      "montant_ligne_ht": 728.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 10.0,
+      "prix_unitaire_ht": 576.26,
+      "montant_ligne_ht": 1427.57,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-26T14:55:42Z",
+    "date_maj_technique": "2025-12-16T07:35:11Z",
+    "trace_id": "e531df4f-dfac-4606-8359-58cdaed6d0e8",
+    "correlation_id": "e9073972-22d3-4455-bfe4-c5d782e0a345"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

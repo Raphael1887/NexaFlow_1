@@ -1,0 +1,116 @@
+{
+  "_id": "28acfe77e84042dda50b50afaa538ee5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11300",
+    "fac_key": "FAC-2026-11300--7af2513002e3",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-01T01:11:48Z",
+    "Montant_TTC": 15855.47,
+    "Montant_HT": 13212.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "232572656"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-01T01:44:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 227
+      },
+      {
+        "date_retour": "2026-01-01T03:26:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 384
+      }
+    ],
+    "date_derniere_decision": "2026-01-01T03:26:48Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 4256.48,
+      "montant_ligne_ht": 7445.2,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.25,
+      "prix_unitaire_ht": 1218.72,
+      "montant_ligne_ht": 5767.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-01T01:11:58Z",
+    "date_maj_technique": "2026-01-17T04:44:12Z",
+    "trace_id": "14b26928-9a1d-49dd-ad2b-5cc6b9e0b967",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2026-01-01T01:11:48Z",
+    "updated_at": "2026-01-01T02:46:48Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1606883,
+    "depassement_sla": true,
+    "score_confiance": 0.572,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-03T13:11:48Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-03T09:11:48Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-01T10:11:48Z"
+    }
+  ]
+}

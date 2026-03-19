@@ -1,0 +1,87 @@
+{
+  "_id": "294fb15b7eb14997b8e8e67533140d1b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05195",
+    "fac_key": "FAC-2025-05195--f98f484d6697",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-12T12:08:30Z",
+    "Montant_TTC": 2283.71,
+    "Montant_HT": 2076.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "021817921"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "928641804"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.85,
+      "prix_unitaire_ht": 955.28,
+      "montant_ligne_ht": 2076.1,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-12T12:08:58Z",
+    "date_maj_technique": "2025-08-18T07:19:44Z",
+    "trace_id": "3f5029e1-fb88-4e8a-a800-874d83f2ef33",
+    "correlation_id": "fc7e48df-d1cf-4f53-814f-44993ddf66ea"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2317909,
+    "depassement_sla": true,
+    "score_confiance": 0.749,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-15T06:08:30Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-14T22:08:30Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-12T15:08:30Z"
+    }
+  ],
+  "source": "SFTP"
+}

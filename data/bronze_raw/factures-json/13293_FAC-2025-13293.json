@@ -1,0 +1,191 @@
+{
+  "_id": "64184faa5c86455ead67c5b717795e8c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13293",
+    "fac_key": "FAC-2025-13293--b00739285ae1",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-08T22:41:08Z",
+    "Montant_TTC": 6177.42,
+    "Montant_HT": 5615.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "681046036"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "247960703"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-08T23:25:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 598
+      }
+    ],
+    "date_derniere_decision": "2025-04-08T23:25:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-12T10:11:52Z",
+      "date_enregistrement": "2025-04-12T10:11:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-08T23:36:08Z",
+        "date_fin": "2025-04-09T21:14:58Z",
+        "duree_traitement_sec": 77930,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-09T21:14:58Z",
+        "date_fin": "2025-04-10T17:43:17Z",
+        "duree_traitement_sec": 73699,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-10T17:43:17Z",
+        "date_fin": "2025-04-12T10:11:52Z",
+        "duree_traitement_sec": 145715,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-12T10:11:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-14T00:14:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.11,
+      "prix_unitaire_ht": 1286.93,
+      "montant_ligne_ht": 3121.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.44,
+      "prix_unitaire_ht": 116.82,
+      "montant_ligne_ht": 253.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 14.12,
+      "prix_unitaire_ht": 191.95,
+      "montant_ligne_ht": 936.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 11.21,
+      "prix_unitaire_ht": 596.23,
+      "montant_ligne_ht": 1305.09,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-08T22:41:14Z",
+    "date_maj_technique": "2025-04-18T03:43:51Z",
+    "trace_id": "d872bcdf-fa52-4ad8-9e85-0425c484a3a6",
+    "correlation_id": "9a311e20-581a-4dd3-8df9-179cdf6c250e"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-08T22:41:08Z",
+    "updated_at": "2025-04-14T03:30:08Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1853462,
+    "depassement_sla": false,
+    "score_confiance": 0.93,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-09T19:41:08Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-11T01:41:08Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-11T02:41:08Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-710",
+    "contrat_ref": "CTR-375821",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

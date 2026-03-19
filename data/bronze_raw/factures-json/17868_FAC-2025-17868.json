@@ -1,0 +1,146 @@
+{
+  "_id": "71608b359d0e4bf2a0fabf41b84aae0e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17868",
+    "fac_key": "FAC-2025-17868--c3ee99b34f66",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-11T22:23:07Z",
+    "Montant_TTC": 23211.82,
+    "Montant_HT": 23211.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "571187084"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "835332466"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-11T22:49:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 167
+      }
+    ],
+    "date_derniere_decision": "2025-10-11T22:49:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-13T04:05:28Z",
+      "date_enregistrement": "2025-10-13T04:05:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-11T23:03:07Z",
+        "date_fin": "2025-10-12T00:50:25Z",
+        "duree_traitement_sec": 6438,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-12T00:50:25Z",
+        "date_fin": "2025-10-13T04:05:28Z",
+        "duree_traitement_sec": 98103,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-13T04:05:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T12:29:39Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-10-11T22:23:07Z",
+    "updated_at": "2025-10-21T23:33:07Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6202.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 738480,
+      "checksum": "14f67978af2041ed9707abb3509d4333"
+    },
+    {
+      "nom_fichier": "piece_2_4502.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2235106,
+      "checksum": "c13edc59bc984e1fbb39739c48f3450a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1117129,
+    "depassement_sla": true,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-14T05:23:07Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-12T10:23:07Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-633",
+    "contrat_ref": "CTR-770241",
+    "commande_ref": "CMD-875474"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

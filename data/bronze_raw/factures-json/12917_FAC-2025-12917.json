@@ -1,0 +1,158 @@
+{
+  "_id": "b63719e9f20a4e3482e3053f983cd9d4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12917",
+    "fac_key": "FAC-2025-12917--46b25d9d1a01",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T03:43:06Z",
+    "Montant_TTC": 23186.76,
+    "Montant_HT": 19322.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "030273051"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T04:03:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 82
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T04:03:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-07T13:06:39Z",
+      "date_enregistrement": "2025-02-07T13:06:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T04:20:06Z",
+        "date_fin": "2025-02-04T21:46:44Z",
+        "duree_traitement_sec": 62798,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-04T21:46:44Z",
+        "date_fin": "2025-02-05T20:51:15Z",
+        "duree_traitement_sec": 83071,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-05T20:51:15Z",
+        "date_fin": "2025-02-07T13:06:39Z",
+        "duree_traitement_sec": 144924,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-07T13:06:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-08T06:31:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.31,
+      "prix_unitaire_ht": 4790.36,
+      "montant_ligne_ht": 8542.63,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 15.6,
+      "prix_unitaire_ht": 2435.82,
+      "montant_ligne_ht": 6675.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.64,
+      "prix_unitaire_ht": 1890.38,
+      "montant_ligne_ht": 4104.34,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-04T03:43:25Z",
+    "date_maj_technique": "2025-02-23T23:23:32Z",
+    "trace_id": "28c6c6ed-6bfa-41d6-a0ad-ecda738addda",
+    "correlation_id": "5849891b-cda0-4c80-a9f7-16cae889fb59"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9077.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1094769,
+      "checksum": "0abeb352b97341d4b3d11962a17804b7"
+    },
+    {
+      "nom_fichier": "piece_2_1818.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1846621,
+      "checksum": "53690e54b0ae4b3d80d10ff335aaf7ba"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2112279,
+    "depassement_sla": true,
+    "score_confiance": 0.827,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

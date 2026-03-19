@@ -1,0 +1,154 @@
+{
+  "_id": "23071f5f6feb4b579438121a56ed4e05",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04200",
+    "fac_key": "FAC-2025-04200--a735a2b17d12",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-06T09:19:10Z",
+    "Montant_TTC": 14889.28,
+    "Montant_HT": 12407.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "270375225"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "499433420"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-06T10:07:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 695
+      }
+    ],
+    "date_derniere_decision": "2025-10-06T10:07:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-09T08:51:38Z",
+      "date_enregistrement": "2025-10-09T08:51:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-06T10:36:10Z",
+        "date_fin": "2025-10-08T06:30:14Z",
+        "duree_traitement_sec": 158044,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-08T06:30:14Z",
+        "date_fin": "2025-10-08T21:14:33Z",
+        "duree_traitement_sec": 53059,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-08T21:14:33Z",
+        "date_fin": "2025-10-09T08:51:38Z",
+        "duree_traitement_sec": 41825,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-09T08:51:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-11T07:31:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.6,
+      "prix_unitaire_ht": 2750.7,
+      "montant_ligne_ht": 12407.73,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-06T09:19:36Z",
+    "date_maj_technique": "2025-10-25T05:36:27Z",
+    "trace_id": "002adab3-4620-45d9-b911-ae604b476e7e",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9574.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3880939,
+      "checksum": "e425baa01bf14d559d3dfc3e482a6e35"
+    },
+    {
+      "nom_fichier": "piece_2_5958.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1329904,
+      "checksum": "b5e4b08d225e449aa437d3db9abef3e2"
+    },
+    {
+      "nom_fichier": "piece_3_1371.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2080628,
+      "checksum": "9e8113aa38994922a40f23b415c36fe6"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 611124,
+    "depassement_sla": false,
+    "score_confiance": 0.944,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-09T06:19:10Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-07T07:19:10Z"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "_id": "262d22e4de354d0d9df98d6c581b873a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07324",
+    "fac_key": "FAC-2025-07324--0e13e434f4a6",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-02T07:46:26Z",
+    "Montant_TTC": 3516.35,
+    "Montant_HT": 2930.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "712880367"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "777964172"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-02T08:10:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 412
+      }
+    ],
+    "date_derniere_decision": "2025-12-02T08:10:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-03T19:05:42Z",
+      "date_enregistrement": "2025-12-03T19:05:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-02T08:32:26Z",
+        "date_fin": "2025-12-02T12:31:15Z",
+        "duree_traitement_sec": 14329,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-02T12:31:15Z",
+        "date_fin": "2025-12-03T19:05:42Z",
+        "duree_traitement_sec": 110067,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-03T19:05:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-05T04:08:19Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.89,
+      "prix_unitaire_ht": 14.14,
+      "montant_ligne_ht": 61.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.47,
+      "prix_unitaire_ht": 322.71,
+      "montant_ligne_ht": 1592.02,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.51,
+      "prix_unitaire_ht": 4.57,
+      "montant_ligne_ht": 11.86,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.87,
+      "prix_unitaire_ht": 299.9,
+      "montant_ligne_ht": 1265.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-02T07:46:39Z",
+    "date_maj_technique": "2025-12-04T03:05:45Z",
+    "trace_id": "3e43e628-dfd4-4f94-8e64-97be0e2783ec",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1550.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3914799,
+      "checksum": "8cceb0f64f3048ba8a4a61062748525c"
+    },
+    {
+      "nom_fichier": "piece_2_7144.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3533806,
+      "checksum": "41ed2a30c8cb4440ba48d028d68c6da4"
+    },
+    {
+      "nom_fichier": "piece_3_3072.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3806575,
+      "checksum": "878bdfd9ebac4ca68561b468a31e2dd9"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-02T08:46:26Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-04T18:46:26Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-05T03:46:26Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "PORTAIL"
+}

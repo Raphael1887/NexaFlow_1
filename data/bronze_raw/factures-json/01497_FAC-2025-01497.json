@@ -1,0 +1,112 @@
+{
+  "_id": "46491f17782742fba1752344e2ac0715",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01497",
+    "fac_key": "FAC-2025-01497--bd9f04adb8ee",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-01T23:35:53Z",
+    "Montant_TTC": 4126.06,
+    "Montant_HT": 3438.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "034985205"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-02T00:27:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-10-02T00:27:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-03T08:01:20Z",
+      "date_enregistrement": "2025-10-03T08:01:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-02T00:35:53Z",
+        "date_fin": "2025-10-02T13:07:33Z",
+        "duree_traitement_sec": 45100,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-02T13:07:33Z",
+        "date_fin": "2025-10-03T08:01:20Z",
+        "duree_traitement_sec": 68027,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-03T08:01:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-05T09:38:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-04T00:35:53Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-02T20:35:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-04T15:35:53Z"
+    }
+  ]
+}

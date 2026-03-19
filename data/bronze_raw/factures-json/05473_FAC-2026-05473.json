@@ -1,0 +1,150 @@
+{
+  "_id": "025e23bce2c641cfa44a055423f955bb",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-05473",
+    "fac_key": "FAC-2026-05473--17799b476daa",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-24T21:43:55Z",
+    "Montant_TTC": 3999.21,
+    "Montant_HT": 3790.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "917688260"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "438318611"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T22:29:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 302
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T22:29:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-29T09:27:33Z",
+      "date_enregistrement": "2026-01-29T09:27:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T22:42:55Z",
+        "date_fin": "2026-01-26T10:29:32Z",
+        "duree_traitement_sec": 128797,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T10:29:32Z",
+        "date_fin": "2026-01-27T17:17:37Z",
+        "duree_traitement_sec": 110885,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-27T17:17:37Z",
+        "date_fin": "2026-01-29T09:27:33Z",
+        "duree_traitement_sec": 144596,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-29T09:27:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-30T11:46:37Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.28,
+      "prix_unitaire_ht": 266.18,
+      "montant_ligne_ht": 877.4,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 267.98,
+      "montant_ligne_ht": 933.99,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.46,
+      "prix_unitaire_ht": 275.7,
+      "montant_ligne_ht": 1276.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 18.43,
+      "prix_unitaire_ht": 408.04,
+      "montant_ligne_ht": 702.78,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1418858,
+    "depassement_sla": false,
+    "score_confiance": 0.944,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-05473",
+    "invoiceDate": "2026-01-24T21:43:55Z",
+    "issuerName": "Omega Services"
+  }
+}

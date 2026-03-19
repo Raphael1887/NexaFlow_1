@@ -1,0 +1,113 @@
+{
+  "_id": "e5837bb1947b4b6db84d2fff39f0588b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11660",
+    "fac_key": "FAC-2025-11660--0674c85660a1",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-10T13:54:09Z",
+    "Montant_TTC": 15397.75,
+    "Montant_HT": 15397.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "219600798"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T14:35:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 760
+      },
+      {
+        "date_retour": "2025-10-10T16:06:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 12
+      },
+      {
+        "date_retour": "2025-10-10T17:25:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 772
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T17:25:09Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.86,
+      "prix_unitaire_ht": 3686.88,
+      "montant_ligne_ht": 9118.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.69,
+      "prix_unitaire_ht": 742.63,
+      "montant_ligne_ht": 2545.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.73,
+      "prix_unitaire_ht": 1453.83,
+      "montant_ligne_ht": 3733.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 626829,
+    "depassement_sla": true,
+    "score_confiance": 0.875,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-11T23:54:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T22:54:09Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T19:54:09Z"
+    }
+  ]
+}

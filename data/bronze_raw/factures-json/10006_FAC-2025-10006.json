@@ -1,0 +1,128 @@
+{
+  "_id": "c32e68c995664ba8b89dc1615ccbe337",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10006",
+    "fac_key": "FAC-2025-10006--a10ed48632ad",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T06:20:25Z",
+    "Montant_TTC": 10320.82,
+    "Montant_HT": 10320.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "725937050"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "927245941"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T06:40:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 601
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T06:40:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-17T10:31:26Z",
+      "date_enregistrement": "2025-02-17T10:31:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T06:55:25Z",
+        "date_fin": "2025-02-16T10:36:43Z",
+        "duree_traitement_sec": 99678,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-16T10:36:43Z",
+        "date_fin": "2025-02-17T10:31:26Z",
+        "duree_traitement_sec": 86083,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-17T10:31:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-18T03:26:15Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.18,
+      "prix_unitaire_ht": 1115.4,
+      "montant_ligne_ht": 1849.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.54,
+      "prix_unitaire_ht": 37.37,
+      "montant_ligne_ht": 139.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.64,
+      "prix_unitaire_ht": 7205.36,
+      "montant_ligne_ht": 8331.77,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

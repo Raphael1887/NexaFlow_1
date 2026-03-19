@@ -1,0 +1,109 @@
+{
+  "_id": "c45c11bce71342ed9730d5f1e7ef8d67",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-17435",
+    "fac_key": "FAC-2026-17435--7bc9e34d87bb",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-14T01:25:28Z",
+    "Montant_TTC": 26529.58,
+    "Montant_HT": 22107.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "913426117"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "250668615"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T02:24:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 403
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T02:24:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-16T19:06:22Z",
+      "date_enregistrement": "2026-02-16T19:06:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T02:40:28Z",
+        "date_fin": "2026-02-15T15:32:20Z",
+        "duree_traitement_sec": 132712,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-15T15:32:20Z",
+        "date_fin": "2026-02-16T19:06:22Z",
+        "duree_traitement_sec": 99242,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-16T19:06:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-18T07:07:22Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-15674"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.16,
+      "prix_unitaire_ht": 4477.96,
+      "montant_ligne_ht": 22107.98,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2026-02-14T01:25:28Z",
+    "updated_at": "2026-02-15T07:24:28Z",
+    "events_count": 14
+  }
+}

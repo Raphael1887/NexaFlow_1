@@ -1,0 +1,124 @@
+{
+  "_id": "f20dc240d6a44c4bacae6eca96f890eb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-05096",
+    "fac_key": "FAC-2026-05096--1da4c941a8d7",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-02T06:35:15Z",
+    "Montant_TTC": 26251.24,
+    "Montant_HT": 24882.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "104586824"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "230072372"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-02T07:30:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 537
+      },
+      {
+        "date_retour": "2026-03-02T07:32:15Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 547
+      },
+      {
+        "date_retour": "2026-03-02T08:40:15Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 225
+      }
+    ],
+    "date_derniere_decision": "2026-03-02T08:40:15Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-02T06:35:37Z",
+    "date_maj_technique": "2026-03-06T12:45:18Z",
+    "trace_id": "89d34782-88f1-4703-8c2b-88da19d4b151",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-03-02T06:35:15Z",
+    "updated_at": "2026-03-02T14:58:15Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-03T13:35:15Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-04T04:35:15Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-03T13:35:15Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-907",
+    "contrat_ref": "CTR-382904",
+    "commande_ref": "CMD-782794"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

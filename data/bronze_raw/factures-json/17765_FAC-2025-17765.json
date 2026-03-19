@@ -1,0 +1,137 @@
+{
+  "_id": "dcccd033b0a74a41bac9ff385333b588",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17765",
+    "fac_key": "FAC-2025-17765--757d2a6642e5",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-06T05:13:36Z",
+    "Montant_TTC": 2966.99,
+    "Montant_HT": 2812.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "327376050"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "749315528"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-06T06:04:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 674
+      }
+    ],
+    "date_derniere_decision": "2025-11-06T06:04:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-09T03:28:57Z",
+      "date_enregistrement": "2025-11-09T03:28:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-06T06:15:36Z",
+        "date_fin": "2025-11-07T07:34:24Z",
+        "duree_traitement_sec": 91128,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-07T07:34:24Z",
+        "date_fin": "2025-11-09T03:28:57Z",
+        "duree_traitement_sec": 158073,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-09T03:28:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-11T00:15:54Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 1137.6,
+      "montant_ligne_ht": 2812.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-06T05:13:39Z",
+    "date_maj_technique": "2025-11-22T15:46:17Z",
+    "trace_id": "4308d33e-b292-4934-bda5-2b3d81b9114b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-08T15:13:36Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-08T00:13:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

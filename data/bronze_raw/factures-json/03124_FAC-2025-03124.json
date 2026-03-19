@@ -1,0 +1,152 @@
+{
+  "_id": "f736073a262a4245afc972ae6406f8e9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03124",
+    "fac_key": "FAC-2025-03124--2095ca8fb406",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-22T06:40:45Z",
+    "Montant_TTC": 16811.24,
+    "Montant_HT": 15934.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "476741110"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "100687301"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-22T07:28:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 725
+      }
+    ],
+    "date_derniere_decision": "2025-05-22T07:28:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-24T09:59:07Z",
+      "date_enregistrement": "2025-05-24T09:59:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-22T07:40:45Z",
+        "date_fin": "2025-05-24T00:46:42Z",
+        "duree_traitement_sec": 147957,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-24T00:46:42Z",
+        "date_fin": "2025-05-24T09:59:07Z",
+        "duree_traitement_sec": 33145,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-24T09:59:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-26T16:20:20Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.05,
+      "prix_unitaire_ht": 10295.92,
+      "montant_ligne_ht": 15934.82,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-22T06:41:10Z",
+    "date_maj_technique": "2025-06-09T23:23:07Z",
+    "trace_id": "92d33fcf-694b-4d49-85eb-e671fbfc8d7b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5506.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3447300,
+      "checksum": "f62df516a4d348ca828084088460d80f"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1677468,
+    "depassement_sla": false,
+    "score_confiance": 0.504,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-22T20:40:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-23T18:40:45Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-23T07:40:45Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE"
+}

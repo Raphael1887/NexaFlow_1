@@ -1,0 +1,172 @@
+{
+  "_id": "3e03b81b9fa243e3a64d33929772bb39",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00692",
+    "fac_key": "FAC-2025-00692--228fd1ca1f2e",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-27T01:37:08Z",
+    "Montant_TTC": 11703.9,
+    "Montant_HT": 11703.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "635921723"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-27T01:58:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 555
+      }
+    ],
+    "date_derniere_decision": "2025-01-27T01:58:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-28T06:24:02Z",
+      "date_enregistrement": "2025-01-28T06:24:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-27T02:06:08Z",
+        "date_fin": "2025-01-27T10:08:41Z",
+        "duree_traitement_sec": 28953,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-27T10:08:41Z",
+        "date_fin": "2025-01-28T02:16:19Z",
+        "duree_traitement_sec": 58058,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-28T02:16:19Z",
+        "date_fin": "2025-01-28T06:24:02Z",
+        "duree_traitement_sec": 14863,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-28T06:24:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-28T15:12:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.86,
+      "prix_unitaire_ht": 1490.44,
+      "montant_ligne_ht": 5813.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.03,
+      "prix_unitaire_ht": 1085.59,
+      "montant_ligne_ht": 1596.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.43,
+      "prix_unitaire_ht": 230.66,
+      "montant_ligne_ht": 620.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 5.24,
+      "prix_unitaire_ht": 754.78,
+      "montant_ligne_ht": 1412.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 18.12,
+      "prix_unitaire_ht": 2067.91,
+      "montant_ligne_ht": 2259.78,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3968.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3523759,
+      "checksum": "adc34e9eea3e448f9f037f2d466f3cad"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 666586,
+    "depassement_sla": false,
+    "score_confiance": 0.674,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "source": "EMAIL"
+}

@@ -1,0 +1,112 @@
+{
+  "_id": "ff873c49ae634d41b196e05a1fee432a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15747",
+    "fac_key": "FAC-2025-15747--c0fc8b4ea134",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-22T04:58:47Z",
+    "Montant_TTC": 4370.55,
+    "Montant_HT": 4370.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "562896804"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "031905447"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-22T05:26:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 432
+      },
+      {
+        "date_retour": "2025-01-22T06:45:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 75
+      },
+      {
+        "date_retour": "2025-01-22T07:49:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 193
+      }
+    ],
+    "date_derniere_decision": "2025-01-22T07:49:47Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.69,
+      "prix_unitaire_ht": 515.31,
+      "montant_ligne_ht": 2132.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.13,
+      "prix_unitaire_ht": 100.48,
+      "montant_ligne_ht": 448.7,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.17,
+      "prix_unitaire_ht": 424.55,
+      "montant_ligne_ht": 1788.93,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-22T04:58:47Z",
+    "updated_at": "2025-01-31T11:17:47Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 412657,
+    "depassement_sla": true,
+    "score_confiance": 0.58,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-981",
+    "contrat_ref": "CTR-460536",
+    "commande_ref": "CMD-668704"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

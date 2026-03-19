@@ -1,0 +1,119 @@
+{
+  "_id": "f026e0507066406d9c687e159ba4ed05",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06216",
+    "fac_key": "FAC-2025-06216--f8d318f71127",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-20T14:58:29Z",
+    "Montant_TTC": 6752.71,
+    "Montant_HT": 5627.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "747642386"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "246698439"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-20T15:31:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 584
+      }
+    ],
+    "date_derniere_decision": "2025-08-20T15:31:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-22T05:16:35Z",
+      "date_enregistrement": "2025-08-22T05:16:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-20T15:57:29Z",
+        "date_fin": "2025-08-21T05:22:29Z",
+        "duree_traitement_sec": 48300,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-21T05:22:29Z",
+        "date_fin": "2025-08-22T05:16:35Z",
+        "duree_traitement_sec": 86046,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-22T05:16:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-23T16:13:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-72729"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.83,
+      "prix_unitaire_ht": 751.8,
+      "montant_ligne_ht": 2126.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 1386.12,
+      "montant_ligne_ht": 3500.57,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06216",
+    "invoiceDate": "2025-08-20T14:58:29Z",
+    "issuerName": "Hexa Retail"
+  }
+}

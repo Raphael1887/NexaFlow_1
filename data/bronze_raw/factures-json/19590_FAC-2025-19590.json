@@ -1,0 +1,185 @@
+{
+  "_id": "6322dea4a998460ebc1be65603b979b9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19590",
+    "fac_key": "FAC-2025-19590--5c5e95223321",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-19T14:33:17Z",
+    "Montant_TTC": 17712.33,
+    "Montant_HT": 16788.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "464193975"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "316747715"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-19T15:31:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 367
+      }
+    ],
+    "date_derniere_decision": "2025-09-19T15:31:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-22T20:28:31Z",
+      "date_enregistrement": "2025-09-22T20:28:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-19T15:52:17Z",
+        "date_fin": "2025-09-20T06:51:44Z",
+        "duree_traitement_sec": 53967,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T06:51:44Z",
+        "date_fin": "2025-09-21T11:03:23Z",
+        "duree_traitement_sec": 101499,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-21T11:03:23Z",
+        "date_fin": "2025-09-22T20:28:31Z",
+        "duree_traitement_sec": 120308,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-22T20:28:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-25T06:28:51Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.13,
+      "prix_unitaire_ht": 263.79,
+      "montant_ligne_ht": 1133.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.05,
+      "prix_unitaire_ht": 6505.42,
+      "montant_ligne_ht": 10853.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.46,
+      "prix_unitaire_ht": 272.46,
+      "montant_ligne_ht": 686.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.39,
+      "prix_unitaire_ht": 1619.6,
+      "montant_ligne_ht": 2243.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 13.43,
+      "prix_unitaire_ht": 181.22,
+      "montant_ligne_ht": 213.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 18.39,
+      "prix_unitaire_ht": 516.26,
+      "montant_ligne_ht": 1659.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-19T14:33:31Z",
+    "date_maj_technique": "2025-09-29T23:04:00Z",
+    "trace_id": "ef67a1bf-6dd1-41c5-b37c-b2e07c2460bb",
+    "correlation_id": "1843163a-e68b-4c14-b276-de39a6715169"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-19T14:33:17Z",
+    "updated_at": "2025-09-29T22:01:17Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 2071034,
+    "depassement_sla": true,
+    "score_confiance": 0.713,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

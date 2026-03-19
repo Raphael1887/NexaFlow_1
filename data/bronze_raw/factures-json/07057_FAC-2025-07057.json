@@ -1,0 +1,165 @@
+{
+  "_id": "b14ae64f33c74d03947a26dbb97ce1c4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07057",
+    "fac_key": "FAC-2025-07057--5d1793bb5d8f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-10T18:52:48Z",
+    "Montant_TTC": 15650.41,
+    "Montant_HT": 15650.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "894107478"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "259991509"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T19:37:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 348
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T19:37:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-15T00:07:29Z",
+      "date_enregistrement": "2025-12-15T00:07:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-10T20:03:48Z",
+        "date_fin": "2025-12-12T12:22:23Z",
+        "duree_traitement_sec": 145115,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-12T12:22:23Z",
+        "date_fin": "2025-12-14T01:19:01Z",
+        "duree_traitement_sec": 132998,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-14T01:19:01Z",
+        "date_fin": "2025-12-15T00:07:29Z",
+        "duree_traitement_sec": 82108,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-15T00:07:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-15T14:26:42Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.83,
+      "prix_unitaire_ht": 2505.23,
+      "montant_ligne_ht": 7653.27,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.44,
+      "prix_unitaire_ht": 4095.03,
+      "montant_ligne_ht": 7997.14,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-10T18:53:02Z",
+    "date_maj_technique": "2025-12-15T06:42:13Z",
+    "trace_id": "673ce264-e481-48c1-8e15-e932b9049f32",
+    "correlation_id": "d0c9e7f8-cc11-42fe-b488-8122bf2b2f97"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-12-10T18:52:48Z",
+    "updated_at": "2025-12-17T23:38:48Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1013425,
+    "depassement_sla": false,
+    "score_confiance": 0.951,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-11T23:52:48Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-11T16:52:48Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-12T04:52:48Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "aea0184e1d9e451a80e3386c7f211fc5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09466",
+    "fac_key": "FAC-2025-09466--7fc9f1e843be",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-27T08:44:24Z",
+    "Montant_TTC": 17838.15,
+    "Montant_HT": 16908.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "300695833"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "638367346"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-27T08:56:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 307
+      }
+    ],
+    "date_derniere_decision": "2025-08-27T08:56:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-28T08:11:02Z",
+      "date_enregistrement": "2025-08-28T08:11:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-27T09:23:24Z",
+        "date_fin": "2025-08-27T19:50:55Z",
+        "duree_traitement_sec": 37651,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-27T19:50:55Z",
+        "date_fin": "2025-08-28T08:11:02Z",
+        "duree_traitement_sec": 44407,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-28T08:11:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-30T13:00:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.46,
+      "prix_unitaire_ht": 362.68,
+      "montant_ligne_ht": 1325.45,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.82,
+      "prix_unitaire_ht": 5994.93,
+      "montant_ligne_ht": 7152.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 12.57,
+      "prix_unitaire_ht": 2008.47,
+      "montant_ligne_ht": 8430.41,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-27T08:44:43Z",
+    "date_maj_technique": "2025-09-03T12:52:35Z",
+    "trace_id": "71cf47ce-d6e4-44ef-bfc8-c0be8565ce09",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-08-27T08:44:24Z",
+    "updated_at": "2025-09-03T18:39:24Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1672120,
+    "depassement_sla": true,
+    "score_confiance": 0.974,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

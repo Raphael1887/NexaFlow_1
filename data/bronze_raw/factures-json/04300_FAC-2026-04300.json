@@ -1,0 +1,158 @@
+{
+  "_id": "f3436e82817343198c9bb3c8d1b09e22",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-04300",
+    "fac_key": "FAC-2026-04300--ce43787622aa",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-20T23:15:52Z",
+    "Montant_TTC": 1434.89,
+    "Montant_HT": 1360.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "408640207"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-21T00:07:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 441
+      }
+    ],
+    "date_derniere_decision": "2026-02-21T00:07:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-22T23:11:02Z",
+      "date_enregistrement": "2026-02-22T23:11:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-21T00:32:52Z",
+        "date_fin": "2026-02-22T03:08:22Z",
+        "duree_traitement_sec": 95730,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-22T03:08:22Z",
+        "date_fin": "2026-02-22T16:20:43Z",
+        "duree_traitement_sec": 47541,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-22T16:20:43Z",
+        "date_fin": "2026-02-22T23:11:02Z",
+        "duree_traitement_sec": 24619,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-22T23:11:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-23T23:46:21Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.19,
+      "prix_unitaire_ht": 162.23,
+      "montant_ligne_ht": 701.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.29,
+      "prix_unitaire_ht": 311.53,
+      "montant_ligne_ht": 658.71,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-20T23:16:06Z",
+    "date_maj_technique": "2026-03-05T01:42:19Z",
+    "trace_id": "77d6559e-0e08-4397-b7ec-ce3ac1f04c59",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-20T23:15:52Z",
+    "updated_at": "2026-02-27T00:08:52Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 936308,
+    "depassement_sla": false,
+    "score_confiance": 0.9,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-23T14:15:52Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-22T15:15:52Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-04300",
+    "invoiceDate": "2026-02-20T23:15:52Z",
+    "issuerName": "Nova Groupe"
+  }
+}

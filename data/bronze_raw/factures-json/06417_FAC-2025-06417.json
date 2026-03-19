@@ -1,0 +1,117 @@
+{
+  "_id": "9fca2d1e39494798a033fedd29ca0b52",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06417",
+    "fac_key": "FAC-2025-06417--ac046290d792",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-16T09:08:52Z",
+    "Montant_TTC": 5798.21,
+    "Montant_HT": 5495.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "303487007"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "790936976"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-16T09:27:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 783
+      }
+    ],
+    "date_derniere_decision": "2025-05-16T09:27:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T08:33:00Z",
+      "date_enregistrement": "2025-05-18T08:33:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-16T09:38:52Z",
+        "date_fin": "2025-05-17T04:52:40Z",
+        "duree_traitement_sec": 69228,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-17T04:52:40Z",
+        "date_fin": "2025-05-18T00:30:25Z",
+        "duree_traitement_sec": 70665,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-18T00:30:25Z",
+        "date_fin": "2025-05-18T08:33:00Z",
+        "duree_traitement_sec": 28955,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T08:33:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-20T04:39:50Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.71,
+      "prix_unitaire_ht": 2474.61,
+      "montant_ligne_ht": 5495.93,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-16T09:08:52Z",
+    "updated_at": "2025-05-26T12:30:52Z",
+    "events_count": 14
+  }
+}

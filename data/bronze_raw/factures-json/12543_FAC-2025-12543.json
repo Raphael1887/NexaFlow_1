@@ -1,0 +1,166 @@
+{
+  "_id": "87dfe526e55347c093b39eb727edb71f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12543",
+    "fac_key": "FAC-2025-12543--f59c8f9dae93",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-13T10:25:14Z",
+    "Montant_TTC": 5291.09,
+    "Montant_HT": 5291.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "314112995"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-13T10:46:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 442
+      }
+    ],
+    "date_derniere_decision": "2025-07-13T10:46:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-15T05:53:13Z",
+      "date_enregistrement": "2025-07-15T05:53:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-13T11:12:14Z",
+        "date_fin": "2025-07-14T08:10:27Z",
+        "duree_traitement_sec": 75493,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-14T08:10:27Z",
+        "date_fin": "2025-07-14T15:59:43Z",
+        "duree_traitement_sec": 28156,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T15:59:43Z",
+        "date_fin": "2025-07-15T05:53:13Z",
+        "duree_traitement_sec": 50010,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-15T05:53:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T04:55:29Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.45,
+      "prix_unitaire_ht": 4133.91,
+      "montant_ligne_ht": 5291.09,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-13T10:25:31Z",
+    "date_maj_technique": "2025-07-21T09:25:11Z",
+    "trace_id": "e6b2430e-a3d9-4b07-96cb-889ba83d153c",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4767.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 816627,
+      "checksum": "8deea988faee4ffcae48c55829302a02"
+    },
+    {
+      "nom_fichier": "piece_2_7106.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 647261,
+      "checksum": "ebef446f5e5242ed9032f0cc692532b7"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 802527,
+    "depassement_sla": true,
+    "score_confiance": 0.619,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-14T03:25:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-15T14:25:14Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-16T04:25:14Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-449",
+    "contrat_ref": "CTR-654638",
+    "commande_ref": "CMD-151187"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

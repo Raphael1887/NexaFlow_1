@@ -1,0 +1,134 @@
+{
+  "_id": "c3e4bbef57224ad4ab7347e5b00c1dee",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10831",
+    "fac_key": "FAC-2025-10831--0e4480770a5e",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-29T14:26:49Z",
+    "Montant_TTC": 12381.62,
+    "Montant_HT": 11736.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "010260796"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-29T15:10:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 893
+      }
+    ],
+    "date_derniere_decision": "2025-11-29T15:10:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-01T00:33:13Z",
+      "date_enregistrement": "2025-12-01T00:33:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-29T15:16:49Z",
+        "date_fin": "2025-11-30T20:54:43Z",
+        "duree_traitement_sec": 106674,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-30T20:54:43Z",
+        "date_fin": "2025-11-30T22:04:52Z",
+        "duree_traitement_sec": 4209,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-30T22:04:52Z",
+        "date_fin": "2025-12-01T00:33:13Z",
+        "duree_traitement_sec": 8901,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-01T00:33:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-03T07:18:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.46,
+      "prix_unitaire_ht": 6976.75,
+      "montant_ligne_ht": 11736.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-29T14:26:49Z",
+    "updated_at": "2025-12-03T19:09:49Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 933528,
+    "depassement_sla": true,
+    "score_confiance": 0.504,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

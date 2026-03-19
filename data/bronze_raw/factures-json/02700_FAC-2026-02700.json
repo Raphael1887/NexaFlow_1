@@ -1,0 +1,167 @@
+{
+  "_id": "1fe1cc1008654a6c953d2f9b5d12cddd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02700",
+    "fac_key": "FAC-2026-02700--548afd4d8a47",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-01T03:55:16Z",
+    "Montant_TTC": 16291.65,
+    "Montant_HT": 16291.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "639123283"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-01T04:06:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 229
+      }
+    ],
+    "date_derniere_decision": "2026-02-01T04:06:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-01T22:42:19Z",
+      "date_enregistrement": "2026-02-01T22:42:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-01T04:22:16Z",
+        "date_fin": "2026-02-01T05:35:28Z",
+        "duree_traitement_sec": 4392,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-01T05:35:28Z",
+        "date_fin": "2026-02-01T22:42:19Z",
+        "duree_traitement_sec": 61611,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-01T22:42:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-03T19:00:59Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-50524"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 1.19,
+      "prix_unitaire_ht": 2112.46,
+      "montant_ligne_ht": 9214.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 7.8,
+      "prix_unitaire_ht": 666.18,
+      "montant_ligne_ht": 3048.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 2.7,
+      "prix_unitaire_ht": 2671.7,
+      "montant_ligne_ht": 4028.24,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-01T03:55:44Z",
+    "date_maj_technique": "2026-02-21T01:54:36Z",
+    "trace_id": "10cc828b-21f2-4600-b8b5-d1eb97be04fd",
+    "correlation_id": "14653526-4d54-4281-921c-11a2366013a7"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6689.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3949750,
+      "checksum": "7036ecf56dff4a06a31aec2e475757db"
+    },
+    {
+      "nom_fichier": "piece_2_6243.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1919948,
+      "checksum": "d137de660afd4a6784656b645330f2fe"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-02T19:55:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-03T06:55:16Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

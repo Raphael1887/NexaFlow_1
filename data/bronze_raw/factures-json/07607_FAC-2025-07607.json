@@ -1,0 +1,177 @@
+{
+  "_id": "02c6850dce5747b6abb57f80b648f04e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07607",
+    "fac_key": "FAC-2025-07607--320881636965",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-23T02:36:55Z",
+    "Montant_TTC": 12525.86,
+    "Montant_HT": 10438.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "092706392"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "633693309"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-23T03:15:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 231
+      }
+    ],
+    "date_derniere_decision": "2025-07-23T03:15:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-24T23:38:21Z",
+      "date_enregistrement": "2025-07-24T23:38:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-23T03:24:55Z",
+        "date_fin": "2025-07-24T16:05:50Z",
+        "duree_traitement_sec": 132055,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-24T16:05:50Z",
+        "date_fin": "2025-07-24T23:38:21Z",
+        "duree_traitement_sec": 27151,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-24T23:38:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-26T23:29:43Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.64,
+      "prix_unitaire_ht": 2438.34,
+      "montant_ligne_ht": 6700.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 8.34,
+      "prix_unitaire_ht": 60.38,
+      "montant_ligne_ht": 277.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 1.11,
+      "prix_unitaire_ht": 46.42,
+      "montant_ligne_ht": 112.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.38,
+      "prix_unitaire_ht": 890.68,
+      "montant_ligne_ht": 3347.83,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-23T02:37:17Z",
+    "date_maj_technique": "2025-08-11T11:55:18Z",
+    "trace_id": "3aaed827-4d91-4749-8f3e-3c6bc236a75d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-07-23T02:36:55Z",
+    "updated_at": "2025-08-01T04:11:55Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 1290242,
+    "depassement_sla": true,
+    "score_confiance": 0.689,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-23T18:36:55Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-23T23:36:55Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-23T04:36:55Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "source": "GED",
+  "fac_id": "FAC-2025-07607"
+}

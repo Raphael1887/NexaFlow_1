@@ -1,0 +1,155 @@
+{
+  "_id": "49dce6aabfac4779984ed0f4d837b6d2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07397",
+    "fac_key": "FAC-2025-07397--8cbc80fc59b6",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-31T14:52:07Z",
+    "Montant_TTC": 20839.75,
+    "Montant_HT": 17366.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "000265578"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "380388878"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-31T15:45:07Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 145
+      },
+      {
+        "date_retour": "2025-01-31T17:05:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 329
+      }
+    ],
+    "date_derniere_decision": "2025-01-31T17:05:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T04:41:54Z",
+      "date_enregistrement": "2025-02-02T04:41:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-31T17:31:07Z",
+        "date_fin": "2025-01-31T23:12:37Z",
+        "duree_traitement_sec": 20490,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-31T23:12:37Z",
+        "date_fin": "2025-02-01T18:54:32Z",
+        "duree_traitement_sec": 70915,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-01T18:54:32Z",
+        "date_fin": "2025-02-02T04:41:54Z",
+        "duree_traitement_sec": 35242,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T04:41:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-03T12:44:16Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.35,
+      "prix_unitaire_ht": 8568.62,
+      "montant_ligne_ht": 10533.26,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.23,
+      "prix_unitaire_ht": 390.5,
+      "montant_ligne_ht": 1299.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.44,
+      "prix_unitaire_ht": 4234.39,
+      "montant_ligne_ht": 5533.74,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-102",
+    "contrat_ref": "CTR-273213",
+    "commande_ref": "CMD-800752"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "d0d8dadaab7044f99feb0ff03ea1859f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06258",
+    "fac_key": "FAC-2025-06258--e2d775e70ce8",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-24T16:25:39Z",
+    "Montant_TTC": 26669.11,
+    "Montant_HT": 22224.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "544203212"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-24T16:32:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 714
+      }
+    ],
+    "date_derniere_decision": "2025-02-24T16:32:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-25T08:25:34Z",
+      "date_enregistrement": "2025-02-25T08:25:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-24T16:50:39Z",
+        "date_fin": "2025-02-24T23:28:34Z",
+        "duree_traitement_sec": 23875,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-24T23:28:34Z",
+        "date_fin": "2025-02-25T06:35:29Z",
+        "duree_traitement_sec": 25615,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-25T06:35:29Z",
+        "date_fin": "2025-02-25T08:25:34Z",
+        "duree_traitement_sec": 6605,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-25T08:25:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-26T11:11:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.87,
+      "prix_unitaire_ht": 3679.67,
+      "montant_ligne_ht": 15160.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.85,
+      "prix_unitaire_ht": 1260.33,
+      "montant_ligne_ht": 4782.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.17,
+      "prix_unitaire_ht": 146.34,
+      "montant_ligne_ht": 647.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 12.09,
+      "prix_unitaire_ht": 412.92,
+      "montant_ligne_ht": 861.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 19.01,
+      "prix_unitaire_ht": 224.29,
+      "montant_ligne_ht": 772.73,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-24T16:25:56Z",
+    "date_maj_technique": "2025-03-13T14:15:59Z",
+    "trace_id": "04ea6381-fd88-43b6-981b-41619037d2aa",
+    "correlation_id": "1a51a98d-9f9d-4194-8e92-ce11215e2d3c"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2486722,
+    "depassement_sla": true,
+    "score_confiance": 0.522,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-26T21:25:39Z"
+    }
+  ]
+}

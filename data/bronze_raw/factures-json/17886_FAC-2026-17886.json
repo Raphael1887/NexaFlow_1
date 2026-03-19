@@ -1,0 +1,91 @@
+{
+  "_id": "7ba3e079ddcc48239c8992cc042d8345",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-17886",
+    "fac_key": "FAC-2026-17886--e8fd96f2b2b2",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-21T16:01:39Z",
+    "Montant_TTC": 12071.83,
+    "Montant_HT": 10059.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "253227974"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "968968837"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.93,
+      "prix_unitaire_ht": 2387.93,
+      "montant_ligne_ht": 10059.86,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-21T16:01:39Z",
+    "updated_at": "2026-03-03T19:36:39Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1160085,
+    "depassement_sla": true,
+    "score_confiance": 0.652,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-22T23:01:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-24T00:01:39Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-22T21:01:39Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-17886",
+    "invoiceDate": "2026-02-21T16:01:39Z",
+    "issuerName": "Nova Retail"
+  }
+}

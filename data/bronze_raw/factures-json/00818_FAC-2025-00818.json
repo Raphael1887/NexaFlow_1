@@ -1,0 +1,150 @@
+{
+  "_id": "6aa152e8286c489f964bbd993a7de59d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00818",
+    "fac_key": "FAC-2025-00818--b7c01b56b90d",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-14T01:44:49Z",
+    "Montant_TTC": 11007.35,
+    "Montant_HT": 11007.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "388257843"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-14T02:38:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 702
+      }
+    ],
+    "date_derniere_decision": "2025-08-14T02:38:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-17T20:07:59Z",
+      "date_enregistrement": "2025-08-17T20:08:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-14T03:06:49Z",
+        "date_fin": "2025-08-16T01:54:52Z",
+        "duree_traitement_sec": 168483,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-16T01:54:52Z",
+        "date_fin": "2025-08-16T09:42:54Z",
+        "duree_traitement_sec": 28082,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-16T09:42:54Z",
+        "date_fin": "2025-08-17T20:07:59Z",
+        "duree_traitement_sec": 123905,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-17T20:07:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-20T02:02:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.98,
+      "prix_unitaire_ht": 4050.77,
+      "montant_ligne_ht": 11007.35,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-14T01:45:05Z",
+    "date_maj_technique": "2025-09-03T18:36:05Z",
+    "trace_id": "508bfd2d-9a08-4f0e-ac7f-66bf276a0993",
+    "correlation_id": "483a5b37-2f2b-4596-ad59-935e6f84ef2d"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2043433,
+    "depassement_sla": true,
+    "score_confiance": 0.894,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-996",
+    "contrat_ref": "CTR-166325",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

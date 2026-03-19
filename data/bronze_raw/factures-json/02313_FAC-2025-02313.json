@@ -1,0 +1,86 @@
+{
+  "_id": "ec59ef2dac434541958af9a37f1abe34",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02313",
+    "fac_key": "FAC-2025-02313--6266fd175592",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-03T11:29:13Z",
+    "Montant_TTC": 9963.7,
+    "Montant_HT": 9057.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "685102158"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "138691478"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-03T12:07:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 238
+      },
+      {
+        "date_retour": "2025-06-03T14:04:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 876
+      },
+      {
+        "date_retour": "2025-06-03T14:58:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 611
+      }
+    ],
+    "date_derniere_decision": "2025-06-03T14:58:13Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.28,
+      "prix_unitaire_ht": 6975.27,
+      "montant_ligne_ht": 9057.91,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-03T11:29:13Z",
+    "updated_at": "2025-06-07T11:57:13Z",
+    "events_count": 15
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02313",
+    "invoiceDate": "2025-06-03T11:29:13Z",
+    "issuerName": "Atlas Énergie"
+  }
+}

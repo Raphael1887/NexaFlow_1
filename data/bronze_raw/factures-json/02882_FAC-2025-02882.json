@@ -1,0 +1,126 @@
+{
+  "_id": "38e67824cfc64b0492d84f38ed835666",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02882",
+    "fac_key": "FAC-2025-02882--0b591cc0422a",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-11T14:18:52Z",
+    "Montant_TTC": 1160.12,
+    "Montant_HT": 1054.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "364601188"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-11T15:04:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 186
+      }
+    ],
+    "date_derniere_decision": "2025-09-11T15:04:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-13T15:25:44Z",
+      "date_enregistrement": "2025-09-13T15:25:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-11T15:09:52Z",
+        "date_fin": "2025-09-11T18:41:05Z",
+        "duree_traitement_sec": 12673,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-11T18:41:05Z",
+        "date_fin": "2025-09-13T15:25:44Z",
+        "duree_traitement_sec": 161079,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-13T15:25:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-15T00:21:04Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-08384"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1152.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2208845,
+      "checksum": "357857c8cd214c40a83bca3cdc7e651d"
+    },
+    {
+      "nom_fichier": "piece_2_6865.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2322950,
+      "checksum": "4cedcb0b5bed4d68be346e62bcf55683"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-13T03:18:52Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-518",
+    "contrat_ref": "CTR-827015",
+    "commande_ref": "CMD-593369"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

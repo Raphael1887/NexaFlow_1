@@ -1,0 +1,142 @@
+{
+  "_id": "36330dbe0d954dfbb021044ba55e8bd0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13678",
+    "fac_key": "FAC-2025-13678--d98cb0c68060",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-09T23:04:16Z",
+    "Montant_TTC": 2303.59,
+    "Montant_HT": 1919.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "346209537"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "572308009"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T23:58:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 363
+      },
+      {
+        "date_retour": "2025-01-10T02:15:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 96
+      },
+      {
+        "date_retour": "2025-01-10T03:30:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 316
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T03:30:16Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.97,
+      "prix_unitaire_ht": 304.28,
+      "montant_ligne_ht": 745.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.17,
+      "prix_unitaire_ht": 272.64,
+      "montant_ligne_ht": 727.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.72,
+      "prix_unitaire_ht": 43.27,
+      "montant_ligne_ht": 113.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 19.13,
+      "prix_unitaire_ht": 97.44,
+      "montant_ligne_ht": 170.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 14.1,
+      "prix_unitaire_ht": 54.1,
+      "montant_ligne_ht": 100.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 6.23,
+      "prix_unitaire_ht": 18.77,
+      "montant_ligne_ht": 61.99,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-09T23:04:16Z",
+    "updated_at": "2025-01-18T00:09:16Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 554411,
+    "depassement_sla": false,
+    "score_confiance": 0.521,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-11T08:04:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-12T21:04:16Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

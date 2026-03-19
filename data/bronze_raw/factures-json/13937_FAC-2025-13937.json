@@ -1,0 +1,153 @@
+{
+  "_id": "41c7d5374c7d472998701db65d012532",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13937",
+    "fac_key": "FAC-2025-13937--bc8b634c45f2",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-04T03:35:08Z",
+    "Montant_TTC": 9792.56,
+    "Montant_HT": 8160.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "537890163"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "635074027"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-04T04:11:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 524
+      }
+    ],
+    "date_derniere_decision": "2025-12-04T04:11:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-07T07:53:33Z",
+      "date_enregistrement": "2025-12-07T07:53:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-04T04:30:08Z",
+        "date_fin": "2025-12-05T11:59:45Z",
+        "duree_traitement_sec": 113377,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-05T11:59:45Z",
+        "date_fin": "2025-12-06T00:24:51Z",
+        "duree_traitement_sec": 44706,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-06T00:24:51Z",
+        "date_fin": "2025-12-07T07:53:33Z",
+        "duree_traitement_sec": 113322,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-07T07:53:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-08T23:43:51Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.24,
+      "prix_unitaire_ht": 2697.77,
+      "montant_ligne_ht": 8160.47,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-04T03:35:22Z",
+    "date_maj_technique": "2025-12-09T17:41:51Z",
+    "trace_id": "14a26f08-b917-4bef-b623-170956603f5e",
+    "correlation_id": "bcf05856-8d23-45ed-9d8d-a971db7d5626"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-04T19:35:08Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-04T08:35:08Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-05T12:35:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-13937"
+}

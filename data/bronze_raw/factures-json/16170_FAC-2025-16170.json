@@ -1,0 +1,200 @@
+{
+  "_id": "44fd927da79a4bc6965c9aef787d714d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16170",
+    "fac_key": "FAC-2025-16170--6f30b9007095",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-16T05:58:36Z",
+    "Montant_TTC": 8865.73,
+    "Montant_HT": 7388.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "491576183"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "677081914"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-16T06:17:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 798
+      }
+    ],
+    "date_derniere_decision": "2025-06-16T06:17:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-19T21:17:19Z",
+      "date_enregistrement": "2025-06-19T21:17:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-16T06:23:36Z",
+        "date_fin": "2025-06-18T03:18:27Z",
+        "duree_traitement_sec": 161691,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T03:18:27Z",
+        "date_fin": "2025-06-19T21:17:19Z",
+        "duree_traitement_sec": 151132,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-19T21:17:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-22T00:33:13Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.13,
+      "prix_unitaire_ht": 2321.19,
+      "montant_ligne_ht": 2889.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 9.78,
+      "prix_unitaire_ht": 2141.65,
+      "montant_ligne_ht": 3006.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 17.71,
+      "prix_unitaire_ht": 320.22,
+      "montant_ligne_ht": 767.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 17.92,
+      "prix_unitaire_ht": 569.55,
+      "montant_ligne_ht": 724.06,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-16T05:58:40Z",
+    "date_maj_technique": "2025-07-06T21:07:55Z",
+    "trace_id": "e7397123-4fb5-4231-8f3a-94bdca7b1041",
+    "correlation_id": "75635de1-889a-4027-80cb-b469fe51c134"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-06-16T05:58:36Z",
+    "updated_at": "2025-06-19T11:08:36Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8524.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2198530,
+      "checksum": "98e17e9a89b1464282e163920d1c1613"
+    },
+    {
+      "nom_fichier": "piece_2_4448.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3054692,
+      "checksum": "563971246c6349ae9070a21c645c1f97"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-17T16:58:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-19T02:58:36Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-19T03:58:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-652",
+    "contrat_ref": "CTR-468229",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

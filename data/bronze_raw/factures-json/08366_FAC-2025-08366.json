@@ -1,0 +1,160 @@
+{
+  "_id": "58cdea8a619344ea871f467d0d18fb43",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08366",
+    "fac_key": "FAC-2025-08366--38cf63752cef",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-15T16:16:39Z",
+    "Montant_TTC": 24264.48,
+    "Montant_HT": 22999.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "293335561"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "292057552"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-15T17:09:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 829
+      }
+    ],
+    "date_derniere_decision": "2025-07-15T17:09:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-18T20:23:10Z",
+      "date_enregistrement": "2025-07-18T20:23:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-15T17:18:39Z",
+        "date_fin": "2025-07-17T02:09:55Z",
+        "duree_traitement_sec": 118276,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-17T02:09:55Z",
+        "date_fin": "2025-07-18T05:34:59Z",
+        "duree_traitement_sec": 98704,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-18T05:34:59Z",
+        "date_fin": "2025-07-18T20:23:10Z",
+        "duree_traitement_sec": 53291,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-18T20:23:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-19T08:36:31Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.59,
+      "prix_unitaire_ht": 4638.74,
+      "montant_ligne_ht": 11888.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 16.42,
+      "prix_unitaire_ht": 6703.33,
+      "montant_ligne_ht": 11110.76,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-15T16:16:56Z",
+    "date_maj_technique": "2025-07-31T04:26:37Z",
+    "trace_id": "93639f7d-7f4b-4eca-8b10-f5eed816d86c",
+    "correlation_id": "91bb1eca-394d-4f73-9c2d-3d27788c76a6"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6064.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1952921,
+      "checksum": "66d9bfb13c134a2daac43e8b166e1248"
+    },
+    {
+      "nom_fichier": "piece_2_4276.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 442656,
+      "checksum": "ae76129ecfdb489bae26590377ecd544"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1354761,
+    "depassement_sla": false,
+    "score_confiance": 0.933,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

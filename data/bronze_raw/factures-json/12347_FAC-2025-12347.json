@@ -1,0 +1,159 @@
+{
+  "_id": "9e325dd256dd4eb18c9e8e6da24ee39f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12347",
+    "fac_key": "FAC-2025-12347--5c0c805f5ff8",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-29T07:50:03Z",
+    "Montant_TTC": 4222.93,
+    "Montant_HT": 3839.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "937951760"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "166877324"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T08:24:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 425
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T08:24:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-31T17:26:34Z",
+      "date_enregistrement": "2025-07-31T17:26:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T08:33:03Z",
+        "date_fin": "2025-07-29T15:39:41Z",
+        "duree_traitement_sec": 25598,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T15:39:41Z",
+        "date_fin": "2025-07-29T21:49:50Z",
+        "duree_traitement_sec": 22209,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-29T21:49:50Z",
+        "date_fin": "2025-07-31T17:26:34Z",
+        "duree_traitement_sec": 157004,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-31T17:26:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-02T06:24:56Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.9,
+      "prix_unitaire_ht": 603.61,
+      "montant_ligne_ht": 2406.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.61,
+      "prix_unitaire_ht": 75.31,
+      "montant_ligne_ht": 256.36,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 14.22,
+      "prix_unitaire_ht": 105.13,
+      "montant_ligne_ht": 524.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 19.42,
+      "prix_unitaire_ht": 413.49,
+      "montant_ligne_ht": 651.98,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-29T07:50:23Z",
+    "date_maj_technique": "2025-08-02T08:02:16Z",
+    "trace_id": "807858d5-8472-4bfe-9d23-688b67fd816d",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-29T07:50:03Z",
+    "updated_at": "2025-08-02T17:01:03Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-30T04:50:03Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-31T04:50:03Z"
+    }
+  ],
+  "source": "GED"
+}

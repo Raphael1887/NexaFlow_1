@@ -1,0 +1,158 @@
+{
+  "_id": "1cce533cc83c4a738535c2496bc0622a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01996",
+    "fac_key": "FAC-2025-01996--bf4e1d8b7bc8",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-16T09:42:49Z",
+    "Montant_TTC": 912.48,
+    "Montant_HT": 760.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "392692852"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "121400097"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T10:05:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 86
+      },
+      {
+        "date_retour": "2025-03-16T10:17:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 517
+      },
+      {
+        "date_retour": "2025-03-16T11:58:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T11:58:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-19T12:49:48Z",
+      "date_enregistrement": "2025-03-19T12:49:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T12:27:49Z",
+        "date_fin": "2025-03-16T18:23:59Z",
+        "duree_traitement_sec": 21370,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-16T18:23:59Z",
+        "date_fin": "2025-03-17T20:11:55Z",
+        "duree_traitement_sec": 92876,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-17T20:11:55Z",
+        "date_fin": "2025-03-19T12:49:48Z",
+        "duree_traitement_sec": 146273,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-19T12:49:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-20T22:09:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.42,
+      "prix_unitaire_ht": 306.4,
+      "montant_ligne_ht": 760.4,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-16T09:43:18Z",
+    "date_maj_technique": "2025-03-29T19:05:59Z",
+    "trace_id": "d63db65f-9b4c-4626-a91c-38643feb1952",
+    "correlation_id": "2054e481-4431-425a-823d-d78711868c19"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-16T09:42:49Z",
+    "updated_at": "2025-03-18T14:00:49Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9446.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 127997,
+      "checksum": "298cd3dbad2845dfa801a563b9e9ccd3"
+    },
+    {
+      "nom_fichier": "piece_2_7658.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2866174,
+      "checksum": "ec70b96e868d458d93d7e7f1b15dd06d"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

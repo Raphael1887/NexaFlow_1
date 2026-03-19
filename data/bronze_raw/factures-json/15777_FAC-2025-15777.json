@@ -1,0 +1,94 @@
+{
+  "_id": "bbfe9cd47b9e453893613a3e696877ad",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15777",
+    "fac_key": "FAC-2025-15777--c87f470959f4",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-11T18:20:21Z",
+    "Montant_TTC": 7212.31,
+    "Montant_HT": 6010.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "957108340"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "982796391"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-11T19:16:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 786
+      },
+      {
+        "date_retour": "2025-02-11T19:27:21Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 130
+      },
+      {
+        "date_retour": "2025-02-11T20:39:21Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 339
+      }
+    ],
+    "date_derniere_decision": "2025-02-11T20:39:21Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.07,
+      "prix_unitaire_ht": 200.55,
+      "montant_ligne_ht": 946.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 6.76,
+      "prix_unitaire_ht": 1107.13,
+      "montant_ligne_ht": 1770.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.06,
+      "prix_unitaire_ht": 2268.42,
+      "montant_ligne_ht": 2291.77,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 17.48,
+      "prix_unitaire_ht": 386.29,
+      "montant_ligne_ht": 1001.24,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  }
+}

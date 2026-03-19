@@ -1,0 +1,156 @@
+{
+  "_id": "208380a931a845519ed48197ee02fe35",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11472",
+    "fac_key": "FAC-2025-11472--f47cd8e34be7",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-01T06:42:53Z",
+    "Montant_TTC": 21320.5,
+    "Montant_HT": 21320.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "280077199"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-01T06:51:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 17
+      }
+    ],
+    "date_derniere_decision": "2025-01-01T06:51:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-03T09:35:54Z",
+      "date_enregistrement": "2025-01-03T09:35:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-01T06:56:53Z",
+        "date_fin": "2025-01-01T08:10:24Z",
+        "duree_traitement_sec": 4411,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-01T08:10:24Z",
+        "date_fin": "2025-01-02T13:22:42Z",
+        "duree_traitement_sec": 105138,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-02T13:22:42Z",
+        "date_fin": "2025-01-03T09:35:54Z",
+        "duree_traitement_sec": 72792,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-03T09:35:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-04T23:39:06Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.81,
+      "prix_unitaire_ht": 1943.09,
+      "montant_ligne_ht": 2944.11,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.93,
+      "prix_unitaire_ht": 14496.23,
+      "montant_ligne_ht": 18376.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-01T06:43:09Z",
+    "date_maj_technique": "2025-01-16T15:56:08Z",
+    "trace_id": "efd8d061-6aaa-44db-b6e0-5c9247ee21e3",
+    "correlation_id": "9bc54745-0f71-4cf0-a994-a42392294a3a"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 204037,
+    "depassement_sla": true,
+    "score_confiance": 0.613,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-02T09:42:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-03T12:42:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-03T19:42:53Z"
+    }
+  ]
+}

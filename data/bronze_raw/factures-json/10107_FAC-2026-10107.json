@@ -1,0 +1,155 @@
+{
+  "_id": "569db766408b436c8a51f077c4c7c0c7",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-10107",
+    "fac_key": "FAC-2026-10107--6c79400a1aa7",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-09T12:35:12Z",
+    "Montant_TTC": 19290.16,
+    "Montant_HT": 17536.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "251836569"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "267519014"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-09T13:34:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 39
+      }
+    ],
+    "date_derniere_decision": "2026-02-09T13:34:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-13T19:43:18Z",
+      "date_enregistrement": "2026-02-13T19:43:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-09T13:44:12Z",
+        "date_fin": "2026-02-10T08:54:18Z",
+        "duree_traitement_sec": 69006,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-10T08:54:18Z",
+        "date_fin": "2026-02-11T23:58:04Z",
+        "duree_traitement_sec": 140626,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-11T23:58:04Z",
+        "date_fin": "2026-02-13T19:43:18Z",
+        "duree_traitement_sec": 157514,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-13T19:43:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-15T02:59:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 6059.52,
+      "montant_ligne_ht": 17536.51,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-09T12:35:16Z",
+    "date_maj_technique": "2026-02-18T00:59:34Z",
+    "trace_id": "9d2df60d-5d9d-49c6-83b8-89c792679080",
+    "correlation_id": "1c2f48e0-dc3f-4420-bfd4-7541e42997d9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-09T12:35:12Z",
+    "updated_at": "2026-02-15T16:38:12Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2252.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1934695,
+      "checksum": "70b9428d087841d8a06ed5a0c7e627c7"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2477579,
+    "depassement_sla": false,
+    "score_confiance": 0.565,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2026-10107"
+}

@@ -1,0 +1,167 @@
+{
+  "_id": "e3123f04748840839344fe428181df1a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06020",
+    "fac_key": "FAC-2025-06020--f225d0294ea2",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-24T17:59:04Z",
+    "Montant_TTC": 13672.1,
+    "Montant_HT": 13672.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "466509716"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "545786961"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-24T18:13:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 128
+      }
+    ],
+    "date_derniere_decision": "2025-07-24T18:13:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-25T19:48:35Z",
+      "date_enregistrement": "2025-07-25T19:48:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-24T18:26:04Z",
+        "date_fin": "2025-07-25T17:54:25Z",
+        "duree_traitement_sec": 84501,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-25T17:54:25Z",
+        "date_fin": "2025-07-25T19:48:35Z",
+        "duree_traitement_sec": 6850,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-25T19:48:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-27T04:36:04Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-75726"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.65,
+      "prix_unitaire_ht": 1025.64,
+      "montant_ligne_ht": 1296.15,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.09,
+      "prix_unitaire_ht": 1786.84,
+      "montant_ligne_ht": 2485.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.68,
+      "prix_unitaire_ht": 4511.82,
+      "montant_ligne_ht": 9890.94,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-24T17:59:18Z",
+    "date_maj_technique": "2025-07-26T13:07:01Z",
+    "trace_id": "610ac2c6-5fae-4ce9-8cf2-245797202ea7",
+    "correlation_id": "e4a87e53-757f-4e7b-8e5b-01aae27a8d6a"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-24T17:59:04Z",
+    "updated_at": "2025-07-26T17:59:04Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7422.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1559710,
+      "checksum": "36f663dbd10d49c292d7cbace9ec4b43"
+    },
+    {
+      "nom_fichier": "piece_2_5716.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2851499,
+      "checksum": "2cd2aac9b9484b2e9c03cdb79bd99ae4"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 12754,
+    "depassement_sla": true,
+    "score_confiance": 0.872,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "_id": "e276953ab17f4b408c9a34255df66f0a",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-00934",
+    "fac_key": "FAC-2025-00934--9670fda76002",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-01T07:05:22Z",
+    "Montant_TTC": 3964.43,
+    "Montant_HT": 3604.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "539720560"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "420922597"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T07:32:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 484
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T07:32:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-02T18:09:46Z",
+      "date_enregistrement": "2025-02-02T18:09:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T07:34:22Z",
+        "date_fin": "2025-02-02T11:55:36Z",
+        "duree_traitement_sec": 102074,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-02T11:55:36Z",
+        "date_fin": "2025-02-02T18:09:46Z",
+        "duree_traitement_sec": 22450,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-02T18:09:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-03T01:51:41Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-93018"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.33,
+      "prix_unitaire_ht": 763.81,
+      "montant_ligne_ht": 1737.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 9.16,
+      "prix_unitaire_ht": 425.62,
+      "montant_ligne_ht": 1866.73,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-01T07:05:49Z",
+    "date_maj_technique": "2025-02-06T10:01:51Z",
+    "trace_id": "e4e870b9-e0e0-4926-ab24-72b01506a74a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-01T07:05:22Z",
+    "updated_at": "2025-02-03T11:50:22Z",
+    "events_count": 12
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-01T14:05:22Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-01T18:05:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-00934",
+  "fac_key": "FAC-2025-00934--9670fda76002",
+  "fac_type": "O2C",
+  "fac_emet": "OCTAVE",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": false,
+  "fac_sdate": "2025-02-01T07:05:22Z",
+  "montant_ttc": 3964.43,
+  "montant_ht": 3604.03,
+  "emetteur_nom": "Sigma Holding",
+  "emetteur_siren": "539720560",
+  "recepteur_nom": "Alpha Énergie",
+  "recepteur_siren": "420922597"
+}

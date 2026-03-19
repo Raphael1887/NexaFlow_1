@@ -1,0 +1,157 @@
+{
+  "_id": "7a76876d48524632aaa101ec3eff8e59",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18847",
+    "fac_key": "FAC-2025-18847--1d9a1e3798c2",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-10T20:34:49Z",
+    "Montant_TTC": 2815.44,
+    "Montant_HT": 2668.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "568257652"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "894715116"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T20:41:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 418
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T20:41:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-12T19:47:26Z",
+      "date_enregistrement": "2025-01-12T19:47:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-10T21:07:49Z",
+        "date_fin": "2025-01-11T06:08:15Z",
+        "duree_traitement_sec": 32426,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-11T06:08:15Z",
+        "date_fin": "2025-01-11T11:02:10Z",
+        "duree_traitement_sec": 17635,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-11T11:02:10Z",
+        "date_fin": "2025-01-12T19:47:26Z",
+        "duree_traitement_sec": 117916,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-12T19:47:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-14T08:43:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 16.3,
+      "prix_unitaire_ht": 577.59,
+      "montant_ligne_ht": 1859.92,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.37,
+      "prix_unitaire_ht": 326.56,
+      "montant_ligne_ht": 476.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.56,
+      "prix_unitaire_ht": 30.72,
+      "montant_ligne_ht": 77.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 14.75,
+      "prix_unitaire_ht": 27.34,
+      "montant_ligne_ht": 127.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 51.71,
+      "montant_ligne_ht": 127.02,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-10T20:34:49Z",
+    "updated_at": "2025-01-18T23:52:49Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1954053,
+    "depassement_sla": true,
+    "score_confiance": 0.979,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "source": "GED"
+}

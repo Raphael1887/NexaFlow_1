@@ -1,0 +1,188 @@
+{
+  "_id": "51ca01f845174421910abf67c296d75e",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-13102",
+    "fac_key": "FAC-2025-13102--4a60ec41129d",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-21T12:38:38Z",
+    "Montant_TTC": 15637.68,
+    "Montant_HT": 15637.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "880154692"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-21T13:37:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 530
+      }
+    ],
+    "date_derniere_decision": "2025-11-21T13:37:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-23T19:15:40Z",
+      "date_enregistrement": "2025-11-23T19:15:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-21T13:57:38Z",
+        "date_fin": "2025-11-22T00:21:35Z",
+        "duree_traitement_sec": 37437,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-22T00:21:35Z",
+        "date_fin": "2025-11-22T17:56:09Z",
+        "duree_traitement_sec": 63274,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-22T17:56:09Z",
+        "date_fin": "2025-11-23T19:15:40Z",
+        "duree_traitement_sec": 91171,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-23T19:15:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-25T15:02:52Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 583.7,
+      "montant_ligne_ht": 1846.94,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.53,
+      "prix_unitaire_ht": 495.86,
+      "montant_ligne_ht": 2393.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.85,
+      "prix_unitaire_ht": 1233.22,
+      "montant_ligne_ht": 4609.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 13.25,
+      "prix_unitaire_ht": 2210.09,
+      "montant_ligne_ht": 6787.94,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-21T12:38:41Z",
+    "date_maj_technique": "2025-11-28T10:50:43Z",
+    "trace_id": "4cb9c34b-f12f-498b-846b-b08bc6a6b066",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-21T12:38:38Z",
+    "updated_at": "2025-11-26T18:44:38Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 719408,
+    "depassement_sla": true,
+    "score_confiance": 0.836,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-22T10:38:38Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-22T17:38:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-13102",
+  "fac_key": "FAC-2025-13102--4a60ec41129d",
+  "fac_type": "P2P",
+  "fac_emet": "OCTAVE",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": true,
+  "fac_sdate": "2025-11-21T12:38:38Z",
+  "montant_ttc": 15637.68,
+  "montant_ht": 15637.68,
+  "emetteur_nom": "Sigma Groupe",
+  "emetteur_siren": "880154692",
+  "recepteur_nom": "Alpha Logistics",
+  "recepteur_siren": null
+}

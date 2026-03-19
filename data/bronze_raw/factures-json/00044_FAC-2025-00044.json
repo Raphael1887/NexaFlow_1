@@ -1,0 +1,123 @@
+{
+  "_id": "26b270a62cc943f1b7b736669e2f557d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00044",
+    "fac_key": "FAC-2025-00044--d35ee0e3aac0",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-02T13:57:22Z",
+    "Montant_TTC": 144.16,
+    "Montant_HT": 136.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "335421689"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "044789856"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-02T14:55:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 778
+      },
+      {
+        "date_retour": "2025-09-02T15:44:22Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 29
+      },
+      {
+        "date_retour": "2025-09-02T16:43:22Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 144
+      }
+    ],
+    "date_derniere_decision": "2025-09-02T16:43:22Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.36,
+      "prix_unitaire_ht": 14.06,
+      "montant_ligne_ht": 16.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.86,
+      "prix_unitaire_ht": 38.38,
+      "montant_ligne_ht": 120.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-02T13:57:44Z",
+    "date_maj_technique": "2025-09-06T05:07:49Z",
+    "trace_id": "f882a81f-c03b-4d86-a2c5-f7da24b06243",
+    "correlation_id": "5c2b8e93-c10d-43ad-a491-d8d7b753ee00"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-02T13:57:22Z",
+    "updated_at": "2025-09-11T16:17:22Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 2590873,
+    "depassement_sla": true,
+    "score_confiance": 0.641,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-04T11:57:22Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-661",
+    "contrat_ref": "CTR-620465",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

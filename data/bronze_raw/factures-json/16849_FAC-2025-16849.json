@@ -1,0 +1,151 @@
+{
+  "_id": "1e2fdb6dcbaa4e14aa6e7f4fdfc0b1ea",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16849",
+    "fac_key": "FAC-2025-16849--d1ac515a0f4a",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-19T23:15:46Z",
+    "Montant_TTC": 17408.21,
+    "Montant_HT": 14506.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "605893391"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "685510739"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-19T23:45:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 723
+      }
+    ],
+    "date_derniere_decision": "2025-09-19T23:45:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-22T04:36:15Z",
+      "date_enregistrement": "2025-09-22T04:36:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T00:02:46Z",
+        "date_fin": "2025-09-20T11:03:55Z",
+        "duree_traitement_sec": 39669,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T11:03:55Z",
+        "date_fin": "2025-09-22T04:36:15Z",
+        "duree_traitement_sec": 149540,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-22T04:36:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-24T23:56:48Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-24421"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.94,
+      "prix_unitaire_ht": 1221.15,
+      "montant_ligne_ht": 2743.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.22,
+      "prix_unitaire_ht": 881.83,
+      "montant_ligne_ht": 2301.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.74,
+      "prix_unitaire_ht": 2087.56,
+      "montant_ligne_ht": 9462.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-19T23:16:07Z",
+    "date_maj_technique": "2025-10-10T08:27:47Z",
+    "trace_id": "d69958af-69bb-40de-af85-c8f6cae3238f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-138",
+    "contrat_ref": "CTR-981159",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

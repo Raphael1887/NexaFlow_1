@@ -1,0 +1,111 @@
+{
+  "_id": "ad8df562adc94fdb916724b7ab3cf5fc",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13567",
+    "fac_key": "FAC-2025-13567--e0ddb42fbfba",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-12T19:52:18Z",
+    "Montant_TTC": 1340.4,
+    "Montant_HT": 1117.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "478768920"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "068205325"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-12T20:34:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 606
+      }
+    ],
+    "date_derniere_decision": "2025-12-12T20:34:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-15T13:40:44Z",
+      "date_enregistrement": "2025-12-15T13:40:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-12T21:04:18Z",
+        "date_fin": "2025-12-13T09:26:30Z",
+        "duree_traitement_sec": 44532,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-13T09:26:30Z",
+        "date_fin": "2025-12-13T17:31:37Z",
+        "duree_traitement_sec": 29107,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-13T17:31:37Z",
+        "date_fin": "2025-12-15T13:40:44Z",
+        "duree_traitement_sec": 158947,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-15T13:40:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-17T07:00:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

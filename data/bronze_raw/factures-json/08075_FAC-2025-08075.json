@@ -1,0 +1,179 @@
+{
+  "_id": "002cae2f968140d9be8bcf2263314d0a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08075",
+    "fac_key": "FAC-2025-08075--a4dca821ca41",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-01T20:48:54Z",
+    "Montant_TTC": 401.81,
+    "Montant_HT": 365.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "132364936"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "334117801"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T21:17:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 595
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T21:17:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-04T04:58:41Z",
+      "date_enregistrement": "2025-06-04T04:58:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T21:29:54Z",
+        "date_fin": "2025-06-03T04:43:21Z",
+        "duree_traitement_sec": 112407,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-03T04:43:21Z",
+        "date_fin": "2025-06-04T04:58:41Z",
+        "duree_traitement_sec": 87320,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-04T04:58:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-05T15:05:26Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 55.33,
+      "montant_ligne_ht": 246.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 4.99,
+      "montant_ligne_ht": 20.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 1.98,
+      "prix_unitaire_ht": 4.2,
+      "montant_ligne_ht": 19.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.81,
+      "prix_unitaire_ht": 13.99,
+      "montant_ligne_ht": 23.95,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 13.41,
+      "prix_unitaire_ht": 24.86,
+      "montant_ligne_ht": 54.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-01T20:49:18Z",
+    "date_maj_technique": "2025-06-15T15:04:49Z",
+    "trace_id": "d26d2b49-b309-48a2-a949-c5c762d2fdfd",
+    "correlation_id": "53d26967-511b-44f8-87ca-1e5a38b215e3"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5975.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1877398,
+      "checksum": "99dc3e374cff49498117ba2ff6096e05"
+    },
+    {
+      "nom_fichier": "piece_2_7509.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3827238,
+      "checksum": "e38e01131dc74aca9b06a6c7012c467a"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-01T21:48:54Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-02T21:48:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-04T05:48:54Z"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "_id": "609a9ba4bf0844259d8b2e937eb3eab0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-02423",
+    "fac_key": "FAC-2026-02423--041146c2fd1b",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-01T12:56:15Z",
+    "Montant_TTC": 8826.09,
+    "Montant_HT": 8826.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "612878556"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "027956715"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-01T13:33:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 661
+      }
+    ],
+    "date_derniere_decision": "2026-03-01T13:33:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-02T19:52:26Z",
+      "date_enregistrement": "2026-03-02T19:52:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-01T13:54:15Z",
+        "date_fin": "2026-03-02T06:11:42Z",
+        "duree_traitement_sec": 58647,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-02T06:11:42Z",
+        "date_fin": "2026-03-02T19:52:26Z",
+        "duree_traitement_sec": 49244,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-02T19:52:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-03-04T03:06:43Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-12959"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-03-01T12:56:18Z",
+    "date_maj_technique": "2026-03-10T02:48:37Z",
+    "trace_id": "106894e3-0a3f-4832-b832-c38e9c2132bc",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-01T12:56:15Z",
+    "updated_at": "2026-03-05T21:23:15Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2871.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 461723,
+      "checksum": "c5f51932dd03410a9a030ba3d7374035"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1421623,
+    "depassement_sla": true,
+    "score_confiance": 0.699,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "source": "PORTAIL"
+}

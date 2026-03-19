@@ -1,0 +1,142 @@
+{
+  "_id": "9b21e08737a14a2da9912e87a38454ff",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17178",
+    "fac_key": "FAC-2025-17178--cfb97ba1ef1f",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-11T18:25:35Z",
+    "Montant_TTC": 12300.31,
+    "Montant_HT": 10250.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "674573237"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "263670059"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T19:23:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 64
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T19:23:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-14T12:46:36Z",
+      "date_enregistrement": "2025-03-14T12:46:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T19:50:35Z",
+        "date_fin": "2025-03-12T20:07:59Z",
+        "duree_traitement_sec": 87444,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-12T20:07:59Z",
+        "date_fin": "2025-03-13T11:11:15Z",
+        "duree_traitement_sec": 54196,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T11:11:15Z",
+        "date_fin": "2025-03-14T12:46:36Z",
+        "duree_traitement_sec": 92121,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-14T12:46:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-14T20:28:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.97,
+      "prix_unitaire_ht": 901.17,
+      "montant_ligne_ht": 4385.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.67,
+      "prix_unitaire_ht": 1538.96,
+      "montant_ligne_ht": 3838.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.32,
+      "prix_unitaire_ht": 220.34,
+      "montant_ligne_ht": 795.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 18.94,
+      "prix_unitaire_ht": 908.22,
+      "montant_ligne_ht": 1230.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-12T15:25:35Z"
+    }
+  ]
+}

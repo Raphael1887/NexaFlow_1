@@ -1,0 +1,116 @@
+{
+  "_id": "77154774102b4747a62a6815e13d8dea",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04024",
+    "fac_key": "FAC-2025-04024--e1ee882d566e",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-19T09:27:11Z",
+    "Montant_TTC": 22708.21,
+    "Montant_HT": 22708.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "194890798"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "685208590"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-19T09:29:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 297
+      },
+      {
+        "date_retour": "2025-07-19T11:43:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 518
+      },
+      {
+        "date_retour": "2025-07-19T13:55:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 358
+      }
+    ],
+    "date_derniere_decision": "2025-07-19T13:55:11Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 5747.44,
+      "montant_ligne_ht": 14457.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.88,
+      "prix_unitaire_ht": 1559.74,
+      "montant_ligne_ht": 4628.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.81,
+      "prix_unitaire_ht": 1078.35,
+      "montant_ligne_ht": 3621.86,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-21T12:27:11Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-22T04:27:11Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-21T21:27:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

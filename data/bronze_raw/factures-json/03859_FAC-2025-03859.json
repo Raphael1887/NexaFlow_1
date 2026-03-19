@@ -1,0 +1,151 @@
+{
+  "_id": "c61cd7d5dcea46e1bcff9feffdba9efd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03859",
+    "fac_key": "FAC-2025-03859--a53f29104a12",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-30T01:24:07Z",
+    "Montant_TTC": 26399.77,
+    "Montant_HT": 21999.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "055542755"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "287007870"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-30T02:22:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 879
+      }
+    ],
+    "date_derniere_decision": "2025-08-30T02:22:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-01T14:03:01Z",
+      "date_enregistrement": "2025-09-01T14:03:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-30T02:34:07Z",
+        "date_fin": "2025-08-30T18:37:11Z",
+        "duree_traitement_sec": 57784,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-30T18:37:11Z",
+        "date_fin": "2025-09-01T14:03:01Z",
+        "duree_traitement_sec": 156350,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-01T14:03:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-02T18:41:59Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 1265.45,
+      "montant_ligne_ht": 2054.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 3105.76,
+      "montant_ligne_ht": 11104.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.0,
+      "prix_unitaire_ht": 2680.09,
+      "montant_ligne_ht": 3627.99,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 7.83,
+      "prix_unitaire_ht": 1644.17,
+      "montant_ligne_ht": 5212.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-30T01:24:33Z",
+    "date_maj_technique": "2025-09-06T10:29:46Z",
+    "trace_id": "fb971751-39a5-4654-90d3-dbb1c2e734d2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-01T08:24:07Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-01T23:24:07Z"
+    }
+  ]
+}

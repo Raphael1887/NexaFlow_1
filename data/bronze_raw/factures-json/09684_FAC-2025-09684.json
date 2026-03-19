@@ -1,0 +1,187 @@
+{
+  "_id": "9ac52137f6ae4d96bde710d714405bf8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09684",
+    "fac_key": "FAC-2025-09684--2240b4018ced",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-08T13:04:25Z",
+    "Montant_TTC": 12817.57,
+    "Montant_HT": 10681.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "429829470"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "379543130"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-08T13:44:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 482
+      }
+    ],
+    "date_derniere_decision": "2025-08-08T13:44:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-11T15:29:18Z",
+      "date_enregistrement": "2025-08-11T15:29:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-08T14:12:25Z",
+        "date_fin": "2025-08-09T08:48:36Z",
+        "duree_traitement_sec": 66971,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-09T08:48:36Z",
+        "date_fin": "2025-08-11T01:01:12Z",
+        "duree_traitement_sec": 144756,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-11T01:01:12Z",
+        "date_fin": "2025-08-11T15:29:18Z",
+        "duree_traitement_sec": 52086,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-11T15:29:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-13T19:56:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.6,
+      "prix_unitaire_ht": 24.98,
+      "montant_ligne_ht": 46.4,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.44,
+      "prix_unitaire_ht": 1857.02,
+      "montant_ligne_ht": 5839.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 11.55,
+      "prix_unitaire_ht": 2275.94,
+      "montant_ligne_ht": 4795.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-08T13:04:53Z",
+    "date_maj_technique": "2025-08-15T20:44:54Z",
+    "trace_id": "e0f6f10b-afd4-49ca-8571-670f12c0f90b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-08T13:04:25Z",
+    "updated_at": "2025-08-16T18:53:25Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 562216,
+    "depassement_sla": true,
+    "score_confiance": 0.946,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-09T05:04:25Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-09T23:04:25Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-08T17:04:25Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-734",
+    "contrat_ref": "CTR-219087",
+    "commande_ref": "CMD-954865"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

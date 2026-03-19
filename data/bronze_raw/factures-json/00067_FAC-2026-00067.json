@@ -1,0 +1,159 @@
+{
+  "_id": "a3382434b0824a7d82bba97277cd17ff",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-00067",
+    "fac_key": "FAC-2026-00067--7231bc084673",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-05T11:13:27Z",
+    "Montant_TTC": 19401.31,
+    "Montant_HT": 17637.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "574384215"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-05T11:44:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 522
+      }
+    ],
+    "date_derniere_decision": "2026-02-05T11:44:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-08T01:36:40Z",
+      "date_enregistrement": "2026-02-08T01:36:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-05T12:09:27Z",
+        "date_fin": "2026-02-06T12:00:36Z",
+        "duree_traitement_sec": 85869,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-06T12:00:36Z",
+        "date_fin": "2026-02-08T01:36:40Z",
+        "duree_traitement_sec": 135364,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-08T01:36:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-08T22:16:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-05772"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.87,
+      "prix_unitaire_ht": 9087.82,
+      "montant_ligne_ht": 10765.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.17,
+      "prix_unitaire_ht": 2299.95,
+      "montant_ligne_ht": 2506.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.95,
+      "prix_unitaire_ht": 1015.61,
+      "montant_ligne_ht": 2319.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.11,
+      "prix_unitaire_ht": 68.41,
+      "montant_ligne_ht": 279.88,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 3.24,
+      "prix_unitaire_ht": 1106.05,
+      "montant_ligne_ht": 1766.68,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-05T11:13:44Z",
+    "date_maj_technique": "2026-02-17T07:13:33Z",
+    "trace_id": "1a2442d2-bd91-4692-b8c7-cdfa49445808",
+    "correlation_id": "e23c6c7b-ba6a-4543-b636-32c6c5dd2ce2"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-05T18:13:27Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-06T10:13:27Z"
+    }
+  ]
+}

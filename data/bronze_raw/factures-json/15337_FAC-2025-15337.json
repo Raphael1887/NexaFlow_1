@@ -1,0 +1,172 @@
+{
+  "_id": "34cf8d62ddb147b28d338af067c25114",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15337",
+    "fac_key": "FAC-2025-15337--da93ea236890",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-15T07:47:03Z",
+    "Montant_TTC": 18849.09,
+    "Montant_HT": 17135.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "737597283"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "776864510"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T08:40:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 430
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T08:40:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T18:14:48Z",
+      "date_enregistrement": "2025-05-18T18:14:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-15T08:56:03Z",
+        "date_fin": "2025-05-16T10:30:10Z",
+        "duree_traitement_sec": 92047,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T10:30:10Z",
+        "date_fin": "2025-05-17T20:44:24Z",
+        "duree_traitement_sec": 123254,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-17T20:44:24Z",
+        "date_fin": "2025-05-18T18:14:48Z",
+        "duree_traitement_sec": 77424,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T18:14:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-21T16:16:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.85,
+      "prix_unitaire_ht": 2940.62,
+      "montant_ligne_ht": 9178.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.02,
+      "prix_unitaire_ht": 3120.88,
+      "montant_ligne_ht": 7957.21,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-15T07:47:09Z",
+    "date_maj_technique": "2025-05-27T01:21:45Z",
+    "trace_id": "8383e07e-7d34-4b5c-89f1-b3066dc01f2d",
+    "correlation_id": "7474f1a6-a6a1-4be7-beaf-b8fd15aea06b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-15T07:47:03Z",
+    "updated_at": "2025-05-20T13:25:03Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4923.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2018133,
+      "checksum": "1de64f54cae8433dab6d819187267443"
+    },
+    {
+      "nom_fichier": "piece_2_1119.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2587867,
+      "checksum": "2e6b8bce841847c08497c0080da841e4"
+    },
+    {
+      "nom_fichier": "piece_3_7979.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2829851,
+      "checksum": "e26599ad46b0440eb5ef8d6694b259a4"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-16T03:47:03Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-17T07:47:03Z"
+    }
+  ],
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-15337"
+}

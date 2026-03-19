@@ -1,0 +1,138 @@
+{
+  "_id": "fa13ffa56d6a43f0a925933885d4ec0b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01669",
+    "fac_key": "FAC-2025-01669--14398a7bc20c",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-13T03:44:01Z",
+    "Montant_TTC": 5590.23,
+    "Montant_HT": 5590.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "384921373"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "317856998"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-13T04:19:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 498
+      }
+    ],
+    "date_derniere_decision": "2025-04-13T04:19:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-15T07:20:29Z",
+      "date_enregistrement": "2025-04-15T07:20:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-13T04:29:01Z",
+        "date_fin": "2025-04-14T07:30:45Z",
+        "duree_traitement_sec": 97304,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-14T07:30:45Z",
+        "date_fin": "2025-04-14T13:22:21Z",
+        "duree_traitement_sec": 21096,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-14T13:22:21Z",
+        "date_fin": "2025-04-15T07:20:29Z",
+        "duree_traitement_sec": 64688,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-15T07:20:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-16T17:58:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-04-13T03:44:01Z",
+    "updated_at": "2025-04-18T12:42:01Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 10033,
+    "depassement_sla": true,
+    "score_confiance": 0.826,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-14T01:44:01Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "source": "API",
+  "fac_id": "FAC-2025-01669"
+}

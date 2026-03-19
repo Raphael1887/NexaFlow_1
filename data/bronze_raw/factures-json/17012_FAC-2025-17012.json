@@ -1,0 +1,167 @@
+{
+  "_id": "7bea109c27c84a5591c4e95adeddce02",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17012",
+    "fac_key": "FAC-2025-17012--49781f84b14a",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-31T23:31:51Z",
+    "Montant_TTC": 1538.3,
+    "Montant_HT": 1398.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "980675512"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "575384398"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-31T23:56:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 649
+      }
+    ],
+    "date_derniere_decision": "2025-12-31T23:56:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-03T05:53:29Z",
+      "date_enregistrement": "2026-01-03T05:53:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-01T00:09:51Z",
+        "date_fin": "2026-01-02T02:29:51Z",
+        "duree_traitement_sec": 94800,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-02T02:29:51Z",
+        "date_fin": "2026-01-02T20:39:25Z",
+        "duree_traitement_sec": 65374,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-02T20:39:25Z",
+        "date_fin": "2026-01-03T05:53:29Z",
+        "duree_traitement_sec": 33244,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-03T05:53:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-05T08:41:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.93,
+      "prix_unitaire_ht": 42.34,
+      "montant_ligne_ht": 162.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.28,
+      "prix_unitaire_ht": 383.99,
+      "montant_ligne_ht": 1235.98,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-31T23:32:19Z",
+    "date_maj_technique": "2026-01-20T10:19:30Z",
+    "trace_id": "f0bc0524-2ca3-4cc4-a7a1-51506c4318b6",
+    "correlation_id": "52370c0b-4425-4dc8-b25a-f09128591783"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-12-31T23:31:51Z",
+    "updated_at": "2026-01-09T02:20:51Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 773409,
+    "depassement_sla": false,
+    "score_confiance": 0.564,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-03T23:31:51Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-02T13:31:51Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-01T16:31:51Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-296",
+    "contrat_ref": "CTR-923233",
+    "commande_ref": "CMD-171926"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

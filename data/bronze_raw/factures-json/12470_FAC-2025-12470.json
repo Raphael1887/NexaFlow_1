@@ -1,0 +1,157 @@
+{
+  "_id": "bf78378fd5fe413bbd6f59e6f7e9cdd3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12470",
+    "fac_key": "FAC-2025-12470--2dc343bb4108",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-23T00:09:28Z",
+    "Montant_TTC": 14989.8,
+    "Montant_HT": 12491.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "719890672"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "454041219"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T00:42:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 668
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T00:42:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-23T14:46:30Z",
+      "date_enregistrement": "2025-08-23T14:46:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-23T01:11:28Z",
+        "date_fin": "2025-08-23T07:08:39Z",
+        "duree_traitement_sec": 21431,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-23T07:08:39Z",
+        "date_fin": "2025-08-23T14:46:30Z",
+        "duree_traitement_sec": 27471,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-23T14:46:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-26T00:23:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.77,
+      "prix_unitaire_ht": 767.09,
+      "montant_ligne_ht": 2281.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.56,
+      "prix_unitaire_ht": 8877.86,
+      "montant_ligne_ht": 10209.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-23T00:09:50Z",
+    "date_maj_technique": "2025-08-26T00:09:12Z",
+    "trace_id": "d3aba347-5a41-44c7-b788-6d23bf77fd8d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-24T16:09:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-25T03:09:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-363",
+    "contrat_ref": "CTR-578833",
+    "commande_ref": "CMD-958648"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

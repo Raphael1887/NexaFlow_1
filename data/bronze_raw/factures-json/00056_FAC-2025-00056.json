@@ -1,0 +1,147 @@
+{
+  "_id": "d909c72fc8ba4995afbafda6edd3d3c9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00056",
+    "fac_key": "FAC-2025-00056--196035dca617",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-07T06:41:45Z",
+    "Montant_TTC": 13165.64,
+    "Montant_HT": 12479.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "292931438"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "270267288"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-07T07:01:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      }
+    ],
+    "date_derniere_decision": "2025-07-07T07:01:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-08T20:34:08Z",
+      "date_enregistrement": "2025-07-08T20:34:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-07T07:05:45Z",
+        "date_fin": "2025-07-07T19:00:24Z",
+        "duree_traitement_sec": 42879,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-07T19:00:24Z",
+        "date_fin": "2025-07-08T13:32:24Z",
+        "duree_traitement_sec": 66720,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-08T13:32:24Z",
+        "date_fin": "2025-07-08T20:34:08Z",
+        "duree_traitement_sec": 25304,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-08T20:34:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-10T16:14:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.48,
+      "prix_unitaire_ht": 2571.74,
+      "montant_ligne_ht": 12479.28,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-07T06:42:00Z",
+    "date_maj_technique": "2025-07-21T09:33:02Z",
+    "trace_id": "208e0259-0b0e-4a01-a4f7-ded7f687db68",
+    "correlation_id": "d4273389-59db-409b-a4ca-94885417e1c3"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-08T20:41:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-08T17:41:45Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-865",
+    "contrat_ref": "CTR-715429",
+    "commande_ref": "CMD-572161"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

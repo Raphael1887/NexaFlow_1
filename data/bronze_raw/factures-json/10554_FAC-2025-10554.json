@@ -1,0 +1,142 @@
+{
+  "_id": "2cdf3eb7ec8346919ba0b11985d6da8f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10554",
+    "fac_key": "FAC-2025-10554--11748d4ef7d2",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-11T19:45:32Z",
+    "Montant_TTC": 15544.46,
+    "Montant_HT": 14131.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "382953272"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "095633296"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-11T20:02:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 386
+      }
+    ],
+    "date_derniere_decision": "2025-09-11T20:02:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-13T15:59:16Z",
+      "date_enregistrement": "2025-09-13T15:59:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-11T20:11:32Z",
+        "date_fin": "2025-09-11T21:53:54Z",
+        "duree_traitement_sec": 6142,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-11T21:53:54Z",
+        "date_fin": "2025-09-13T13:48:36Z",
+        "duree_traitement_sec": 143682,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-13T13:48:36Z",
+        "date_fin": "2025-09-13T15:59:16Z",
+        "duree_traitement_sec": 7840,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-13T15:59:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-14T12:36:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.83,
+      "prix_unitaire_ht": 36.51,
+      "montant_ligne_ht": 148.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.79,
+      "prix_unitaire_ht": 5752.83,
+      "montant_ligne_ht": 8284.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.49,
+      "prix_unitaire_ht": 330.66,
+      "montant_ligne_ht": 1370.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 892.93,
+      "montant_ligne_ht": 4327.44,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-11T19:45:32Z",
+    "updated_at": "2025-09-22T01:05:32Z",
+    "events_count": 4
+  },
+  "source": "EDI"
+}

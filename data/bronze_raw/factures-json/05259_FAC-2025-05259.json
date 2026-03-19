@@ -1,0 +1,170 @@
+{
+  "_id": "a3bc6f2fdc3a4910828ec430e9b97ef9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05259",
+    "fac_key": "FAC-2025-05259--5cd5b2d22ad0",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-26T03:07:49Z",
+    "Montant_TTC": 17640.22,
+    "Montant_HT": 16036.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "739365412"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "647227961"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-26T03:30:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 284
+      }
+    ],
+    "date_derniere_decision": "2025-10-26T03:30:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-27T20:12:44Z",
+      "date_enregistrement": "2025-10-27T20:12:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-26T03:54:49Z",
+        "date_fin": "2025-10-27T02:26:06Z",
+        "duree_traitement_sec": 81077,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-27T02:26:06Z",
+        "date_fin": "2025-10-27T14:05:22Z",
+        "duree_traitement_sec": 41956,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-27T14:05:22Z",
+        "date_fin": "2025-10-27T20:12:44Z",
+        "duree_traitement_sec": 22042,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-27T20:12:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-29T01:34:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.14,
+      "prix_unitaire_ht": 1170.02,
+      "montant_ligne_ht": 4826.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 11.01,
+      "prix_unitaire_ht": 1499.53,
+      "montant_ligne_ht": 6575.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 1351.68,
+      "montant_ligne_ht": 4634.78,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-26T03:08:06Z",
+    "date_maj_technique": "2025-10-26T14:51:21Z",
+    "trace_id": "351918aa-2bfb-4df5-a64e-20d832858cf2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 41446,
+    "depassement_sla": true,
+    "score_confiance": 0.847,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-26T10:07:49Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-26T19:07:49Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-859",
+    "contrat_ref": "CTR-482638",
+    "commande_ref": "CMD-252537"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "f5f2987993044ccaab82333d20a8c9b0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11728",
+    "fac_key": "FAC-2025-11728--b99e344e8a25",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-14T11:57:46Z",
+    "Montant_TTC": 17334.06,
+    "Montant_HT": 14445.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "727339491"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "213528398"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-14T12:03:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 525
+      }
+    ],
+    "date_derniere_decision": "2025-04-14T12:03:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-17T17:50:09Z",
+      "date_enregistrement": "2025-04-17T17:50:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-14T12:08:46Z",
+        "date_fin": "2025-04-14T12:34:46Z",
+        "duree_traitement_sec": 1560,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-14T12:34:46Z",
+        "date_fin": "2025-04-15T19:19:11Z",
+        "duree_traitement_sec": 110665,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-15T19:19:11Z",
+        "date_fin": "2025-04-17T17:50:09Z",
+        "duree_traitement_sec": 167458,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-17T17:50:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-19T12:39:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.39,
+      "prix_unitaire_ht": 757.14,
+      "montant_ligne_ht": 2595.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.69,
+      "prix_unitaire_ht": 1730.15,
+      "montant_ligne_ht": 7936.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 11.68,
+      "prix_unitaire_ht": 835.75,
+      "montant_ligne_ht": 3912.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1924504,
+    "depassement_sla": false,
+    "score_confiance": 0.98,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-16T23:57:46Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

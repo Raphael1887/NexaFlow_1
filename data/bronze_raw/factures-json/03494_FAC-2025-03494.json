@@ -1,0 +1,136 @@
+{
+  "_id": "4d00844fb828438d8ccc3ebc1edde331",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03494",
+    "fac_key": "FAC-2025-03494--8a27f16edac8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-22T03:52:28Z",
+    "Montant_TTC": 18068.65,
+    "Montant_HT": 17126.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "312340951"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-22T04:51:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 211
+      },
+      {
+        "date_retour": "2025-12-22T05:28:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 23
+      }
+    ],
+    "date_derniere_decision": "2025-12-22T05:28:28Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.32,
+      "prix_unitaire_ht": 3140.66,
+      "montant_ligne_ht": 3880.77,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.03,
+      "prix_unitaire_ht": 5681.74,
+      "montant_ligne_ht": 7022.94,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 5.62,
+      "prix_unitaire_ht": 1791.61,
+      "montant_ligne_ht": 6222.97,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-22T03:52:35Z",
+    "date_maj_technique": "2025-12-30T13:20:45Z",
+    "trace_id": "6844a7d3-a324-4fce-9382-3d063b13017c",
+    "correlation_id": "a13b3b0e-ff52-4f1a-b9bd-d32d5228da48"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4247.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2446260,
+      "checksum": "d68e0b9e1f8e4f6aa88de215307a12c2"
+    },
+    {
+      "nom_fichier": "piece_2_6728.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 955356,
+      "checksum": "5d9d0fce7d68445992040a912a8f5aa9"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-24T15:52:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-22T17:52:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-25T03:52:28Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-484",
+    "contrat_ref": "CTR-901817",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

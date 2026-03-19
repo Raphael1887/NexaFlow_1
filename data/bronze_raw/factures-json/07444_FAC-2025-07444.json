@@ -1,0 +1,181 @@
+{
+  "_id": "0d09ac0c21db4547a993971edf9f0679",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07444",
+    "fac_key": "FAC-2025-07444--dad040fed792",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-27T04:24:04Z",
+    "Montant_TTC": 22090.01,
+    "Montant_HT": 18408.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "300113840"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "530143596"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-27T05:21:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-06-27T05:21:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-30T08:29:59Z",
+      "date_enregistrement": "2025-06-30T08:29:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-27T05:37:04Z",
+        "date_fin": "2025-06-27T08:38:03Z",
+        "duree_traitement_sec": 10859,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T08:38:03Z",
+        "date_fin": "2025-06-28T10:50:45Z",
+        "duree_traitement_sec": 94362,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-28T10:50:45Z",
+        "date_fin": "2025-06-30T08:29:59Z",
+        "duree_traitement_sec": 164354,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-30T08:29:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-02T21:57:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.94,
+      "prix_unitaire_ht": 2359.62,
+      "montant_ligne_ht": 9206.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 1.84,
+      "prix_unitaire_ht": 1297.39,
+      "montant_ligne_ht": 3513.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 1.98,
+      "prix_unitaire_ht": 554.72,
+      "montant_ligne_ht": 1911.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.74,
+      "prix_unitaire_ht": 118.95,
+      "montant_ligne_ht": 567.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 12.42,
+      "prix_unitaire_ht": 917.14,
+      "montant_ligne_ht": 1683.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 3.22,
+      "prix_unitaire_ht": 1024.66,
+      "montant_ligne_ht": 1525.9,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-27T04:24:27Z",
+    "date_maj_technique": "2025-07-05T15:44:10Z",
+    "trace_id": "2cb3aabb-26f0-49bc-aee9-8a9039dd7ed0",
+    "correlation_id": "108b207b-1a2b-4813-aea4-7d5b62baa2a4"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-27T04:24:04Z",
+    "updated_at": "2025-06-28T09:40:04Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3183.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1348659,
+      "checksum": "27104280fae147e3aea951f64612efb0"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

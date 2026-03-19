@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  # ----------------------------------------
+  # Moteur OLTP : MongoDB (Documentaire)
+  # ----------------------------------------
+  mongodb:
+    image: mongo:latest
+    container_name: nexaflow-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    restart: unless-stopped
+
+  # ----------------------------------------
+  # Moteur OLAP : ClickHouse (Colonnes)
+  # ----------------------------------------
+  clickhouse:
+    image: clickhouse/clickhouse-server:latest
+    container_name: nexaflow-clickhouse
+    environment:
+      # On force le mot de passe comme nous l'avons fait précédemment
+      - CLICKHOUSE_PASSWORD=admin
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    volumes:
+      - clickhouse_data:/var/lib/clickhouse
+    restart: unless-stopped
+
+# Définition des volumes persistants pour ne pas perdre les données
+volumes:
+  mongodb_data:
+  clickhouse_data:

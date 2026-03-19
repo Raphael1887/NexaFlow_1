@@ -1,0 +1,142 @@
+{
+  "_id": "80facc494a184c17973dea9eb28889c7",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13578",
+    "fac_key": "FAC-2025-13578--cf012748d9ba",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-03T00:12:19Z",
+    "Montant_TTC": 12804.88,
+    "Montant_HT": 10670.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "082419382"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "405281686"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T00:19:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 807
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T00:19:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-05T22:10:17Z",
+      "date_enregistrement": "2025-09-05T22:10:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-03T00:36:19Z",
+        "date_fin": "2025-09-03T05:26:55Z",
+        "duree_traitement_sec": 17436,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-03T05:26:55Z",
+        "date_fin": "2025-09-05T03:47:06Z",
+        "duree_traitement_sec": 166811,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-05T03:47:06Z",
+        "date_fin": "2025-09-05T22:10:17Z",
+        "duree_traitement_sec": 66191,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-05T22:10:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-08T07:22:32Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.48,
+      "prix_unitaire_ht": 699.42,
+      "montant_ligne_ht": 1245.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.13,
+      "prix_unitaire_ht": 4493.19,
+      "montant_ligne_ht": 5698.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.84,
+      "prix_unitaire_ht": 1771.46,
+      "montant_ligne_ht": 3726.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-04T15:12:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-03T15:12:19Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-13578"
+}

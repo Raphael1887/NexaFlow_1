@@ -1,0 +1,160 @@
+{
+  "_id": "b20414abc268428087aeb1b7614595d6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11416",
+    "fac_key": "FAC-2025-11416--734a320b761e",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-30T17:17:37Z",
+    "Montant_TTC": 16426.05,
+    "Montant_HT": 14932.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "389693286"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-30T17:40:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 666
+      }
+    ],
+    "date_derniere_decision": "2025-11-30T17:40:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-03T11:15:06Z",
+      "date_enregistrement": "2025-12-03T11:15:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-30T18:07:37Z",
+        "date_fin": "2025-12-02T04:40:21Z",
+        "duree_traitement_sec": 124364,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-02T04:40:21Z",
+        "date_fin": "2025-12-03T11:15:06Z",
+        "duree_traitement_sec": 110085,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-03T11:15:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-04T20:05:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-27570"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-30T17:17:58Z",
+    "date_maj_technique": "2025-12-01T02:09:11Z",
+    "trace_id": "1405f269-1b6e-4606-afce-439640fc35ab",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-30T17:17:37Z",
+    "updated_at": "2025-12-06T00:17:37Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9708.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1072967,
+      "checksum": "463f2fe40f3d42b1ba87fe41d193cbc2"
+    },
+    {
+      "nom_fichier": "piece_2_9413.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 963357,
+      "checksum": "2f992d18fc134286953cfa49cba8818d"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-01T16:17:37Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-30T21:17:37Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-437",
+    "contrat_ref": "CTR-409929",
+    "commande_ref": "CMD-846901"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

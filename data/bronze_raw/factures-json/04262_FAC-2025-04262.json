@@ -1,0 +1,127 @@
+{
+  "_id": "3ce88202c38c4a5889f4674928731cd9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-04262",
+    "fac_key": "FAC-2025-04262--8534dce4c565",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-07T01:07:04Z",
+    "Montant_TTC": 20692.09,
+    "Montant_HT": 17243.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "446634498"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "937711117"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-07T02:00:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 726
+      },
+      {
+        "date_retour": "2025-04-07T03:52:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 550
+      },
+      {
+        "date_retour": "2025-04-07T04:44:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 112
+      }
+    ],
+    "date_derniere_decision": "2025-04-07T04:44:04Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.9,
+      "prix_unitaire_ht": 257.53,
+      "montant_ligne_ht": 961.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.36,
+      "prix_unitaire_ht": 300.96,
+      "montant_ligne_ht": 1319.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 6.43,
+      "prix_unitaire_ht": 1531.42,
+      "montant_ligne_ht": 4943.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 2.63,
+      "prix_unitaire_ht": 4337.35,
+      "montant_ligne_ht": 10018.34,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-07T01:07:04Z",
+    "updated_at": "2025-04-11T03:16:04Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1371430,
+    "depassement_sla": true,
+    "score_confiance": 0.775,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-04262",
+    "invoiceDate": "2025-04-07T01:07:04Z",
+    "issuerName": "Nova Digital"
+  }
+}

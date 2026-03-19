@@ -1,0 +1,176 @@
+{
+  "_id": "67179332cb8b4f61b946e6e81785ac5b",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-05946",
+    "fac_key": "FAC-2025-05946--03f3e9e2b862",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-14T06:47:03Z",
+    "Montant_TTC": 23974.66,
+    "Montant_HT": 23974.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "769493852"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "594684885"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-14T07:09:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 554
+      }
+    ],
+    "date_derniere_decision": "2025-01-14T07:09:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T00:37:36Z",
+      "date_enregistrement": "2025-01-18T00:37:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-14T07:30:03Z",
+        "date_fin": "2025-01-14T14:45:17Z",
+        "duree_traitement_sec": 26114,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-14T14:45:17Z",
+        "date_fin": "2025-01-16T12:06:47Z",
+        "duree_traitement_sec": 163290,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-16T12:06:47Z",
+        "date_fin": "2025-01-18T00:37:36Z",
+        "duree_traitement_sec": 131449,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T00:37:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-19T12:32:08Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.32,
+      "prix_unitaire_ht": 16403.17,
+      "montant_ligne_ht": 23974.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-14T06:47:25Z",
+    "date_maj_technique": "2025-01-30T15:12:13Z",
+    "trace_id": "56a780af-aa90-48bb-941d-56ab153e2869",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-01-14T06:47:03Z",
+    "updated_at": "2025-01-17T08:13:03Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4506.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3407014,
+      "checksum": "ef1160513a42480c8c5ff101e9041484"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 270623,
+    "depassement_sla": true,
+    "score_confiance": 0.743,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-16T05:47:03Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-16T04:47:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-05946",
+    "invoiceDate": "2025-01-14T06:47:03Z",
+    "issuerName": "Beta Services"
+  }
+}

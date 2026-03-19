@@ -1,0 +1,115 @@
+{
+  "_id": "91c70f4d7b174a24adfb17dbdefb4e75",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02644",
+    "fac_key": "FAC-2025-02644--84d3cace0ed7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-22T06:48:58Z",
+    "Montant_TTC": 4652.39,
+    "Montant_HT": 4409.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "623387990"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "562195346"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-22T06:58:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 777
+      },
+      {
+        "date_retour": "2025-04-22T07:39:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 770
+      },
+      {
+        "date_retour": "2025-04-22T08:31:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 569
+      }
+    ],
+    "date_derniere_decision": "2025-04-22T08:31:58Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.02,
+      "prix_unitaire_ht": 244.46,
+      "montant_ligne_ht": 1065.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.56,
+      "prix_unitaire_ht": 766.48,
+      "montant_ligne_ht": 3344.16,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1351499,
+    "depassement_sla": false,
+    "score_confiance": 0.526,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-25T03:48:58Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-23T21:48:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-22T13:48:58Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

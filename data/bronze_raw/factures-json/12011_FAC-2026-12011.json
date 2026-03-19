@@ -1,0 +1,167 @@
+{
+  "_id": "ed999e8fef574a24b539258b4e3ca14e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12011",
+    "fac_key": "FAC-2026-12011--9d518aac5313",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-03T09:36:19Z",
+    "Montant_TTC": 22563.88,
+    "Montant_HT": 20512.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "386760583"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "833367615"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-03T09:40:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 512
+      }
+    ],
+    "date_derniere_decision": "2026-03-03T09:40:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-05T14:57:17Z",
+      "date_enregistrement": "2026-03-05T14:57:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-03T10:00:19Z",
+        "date_fin": "2026-03-04T23:43:20Z",
+        "duree_traitement_sec": 135781,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-04T23:43:20Z",
+        "date_fin": "2026-03-05T11:31:57Z",
+        "duree_traitement_sec": 42517,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-05T11:31:57Z",
+        "date_fin": "2026-03-05T14:57:17Z",
+        "duree_traitement_sec": 12320,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-05T14:57:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-07T12:15:06Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.5,
+      "prix_unitaire_ht": 348.1,
+      "montant_ligne_ht": 1532.15,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.86,
+      "prix_unitaire_ht": 3975.91,
+      "montant_ligne_ht": 5839.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.81,
+      "prix_unitaire_ht": 1033.87,
+      "montant_ligne_ht": 4371.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 9.03,
+      "prix_unitaire_ht": 845.12,
+      "montant_ligne_ht": 3473.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 16.39,
+      "prix_unitaire_ht": 2576.93,
+      "montant_ligne_ht": 5296.05,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-03-03T09:36:28Z",
+    "date_maj_technique": "2026-03-12T23:13:03Z",
+    "trace_id": "4e175589-856f-4a8f-bd7a-ab6ac15ccb17",
+    "correlation_id": "e65e743a-0516-4626-9a74-f69a01a3ff67"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-03-03T09:36:19Z",
+    "updated_at": "2026-03-07T19:23:19Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1243989,
+    "depassement_sla": true,
+    "score_confiance": 0.937,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

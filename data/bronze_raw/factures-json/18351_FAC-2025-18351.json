@@ -1,0 +1,173 @@
+{
+  "_id": "fdf07a67323a486ca76df562354f9350",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18351",
+    "fac_key": "FAC-2025-18351--a21d57ee33f4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-31T21:33:56Z",
+    "Montant_TTC": 25816.15,
+    "Montant_HT": 23469.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "884340754"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "536154320"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-31T22:13:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 237
+      }
+    ],
+    "date_derniere_decision": "2025-07-31T22:13:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-02T10:01:26Z",
+      "date_enregistrement": "2025-08-02T10:01:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-31T22:38:56Z",
+        "date_fin": "2025-08-01T01:30:14Z",
+        "duree_traitement_sec": 10278,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-01T01:30:14Z",
+        "date_fin": "2025-08-02T10:01:26Z",
+        "duree_traitement_sec": 117072,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-02T10:01:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-03T12:46:31Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.65,
+      "prix_unitaire_ht": 1741.07,
+      "montant_ligne_ht": 8171.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.3,
+      "prix_unitaire_ht": 895.97,
+      "montant_ligne_ht": 3204.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.6,
+      "prix_unitaire_ht": 2070.97,
+      "montant_ligne_ht": 7777.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 19.48,
+      "prix_unitaire_ht": 270.33,
+      "montant_ligne_ht": 1106.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 13.51,
+      "prix_unitaire_ht": 1460.2,
+      "montant_ligne_ht": 3209.3,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2556592,
+    "depassement_sla": false,
+    "score_confiance": 0.811,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-03T03:33:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-01T22:33:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-02T17:33:56Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-189",
+    "contrat_ref": "CTR-764178",
+    "commande_ref": "CMD-681763"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

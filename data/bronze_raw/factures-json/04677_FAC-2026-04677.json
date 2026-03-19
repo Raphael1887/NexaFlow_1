@@ -1,0 +1,85 @@
+{
+  "_id": "5f436f040f3d49edbe3bf806ab2e63ea",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04677",
+    "fac_key": "FAC-2026-04677--157cfeb4545f",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-18T14:39:25Z",
+    "Montant_TTC": 7645.02,
+    "Montant_HT": 6950.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "305476635"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "117813846"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-18T14:44:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 651
+      },
+      {
+        "date_retour": "2026-02-18T15:57:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 57
+      },
+      {
+        "date_retour": "2026-02-18T17:08:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 369
+      }
+    ],
+    "date_derniere_decision": "2026-02-18T17:08:25Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.37,
+      "prix_unitaire_ht": 1508.9,
+      "montant_ligne_ht": 6950.02,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-18T14:39:32Z",
+    "date_maj_technique": "2026-03-04T15:18:28Z",
+    "trace_id": "b489e097-de37-439b-9f3f-c9175c6eaf10",
+    "correlation_id": "b409cde2-795e-43eb-ab08-9ac6c1a7c67b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE"
+}

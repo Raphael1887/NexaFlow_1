@@ -1,0 +1,94 @@
+{
+  "_id": "6164944aaec0464686e5e8bb4c5b7db6",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-17403",
+    "fac_key": "FAC-2026-17403--48d42d096ae0",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-22T16:25:55Z",
+    "Montant_TTC": 20299.49,
+    "Montant_HT": 20299.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "587619122"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "922758001"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-22T17:22:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 588
+      },
+      {
+        "date_retour": "2026-02-22T19:36:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 388
+      },
+      {
+        "date_retour": "2026-02-22T21:39:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 738
+      }
+    ],
+    "date_derniere_decision": "2026-02-22T21:39:55Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.39,
+      "prix_unitaire_ht": 3780.53,
+      "montant_ligne_ht": 10896.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 8258.66,
+      "montant_ligne_ht": 9402.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-22T16:25:55Z",
+    "updated_at": "2026-02-24T18:37:55Z",
+    "events_count": 5
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-17403",
+    "invoiceDate": "2026-02-22T16:25:55Z",
+    "issuerName": "Nova Holding"
+  }
+}

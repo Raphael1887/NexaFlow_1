@@ -1,0 +1,193 @@
+{
+  "_id": "93c9055bf6464329b6fd2c17dcea331a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-14014",
+    "fac_key": "FAC-2026-14014--0df29d103b3b",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-07T23:05:04Z",
+    "Montant_TTC": 13915.72,
+    "Montant_HT": 12650.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "568252099"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "038541138"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-07T23:48:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 460
+      }
+    ],
+    "date_derniere_decision": "2026-02-07T23:48:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-10T22:57:41Z",
+      "date_enregistrement": "2026-02-10T22:57:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-08T00:12:04Z",
+        "date_fin": "2026-02-09T02:47:59Z",
+        "duree_traitement_sec": 95755,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-09T02:47:59Z",
+        "date_fin": "2026-02-09T09:02:28Z",
+        "duree_traitement_sec": 22469,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-09T09:02:28Z",
+        "date_fin": "2026-02-10T22:57:41Z",
+        "duree_traitement_sec": 136513,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-10T22:57:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-13T16:49:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.05,
+      "prix_unitaire_ht": 1182.89,
+      "montant_ligne_ht": 3518.16,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.84,
+      "prix_unitaire_ht": 800.58,
+      "montant_ligne_ht": 3659.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.41,
+      "prix_unitaire_ht": 323.13,
+      "montant_ligne_ht": 1141.82,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 9.48,
+      "prix_unitaire_ht": 418.11,
+      "montant_ligne_ht": 1741.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 2.1,
+      "prix_unitaire_ht": 607.87,
+      "montant_ligne_ht": 2589.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-07T23:05:33Z",
+    "date_maj_technique": "2026-02-21T15:47:27Z",
+    "trace_id": "d18e08a2-ed06-4247-99b6-2d3a6896bcfc",
+    "correlation_id": "442b976d-68f7-4d2b-812d-46edba0f1ce6"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-07T23:05:04Z",
+    "updated_at": "2026-02-08T09:00:04Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 120896,
+    "depassement_sla": false,
+    "score_confiance": 0.961,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-10T08:05:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-10T17:05:04Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-519",
+    "contrat_ref": "CTR-823085",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "242fc3635ce344dd95f796a5839f24f2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17346",
+    "fac_key": "FAC-2025-17346--f85bfd80aa9b",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-29T17:20:06Z",
+    "Montant_TTC": 9047.59,
+    "Montant_HT": 7539.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "422923728"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "307028973"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T17:56:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 855
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T17:56:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-02T06:09:42Z",
+      "date_enregistrement": "2025-08-02T06:09:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T18:21:06Z",
+        "date_fin": "2025-07-30T18:22:40Z",
+        "duree_traitement_sec": 86494,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-30T18:22:40Z",
+        "date_fin": "2025-07-31T18:21:51Z",
+        "duree_traitement_sec": 86351,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-31T18:21:51Z",
+        "date_fin": "2025-08-02T06:09:42Z",
+        "duree_traitement_sec": 128871,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-02T06:09:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-02T13:56:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.56,
+      "prix_unitaire_ht": 3034.01,
+      "montant_ligne_ht": 7539.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-29T17:20:06Z",
+    "updated_at": "2025-07-30T01:06:06Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4880.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 285163,
+      "checksum": "60c63c58e24441a2ad00c079019e881e"
+    },
+    {
+      "nom_fichier": "piece_2_3740.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2868557,
+      "checksum": "66dfbf7294b44c76a19bc266219b10f8"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1960202,
+    "depassement_sla": true,
+    "score_confiance": 0.848,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-30T19:20:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-30T11:20:06Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-17346"
+}

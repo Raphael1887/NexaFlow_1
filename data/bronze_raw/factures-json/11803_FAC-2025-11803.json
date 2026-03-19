@@ -1,0 +1,159 @@
+{
+  "_id": "e9c3e45f49f84a959ffc3652cd6ee42f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11803",
+    "fac_key": "FAC-2025-11803--b53a7f488b67",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-28T01:50:14Z",
+    "Montant_TTC": 10068.07,
+    "Montant_HT": 9152.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "855105850"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-28T01:55:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 366
+      }
+    ],
+    "date_derniere_decision": "2025-01-28T01:55:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-31T11:43:31Z",
+      "date_enregistrement": "2025-01-31T11:43:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-28T01:57:14Z",
+        "date_fin": "2025-01-29T07:54:49Z",
+        "duree_traitement_sec": 107855,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-29T07:54:49Z",
+        "date_fin": "2025-01-30T10:16:18Z",
+        "duree_traitement_sec": 94889,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-30T10:16:18Z",
+        "date_fin": "2025-01-31T11:43:31Z",
+        "duree_traitement_sec": 91633,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-31T11:43:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-01T23:05:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 191.67,
+      "montant_ligne_ht": 515.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.6,
+      "prix_unitaire_ht": 48.94,
+      "montant_ligne_ht": 147.07,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 12.72,
+      "prix_unitaire_ht": 6201.37,
+      "montant_ligne_ht": 8490.16,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-28T01:50:22Z",
+    "date_maj_technique": "2025-02-11T16:49:17Z",
+    "trace_id": "e723d29e-72f0-44be-8ecc-d92b3a810494",
+    "correlation_id": "99a4a7ba-011f-4d3d-9f87-e5bc229c4224"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-163",
+    "contrat_ref": "CTR-566324",
+    "commande_ref": "CMD-628045"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

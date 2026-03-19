@@ -1,0 +1,157 @@
+{
+  "_id": "4590cd10834b45048f22b0b9c8e98d06",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15499",
+    "fac_key": "FAC-2025-15499--e9a25b5abf6f",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-06T18:16:55Z",
+    "Montant_TTC": 6808.63,
+    "Montant_HT": 6808.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "008655098"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "927198558"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-06T19:13:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 559
+      }
+    ],
+    "date_derniere_decision": "2025-09-06T19:13:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-09T00:48:28Z",
+      "date_enregistrement": "2025-09-09T00:48:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-06T19:37:55Z",
+        "date_fin": "2025-09-07T20:12:07Z",
+        "duree_traitement_sec": 88452,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-07T20:12:07Z",
+        "date_fin": "2025-09-08T15:13:56Z",
+        "duree_traitement_sec": 68509,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-08T15:13:56Z",
+        "date_fin": "2025-09-09T00:48:28Z",
+        "duree_traitement_sec": 34472,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-09T00:48:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-10T14:46:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-06T18:17:22Z",
+    "date_maj_technique": "2025-09-15T04:01:04Z",
+    "trace_id": "f2390998-3765-4e16-8024-0fd421e8fdf0",
+    "correlation_id": "57cab902-1d72-4458-a5ef-e897e9db444c"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 337720,
+    "depassement_sla": false,
+    "score_confiance": 0.84,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-08T03:16:55Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-08T00:16:55Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-08T12:16:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15499",
+    "invoiceDate": "2025-09-06T18:16:55Z",
+    "issuerName": "Luna Holding"
+  }
+}

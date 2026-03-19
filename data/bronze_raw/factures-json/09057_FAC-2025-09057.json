@@ -1,0 +1,153 @@
+{
+  "_id": "02701497bb16467998b626fd1bff2735",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09057",
+    "fac_key": "FAC-2025-09057--838cac3a44c2",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-27T01:11:34Z",
+    "Montant_TTC": 2151.09,
+    "Montant_HT": 2038.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "976640484"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "625158238"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-27T01:27:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 381
+      }
+    ],
+    "date_derniere_decision": "2025-06-27T01:27:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-29T09:59:32Z",
+      "date_enregistrement": "2025-06-29T09:59:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-27T01:49:34Z",
+        "date_fin": "2025-06-27T21:18:33Z",
+        "duree_traitement_sec": 70139,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T21:18:33Z",
+        "date_fin": "2025-06-28T10:27:52Z",
+        "duree_traitement_sec": 47359,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-28T10:27:52Z",
+        "date_fin": "2025-06-29T09:59:32Z",
+        "duree_traitement_sec": 84700,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-29T09:59:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-01T10:42:51Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.93,
+      "prix_unitaire_ht": 21.63,
+      "montant_ligne_ht": 92.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.05,
+      "prix_unitaire_ht": 261.8,
+      "montant_ligne_ht": 1266.15,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.27,
+      "prix_unitaire_ht": 212.65,
+      "montant_ligne_ht": 680.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-27T01:11:34Z",
+    "updated_at": "2025-07-07T04:51:34Z",
+    "events_count": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-28T15:11:34Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-740",
+    "contrat_ref": "CTR-463688",
+    "commande_ref": "CMD-274239"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "caa5804a4a514393b77755783d02a128",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12797",
+    "fac_key": "FAC-2025-12797--c5bc2e44941a",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-01T07:03:07Z",
+    "Montant_TTC": 16177.58,
+    "Montant_HT": 14706.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "497784561"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "911322753"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-01T07:21:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 447
+      }
+    ],
+    "date_derniere_decision": "2025-04-01T07:21:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-02T20:12:44Z",
+      "date_enregistrement": "2025-04-02T20:12:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-01T07:41:07Z",
+        "date_fin": "2025-04-01T10:37:40Z",
+        "duree_traitement_sec": 10593,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T10:37:40Z",
+        "date_fin": "2025-04-02T12:15:31Z",
+        "duree_traitement_sec": 92271,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-02T12:15:31Z",
+        "date_fin": "2025-04-02T20:12:44Z",
+        "duree_traitement_sec": 28633,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-02T20:12:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-05T15:53:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.63,
+      "prix_unitaire_ht": 301.35,
+      "montant_ligne_ht": 1294.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.08,
+      "prix_unitaire_ht": 8803.88,
+      "montant_ligne_ht": 13412.25,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-01T07:03:13Z",
+    "date_maj_technique": "2025-04-13T09:05:46Z",
+    "trace_id": "4f7911f9-b524-4772-a297-af6f23aab012",
+    "correlation_id": "0da7d8d9-44f8-4944-90df-0fb2b803cc86"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-04-01T07:03:07Z",
+    "updated_at": "2025-04-09T13:54:07Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-02T17:03:07Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-03T15:03:07Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-02T13:03:07Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-894",
+    "contrat_ref": "CTR-822520",
+    "commande_ref": "CMD-306804"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

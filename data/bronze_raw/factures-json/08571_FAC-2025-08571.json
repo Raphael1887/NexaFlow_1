@@ -1,0 +1,158 @@
+{
+  "_id": "e3dee9a08a9a46bd9d6d4fd0e95a2394",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08571",
+    "fac_key": "FAC-2025-08571--f6270ab66f31",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-30T23:09:20Z",
+    "Montant_TTC": 21793.4,
+    "Montant_HT": 19812.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "236742645"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "774582663"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-30T23:57:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 133
+      }
+    ],
+    "date_derniere_decision": "2025-11-30T23:57:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-02T20:07:38Z",
+      "date_enregistrement": "2025-12-02T20:07:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-01T00:04:20Z",
+        "date_fin": "2025-12-01T08:25:15Z",
+        "duree_traitement_sec": 30055,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-01T08:25:15Z",
+        "date_fin": "2025-12-01T17:28:54Z",
+        "duree_traitement_sec": 32619,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-01T17:28:54Z",
+        "date_fin": "2025-12-02T20:07:38Z",
+        "duree_traitement_sec": 95924,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-02T20:07:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-03T16:43:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.63,
+      "prix_unitaire_ht": 1020.43,
+      "montant_ligne_ht": 2297.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.65,
+      "prix_unitaire_ht": 3120.81,
+      "montant_ligne_ht": 4852.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.7,
+      "prix_unitaire_ht": 618.23,
+      "montant_ligne_ht": 2480.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 10.52,
+      "prix_unitaire_ht": 1485.23,
+      "montant_ligne_ht": 4051.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 12.99,
+      "prix_unitaire_ht": 71.67,
+      "montant_ligne_ht": 281.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 5.42,
+      "prix_unitaire_ht": 1374.36,
+      "montant_ligne_ht": 5849.17,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1138626,
+    "depassement_sla": true,
+    "score_confiance": 0.7,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "source": "GED"
+}

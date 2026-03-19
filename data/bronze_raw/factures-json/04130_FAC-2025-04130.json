@@ -1,0 +1,123 @@
+{
+  "_id": "7cd435ba187348f5bf9b46f88973de76",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04130",
+    "fac_key": "FAC-2025-04130--bdaed824402c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-14T03:04:41Z",
+    "Montant_TTC": 2458.2,
+    "Montant_HT": 2048.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "327733881"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T03:17:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 701
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T03:17:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-17T01:52:37Z",
+      "date_enregistrement": "2025-05-17T01:52:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T03:41:41Z",
+        "date_fin": "2025-05-15T18:38:19Z",
+        "duree_traitement_sec": 140198,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-15T18:38:19Z",
+        "date_fin": "2025-05-16T14:48:26Z",
+        "duree_traitement_sec": 72607,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-16T14:48:26Z",
+        "date_fin": "2025-05-17T01:52:37Z",
+        "duree_traitement_sec": 39851,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-17T01:52:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-18T06:21:46Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7161.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2117279,
+      "checksum": "52279a1e924b4ee8b5781d22b26d803d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1060149,
+    "depassement_sla": false,
+    "score_confiance": 0.805,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-16T09:04:41Z"
+    }
+  ]
+}

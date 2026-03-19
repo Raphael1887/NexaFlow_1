@@ -1,0 +1,131 @@
+{
+  "_id": "a18c76baf8914e9db903f818fbb09477",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06462",
+    "fac_key": "FAC-2025-06462--abab84734e88",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-10T01:02:32Z",
+    "Montant_TTC": 10369.3,
+    "Montant_HT": 9426.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "631016891"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "655559117"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T01:41:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 579
+      },
+      {
+        "date_retour": "2025-12-10T04:11:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 457
+      },
+      {
+        "date_retour": "2025-12-10T05:45:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 778
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T05:45:32Z"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-10T01:02:55Z",
+    "date_maj_technique": "2025-12-15T15:03:38Z",
+    "trace_id": "a8366f81-b148-49a1-87bb-6440a5a31ab9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-12-10T01:02:32Z",
+    "updated_at": "2025-12-11T09:56:32Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1532.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3265484,
+      "checksum": "3dd26cd9d8244a39a4d382475e069c48"
+    },
+    {
+      "nom_fichier": "piece_2_2322.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3552431,
+      "checksum": "524bc7dba055416181834094cc4ad237"
+    },
+    {
+      "nom_fichier": "piece_3_1710.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3571289,
+      "checksum": "078189b656bb495883f33a2aee7c3d27"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1582392,
+    "depassement_sla": false,
+    "score_confiance": 0.98,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-10T08:02:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-11T17:02:32Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-357",
+    "contrat_ref": "CTR-955292",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

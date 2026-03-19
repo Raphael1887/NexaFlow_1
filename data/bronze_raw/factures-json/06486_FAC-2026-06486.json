@@ -1,0 +1,134 @@
+{
+  "_id": "6b47f675b220435c8ab1ba868e97d68d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-06486",
+    "fac_key": "FAC-2026-06486--d3f413c220e3",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-20T16:04:31Z",
+    "Montant_TTC": 8406.96,
+    "Montant_HT": 7968.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "030050024"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T16:35:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 598
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T16:35:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-23T08:21:25Z",
+      "date_enregistrement": "2026-02-23T08:21:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T17:03:31Z",
+        "date_fin": "2026-02-22T10:52:18Z",
+        "duree_traitement_sec": 150527,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-22T10:52:18Z",
+        "date_fin": "2026-02-23T08:21:25Z",
+        "duree_traitement_sec": 77347,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-23T08:21:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-24T11:06:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.89,
+      "prix_unitaire_ht": 713.63,
+      "montant_ligne_ht": 2891.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.67,
+      "prix_unitaire_ht": 2175.52,
+      "montant_ligne_ht": 5076.87,
+      "taux_tva": 0.055
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-23T09:04:31Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-20T21:04:31Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-23T13:04:31Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-937",
+    "contrat_ref": "CTR-737743",
+    "commande_ref": "CMD-983315"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

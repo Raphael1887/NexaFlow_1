@@ -1,0 +1,99 @@
+{
+  "_id": "1e4b037d220c453db5b0e7f106aa9e03",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13182",
+    "fac_key": "FAC-2025-13182--eacd578f266b",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-26T21:33:35Z",
+    "Montant_TTC": 24664.83,
+    "Montant_HT": 22422.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "780770219"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "668893299"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T22:30:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 283
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T22:30:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-30T03:47:08Z",
+      "date_enregistrement": "2025-12-30T03:47:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-26T22:37:35Z",
+        "date_fin": "2025-12-28T18:19:20Z",
+        "duree_traitement_sec": 157305,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T18:19:20Z",
+        "date_fin": "2025-12-30T03:47:08Z",
+        "duree_traitement_sec": 120468,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-30T03:47:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-30T21:30:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 917605,
+    "depassement_sla": true,
+    "score_confiance": 0.666,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

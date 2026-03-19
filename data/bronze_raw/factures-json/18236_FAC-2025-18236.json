@@ -1,0 +1,117 @@
+{
+  "_id": "0fec2c223130443bb50020cd4aab03c4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18236",
+    "fac_key": "FAC-2025-18236--d473990445a7",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-08T07:56:00Z",
+    "Montant_TTC": 25817.18,
+    "Montant_HT": 24471.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "948537062"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "227935261"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T07:59:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 226
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T07:59:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-11T17:25:49Z",
+      "date_enregistrement": "2025-02-11T17:25:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T08:08:00Z",
+        "date_fin": "2025-02-08T23:46:18Z",
+        "duree_traitement_sec": 56298,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-08T23:46:18Z",
+        "date_fin": "2025-02-10T17:26:58Z",
+        "duree_traitement_sec": 150040,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-10T17:26:58Z",
+        "date_fin": "2025-02-11T17:25:49Z",
+        "duree_traitement_sec": 86331,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-11T17:25:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-13T19:26:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.21,
+      "prix_unitaire_ht": 7733.49,
+      "montant_ligne_ht": 24471.26,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2027534,
+    "depassement_sla": true,
+    "score_confiance": 0.526,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

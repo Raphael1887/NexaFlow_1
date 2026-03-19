@@ -1,0 +1,120 @@
+{
+  "_id": "641ca465e1304647aae949625733be7c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10128",
+    "fac_key": "FAC-2025-10128--7b7f77685fab",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-05T03:08:45Z",
+    "Montant_TTC": 15052.55,
+    "Montant_HT": 15052.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "010989894"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "236803604"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-05T03:53:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 720
+      }
+    ],
+    "date_derniere_decision": "2025-10-05T03:53:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-06T16:57:34Z",
+      "date_enregistrement": "2025-10-06T16:57:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-05T04:15:45Z",
+        "date_fin": "2025-10-05T05:48:08Z",
+        "duree_traitement_sec": 5543,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-05T05:48:08Z",
+        "date_fin": "2025-10-06T16:57:34Z",
+        "duree_traitement_sec": 126566,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-06T16:57:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-07T21:53:43Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.18,
+      "prix_unitaire_ht": 6857.7,
+      "montant_ligne_ht": 15052.55,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-05T03:09:07Z",
+    "date_maj_technique": "2025-10-24T17:13:15Z",
+    "trace_id": "ff11c367-3c0e-4656-9697-f746fb1f6d87",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-05T03:08:45Z",
+    "updated_at": "2025-10-14T10:58:45Z",
+    "events_count": 13
+  }
+}

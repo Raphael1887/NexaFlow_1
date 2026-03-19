@@ -1,0 +1,148 @@
+{
+  "_id": "64b0310930754d8e84442e06d7d0c7c5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00689",
+    "fac_key": "FAC-2025-00689--ade9e478bdce",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-10T03:46:09Z",
+    "Montant_TTC": 8011.37,
+    "Montant_HT": 6676.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "898218244"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "163629703"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-10T04:28:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 667
+      },
+      {
+        "date_retour": "2025-05-10T06:21:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 176
+      },
+      {
+        "date_retour": "2025-05-10T07:17:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 152
+      }
+    ],
+    "date_derniere_decision": "2025-05-10T07:17:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-13T13:23:10Z",
+      "date_enregistrement": "2025-05-13T13:23:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-10T07:32:09Z",
+        "date_fin": "2025-05-12T00:03:16Z",
+        "duree_traitement_sec": 145867,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-12T00:03:16Z",
+        "date_fin": "2025-05-13T13:23:10Z",
+        "duree_traitement_sec": 134394,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-13T13:23:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-15T02:02:25Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-62498"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.91,
+      "prix_unitaire_ht": 3131.2,
+      "montant_ligne_ht": 6676.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-10T03:46:11Z",
+    "date_maj_technique": "2025-05-10T16:18:01Z",
+    "trace_id": "07e2fd79-6d8a-44ce-b3c1-49ffc09c2ecb",
+    "correlation_id": "d2d3f12f-045c-4600-b8e5-bc6c2657ce6b"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-10T03:46:09Z",
+    "updated_at": "2025-05-20T05:57:09Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9808.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1175000,
+      "checksum": "22b5a8117f0043c2bdf24e0767bf153f"
+    },
+    {
+      "nom_fichier": "piece_2_7131.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2429094,
+      "checksum": "d49da3fbd5ad41c9bd7955f55a3b0975"
+    }
+  ]
+}

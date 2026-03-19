@@ -1,0 +1,143 @@
+{
+  "_id": "de8aa51366454f04a7f4d3c02ee8488a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05893",
+    "fac_key": "FAC-2025-05893--242023c151db",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-31T15:40:37Z",
+    "Montant_TTC": 15249.88,
+    "Montant_HT": 12708.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "358982612"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "442691181"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-31T15:55:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 76
+      }
+    ],
+    "date_derniere_decision": "2025-01-31T15:55:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T13:39:17Z",
+      "date_enregistrement": "2025-02-02T13:39:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-31T16:05:37Z",
+        "date_fin": "2025-02-01T02:22:23Z",
+        "duree_traitement_sec": 37006,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-01T02:22:23Z",
+        "date_fin": "2025-02-02T06:29:08Z",
+        "duree_traitement_sec": 101205,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-02T06:29:08Z",
+        "date_fin": "2025-02-02T13:39:17Z",
+        "duree_traitement_sec": 25809,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T13:39:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-04T14:38:14Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 1.54,
+      "prix_unitaire_ht": 5068.36,
+      "montant_ligne_ht": 12708.23,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 610513,
+    "depassement_sla": true,
+    "score_confiance": 0.741,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-02T04:40:37Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-01T09:40:37Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-323",
+    "contrat_ref": "CTR-650495",
+    "commande_ref": "CMD-417851"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

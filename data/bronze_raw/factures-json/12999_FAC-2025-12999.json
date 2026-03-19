@@ -1,0 +1,150 @@
+{
+  "_id": "21ef0146eea24cba9b609e815dc50417",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12999",
+    "fac_key": "FAC-2025-12999--dc3905451cb5",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-03T01:38:19Z",
+    "Montant_TTC": 13077.35,
+    "Montant_HT": 10897.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "558437348"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "551973737"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T02:38:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 573
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T02:38:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-06T04:51:22Z",
+      "date_enregistrement": "2025-07-06T04:51:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T02:48:19Z",
+        "date_fin": "2025-07-04T22:30:49Z",
+        "duree_traitement_sec": 157350,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-04T22:30:49Z",
+        "date_fin": "2025-07-06T04:51:22Z",
+        "duree_traitement_sec": 109233,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-06T04:51:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-08T08:15:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-03827"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.04,
+      "prix_unitaire_ht": 1155.51,
+      "montant_ligne_ht": 1966.66,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.61,
+      "prix_unitaire_ht": 2732.72,
+      "montant_ligne_ht": 8931.13,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-03T01:38:26Z",
+    "date_maj_technique": "2025-07-17T02:09:30Z",
+    "trace_id": "5a385440-041b-4cd0-9958-920ae06edd0f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-03T03:38:19Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-04T17:38:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "source": "EMAIL"
+}

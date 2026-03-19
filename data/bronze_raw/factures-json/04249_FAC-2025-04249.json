@@ -1,0 +1,123 @@
+{
+  "_id": "9ae285e0324541f49d40c8a1b82d0124",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04249",
+    "fac_key": "FAC-2025-04249--87a837843c32",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T09:44:06Z",
+    "Montant_TTC": 22290.8,
+    "Montant_HT": 20264.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "450179809"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "141503177"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T10:25:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 276
+      },
+      {
+        "date_retour": "2025-02-15T13:08:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 378
+      },
+      {
+        "date_retour": "2025-02-15T14:17:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 728
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T14:17:06Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.02,
+      "prix_unitaire_ht": 1545.26,
+      "montant_ligne_ht": 4851.37,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.82,
+      "prix_unitaire_ht": 1866.29,
+      "montant_ligne_ht": 7287.92,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.1,
+      "prix_unitaire_ht": 919.31,
+      "montant_ligne_ht": 4241.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 8.01,
+      "prix_unitaire_ht": 785.23,
+      "montant_ligne_ht": 3883.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-15T09:44:31Z",
+    "date_maj_technique": "2025-02-28T14:31:00Z",
+    "trace_id": "216ccf33-0937-4adf-af60-543dcdff7b43",
+    "correlation_id": "e3258bc5-0e20-417b-807c-5aab3f6c500e"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6484.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2423207,
+      "checksum": "458a43d7e91140ba9d0ff1d68daf9be3"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

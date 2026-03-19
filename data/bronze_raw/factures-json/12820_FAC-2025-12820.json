@@ -1,0 +1,146 @@
+{
+  "_id": "87ec338a0b7046139c94714d2656ce41",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12820",
+    "fac_key": "FAC-2025-12820--c964af319246",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-09T17:07:54Z",
+    "Montant_TTC": 12968.73,
+    "Montant_HT": 12968.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "301004685"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "009703636"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-09T18:07:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 152
+      }
+    ],
+    "date_derniere_decision": "2025-02-09T18:07:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-10T21:35:22Z",
+      "date_enregistrement": "2025-02-10T21:35:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-09T18:24:54Z",
+        "date_fin": "2025-02-10T16:44:36Z",
+        "duree_traitement_sec": 80382,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-10T16:44:36Z",
+        "date_fin": "2025-02-10T21:35:22Z",
+        "duree_traitement_sec": 17446,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-10T21:35:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-12T15:25:54Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-09T17:07:56Z",
+    "date_maj_technique": "2025-02-18T16:26:27Z",
+    "trace_id": "40bc6bcb-1bf7-4d8b-a998-f0f8e07df243",
+    "correlation_id": "05582ce4-2e62-405f-8b83-f49df9ad8243"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-02-09T17:07:54Z",
+    "updated_at": "2025-02-16T19:05:54Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-10T22:07:54Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-09T19:07:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-241",
+    "contrat_ref": "CTR-507064",
+    "commande_ref": "CMD-443137"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "_id": "80b07c077dde42c1a2cf2d0e31a4e4b9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14252",
+    "fac_key": "FAC-2025-14252--8a7bc21d68a4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-23T03:45:27Z",
+    "Montant_TTC": 15371.52,
+    "Montant_HT": 14570.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "713058296"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "633701229"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-23T04:33:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 464
+      }
+    ],
+    "date_derniere_decision": "2025-12-23T04:33:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-27T07:29:01Z",
+      "date_enregistrement": "2025-12-27T07:29:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-23T04:49:27Z",
+        "date_fin": "2025-12-25T02:44:03Z",
+        "duree_traitement_sec": 165276,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-25T02:44:03Z",
+        "date_fin": "2025-12-25T17:46:58Z",
+        "duree_traitement_sec": 54175,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-25T17:46:58Z",
+        "date_fin": "2025-12-27T07:29:01Z",
+        "duree_traitement_sec": 135723,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-27T07:29:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-28T07:17:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.12,
+      "prix_unitaire_ht": 4767.66,
+      "montant_ligne_ht": 14570.16,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-23T03:45:32Z",
+    "date_maj_technique": "2025-12-29T14:34:56Z",
+    "trace_id": "6aa2b0ec-b5e6-45a0-a29b-d2e6c1625b1d",
+    "correlation_id": "e7d79284-385e-4ed7-87a9-9d8f0020d930"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-12-23T03:45:27Z",
+    "updated_at": "2025-12-24T04:06:27Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-25T18:45:27Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-26T00:45:27Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-24T15:45:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-687",
+    "contrat_ref": "CTR-943188",
+    "commande_ref": "CMD-178123"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

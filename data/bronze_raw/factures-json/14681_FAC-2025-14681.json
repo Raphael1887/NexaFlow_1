@@ -1,0 +1,134 @@
+{
+  "_id": "1b2652bb059b4ba0ad50eb5828f35502",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14681",
+    "fac_key": "FAC-2025-14681--eb573e8e0543",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-19T20:00:14Z",
+    "Montant_TTC": 24467.06,
+    "Montant_HT": 23191.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "473067902"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "880345281"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-19T20:16:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 372
+      }
+    ],
+    "date_derniere_decision": "2025-12-19T20:16:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-21T16:20:19Z",
+      "date_enregistrement": "2025-12-21T16:20:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-19T20:43:14Z",
+        "date_fin": "2025-12-21T15:49:06Z",
+        "duree_traitement_sec": 155152,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-21T15:49:06Z",
+        "date_fin": "2025-12-21T16:20:19Z",
+        "duree_traitement_sec": 1873,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-21T16:20:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-23T07:51:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.25,
+      "prix_unitaire_ht": 5092.74,
+      "montant_ligne_ht": 23191.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-19T20:00:14Z",
+    "updated_at": "2025-12-22T04:38:14Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1853427,
+    "depassement_sla": false,
+    "score_confiance": 0.743,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-22T07:00:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

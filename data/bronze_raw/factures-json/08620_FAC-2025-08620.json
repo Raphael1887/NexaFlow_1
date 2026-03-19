@@ -1,0 +1,152 @@
+{
+  "_id": "aedda76d0c8744ee837f4889afcee311",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08620",
+    "fac_key": "FAC-2025-08620--5471fb1f254f",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-23T05:11:15Z",
+    "Montant_TTC": 22725.35,
+    "Montant_HT": 20659.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "656388456"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "555640251"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T05:12:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 695
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T05:12:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-27T13:09:17Z",
+      "date_enregistrement": "2025-10-27T13:09:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T05:39:15Z",
+        "date_fin": "2025-10-25T04:51:38Z",
+        "duree_traitement_sec": 169943,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-25T04:51:38Z",
+        "date_fin": "2025-10-26T09:56:54Z",
+        "duree_traitement_sec": 104716,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-26T09:56:54Z",
+        "date_fin": "2025-10-27T13:09:17Z",
+        "duree_traitement_sec": 97943,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-27T13:09:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-27T21:55:36Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.49,
+      "prix_unitaire_ht": 11005.98,
+      "montant_ligne_ht": 13095.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.43,
+      "prix_unitaire_ht": 748.26,
+      "montant_ligne_ht": 3659.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 15.97,
+      "prix_unitaire_ht": 1102.95,
+      "montant_ligne_ht": 2307.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 3.8,
+      "prix_unitaire_ht": 463.82,
+      "montant_ligne_ht": 1596.96,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-23T05:11:32Z",
+    "date_maj_technique": "2025-10-26T01:18:34Z",
+    "trace_id": "ed4f80d2-8d08-4395-9ba2-0d0a56193657",
+    "correlation_id": "94e7fb1f-889d-49cd-b2d1-6b8586888a9b"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-10-23T05:11:15Z",
+    "updated_at": "2025-10-29T12:43:15Z",
+    "events_count": 12
+  }
+}

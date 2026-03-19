@@ -1,0 +1,111 @@
+{
+  "_id": "5ef954de8c1e41a8a78150662d037f25",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03106",
+    "fac_key": "FAC-2025-03106--609c86824082",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-01T21:11:54Z",
+    "Montant_TTC": 11725.23,
+    "Montant_HT": 10659.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "950731977"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "144408575"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T21:26:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 245
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T21:26:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-05T18:48:15Z",
+      "date_enregistrement": "2025-08-05T18:48:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T21:43:54Z",
+        "date_fin": "2025-08-02T15:38:33Z",
+        "duree_traitement_sec": 64479,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-02T15:38:33Z",
+        "date_fin": "2025-08-04T06:39:28Z",
+        "duree_traitement_sec": 140455,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-04T06:39:28Z",
+        "date_fin": "2025-08-05T18:48:15Z",
+        "duree_traitement_sec": 130127,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-05T18:48:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-06T16:53:24Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-01T21:11:54Z",
+    "updated_at": "2025-08-03T00:14:54Z",
+    "events_count": 12
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE"
+}

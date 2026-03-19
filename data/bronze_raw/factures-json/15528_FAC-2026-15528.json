@@ -1,0 +1,130 @@
+{
+  "_id": "071ec1bb366f4f0ba1aba8fc1b23a102",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-15528",
+    "fac_key": "FAC-2026-15528--8ee3075e6271",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-26T18:31:35Z",
+    "Montant_TTC": 17875.5,
+    "Montant_HT": 16250.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "908668637"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "949336690"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-26T19:17:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2026-02-26T19:17:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-28T06:49:33Z",
+      "date_enregistrement": "2026-02-28T06:49:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-26T19:44:35Z",
+        "date_fin": "2026-02-28T02:33:51Z",
+        "duree_traitement_sec": 110956,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-28T02:33:51Z",
+        "date_fin": "2026-02-28T06:49:33Z",
+        "duree_traitement_sec": 15342,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-28T06:49:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-01T05:38:59Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-50432"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-26T18:31:52Z",
+    "date_maj_technique": "2026-03-06T11:39:19Z",
+    "trace_id": "6a06ff0e-0105-4b1e-8fa5-68e4108827fb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1569377,
+    "depassement_sla": false,
+    "score_confiance": 0.849,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-27T16:31:35Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2026-15528"
+}

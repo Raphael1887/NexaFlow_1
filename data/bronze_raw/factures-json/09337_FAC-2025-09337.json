@@ -1,0 +1,136 @@
+{
+  "_id": "b14ee8076d2f4461a2397b5cb477c278",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09337",
+    "fac_key": "FAC-2025-09337--1e0a84ef22d8",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-18T04:00:28Z",
+    "Montant_TTC": 12169.72,
+    "Montant_HT": 11535.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "063749148"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "883097573"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-18T04:32:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 767
+      }
+    ],
+    "date_derniere_decision": "2025-01-18T04:32:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-19T10:59:41Z",
+      "date_enregistrement": "2025-01-19T10:59:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-18T04:38:28Z",
+        "date_fin": "2025-01-18T17:24:28Z",
+        "duree_traitement_sec": 45960,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T17:24:28Z",
+        "date_fin": "2025-01-19T10:59:41Z",
+        "duree_traitement_sec": 63313,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-19T10:59:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-20T02:19:06Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.17,
+      "prix_unitaire_ht": 1246.72,
+      "montant_ligne_ht": 4436.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.04,
+      "prix_unitaire_ht": 680.75,
+      "montant_ligne_ht": 858.71,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.82,
+      "prix_unitaire_ht": 1387.12,
+      "montant_ligne_ht": 6240.16,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-18T04:00:41Z",
+    "date_maj_technique": "2025-01-22T20:33:15Z",
+    "trace_id": "07537a80-4b00-4058-89c1-cf0bdc7f4765",
+    "correlation_id": "f18bb9d0-55bb-47a2-bcf0-57203cc19b5b"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-18T04:00:28Z",
+    "updated_at": "2025-01-23T12:17:28Z",
+    "events_count": 12
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "c071711098a1447b95d32e7f0e2a1f59",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-10548",
+    "fac_key": "FAC-2025-10548--1709d12cf8da",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-10T14:34:40Z",
+    "Montant_TTC": 20197.22,
+    "Montant_HT": 20197.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "542894763"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-10T14:49:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 261
+      }
+    ],
+    "date_derniere_decision": "2025-05-10T14:49:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-12T01:09:01Z",
+      "date_enregistrement": "2025-05-12T01:09:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-10T14:57:40Z",
+        "date_fin": "2025-05-11T07:50:49Z",
+        "duree_traitement_sec": 60789,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-11T07:50:49Z",
+        "date_fin": "2025-05-11T14:24:04Z",
+        "duree_traitement_sec": 23595,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-11T14:24:04Z",
+        "date_fin": "2025-05-12T01:09:01Z",
+        "duree_traitement_sec": 38697,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-12T01:09:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-12T21:48:10Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.8,
+      "prix_unitaire_ht": 9102.55,
+      "montant_ligne_ht": 11860.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 14.58,
+      "prix_unitaire_ht": 89.23,
+      "montant_ligne_ht": 423.63,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 15.17,
+      "prix_unitaire_ht": 1494.75,
+      "montant_ligne_ht": 4329.44,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 15.38,
+      "prix_unitaire_ht": 904.61,
+      "montant_ligne_ht": 3583.84,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-10T14:34:40Z",
+    "date_maj_technique": "2025-05-18T22:31:49Z",
+    "trace_id": "d37e7ed6-02ce-4ac8-8870-e9254e9be1e1",
+    "correlation_id": "cd04df2f-f727-4c2d-8812-b28c57e445cf"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-13T14:34:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-10T15:34:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-12T08:34:40Z"
+    }
+  ],
+  "fac_id": "FAC-2025-10548",
+  "fac_key": "FAC-2025-10548--1709d12cf8da",
+  "fac_type": "P2P",
+  "fac_emet": "SAT2",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": false,
+  "fac_sdate": "2025-05-10T14:34:40Z",
+  "montant_ttc": 20197.22,
+  "montant_ht": 20197.22,
+  "emetteur_nom": "Omega Consulting",
+  "emetteur_siren": "542894763",
+  "recepteur_nom": "Nova Retail",
+  "recepteur_siren": null
+}

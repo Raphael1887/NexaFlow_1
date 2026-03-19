@@ -1,0 +1,167 @@
+{
+  "_id": "b3f98a9b64ec4c17a6267076f37121b5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00541",
+    "fac_key": "FAC-2025-00541--64aa21ffec5e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-31T17:04:44Z",
+    "Montant_TTC": 11941.46,
+    "Montant_HT": 11318.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "868627482"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-31T17:33:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 76
+      }
+    ],
+    "date_derniere_decision": "2025-12-31T17:33:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-02T09:54:47Z",
+      "date_enregistrement": "2026-01-02T09:54:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-31T17:52:44Z",
+        "date_fin": "2026-01-01T19:44:27Z",
+        "duree_traitement_sec": 93103,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-01T19:44:27Z",
+        "date_fin": "2026-01-02T09:54:47Z",
+        "duree_traitement_sec": 51020,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-02T09:54:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-03T22:01:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.26,
+      "prix_unitaire_ht": 1316.46,
+      "montant_ligne_ht": 4137.39,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 19.0,
+      "prix_unitaire_ht": 1136.46,
+      "montant_ligne_ht": 4556.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.21,
+      "prix_unitaire_ht": 172.86,
+      "montant_ligne_ht": 748.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 381.21,
+      "montant_ligne_ht": 1066.44,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 2.06,
+      "prix_unitaire_ht": 114.07,
+      "montant_ligne_ht": 241.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 4.19,
+      "prix_unitaire_ht": 134.16,
+      "montant_ligne_ht": 568.97,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-31T17:04:59Z",
+    "date_maj_technique": "2026-01-17T20:12:09Z",
+    "trace_id": "f7a82fb0-6657-4bc6-991e-9cf9e521e291",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-12-31T17:04:44Z",
+    "updated_at": "2025-12-31T21:46:44Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 1812875,
+    "depassement_sla": false,
+    "score_confiance": 0.641,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

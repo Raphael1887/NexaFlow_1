@@ -1,0 +1,140 @@
+{
+  "_id": "9d3ea0cade074bc2ac848efcafd0685e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02914",
+    "fac_key": "FAC-2025-02914--14db26eb3df2",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-02T20:28:44Z",
+    "Montant_TTC": 23669.54,
+    "Montant_HT": 21517.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "187035577"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "218710191"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-02T21:22:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 281
+      }
+    ],
+    "date_derniere_decision": "2025-07-02T21:22:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-07T07:42:45Z",
+      "date_enregistrement": "2025-07-07T07:42:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-02T21:36:44Z",
+        "date_fin": "2025-07-04T05:03:30Z",
+        "duree_traitement_sec": 113206,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-04T05:03:30Z",
+        "date_fin": "2025-07-06T03:18:20Z",
+        "duree_traitement_sec": 166490,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-06T03:18:20Z",
+        "date_fin": "2025-07-07T07:42:45Z",
+        "duree_traitement_sec": 102265,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-07T07:42:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-08T23:06:43Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.87,
+      "prix_unitaire_ht": 780.88,
+      "montant_ligne_ht": 850.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.25,
+      "prix_unitaire_ht": 4508.54,
+      "montant_ligne_ht": 20666.9,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-07-02T20:28:44Z",
+    "updated_at": "2025-07-04T23:37:44Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-04T16:28:44Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-05T19:28:44Z"
+    }
+  ],
+  "source": "EDI"
+}

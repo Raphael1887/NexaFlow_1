@@ -1,0 +1,166 @@
+{
+  "_id": "5cec7d2fb28d448d9b372094abd050ed",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03379",
+    "fac_key": "FAC-2026-03379--2a9bd1a5b8ef",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-04T00:56:35Z",
+    "Montant_TTC": 25091.45,
+    "Montant_HT": 22810.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "330836997"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "084023529"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T01:14:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 474
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T01:14:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-07T04:19:18Z",
+      "date_enregistrement": "2026-01-07T04:19:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-04T01:30:35Z",
+        "date_fin": "2026-01-05T01:07:24Z",
+        "duree_traitement_sec": 85009,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-05T01:07:24Z",
+        "date_fin": "2026-01-05T06:03:51Z",
+        "duree_traitement_sec": 17787,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-05T06:03:51Z",
+        "date_fin": "2026-01-07T04:19:18Z",
+        "duree_traitement_sec": 166527,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-07T04:19:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-08T21:08:55Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.17,
+      "prix_unitaire_ht": 5201.94,
+      "montant_ligne_ht": 12608.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.23,
+      "prix_unitaire_ht": 4169.67,
+      "montant_ligne_ht": 10201.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-04T00:56:52Z",
+    "date_maj_technique": "2026-01-11T19:10:19Z",
+    "trace_id": "788a2f8a-ed3f-4464-94ac-28ac3eed4385",
+    "correlation_id": "98630ac8-18ce-4c5b-b11c-f1e5e67f5cb0"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-01-04T00:56:35Z",
+    "updated_at": "2026-01-12T07:44:35Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-04T07:56:35Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-05T07:56:35Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-04T06:56:35Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

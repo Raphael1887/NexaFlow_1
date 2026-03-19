@@ -1,0 +1,192 @@
+{
+  "_id": "83c294a59bfe42a88eac3b23fd1fa22f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10540",
+    "fac_key": "FAC-2026-10540--c78ea530ee57",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-13T19:42:23Z",
+    "Montant_TTC": 16894.19,
+    "Montant_HT": 15358.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "462259451"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "064150168"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-13T20:29:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 204
+      }
+    ],
+    "date_derniere_decision": "2026-02-13T20:29:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-15T14:27:19Z",
+      "date_enregistrement": "2026-02-15T14:27:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-13T20:57:23Z",
+        "date_fin": "2026-02-13T21:19:44Z",
+        "duree_traitement_sec": 1341,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-13T21:19:44Z",
+        "date_fin": "2026-02-14T08:58:34Z",
+        "duree_traitement_sec": 41930,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-14T08:58:34Z",
+        "date_fin": "2026-02-15T14:27:19Z",
+        "duree_traitement_sec": 106125,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-15T14:27:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-18T00:57:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.77,
+      "prix_unitaire_ht": 533.39,
+      "montant_ligne_ht": 1171.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 15.84,
+      "prix_unitaire_ht": 912.91,
+      "montant_ligne_ht": 1094.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.92,
+      "prix_unitaire_ht": 901.69,
+      "montant_ligne_ht": 4485.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 13.3,
+      "prix_unitaire_ht": 2178.48,
+      "montant_ligne_ht": 5096.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 1.38,
+      "prix_unitaire_ht": 861.11,
+      "montant_ligne_ht": 1701.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 5.65,
+      "prix_unitaire_ht": 1658.24,
+      "montant_ligne_ht": 1808.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-13T19:42:33Z",
+    "date_maj_technique": "2026-02-18T11:27:26Z",
+    "trace_id": "2c6a169d-ee10-4ff6-bcc7-9f0f24c5dd0f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2344679,
+    "depassement_sla": true,
+    "score_confiance": 0.511,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-16T15:42:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-16T19:42:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

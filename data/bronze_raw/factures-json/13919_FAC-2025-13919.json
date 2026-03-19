@@ -1,0 +1,122 @@
+{
+  "_id": "48988b14a46543d38696d7d68e24b03f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13919",
+    "fac_key": "FAC-2025-13919--629514422bfe",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-29T08:44:48Z",
+    "Montant_TTC": 2687.88,
+    "Montant_HT": 2547.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "123964006"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "849950678"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-29T09:15:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 685
+      }
+    ],
+    "date_derniere_decision": "2025-06-29T09:15:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-03T16:27:03Z",
+      "date_enregistrement": "2025-07-03T16:27:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-29T09:27:48Z",
+        "date_fin": "2025-06-30T19:15:25Z",
+        "duree_traitement_sec": 121657,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T19:15:25Z",
+        "date_fin": "2025-07-02T10:40:46Z",
+        "duree_traitement_sec": 141921,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-02T10:40:46Z",
+        "date_fin": "2025-07-03T16:27:03Z",
+        "duree_traitement_sec": 107177,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-03T16:27:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-05T16:58:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.18,
+      "prix_unitaire_ht": 573.05,
+      "montant_ligne_ht": 2547.75,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-834",
+    "contrat_ref": "CTR-513011",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

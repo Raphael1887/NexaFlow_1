@@ -1,0 +1,141 @@
+{
+  "_id": "b9ff021521494ffdb3a3f776cc4381fe",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15458",
+    "fac_key": "FAC-2025-15458--d4b948a70dbe",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-13T20:00:04Z",
+    "Montant_TTC": 14006.48,
+    "Montant_HT": 13276.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "970294240"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "495713037"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-13T20:44:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 413
+      }
+    ],
+    "date_derniere_decision": "2025-09-13T20:44:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-17T06:49:29Z",
+      "date_enregistrement": "2025-09-17T06:49:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-13T20:46:04Z",
+        "date_fin": "2025-09-14T19:36:46Z",
+        "duree_traitement_sec": 82242,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-14T19:36:46Z",
+        "date_fin": "2025-09-15T09:13:54Z",
+        "duree_traitement_sec": 49028,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-15T09:13:54Z",
+        "date_fin": "2025-09-17T06:49:29Z",
+        "duree_traitement_sec": 164135,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-17T06:49:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-18T02:48:58Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.33,
+      "prix_unitaire_ht": 3722.26,
+      "montant_ligne_ht": 13276.28,
+      "taux_tva": 0.055
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1104736,
+    "depassement_sla": true,
+    "score_confiance": 0.707,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-15T06:00:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-15T20:00:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-15T18:00:04Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-639",
+    "contrat_ref": "CTR-536973",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

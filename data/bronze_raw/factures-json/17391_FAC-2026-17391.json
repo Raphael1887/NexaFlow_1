@@ -1,0 +1,170 @@
+{
+  "_id": "26829925b52d4ad48dbcc6b0b582dbed",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-17391",
+    "fac_key": "FAC-2026-17391--56babfef20ab",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-21T11:46:18Z",
+    "Montant_TTC": 24578.3,
+    "Montant_HT": 23296.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "515543677"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "963860475"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-21T12:33:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 889
+      }
+    ],
+    "date_derniere_decision": "2026-02-21T12:33:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-22T04:39:16Z",
+      "date_enregistrement": "2026-02-22T04:39:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-21T12:52:18Z",
+        "date_fin": "2026-02-21T20:25:43Z",
+        "duree_traitement_sec": 27205,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-21T20:25:43Z",
+        "date_fin": "2026-02-22T04:39:16Z",
+        "duree_traitement_sec": 29613,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-22T04:39:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-22T13:31:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.94,
+      "prix_unitaire_ht": 7916.48,
+      "montant_ligne_ht": 9808.86,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.31,
+      "prix_unitaire_ht": 1379.74,
+      "montant_ligne_ht": 4439.85,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.47,
+      "prix_unitaire_ht": 930.77,
+      "montant_ligne_ht": 4158.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.13,
+      "prix_unitaire_ht": 272.75,
+      "montant_ligne_ht": 1030.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 16.2,
+      "prix_unitaire_ht": 2281.43,
+      "montant_ligne_ht": 3858.91,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-21T11:46:18Z",
+    "date_maj_technique": "2026-02-22T15:40:29Z",
+    "trace_id": "213218e7-dade-493f-95cd-f822932103ec",
+    "correlation_id": "44cbd07d-1f2c-472e-a705-57b33bb35f8d"
+  },
+  "kpi": {
+    "delai_total_sec": 842575,
+    "depassement_sla": true,
+    "score_confiance": 0.804,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-21T15:46:18Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-22T13:46:18Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-668",
+    "contrat_ref": "CTR-746972",
+    "commande_ref": "CMD-655530"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_id": "f2ce4a7e32d24d2fb5ea256c5e230526",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15324",
+    "fac_key": "FAC-2025-15324--fb4f3bd1160b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-09T06:40:45Z",
+    "Montant_TTC": 7487.32,
+    "Montant_HT": 7096.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "473874243"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "230425569"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-09T07:36:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 138
+      }
+    ],
+    "date_derniere_decision": "2025-07-09T07:36:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-13T01:14:14Z",
+      "date_enregistrement": "2025-07-13T01:14:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-09T07:58:45Z",
+        "date_fin": "2025-07-10T11:06:10Z",
+        "duree_traitement_sec": 97645,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-10T11:06:10Z",
+        "date_fin": "2025-07-11T19:06:49Z",
+        "duree_traitement_sec": 115239,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-11T19:06:49Z",
+        "date_fin": "2025-07-13T01:14:14Z",
+        "duree_traitement_sec": 108445,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-13T01:14:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-14T05:26:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.32,
+      "prix_unitaire_ht": 1552.73,
+      "montant_ligne_ht": 4276.72,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 3.11,
+      "prix_unitaire_ht": 206.52,
+      "montant_ligne_ht": 618.92,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.6,
+      "prix_unitaire_ht": 950.78,
+      "montant_ligne_ht": 2201.35,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-09T06:40:51Z",
+    "date_maj_technique": "2025-07-16T00:05:45Z",
+    "trace_id": "bc98be70-3283-4a7b-b907-e0ac1bf5ee06",
+    "correlation_id": "de529014-e116-446f-b4e5-57847ee46a49"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 486545,
+    "depassement_sla": true,
+    "score_confiance": 0.554,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-855",
+    "contrat_ref": "CTR-748497",
+    "commande_ref": "CMD-534402"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

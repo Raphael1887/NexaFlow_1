@@ -1,0 +1,180 @@
+{
+  "_id": "40f69f08a4294e31bcc850960ba3e2f5",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13570",
+    "fac_key": "FAC-2025-13570--f912fab944fe",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-29T15:45:08Z",
+    "Montant_TTC": 2001.89,
+    "Montant_HT": 2001.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "243298344"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "247273837"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-29T15:50:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 39
+      }
+    ],
+    "date_derniere_decision": "2025-05-29T15:50:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-01T13:17:48Z",
+      "date_enregistrement": "2025-06-01T13:17:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-29T16:18:08Z",
+        "date_fin": "2025-05-30T12:07:34Z",
+        "duree_traitement_sec": 71366,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-30T12:07:34Z",
+        "date_fin": "2025-05-31T09:55:21Z",
+        "duree_traitement_sec": 78467,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-31T09:55:21Z",
+        "date_fin": "2025-06-01T13:17:48Z",
+        "duree_traitement_sec": 98547,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-01T13:17:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-02T07:40:02Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 19.08,
+      "prix_unitaire_ht": 55.8,
+      "montant_ligne_ht": 256.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.86,
+      "prix_unitaire_ht": 558.28,
+      "montant_ligne_ht": 1745.51,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-29T15:45:20Z",
+    "date_maj_technique": "2025-06-16T06:50:43Z",
+    "trace_id": "78556ca8-4932-4b83-9456-e335dc5a639d",
+    "correlation_id": "bdc4138c-5fc0-4d38-83d2-ead02e2c5145"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-05-29T15:45:08Z",
+    "updated_at": "2025-05-31T19:02:08Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6277.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3200844,
+      "checksum": "ae3f2b7f38ce47e88d19c3bf6b9af7f9"
+    },
+    {
+      "nom_fichier": "piece_2_8874.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2732261,
+      "checksum": "1274ebb09f19489ba81933523883f9d5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1424604,
+    "depassement_sla": true,
+    "score_confiance": 0.73,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-31T09:45:08Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-31T22:45:08Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-30T03:45:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "EDI"
+}

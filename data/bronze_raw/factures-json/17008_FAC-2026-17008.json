@@ -1,0 +1,167 @@
+{
+  "_id": "c7062c34bc0c40b993f498060d729d69",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-17008",
+    "fac_key": "FAC-2026-17008--619137d13ce5",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-26T18:37:52Z",
+    "Montant_TTC": 10541.15,
+    "Montant_HT": 9582.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "384052546"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "083268156"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-26T19:04:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 35
+      }
+    ],
+    "date_derniere_decision": "2026-01-26T19:04:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-30T06:53:04Z",
+      "date_enregistrement": "2026-01-30T06:53:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-26T19:26:52Z",
+        "date_fin": "2026-01-28T15:08:16Z",
+        "duree_traitement_sec": 157284,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-28T15:08:16Z",
+        "date_fin": "2026-01-29T06:57:08Z",
+        "duree_traitement_sec": 56932,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-29T06:57:08Z",
+        "date_fin": "2026-01-30T06:53:04Z",
+        "duree_traitement_sec": 86156,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-30T06:53:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-31T22:21:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.81,
+      "prix_unitaire_ht": 1653.16,
+      "montant_ligne_ht": 5711.14,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.66,
+      "prix_unitaire_ht": 181.61,
+      "montant_ligne_ht": 210.95,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.61,
+      "prix_unitaire_ht": 1118.54,
+      "montant_ligne_ht": 2349.36,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.91,
+      "prix_unitaire_ht": 534.86,
+      "montant_ligne_ht": 1311.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-26T18:37:52Z",
+    "updated_at": "2026-02-06T04:20:52Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-902",
+    "contrat_ref": "CTR-920560",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "_id": "e87d49545b1f4dd4b41d3bfb0472227b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04190",
+    "fac_key": "FAC-2025-04190--4ac8aff95ceb",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-07T12:44:43Z",
+    "Montant_TTC": 19133.18,
+    "Montant_HT": 15944.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "057102462"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-07T12:57:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 875
+      },
+      {
+        "date_retour": "2025-05-07T14:41:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 590
+      },
+      {
+        "date_retour": "2025-05-07T16:42:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 98
+      }
+    ],
+    "date_derniere_decision": "2025-05-07T16:42:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-11T05:06:38Z",
+      "date_enregistrement": "2025-05-11T05:06:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-07T16:50:43Z",
+        "date_fin": "2025-05-09T03:46:34Z",
+        "duree_traitement_sec": 125751,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-09T03:46:34Z",
+        "date_fin": "2025-05-10T07:43:06Z",
+        "duree_traitement_sec": 100592,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-10T07:43:06Z",
+        "date_fin": "2025-05-11T05:06:38Z",
+        "duree_traitement_sec": 77012,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-11T05:06:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-12T16:43:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 2293.0,
+      "montant_ligne_ht": 9010.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 9.29,
+      "prix_unitaire_ht": 821.02,
+      "montant_ligne_ht": 3064.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.98,
+      "prix_unitaire_ht": 171.47,
+      "montant_ligne_ht": 591.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 16.9,
+      "prix_unitaire_ht": 1155.38,
+      "montant_ligne_ht": 3277.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-07T12:44:49Z",
+    "date_maj_technique": "2025-05-22T16:30:23Z",
+    "trace_id": "b14e4fdb-6c39-42f2-a6b8-4d9e7120500b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-07T12:44:43Z",
+    "updated_at": "2025-05-07T19:52:43Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1406.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2957331,
+      "checksum": "78b79c867af64a96abaa4ecbd2eef67a"
+    },
+    {
+      "nom_fichier": "piece_2_3155.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 798997,
+      "checksum": "3dc84eebd81f43a8bd7b0c6b85c35c0f"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

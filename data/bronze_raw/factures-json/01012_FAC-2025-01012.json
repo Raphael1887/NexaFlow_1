@@ -1,0 +1,123 @@
+{
+  "_id": "d31ae5c14d924b84a7601bd496fe2409",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01012",
+    "fac_key": "FAC-2025-01012--5b632c7985c3",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-24T15:22:16Z",
+    "Montant_TTC": 8459.72,
+    "Montant_HT": 7049.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "466605226"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "713052064"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-24T16:02:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      },
+      {
+        "date_retour": "2025-05-24T17:58:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 417
+      }
+    ],
+    "date_derniere_decision": "2025-05-24T17:58:16Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.44,
+      "prix_unitaire_ht": 674.37,
+      "montant_ligne_ht": 3008.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 1080.61,
+      "montant_ligne_ht": 2226.87,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 18.22,
+      "montant_ligne_ht": 41.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.3,
+      "prix_unitaire_ht": 374.66,
+      "montant_ligne_ht": 665.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 5.41,
+      "prix_unitaire_ht": 295.11,
+      "montant_ligne_ht": 1108.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-05-24T15:22:16Z",
+    "updated_at": "2025-05-27T22:17:16Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-26T08:22:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-26T12:22:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-25T23:22:16Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

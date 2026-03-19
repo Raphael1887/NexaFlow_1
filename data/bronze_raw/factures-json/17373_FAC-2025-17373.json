@@ -1,0 +1,130 @@
+{
+  "_id": "202a064885224fabab1ff1b6dcd873f8",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17373",
+    "fac_key": "FAC-2025-17373--2cb1403695e0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-10T07:02:59Z",
+    "Montant_TTC": 24049.14,
+    "Montant_HT": 22795.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "104822822"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "130049021"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T07:47:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 25
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T07:47:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-11T11:10:47Z",
+      "date_enregistrement": "2025-12-11T11:10:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-10T08:11:59Z",
+        "date_fin": "2025-12-10T09:20:46Z",
+        "duree_traitement_sec": 4127,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-10T09:20:46Z",
+        "date_fin": "2025-12-11T11:10:47Z",
+        "duree_traitement_sec": 93001,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-11T11:10:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-12T09:00:05Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 12.34,
+      "prix_unitaire_ht": 6445.27,
+      "montant_ligne_ht": 15719.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.56,
+      "prix_unitaire_ht": 2194.72,
+      "montant_ligne_ht": 7075.66,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-12-10T07:02:59Z",
+    "updated_at": "2025-12-10T16:05:59Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-12T05:02:59Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-11T10:02:59Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-10T12:02:59Z"
+    }
+  ],
+  "source": "API"
+}

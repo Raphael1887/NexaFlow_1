@@ -1,0 +1,168 @@
+{
+  "_id": "472a706ad78b47dca2dd5e035a8d7051",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14670",
+    "fac_key": "FAC-2025-14670--dd81dcc60d42",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-09T23:23:32Z",
+    "Montant_TTC": 1645.69,
+    "Montant_HT": 1496.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "529359578"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "385555089"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-09T23:49:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 863
+      }
+    ],
+    "date_derniere_decision": "2025-11-09T23:49:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-11T16:55:03Z",
+      "date_enregistrement": "2025-11-11T16:55:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-09T23:59:32Z",
+        "date_fin": "2025-11-10T15:05:56Z",
+        "duree_traitement_sec": 54384,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-10T15:05:56Z",
+        "date_fin": "2025-11-11T16:12:05Z",
+        "duree_traitement_sec": 90369,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-11T16:12:05Z",
+        "date_fin": "2025-11-11T16:55:03Z",
+        "duree_traitement_sec": 2578,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-11T16:55:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-13T20:50:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.32,
+      "prix_unitaire_ht": 126.61,
+      "montant_ligne_ht": 595.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.41,
+      "prix_unitaire_ht": 14.68,
+      "montant_ligne_ht": 64.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.93,
+      "prix_unitaire_ht": 296.47,
+      "montant_ligne_ht": 836.24,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-09T23:23:33Z",
+    "date_maj_technique": "2025-11-30T12:59:59Z",
+    "trace_id": "69fd2a88-0f56-43a7-adce-da83bf6d083c",
+    "correlation_id": "3be08882-563a-4847-8c72-1578c0a72602"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4672.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2591287,
+      "checksum": "a275e83ef47142ae986f20fe00f334cc"
+    },
+    {
+      "nom_fichier": "piece_2_7232.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 854547,
+      "checksum": "f526c495530f401aa5067822da5a0829"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 120502,
+    "depassement_sla": true,
+    "score_confiance": 0.937,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

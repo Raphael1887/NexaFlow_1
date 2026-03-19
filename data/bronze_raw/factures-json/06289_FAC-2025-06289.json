@@ -1,0 +1,117 @@
+{
+  "_id": "ee4a5059f8784551940b777bf2e06a8d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06289",
+    "fac_key": "FAC-2025-06289--84d0c24a88df",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-11T07:45:52Z",
+    "Montant_TTC": 21318.38,
+    "Montant_HT": 20207.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "029078218"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "154302348"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-11T08:37:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 286
+      }
+    ],
+    "date_derniere_decision": "2025-12-11T08:37:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-13T18:14:33Z",
+      "date_enregistrement": "2025-12-13T18:14:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-11T08:54:52Z",
+        "date_fin": "2025-12-13T04:03:52Z",
+        "duree_traitement_sec": 155340,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-13T04:03:52Z",
+        "date_fin": "2025-12-13T06:51:12Z",
+        "duree_traitement_sec": 10040,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-13T06:51:12Z",
+        "date_fin": "2025-12-13T18:14:33Z",
+        "duree_traitement_sec": 41001,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-13T18:14:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-14T15:10:37Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.66,
+      "prix_unitaire_ht": 7141.42,
+      "montant_ligne_ht": 20207.0,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2225638,
+    "depassement_sla": false,
+    "score_confiance": 0.731,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

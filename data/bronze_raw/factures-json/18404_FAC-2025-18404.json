@@ -1,0 +1,181 @@
+{
+  "_id": "8d54c92ca7cb4fa7b32ba62bf69fb282",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18404",
+    "fac_key": "FAC-2025-18404--a67d2127e851",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-10T15:03:18Z",
+    "Montant_TTC": 10333.2,
+    "Montant_HT": 9393.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "303326263"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "360240194"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-10T15:07:18Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 674
+      },
+      {
+        "date_retour": "2025-08-10T17:44:18Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 882
+      },
+      {
+        "date_retour": "2025-08-10T18:25:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 888
+      }
+    ],
+    "date_derniere_decision": "2025-08-10T18:25:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-13T07:28:59Z",
+      "date_enregistrement": "2025-08-13T07:29:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-10T18:27:18Z",
+        "date_fin": "2025-08-12T05:55:41Z",
+        "duree_traitement_sec": 127703,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-12T05:55:41Z",
+        "date_fin": "2025-08-13T07:28:59Z",
+        "duree_traitement_sec": 91998,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-13T07:28:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-13T23:06:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.4,
+      "prix_unitaire_ht": 805.93,
+      "montant_ligne_ht": 3363.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.37,
+      "prix_unitaire_ht": 1627.26,
+      "montant_ligne_ht": 6030.2,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6631.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2358134,
+      "checksum": "f8afe7e71523461e8634be20ff890bda"
+    },
+    {
+      "nom_fichier": "piece_2_8039.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1735942,
+      "checksum": "b022e98e5f77434593017c2698d05b13"
+    },
+    {
+      "nom_fichier": "piece_3_6328.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2878444,
+      "checksum": "e23ee51a4de6462c9b03ea140779bbe8"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 224422,
+    "depassement_sla": true,
+    "score_confiance": 0.805,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-11T06:03:18Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-12T09:03:18Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-12T08:03:18Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

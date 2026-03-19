@@ -1,0 +1,150 @@
+{
+  "_id": "67ee27f993314c5eb694ce98d2648e0f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15805",
+    "fac_key": "FAC-2026-15805--1d7a8f0bf45a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-03T10:06:12Z",
+    "Montant_TTC": 20833.62,
+    "Montant_HT": 18939.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "502672339"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "910384500"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-03T10:10:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 500
+      }
+    ],
+    "date_derniere_decision": "2026-03-03T10:10:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-04T03:07:09Z",
+      "date_enregistrement": "2026-03-04T03:07:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-03T10:32:12Z",
+        "date_fin": "2026-03-03T16:34:38Z",
+        "duree_traitement_sec": 21746,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-03T16:34:38Z",
+        "date_fin": "2026-03-04T03:07:09Z",
+        "duree_traitement_sec": 37951,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-04T03:07:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-05T18:29:09Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-07589"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.01,
+      "prix_unitaire_ht": 3575.7,
+      "montant_ligne_ht": 8137.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.07,
+      "prix_unitaire_ht": 5460.33,
+      "montant_ligne_ht": 5951.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 704.17,
+      "montant_ligne_ht": 3024.67,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 365.95,
+      "montant_ligne_ht": 1826.47,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-03T10:06:12Z",
+    "updated_at": "2026-03-09T19:21:12Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 2586043,
+    "depassement_sla": false,
+    "score_confiance": 0.764,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

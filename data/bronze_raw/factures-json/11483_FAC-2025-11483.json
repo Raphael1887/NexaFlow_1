@@ -1,0 +1,122 @@
+{
+  "_id": "67233b074d504758b91c36bc4fb09e4e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11483",
+    "fac_key": "FAC-2025-11483--06ab04cf06a1",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-30T08:39:16Z",
+    "Montant_TTC": 11133.45,
+    "Montant_HT": 10553.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "496315282"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "287102308"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-30T08:53:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 203
+      }
+    ],
+    "date_derniere_decision": "2025-04-30T08:53:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-03T06:09:32Z",
+      "date_enregistrement": "2025-05-03T06:09:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-30T08:55:16Z",
+        "date_fin": "2025-05-01T08:26:50Z",
+        "duree_traitement_sec": 84694,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-01T08:26:50Z",
+        "date_fin": "2025-05-03T06:09:32Z",
+        "duree_traitement_sec": 164562,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-03T06:09:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-04T10:19:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-88970"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.45,
+      "prix_unitaire_ht": 107.7,
+      "montant_ligne_ht": 256.72,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.36,
+      "prix_unitaire_ht": 2454.51,
+      "montant_ligne_ht": 10296.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-752",
+    "contrat_ref": "CTR-952551",
+    "commande_ref": "CMD-868409"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

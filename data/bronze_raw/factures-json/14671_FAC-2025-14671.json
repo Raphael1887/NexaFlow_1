@@ -1,0 +1,138 @@
+{
+  "_id": "51dc49a26ef24deeab7fe3b271fb5837",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14671",
+    "fac_key": "FAC-2025-14671--b8e0a4a4f4b2",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-06T06:31:53Z",
+    "Montant_TTC": 23754.5,
+    "Montant_HT": 21595.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "496557281"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-06T06:40:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 64
+      }
+    ],
+    "date_derniere_decision": "2025-05-06T06:40:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-07T11:07:34Z",
+      "date_enregistrement": "2025-05-07T11:07:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-06T07:10:53Z",
+        "date_fin": "2025-05-07T05:04:30Z",
+        "duree_traitement_sec": 78817,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-07T05:04:30Z",
+        "date_fin": "2025-05-07T11:07:34Z",
+        "duree_traitement_sec": 21784,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-07T11:07:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-09T18:58:42Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-00711"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.83,
+      "prix_unitaire_ht": 5878.06,
+      "montant_ligne_ht": 21595.0,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-08T05:31:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-08T04:31:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-07T20:31:53Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-865",
+    "contrat_ref": "CTR-722617",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

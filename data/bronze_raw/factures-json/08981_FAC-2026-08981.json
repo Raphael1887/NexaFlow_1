@@ -1,0 +1,150 @@
+{
+  "_id": "a86f91e1752e45a481e4680b91e42f0a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-08981",
+    "fac_key": "FAC-2026-08981--965c3422682f",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-21T20:50:42Z",
+    "Montant_TTC": 24515.33,
+    "Montant_HT": 20429.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "783322968"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "795441501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-21T21:04:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 789
+      }
+    ],
+    "date_derniere_decision": "2026-02-21T21:04:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-25T22:27:58Z",
+      "date_enregistrement": "2026-02-25T22:28:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-21T21:32:42Z",
+        "date_fin": "2026-02-23T20:30:47Z",
+        "duree_traitement_sec": 169085,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-23T20:30:47Z",
+        "date_fin": "2026-02-24T02:31:22Z",
+        "duree_traitement_sec": 21635,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-24T02:31:22Z",
+        "date_fin": "2026-02-25T22:27:58Z",
+        "duree_traitement_sec": 158196,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-25T22:27:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-27T22:53:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.54,
+      "prix_unitaire_ht": 9108.22,
+      "montant_ligne_ht": 20429.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1983.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3418676,
+      "checksum": "68eafeb3d9f248909bf38afa77545b72"
+    },
+    {
+      "nom_fichier": "piece_2_3940.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3712390,
+      "checksum": "1da5fb49a25147148659b88d997d01aa"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-21T21:50:42Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-22T21:50:42Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-650",
+    "contrat_ref": "CTR-158185",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

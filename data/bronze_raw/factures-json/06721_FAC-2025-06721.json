@@ -1,0 +1,175 @@
+{
+  "_id": "a974866c9502472e879ae94a32110936",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06721",
+    "fac_key": "FAC-2025-06721--5bec555ea0b7",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-15T11:55:11Z",
+    "Montant_TTC": 21900.08,
+    "Montant_HT": 20758.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "937969481"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "054543764"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T11:59:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 542
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T11:59:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-19T18:55:14Z",
+      "date_enregistrement": "2025-05-19T18:55:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-15T12:15:11Z",
+        "date_fin": "2025-05-17T06:21:46Z",
+        "duree_traitement_sec": 151595,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-17T06:21:46Z",
+        "date_fin": "2025-05-19T05:33:33Z",
+        "duree_traitement_sec": 169907,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-19T05:33:33Z",
+        "date_fin": "2025-05-19T18:55:14Z",
+        "duree_traitement_sec": 48101,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-19T18:55:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-20T13:33:06Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-15T11:55:17Z",
+    "date_maj_technique": "2025-06-03T16:48:12Z",
+    "trace_id": "8532f2ba-1f5b-4930-82fa-cbb88826618b",
+    "correlation_id": "05c619fe-ae82-4a1d-8ba2-b8cc21031398"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-15T11:55:11Z",
+    "updated_at": "2025-05-16T18:49:11Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8782.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 122295,
+      "checksum": "d9882a647d0d4454a3dad07c33d7ef85"
+    },
+    {
+      "nom_fichier": "piece_2_9841.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3190650,
+      "checksum": "af6d08b2c4ef4df980f7bad2a4a8567b"
+    },
+    {
+      "nom_fichier": "piece_3_8283.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1634559,
+      "checksum": "4f0377e64d694a2dac14d31a374fd6da"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1061992,
+    "depassement_sla": false,
+    "score_confiance": 0.941,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-15T21:55:11Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-17T21:55:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-17T00:55:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "_id": "0793bfb4f91f48b5a876188713f4a21c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01863",
+    "fac_key": "FAC-2025-01863--2737b31a3c84",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-07T15:43:52Z",
+    "Montant_TTC": 24233.52,
+    "Montant_HT": 20194.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "876250706"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T16:13:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 637
+      },
+      {
+        "date_retour": "2025-10-07T16:14:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 526
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T16:14:52Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.06,
+      "prix_unitaire_ht": 2164.9,
+      "montant_ligne_ht": 8603.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.0,
+      "prix_unitaire_ht": 1596.35,
+      "montant_ligne_ht": 2800.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 13.77,
+      "prix_unitaire_ht": 2693.61,
+      "montant_ligne_ht": 8790.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-07T15:44:11Z",
+    "date_maj_technique": "2025-10-12T06:13:00Z",
+    "trace_id": "9fafaba7-3f77-4bb9-8109-86cbb4fe65a1",
+    "correlation_id": "3def0a33-6b74-42a9-8f7a-bc5757616254"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-07T15:43:52Z",
+    "updated_at": "2025-10-16T16:31:52Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 11465,
+    "depassement_sla": false,
+    "score_confiance": 0.902,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-08T11:43:52Z"
+    }
+  ]
+}

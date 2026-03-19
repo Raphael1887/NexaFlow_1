@@ -1,0 +1,157 @@
+{
+  "_id": "e9afcea6fd1547e4af042f0ed286a190",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03940",
+    "fac_key": "FAC-2025-03940--349b067345ad",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-24T20:35:27Z",
+    "Montant_TTC": 15588.85,
+    "Montant_HT": 14171.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "297424601"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "545816255"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T20:57:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 215
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T20:57:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-27T01:53:29Z",
+      "date_enregistrement": "2025-03-27T01:53:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-24T21:14:27Z",
+        "date_fin": "2025-03-25T03:42:48Z",
+        "duree_traitement_sec": 23301,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T03:42:48Z",
+        "date_fin": "2025-03-27T01:53:29Z",
+        "duree_traitement_sec": 166241,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-27T01:53:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-27T21:47:29Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.22,
+      "prix_unitaire_ht": 2960.11,
+      "montant_ligne_ht": 9050.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.21,
+      "prix_unitaire_ht": 1321.2,
+      "montant_ligne_ht": 2798.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 2.34,
+      "prix_unitaire_ht": 679.71,
+      "montant_ligne_ht": 2323.0,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-24T20:35:51Z",
+    "date_maj_technique": "2025-04-02T12:45:07Z",
+    "trace_id": "512b92b9-fdd8-4ef5-8d53-8971106842d1",
+    "correlation_id": "40a864b9-b175-40a4-a168-d2bbec83b1c9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-03-24T20:35:27Z",
+    "updated_at": "2025-03-28T06:05:27Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2634.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1872747,
+      "checksum": "a446e40ba4ed4412abdc047451f55909"
+    },
+    {
+      "nom_fichier": "piece_2_4779.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1537299,
+      "checksum": "4e688d4b5e6546b1bc5225677b4eb6e6"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2068193,
+    "depassement_sla": true,
+    "score_confiance": 0.958,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

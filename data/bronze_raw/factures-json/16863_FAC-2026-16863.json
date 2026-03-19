@@ -1,0 +1,145 @@
+{
+  "_id": "cda27dabc2524433868a3521f623bc76",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-16863",
+    "fac_key": "FAC-2026-16863--1c6bb62f6a81",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-14T13:02:18Z",
+    "Montant_TTC": 23177.53,
+    "Montant_HT": 23177.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "911793333"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "450824072"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T13:54:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 128
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T13:54:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-18T01:18:59Z",
+      "date_enregistrement": "2026-02-18T01:19:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T13:59:18Z",
+        "date_fin": "2026-02-15T06:28:05Z",
+        "duree_traitement_sec": 59327,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-15T06:28:05Z",
+        "date_fin": "2026-02-17T03:58:58Z",
+        "duree_traitement_sec": 163853,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-17T03:58:58Z",
+        "date_fin": "2026-02-18T01:18:59Z",
+        "duree_traitement_sec": 76801,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-18T01:18:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-19T19:31:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-14T13:02:23Z",
+    "date_maj_technique": "2026-02-26T13:11:13Z",
+    "trace_id": "80798789-c2d1-4fc0-9e72-49d9ae4304fb",
+    "correlation_id": "ffd31c74-4d8e-44d7-b729-dddad647db06"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2026-02-14T13:02:18Z",
+    "updated_at": "2026-02-15T13:55:18Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 688569,
+    "depassement_sla": true,
+    "score_confiance": 0.615,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-14T17:02:18Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-16T16:02:18Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-16T20:02:18Z"
+    }
+  ]
+}

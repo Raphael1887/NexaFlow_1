@@ -1,0 +1,165 @@
+{
+  "_id": "61039a9648fd4a1cb922043c69c16982",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10186",
+    "fac_key": "FAC-2025-10186--29da6635b3d9",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-16T08:40:53Z",
+    "Montant_TTC": 17200.54,
+    "Montant_HT": 15636.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "498381748"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "244142282"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-16T09:34:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 569
+      }
+    ],
+    "date_derniere_decision": "2025-02-16T09:34:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-20T12:27:06Z",
+      "date_enregistrement": "2025-02-20T12:27:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-16T09:46:53Z",
+        "date_fin": "2025-02-17T03:10:54Z",
+        "duree_traitement_sec": 62641,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-17T03:10:54Z",
+        "date_fin": "2025-02-19T01:28:43Z",
+        "duree_traitement_sec": 166669,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-19T01:28:43Z",
+        "date_fin": "2025-02-20T12:27:06Z",
+        "duree_traitement_sec": 125903,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-20T12:27:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-22T14:48:37Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.7,
+      "prix_unitaire_ht": 2250.75,
+      "montant_ligne_ht": 8636.51,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.33,
+      "prix_unitaire_ht": 3168.34,
+      "montant_ligne_ht": 7000.34,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-16T08:40:58Z",
+    "date_maj_technique": "2025-03-02T13:55:58Z",
+    "trace_id": "a9e95801-733d-498e-9ca3-f00752c3bb3f",
+    "correlation_id": "a09e237d-1b6d-473d-aca1-1fd4eb6982fa"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-16T08:40:53Z",
+    "updated_at": "2025-02-17T15:26:53Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 1143459,
+    "depassement_sla": false,
+    "score_confiance": 0.515,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-287",
+    "contrat_ref": "CTR-610558",
+    "commande_ref": "CMD-422473"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

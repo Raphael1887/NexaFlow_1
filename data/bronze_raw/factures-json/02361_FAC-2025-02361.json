@@ -1,0 +1,154 @@
+{
+  "_id": "32e84824313e4d5391bd7cdeb0ca09cf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02361",
+    "fac_key": "FAC-2025-02361--6d72afb4d975",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-05T07:09:20Z",
+    "Montant_TTC": 7170.85,
+    "Montant_HT": 6518.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "576696777"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "129667060"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-05T07:19:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 507
+      },
+      {
+        "date_retour": "2025-06-05T09:38:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 531
+      }
+    ],
+    "date_derniere_decision": "2025-06-05T09:38:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-07T18:08:26Z",
+      "date_enregistrement": "2025-06-07T18:08:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-05T10:05:20Z",
+        "date_fin": "2025-06-07T00:51:02Z",
+        "duree_traitement_sec": 139542,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-07T00:51:02Z",
+        "date_fin": "2025-06-07T15:24:32Z",
+        "duree_traitement_sec": 52410,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-07T15:24:32Z",
+        "date_fin": "2025-06-07T18:08:26Z",
+        "duree_traitement_sec": 9834,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-07T18:08:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-09T12:58:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.34,
+      "prix_unitaire_ht": 1400.26,
+      "montant_ligne_ht": 6518.95,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-05T07:09:20Z",
+    "updated_at": "2025-06-10T10:44:20Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-06T12:09:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-05T11:09:20Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-06T05:09:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

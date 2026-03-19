@@ -1,0 +1,165 @@
+{
+  "_id": "5634f9373dcc434b9fb4ef9264ec3521",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12120",
+    "fac_key": "FAC-2025-12120--062376735b31",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-06T12:40:33Z",
+    "Montant_TTC": 24126.77,
+    "Montant_HT": 24126.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "905660723"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-06T13:00:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 146
+      }
+    ],
+    "date_derniere_decision": "2025-04-06T13:00:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-07T23:49:43Z",
+      "date_enregistrement": "2025-04-07T23:49:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-06T13:18:33Z",
+        "date_fin": "2025-04-07T02:29:25Z",
+        "duree_traitement_sec": 47452,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-07T02:29:25Z",
+        "date_fin": "2025-04-07T23:49:43Z",
+        "duree_traitement_sec": 76818,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-07T23:49:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-09T01:39:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.63,
+      "prix_unitaire_ht": 1666.16,
+      "montant_ligne_ht": 4437.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 18.0,
+      "prix_unitaire_ht": 4747.29,
+      "montant_ligne_ht": 12037.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 14.57,
+      "prix_unitaire_ht": 1594.93,
+      "montant_ligne_ht": 3340.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 5.47,
+      "prix_unitaire_ht": 1690.07,
+      "montant_ligne_ht": 4311.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-06T12:40:57Z",
+    "date_maj_technique": "2025-04-19T00:17:21Z",
+    "trace_id": "de63e5b4-84f7-42f8-a86e-25251e937007",
+    "correlation_id": "35c658f8-b3a7-4a4b-b106-32f423f9a068"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4939.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3634679,
+      "checksum": "a62fc60efdb6455087612e5b882a5902"
+    },
+    {
+      "nom_fichier": "piece_2_3157.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1981956,
+      "checksum": "3a277253d508496892abe226462dd079"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-08T19:40:33Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T03:40:33Z"
+    }
+  ]
+}

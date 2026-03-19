@@ -1,0 +1,182 @@
+{
+  "_id": "2de073cf20da4f9996776e393101f51e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11781",
+    "fac_key": "FAC-2025-11781--1470e929da24",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-30T15:51:13Z",
+    "Montant_TTC": 22364.59,
+    "Montant_HT": 22364.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "638638601"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "253244052"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T16:24:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 756
+      }
+    ],
+    "date_derniere_decision": "2025-03-30T16:24:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-02T20:50:23Z",
+      "date_enregistrement": "2025-04-02T20:50:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-30T16:48:13Z",
+        "date_fin": "2025-04-01T05:04:22Z",
+        "duree_traitement_sec": 130569,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T05:04:22Z",
+        "date_fin": "2025-04-01T10:30:54Z",
+        "duree_traitement_sec": 19592,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-01T10:30:54Z",
+        "date_fin": "2025-04-02T20:50:23Z",
+        "duree_traitement_sec": 123569,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-02T20:50:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-04T03:35:43Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.65,
+      "prix_unitaire_ht": 4035.45,
+      "montant_ligne_ht": 11727.09,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.92,
+      "prix_unitaire_ht": 3511.77,
+      "montant_ligne_ht": 6455.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.87,
+      "prix_unitaire_ht": 558.67,
+      "montant_ligne_ht": 2219.54,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.07,
+      "prix_unitaire_ht": 465.22,
+      "montant_ligne_ht": 1240.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 13.53,
+      "prix_unitaire_ht": 268.01,
+      "montant_ligne_ht": 721.86,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-30T15:51:30Z",
+    "date_maj_technique": "2025-04-15T05:33:22Z",
+    "trace_id": "4910e4bd-4531-44f3-9586-080d21794555",
+    "correlation_id": "3ae97cfb-b6f3-410b-994e-4fb78cc1c1eb"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1018381,
+    "depassement_sla": false,
+    "score_confiance": 0.746,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-935",
+    "contrat_ref": "CTR-925696",
+    "commande_ref": "CMD-170880"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

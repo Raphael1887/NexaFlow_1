@@ -1,0 +1,157 @@
+{
+  "_id": "79aaf011de0243a3a4e6b331b20c5d44",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-04566",
+    "fac_key": "FAC-2026-04566--96cb5c23d112",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-25T09:26:55Z",
+    "Montant_TTC": 21534.52,
+    "Montant_HT": 19576.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "629789821"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": "538035465"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-25T10:25:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 230
+      }
+    ],
+    "date_derniere_decision": "2026-01-25T10:25:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-28T10:17:20Z",
+      "date_enregistrement": "2026-01-28T10:17:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-25T10:55:55Z",
+        "date_fin": "2026-01-25T16:56:55Z",
+        "duree_traitement_sec": 21660,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-25T16:56:55Z",
+        "date_fin": "2026-01-27T00:43:03Z",
+        "duree_traitement_sec": 114368,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-27T00:43:03Z",
+        "date_fin": "2026-01-28T10:17:20Z",
+        "duree_traitement_sec": 120857,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-28T10:17:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-29T22:13:47Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.72,
+      "prix_unitaire_ht": 1756.79,
+      "montant_ligne_ht": 5003.36,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.03,
+      "prix_unitaire_ht": 963.6,
+      "montant_ligne_ht": 3775.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 4.63,
+      "prix_unitaire_ht": 1530.0,
+      "montant_ligne_ht": 2228.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.46,
+      "prix_unitaire_ht": 2050.93,
+      "montant_ligne_ht": 8569.81,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-25T09:27:05Z",
+    "date_maj_technique": "2026-02-09T10:19:54Z",
+    "trace_id": "20cee6b5-0802-4753-af35-c801b640b926",
+    "correlation_id": "c065b4bc-794c-4e44-888f-2daeddc36712"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-963",
+    "contrat_ref": "CTR-937877",
+    "commande_ref": "CMD-475267"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "_id": "f289ce8b5cef493eb94bb802eacd5cf7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19364",
+    "fac_key": "FAC-2025-19364--14cc3b74f1a9",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-29T16:07:36Z",
+    "Montant_TTC": 24833.03,
+    "Montant_HT": 22575.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "288837199"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "765348574"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-29T16:57:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 758
+      }
+    ],
+    "date_derniere_decision": "2025-08-29T16:57:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-31T06:00:00Z",
+      "date_enregistrement": "2025-08-31T06:00:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-29T17:09:36Z",
+        "date_fin": "2025-08-30T23:46:15Z",
+        "duree_traitement_sec": 110199,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-30T23:46:15Z",
+        "date_fin": "2025-08-31T06:00:00Z",
+        "duree_traitement_sec": 22425,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-31T06:00:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-01T03:32:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-41816"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-30T18:07:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-30T13:07:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-01T08:07:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "_id": "94dbda3f57cb412fb7403bcb78272ca6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-16036",
+    "fac_key": "FAC-2025-16036--fe05f5402b1f",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-09T14:55:57Z",
+    "Montant_TTC": 7757.83,
+    "Montant_HT": 7757.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "694829887"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "607534220"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-09T15:39:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 84
+      }
+    ],
+    "date_derniere_decision": "2025-11-09T15:39:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-12T07:41:27Z",
+      "date_enregistrement": "2025-11-12T07:41:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-09T15:40:57Z",
+        "date_fin": "2025-11-10T22:26:32Z",
+        "duree_traitement_sec": 110735,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-10T22:26:32Z",
+        "date_fin": "2025-11-12T07:41:27Z",
+        "duree_traitement_sec": 119695,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-12T07:41:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-13T20:27:31Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-09839"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-09T14:56:02Z",
+    "date_maj_technique": "2025-11-13T11:09:24Z",
+    "trace_id": "298a2872-2dee-42be-b71b-733d64a50741",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-11-09T14:55:57Z",
+    "updated_at": "2025-11-14T22:53:57Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1020.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 133621,
+      "checksum": "0b0f9de917b54b43942d2e09b096e232"
+    },
+    {
+      "nom_fichier": "piece_2_6231.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2124033,
+      "checksum": "1901d0341f1c445d94fa6b8e72b9fb29"
+    },
+    {
+      "nom_fichier": "piece_3_1989.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 879549,
+      "checksum": "a3396532b3e34e50ab4a4838112d02b1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1250286,
+    "depassement_sla": true,
+    "score_confiance": 0.973,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "source": "EDI"
+}

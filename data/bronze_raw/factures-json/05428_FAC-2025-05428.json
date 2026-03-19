@@ -1,0 +1,81 @@
+{
+  "_id": "a569dc0fdd8b4e029c72cbf2b731f9be",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05428",
+    "fac_key": "FAC-2025-05428--2fd9c8ec0725",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-16T15:15:25Z",
+    "Montant_TTC": 9906.56,
+    "Montant_HT": 9906.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "429411601"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "998882050"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-16T15:54:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 172
+      },
+      {
+        "date_retour": "2025-01-16T16:30:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 502
+      },
+      {
+        "date_retour": "2025-01-16T17:40:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 239
+      }
+    ],
+    "date_derniere_decision": "2025-01-16T17:40:25Z"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 74502,
+    "depassement_sla": false,
+    "score_confiance": 0.5,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-18T17:15:25Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-17T00:15:25Z"
+    }
+  ]
+}

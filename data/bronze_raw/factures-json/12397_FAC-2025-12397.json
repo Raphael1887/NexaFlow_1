@@ -1,0 +1,144 @@
+{
+  "_id": "51ea0895caf44db48f8b09b8fc34903f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12397",
+    "fac_key": "FAC-2025-12397--886fae360304",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-08T04:35:56Z",
+    "Montant_TTC": 14706.85,
+    "Montant_HT": 12255.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "978420644"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "994326984"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-08T05:00:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 301
+      }
+    ],
+    "date_derniere_decision": "2025-06-08T05:00:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-09T13:11:10Z",
+      "date_enregistrement": "2025-06-09T13:11:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-08T05:08:56Z",
+        "date_fin": "2025-06-08T17:02:11Z",
+        "duree_traitement_sec": 42795,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-08T17:02:11Z",
+        "date_fin": "2025-06-09T13:11:10Z",
+        "duree_traitement_sec": 72539,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-09T13:11:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-10T13:53:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.89,
+      "prix_unitaire_ht": 3043.41,
+      "montant_ligne_ht": 7864.14,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.95,
+      "prix_unitaire_ht": 2806.47,
+      "montant_ligne_ht": 4391.57,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4608.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3666351,
+      "checksum": "362a9e7762c54ee3a3d7c87bc8f124e3"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-10T15:35:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-10T12:35:56Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-736",
+    "contrat_ref": "CTR-375048",
+    "commande_ref": "CMD-658168"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

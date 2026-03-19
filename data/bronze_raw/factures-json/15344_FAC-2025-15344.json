@@ -1,0 +1,99 @@
+{
+  "_id": "f0c7d63549d249d5b9773bbf9d22d085",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15344",
+    "fac_key": "FAC-2025-15344--c705bda1d4b6",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-13T17:13:30Z",
+    "Montant_TTC": 12261.92,
+    "Montant_HT": 12261.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "349649508"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "242601830"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-13T17:46:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 483
+      },
+      {
+        "date_retour": "2025-02-13T20:42:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 869
+      }
+    ],
+    "date_derniere_decision": "2025-02-13T20:42:30Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.38,
+      "prix_unitaire_ht": 1197.23,
+      "montant_ligne_ht": 4862.62,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.73,
+      "prix_unitaire_ht": 1643.74,
+      "montant_ligne_ht": 7399.3,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-13T17:13:33Z",
+    "date_maj_technique": "2025-02-19T05:31:12Z",
+    "trace_id": "8ff5fb43-73bd-4104-8d40-de9010de7be8",
+    "correlation_id": "ec3dbe91-7ff2-4021-88d8-6f736fa908b9"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-13T17:13:30Z",
+    "updated_at": "2025-02-19T01:35:30Z",
+    "events_count": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

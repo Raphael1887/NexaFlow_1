@@ -1,0 +1,150 @@
+{
+  "_id": "f6a3b7573ab04069895f91d4862287b3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04128",
+    "fac_key": "FAC-2025-04128--44456788d34b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-26T22:23:52Z",
+    "Montant_TTC": 15991.69,
+    "Montant_HT": 13326.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "643627111"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "098185373"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-26T22:31:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 392
+      }
+    ],
+    "date_derniere_decision": "2025-08-26T22:31:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-28T18:55:29Z",
+      "date_enregistrement": "2025-08-28T18:55:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-26T22:37:52Z",
+        "date_fin": "2025-08-27T04:27:32Z",
+        "duree_traitement_sec": 20980,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-27T04:27:32Z",
+        "date_fin": "2025-08-28T18:55:29Z",
+        "duree_traitement_sec": 138477,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-28T18:55:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-31T00:30:12Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-08-26T22:23:52Z",
+    "updated_at": "2025-08-29T07:27:52Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6935.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1752321,
+      "checksum": "93909f9265614c9f89566d1175449717"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1417652,
+    "depassement_sla": false,
+    "score_confiance": 0.647,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-29T04:23:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-28T20:23:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-27T18:23:52Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-897",
+    "contrat_ref": "CTR-406422",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

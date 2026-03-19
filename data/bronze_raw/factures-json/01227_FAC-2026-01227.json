@@ -1,0 +1,133 @@
+{
+  "_id": "7b3028d2d83041c1ab226bd2f39a7374",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01227",
+    "fac_key": "FAC-2026-01227--c00d70da66ed",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-14T04:11:28Z",
+    "Montant_TTC": 18865.89,
+    "Montant_HT": 17150.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "007120813"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "254960133"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T04:35:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 800
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T04:35:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-16T15:27:48Z",
+      "date_enregistrement": "2026-02-16T15:27:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T04:54:28Z",
+        "date_fin": "2026-02-14T09:06:43Z",
+        "duree_traitement_sec": 15135,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-14T09:06:43Z",
+        "date_fin": "2026-02-15T18:27:21Z",
+        "duree_traitement_sec": 120038,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-15T18:27:21Z",
+        "date_fin": "2026-02-16T15:27:48Z",
+        "duree_traitement_sec": 75627,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-16T15:27:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-17T02:37:15Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 3229.98,
+      "montant_ligne_ht": 11030.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 3.19,
+      "prix_unitaire_ht": 1561.42,
+      "montant_ligne_ht": 6120.32,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-14T04:11:56Z",
+    "date_maj_technique": "2026-02-20T00:30:55Z",
+    "trace_id": "5fe52dad-fd7a-41e5-a619-c4000b67ac61",
+    "correlation_id": "48cd873a-a386-444c-9a8d-5cf60ab48d96"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE"
+}

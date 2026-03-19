@@ -1,0 +1,149 @@
+{
+  "_id": "1b370a05103d4480913fc2fbe43cbd45",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15090",
+    "fac_key": "FAC-2025-15090--d081550ffef6",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-03T15:05:12Z",
+    "Montant_TTC": 7388.2,
+    "Montant_HT": 7388.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "461897445"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "769712442"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-03T15:08:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 524
+      }
+    ],
+    "date_derniere_decision": "2025-08-03T15:08:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-05T05:22:54Z",
+      "date_enregistrement": "2025-08-05T05:22:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-03T15:32:12Z",
+        "date_fin": "2025-08-04T05:38:17Z",
+        "duree_traitement_sec": 50765,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-04T05:38:17Z",
+        "date_fin": "2025-08-05T01:42:53Z",
+        "duree_traitement_sec": 72276,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-05T01:42:53Z",
+        "date_fin": "2025-08-05T05:22:54Z",
+        "duree_traitement_sec": 13201,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-05T05:22:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-05T20:15:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-08-03T15:05:12Z",
+    "updated_at": "2025-08-05T23:34:12Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9215.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1556913,
+      "checksum": "25d75abdd85341579a9a90e1bf138ad6"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2447675,
+    "depassement_sla": true,
+    "score_confiance": 0.92,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-05T18:05:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-05T00:05:12Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15090",
+    "invoiceDate": "2025-08-03T15:05:12Z",
+    "issuerName": "Gamma Santé"
+  }
+}

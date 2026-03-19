@@ -1,0 +1,107 @@
+{
+  "_id": "d5973f94ea6f465ea7e70fb855dd9737",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07379",
+    "fac_key": "FAC-2025-07379--7908fae2c9df",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-10T02:30:40Z",
+    "Montant_TTC": 4806.97,
+    "Montant_HT": 4556.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "137165436"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "879871899"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-10T03:29:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 775
+      }
+    ],
+    "date_derniere_decision": "2025-11-10T03:29:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-12T13:59:39Z",
+      "date_enregistrement": "2025-11-12T13:59:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-10T03:31:40Z",
+        "date_fin": "2025-11-11T14:30:25Z",
+        "duree_traitement_sec": 125925,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-11T14:30:25Z",
+        "date_fin": "2025-11-12T01:41:10Z",
+        "duree_traitement_sec": 40245,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-12T01:41:10Z",
+        "date_fin": "2025-11-12T13:59:39Z",
+        "duree_traitement_sec": 44309,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-12T13:59:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-14T04:43:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 310535,
+    "depassement_sla": true,
+    "score_confiance": 0.939,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

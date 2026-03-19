@@ -1,0 +1,98 @@
+{
+  "_id": "8fa562304289415080e2f17785d811d1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-18483",
+    "fac_key": "FAC-2025-18483--6770b07e4d21",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-23T01:28:32Z",
+    "Montant_TTC": 4164.1,
+    "Montant_HT": 3470.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "830400008"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "229207782"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-23T02:13:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 406
+      },
+      {
+        "date_retour": "2025-01-23T02:40:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 96
+      },
+      {
+        "date_retour": "2025-01-23T03:33:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 245
+      }
+    ],
+    "date_derniere_decision": "2025-01-23T03:33:32Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.59,
+      "prix_unitaire_ht": 420.9,
+      "montant_ligne_ht": 2037.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.86,
+      "prix_unitaire_ht": 995.11,
+      "montant_ligne_ht": 1432.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-23T01:28:32Z",
+    "date_maj_technique": "2025-02-03T20:40:54Z",
+    "trace_id": "42132a93-5300-4d63-bb9e-56198e1e3352",
+    "correlation_id": "c3c7ef31-d314-425a-b2a6-3b1fc91ce8d0"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-18483",
+    "invoiceDate": "2025-01-23T01:28:32Z",
+    "issuerName": "Hexa Énergie"
+  }
+}

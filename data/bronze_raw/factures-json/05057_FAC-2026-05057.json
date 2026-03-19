@@ -1,0 +1,171 @@
+{
+  "_id": "6447b0bd031d426f8a9a9b351b670b21",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-05057",
+    "fac_key": "FAC-2026-05057--f2020c8add8e",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-09T04:37:12Z",
+    "Montant_TTC": 3731.21,
+    "Montant_HT": 3109.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "625953009"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "134925943"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-09T05:35:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 675
+      }
+    ],
+    "date_derniere_decision": "2026-02-09T05:35:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-12T14:10:59Z",
+      "date_enregistrement": "2026-02-12T14:11:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-09T06:01:12Z",
+        "date_fin": "2026-02-10T05:01:12Z",
+        "duree_traitement_sec": 82800,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-10T05:01:12Z",
+        "date_fin": "2026-02-11T03:27:57Z",
+        "duree_traitement_sec": 80805,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-11T03:27:57Z",
+        "date_fin": "2026-02-12T14:10:59Z",
+        "duree_traitement_sec": 124982,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-12T14:10:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-12T21:25:25Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.24,
+      "prix_unitaire_ht": 348.59,
+      "montant_ligne_ht": 1251.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.77,
+      "prix_unitaire_ht": 590.94,
+      "montant_ligne_ht": 922.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.1,
+      "prix_unitaire_ht": 334.16,
+      "montant_ligne_ht": 934.57,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-09T04:37:39Z",
+    "date_maj_technique": "2026-02-26T17:25:58Z",
+    "trace_id": "d48a74b3-9c08-4f01-a092-12bdd4de3878",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-09T04:37:12Z",
+    "updated_at": "2026-02-18T07:50:12Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-11T22:37:12Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-05057",
+    "invoiceDate": "2026-02-09T04:37:12Z",
+    "issuerName": "Atlas Logistics"
+  }
+}

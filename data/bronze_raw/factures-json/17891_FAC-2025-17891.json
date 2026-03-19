@@ -1,0 +1,85 @@
+{
+  "_id": "78dde8e2630b4f05aa576c9254142b88",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17891",
+    "fac_key": "FAC-2025-17891--f081360134bc",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-18T10:58:30Z",
+    "Montant_TTC": 22847.22,
+    "Montant_HT": 21656.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "913484261"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "926826774"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-18T11:34:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 891
+      },
+      {
+        "date_retour": "2025-05-18T14:29:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 253
+      },
+      {
+        "date_retour": "2025-05-18T16:21:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 541
+      }
+    ],
+    "date_derniere_decision": "2025-05-18T16:21:30Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.06,
+      "prix_unitaire_ht": 1893.92,
+      "montant_ligne_ht": 7252.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.29,
+      "prix_unitaire_ht": 8847.44,
+      "montant_ligne_ht": 14403.44,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-18T10:58:30Z",
+    "updated_at": "2025-05-24T14:54:30Z",
+    "events_count": 12
+  }
+}

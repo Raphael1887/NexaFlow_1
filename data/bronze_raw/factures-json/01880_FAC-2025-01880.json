@@ -1,0 +1,156 @@
+{
+  "_id": "70935c4ed15b491cb936cb3cabbad418",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01880",
+    "fac_key": "FAC-2025-01880--59fa60995cb6",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-28T10:50:42Z",
+    "Montant_TTC": 18886.2,
+    "Montant_HT": 17169.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "985580128"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "395824845"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-28T11:07:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 413
+      }
+    ],
+    "date_derniere_decision": "2025-10-28T11:07:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T10:40:47Z",
+      "date_enregistrement": "2025-10-30T10:40:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-28T11:32:42Z",
+        "date_fin": "2025-10-28T23:41:28Z",
+        "duree_traitement_sec": 43726,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T23:41:28Z",
+        "date_fin": "2025-10-30T05:09:11Z",
+        "duree_traitement_sec": 106063,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-30T05:09:11Z",
+        "date_fin": "2025-10-30T10:40:47Z",
+        "duree_traitement_sec": 19896,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T10:40:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-31T17:40:01Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.3,
+      "prix_unitaire_ht": 8405.89,
+      "montant_ligne_ht": 17169.27,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-28T10:50:53Z",
+    "date_maj_technique": "2025-10-30T19:41:02Z",
+    "trace_id": "f5ed8712-837d-4468-b972-1f4a09f4e369",
+    "correlation_id": "746afe15-7de8-4c41-8baa-9a8896e81ef1"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-28T10:50:42Z",
+    "updated_at": "2025-10-31T12:50:42Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-30T11:50:42Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-31T07:50:42Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-718",
+    "contrat_ref": "CTR-354088",
+    "commande_ref": "CMD-397307"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "96dd6c88789848caacf6f0cf1484bbba",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03908",
+    "fac_key": "FAC-2025-03908--aa0e0e68dc4b",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-05T00:49:04Z",
+    "Montant_TTC": 15164.99,
+    "Montant_HT": 15164.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "851370935"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "648953017"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T01:08:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 460
+      },
+      {
+        "date_retour": "2025-04-05T01:30:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 234
+      },
+      {
+        "date_retour": "2025-04-05T03:58:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 417
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T03:58:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-08T08:16:39Z",
+      "date_enregistrement": "2025-04-08T08:16:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T04:10:04Z",
+        "date_fin": "2025-04-05T09:20:24Z",
+        "duree_traitement_sec": 18620,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-05T09:20:24Z",
+        "date_fin": "2025-04-06T23:05:16Z",
+        "duree_traitement_sec": 135892,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-06T23:05:16Z",
+        "date_fin": "2025-04-08T08:16:39Z",
+        "duree_traitement_sec": 119483,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-08T08:16:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-10T05:10:58Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 1.79,
+      "prix_unitaire_ht": 951.33,
+      "montant_ligne_ht": 3527.77,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.63,
+      "prix_unitaire_ht": 2888.34,
+      "montant_ligne_ht": 11637.22,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-05T00:49:22Z",
+    "date_maj_technique": "2025-04-13T19:13:22Z",
+    "trace_id": "c36c6792-f547-4ed8-81f7-7f4e4f4598aa",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2443240,
+    "depassement_sla": true,
+    "score_confiance": 0.612,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

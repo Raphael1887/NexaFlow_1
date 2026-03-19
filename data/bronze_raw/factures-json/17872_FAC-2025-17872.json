@@ -1,0 +1,136 @@
+{
+  "_id": "a0f8aec60b404aaeacec292c74cde4be",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17872",
+    "fac_key": "FAC-2025-17872--a1ce25de51d8",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-12T02:55:14Z",
+    "Montant_TTC": 14795.42,
+    "Montant_HT": 14795.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "868731982"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "134560611"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-12T03:04:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 110
+      }
+    ],
+    "date_derniere_decision": "2025-02-12T03:04:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-14T20:31:30Z",
+      "date_enregistrement": "2025-02-14T20:31:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-12T03:25:14Z",
+        "date_fin": "2025-02-13T14:21:59Z",
+        "duree_traitement_sec": 125805,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-13T14:21:59Z",
+        "date_fin": "2025-02-14T18:38:50Z",
+        "duree_traitement_sec": 101811,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-14T18:38:50Z",
+        "date_fin": "2025-02-14T20:31:30Z",
+        "duree_traitement_sec": 6760,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-14T20:31:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-16T11:25:35Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.43,
+      "prix_unitaire_ht": 1089.03,
+      "montant_ligne_ht": 2978.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.76,
+      "prix_unitaire_ht": 6214.2,
+      "montant_ligne_ht": 11817.11,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-12T02:55:25Z",
+    "date_maj_technique": "2025-02-12T05:48:44Z",
+    "trace_id": "2b3656d8-f55b-4092-9ad6-cc7ad00e6412",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1648849,
+    "depassement_sla": true,
+    "score_confiance": 0.855,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "_id": "74bfcff7d8d049aeadc59ef510dd2939",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-00070",
+    "fac_key": "FAC-2026-00070--d66d398fd032",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-08T22:00:23Z",
+    "Montant_TTC": 24538.42,
+    "Montant_HT": 23259.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "326909738"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-08T22:03:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 591
+      }
+    ],
+    "date_derniere_decision": "2026-02-08T22:03:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-12T08:10:40Z",
+      "date_enregistrement": "2026-02-12T08:10:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-08T22:19:23Z",
+        "date_fin": "2026-02-09T04:10:11Z",
+        "duree_traitement_sec": 21048,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-09T04:10:11Z",
+        "date_fin": "2026-02-10T18:31:05Z",
+        "duree_traitement_sec": 138054,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-10T18:31:05Z",
+        "date_fin": "2026-02-12T08:10:40Z",
+        "duree_traitement_sec": 135575,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-12T08:10:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-15T02:18:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.91,
+      "prix_unitaire_ht": 2856.25,
+      "montant_ligne_ht": 8713.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.3,
+      "prix_unitaire_ht": 1982.2,
+      "montant_ligne_ht": 4780.39,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.6,
+      "prix_unitaire_ht": 5847.4,
+      "montant_ligne_ht": 9765.35,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-08T22:00:23Z",
+    "updated_at": "2026-02-09T06:04:23Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5780.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2628575,
+      "checksum": "55a1580af8c3472e992ad2173f8e504a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2033291,
+    "depassement_sla": true,
+    "score_confiance": 0.563,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-09T00:00:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-09T18:00:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-10T08:00:23Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-918",
+    "contrat_ref": "CTR-653007",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

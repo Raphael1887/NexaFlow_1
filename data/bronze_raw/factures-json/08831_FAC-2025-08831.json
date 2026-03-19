@@ -1,0 +1,153 @@
+{
+  "_id": "a1d267d9987148ab84ec7d7f4f8b8028",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08831",
+    "fac_key": "FAC-2025-08831--32dc57d5dd0a",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-24T13:17:14Z",
+    "Montant_TTC": 7068.0,
+    "Montant_HT": 5890.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "058533890"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "678540678"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-24T13:20:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 892
+      }
+    ],
+    "date_derniere_decision": "2025-01-24T13:20:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-26T22:20:57Z",
+      "date_enregistrement": "2025-01-26T22:20:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-24T13:37:14Z",
+        "date_fin": "2025-01-25T10:08:13Z",
+        "duree_traitement_sec": 73859,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-25T10:08:13Z",
+        "date_fin": "2025-01-26T09:41:39Z",
+        "duree_traitement_sec": 84806,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-26T09:41:39Z",
+        "date_fin": "2025-01-26T22:20:57Z",
+        "duree_traitement_sec": 45558,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-26T22:20:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-28T18:01:07Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-24T13:17:29Z",
+    "date_maj_technique": "2025-01-24T20:21:48Z",
+    "trace_id": "fd6fac09-7715-4acb-9442-bf46589e6a88",
+    "correlation_id": "998fb883-c00b-4826-b1ca-2138b097c6f3"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-25T05:17:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-25T22:17:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-26T03:17:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-547",
+    "contrat_ref": "CTR-592203",
+    "commande_ref": "CMD-427637"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "e9a7c037b6b341e2933f61a1f7db8be2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02016",
+    "fac_key": "FAC-2025-02016--18bf5ab53e4f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-21T19:53:24Z",
+    "Montant_TTC": 8082.67,
+    "Montant_HT": 7347.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "561965263"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "110278657"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-21T20:48:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 274
+      },
+      {
+        "date_retour": "2025-04-21T20:54:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 442
+      },
+      {
+        "date_retour": "2025-04-21T21:02:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 53
+      }
+    ],
+    "date_derniere_decision": "2025-04-21T21:02:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.77,
+      "prix_unitaire_ht": 2148.52,
+      "montant_ligne_ht": 4025.14,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.82,
+      "prix_unitaire_ht": 583.07,
+      "montant_ligne_ht": 2280.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.62,
+      "prix_unitaire_ht": 285.13,
+      "montant_ligne_ht": 358.92,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 2.7,
+      "prix_unitaire_ht": 60.04,
+      "montant_ligne_ht": 195.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 9.66,
+      "prix_unitaire_ht": 15.01,
+      "montant_ligne_ht": 74.14,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 17.57,
+      "prix_unitaire_ht": 107.07,
+      "montant_ligne_ht": 413.59,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-21T19:53:43Z",
+    "date_maj_technique": "2025-05-06T11:44:27Z",
+    "trace_id": "167cf1b1-aa6b-4d1b-9ac1-894e29d755aa",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2088819,
+    "depassement_sla": true,
+    "score_confiance": 0.696,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-24T12:53:24Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-555",
+    "contrat_ref": "CTR-105099",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

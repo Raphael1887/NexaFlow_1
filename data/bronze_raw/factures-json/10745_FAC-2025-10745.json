@@ -1,0 +1,136 @@
+{
+  "_id": "5976a5c8f54545babeda07ef18fdbe6c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10745",
+    "fac_key": "FAC-2025-10745--055d7f176954",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-30T05:25:55Z",
+    "Montant_TTC": 4569.03,
+    "Montant_HT": 4330.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "293294428"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "984803805"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-30T06:06:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 895
+      }
+    ],
+    "date_derniere_decision": "2025-09-30T06:06:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-01T13:44:00Z",
+      "date_enregistrement": "2025-10-01T13:44:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-30T06:08:55Z",
+        "date_fin": "2025-09-30T17:35:13Z",
+        "duree_traitement_sec": 41178,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-30T17:35:13Z",
+        "date_fin": "2025-10-01T13:44:00Z",
+        "duree_traitement_sec": 72527,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-01T13:44:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-02T09:19:41Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.5,
+      "prix_unitaire_ht": 646.09,
+      "montant_ligne_ht": 2320.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.25,
+      "prix_unitaire_ht": 134.47,
+      "montant_ligne_ht": 664.02,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.87,
+      "prix_unitaire_ht": 147.85,
+      "montant_ligne_ht": 475.03,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 15.11,
+      "prix_unitaire_ht": 182.87,
+      "montant_ligne_ht": 870.97,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

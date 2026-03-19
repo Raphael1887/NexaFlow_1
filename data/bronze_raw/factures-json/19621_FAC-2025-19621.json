@@ -1,0 +1,151 @@
+{
+  "_id": "066778ab55f94cf3b037a37b1128f96a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19621",
+    "fac_key": "FAC-2025-19621--939b5bc2128c",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-30T00:54:36Z",
+    "Montant_TTC": 10078.89,
+    "Montant_HT": 9553.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "706221040"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "316164096"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-30T00:55:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 291
+      }
+    ],
+    "date_derniere_decision": "2025-11-30T00:55:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-03T21:01:29Z",
+      "date_enregistrement": "2025-12-03T21:01:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-30T00:56:36Z",
+        "date_fin": "2025-11-30T04:02:08Z",
+        "duree_traitement_sec": 11132,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-30T04:02:08Z",
+        "date_fin": "2025-12-02T00:28:32Z",
+        "duree_traitement_sec": 159984,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-02T00:28:32Z",
+        "date_fin": "2025-12-03T21:01:29Z",
+        "duree_traitement_sec": 160377,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-03T21:01:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-05T17:28:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.29,
+      "prix_unitaire_ht": 1711.5,
+      "montant_ligne_ht": 5782.94,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.3,
+      "prix_unitaire_ht": 2085.67,
+      "montant_ligne_ht": 3770.51,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-30T00:55:03Z",
+    "date_maj_technique": "2025-12-04T07:49:31Z",
+    "trace_id": "1c8f6b30-1e65-4493-bdbb-6e5a35697cbf",
+    "correlation_id": "71926860-9442-46a7-b80a-a76eea7a0d42"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-30T00:54:36Z",
+    "updated_at": "2025-12-02T07:41:36Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 56054,
+    "depassement_sla": true,
+    "score_confiance": 0.965,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-02T15:54:36Z"
+    }
+  ]
+}

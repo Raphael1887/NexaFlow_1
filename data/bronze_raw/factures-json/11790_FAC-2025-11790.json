@@ -1,0 +1,179 @@
+{
+  "_id": "3586e3f9a7da4e78b32aabdda78db96e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-11790",
+    "fac_key": "FAC-2025-11790--47783157b384",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-02T06:14:44Z",
+    "Montant_TTC": 17493.31,
+    "Montant_HT": 15903.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "850991079"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "431944706"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-02T06:35:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 883
+      }
+    ],
+    "date_derniere_decision": "2025-11-02T06:35:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T10:22:32Z",
+      "date_enregistrement": "2025-11-04T10:22:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-02T06:38:44Z",
+        "date_fin": "2025-11-03T20:08:15Z",
+        "duree_traitement_sec": 134971,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-03T20:08:15Z",
+        "date_fin": "2025-11-04T01:59:57Z",
+        "duree_traitement_sec": 21102,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-04T01:59:57Z",
+        "date_fin": "2025-11-04T10:22:32Z",
+        "duree_traitement_sec": 30155,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T10:22:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-05T13:19:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.55,
+      "prix_unitaire_ht": 3439.98,
+      "montant_ligne_ht": 3800.34,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.41,
+      "prix_unitaire_ht": 4118.78,
+      "montant_ligne_ht": 7413.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.47,
+      "prix_unitaire_ht": 1309.39,
+      "montant_ligne_ht": 2588.51,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 603.08,
+      "montant_ligne_ht": 1403.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 10.69,
+      "prix_unitaire_ht": 253.22,
+      "montant_ligne_ht": 697.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-02T06:15:07Z",
+    "date_maj_technique": "2025-11-09T05:35:59Z",
+    "trace_id": "be08c56f-19ff-4ece-9db1-0de2113ce1d3",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-02T06:14:44Z",
+    "updated_at": "2025-11-06T07:22:44Z",
+    "events_count": 7
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-11790",
+    "invoiceDate": "2025-11-02T06:14:44Z",
+    "issuerName": "Sigma Énergie"
+  }
+}

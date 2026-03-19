@@ -1,0 +1,140 @@
+{
+  "_id": "19dfa7483105403bac295286c23383cf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03249",
+    "fac_key": "FAC-2025-03249--9b7d66ba3672",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-26T09:23:41Z",
+    "Montant_TTC": 6890.24,
+    "Montant_HT": 6890.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "381456675"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "809928483"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-26T10:22:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 140
+      }
+    ],
+    "date_derniere_decision": "2025-01-26T10:22:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-28T05:01:58Z",
+      "date_enregistrement": "2025-01-28T05:02:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-26T10:50:41Z",
+        "date_fin": "2025-01-27T14:02:19Z",
+        "duree_traitement_sec": 97898,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-27T14:02:19Z",
+        "date_fin": "2025-01-27T16:07:26Z",
+        "duree_traitement_sec": 7507,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-27T16:07:26Z",
+        "date_fin": "2025-01-28T05:01:58Z",
+        "duree_traitement_sec": 46472,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-28T05:01:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-29T05:04:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 10.71,
+      "prix_unitaire_ht": 352.58,
+      "montant_ligne_ht": 1232.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.81,
+      "prix_unitaire_ht": 1089.53,
+      "montant_ligne_ht": 2924.09,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 598.04,
+      "montant_ligne_ht": 2734.09,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-26T09:23:41Z",
+    "updated_at": "2025-02-02T10:47:41Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 224996,
+    "depassement_sla": true,
+    "score_confiance": 0.606,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

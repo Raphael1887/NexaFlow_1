@@ -1,0 +1,129 @@
+{
+  "_id": "4a9399382c9943ccbffb1cf38ae87ae4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11696",
+    "fac_key": "FAC-2025-11696--91fac4cd9b0d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-02T07:50:18Z",
+    "Montant_TTC": 1593.9,
+    "Montant_HT": 1328.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "191413743"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "080086837"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T08:20:18Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 50
+      },
+      {
+        "date_retour": "2025-05-02T08:35:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 552
+      }
+    ],
+    "date_derniere_decision": "2025-05-02T08:35:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-06T12:03:11Z",
+      "date_enregistrement": "2025-05-06T12:03:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-02T09:00:18Z",
+        "date_fin": "2025-05-03T06:46:25Z",
+        "duree_traitement_sec": 78367,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-03T06:46:25Z",
+        "date_fin": "2025-05-04T13:56:07Z",
+        "duree_traitement_sec": 112182,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-04T13:56:07Z",
+        "date_fin": "2025-05-06T12:03:11Z",
+        "duree_traitement_sec": 166024,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-06T12:03:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-08T01:33:36Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-02T07:50:34Z",
+    "date_maj_technique": "2025-05-20T18:53:16Z",
+    "trace_id": "ac1514d6-4560-41bc-bacb-1c7154318b49",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-02T07:50:18Z",
+    "updated_at": "2025-05-09T16:10:18Z",
+    "events_count": 14
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

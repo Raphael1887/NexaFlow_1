@@ -1,0 +1,139 @@
+{
+  "_id": "b0fe0b07ee4e4d42bfc38fb41933c2c1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03063",
+    "fac_key": "FAC-2026-03063--eef6f4a1bf13",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-24T01:33:40Z",
+    "Montant_TTC": 11920.6,
+    "Montant_HT": 11920.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "959501152"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-24T02:21:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 348
+      }
+    ],
+    "date_derniere_decision": "2026-02-24T02:21:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-26T15:18:13Z",
+      "date_enregistrement": "2026-02-26T15:18:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-24T02:32:40Z",
+        "date_fin": "2026-02-24T16:02:18Z",
+        "duree_traitement_sec": 48578,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-24T16:02:18Z",
+        "date_fin": "2026-02-26T15:18:13Z",
+        "duree_traitement_sec": 170155,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-26T15:18:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-27T19:44:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.04,
+      "prix_unitaire_ht": 2452.36,
+      "montant_ligne_ht": 11920.6,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-24T01:33:52Z",
+    "date_maj_technique": "2026-03-03T09:50:34Z",
+    "trace_id": "2bd4868c-869c-4dcd-9fe9-4ec152404a98",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-24T01:33:40Z",
+    "updated_at": "2026-02-26T11:25:40Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 2032383,
+    "depassement_sla": true,
+    "score_confiance": 0.568,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-26T08:33:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-25T03:33:40Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-26T00:33:40Z"
+    }
+  ]
+}

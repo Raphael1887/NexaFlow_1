@@ -1,0 +1,134 @@
+{
+  "_id": "3990696150674c2da4fb4449ace61fbc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04060",
+    "fac_key": "FAC-2025-04060--bc719cefe879",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-27T20:38:31Z",
+    "Montant_TTC": 13568.09,
+    "Montant_HT": 12334.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "924760003"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-27T21:27:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 252
+      }
+    ],
+    "date_derniere_decision": "2025-10-27T21:27:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T12:38:19Z",
+      "date_enregistrement": "2025-10-30T12:38:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-27T21:31:31Z",
+        "date_fin": "2025-10-28T20:48:03Z",
+        "duree_traitement_sec": 83792,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T20:48:03Z",
+        "date_fin": "2025-10-29T21:05:45Z",
+        "duree_traitement_sec": 87462,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-29T21:05:45Z",
+        "date_fin": "2025-10-30T12:38:19Z",
+        "duree_traitement_sec": 55954,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T12:38:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-31T08:37:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.86,
+      "prix_unitaire_ht": 975.23,
+      "montant_ligne_ht": 1936.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.59,
+      "prix_unitaire_ht": 1533.02,
+      "montant_ligne_ht": 7088.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 1.31,
+      "prix_unitaire_ht": 17.41,
+      "montant_ligne_ht": 82.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 1.94,
+      "prix_unitaire_ht": 1123.41,
+      "montant_ligne_ht": 3227.15,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  }
+}

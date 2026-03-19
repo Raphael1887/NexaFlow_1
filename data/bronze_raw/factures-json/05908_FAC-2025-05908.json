@@ -1,0 +1,172 @@
+{
+  "_id": "78e354320dc84479b9a0ca86d0092f95",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05908",
+    "fac_key": "FAC-2025-05908--6cb837a76aca",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-31T20:58:49Z",
+    "Montant_TTC": 4272.0,
+    "Montant_HT": 4272.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "484548727"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "166698023"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-31T21:45:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 437
+      },
+      {
+        "date_retour": "2025-10-31T23:41:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 682
+      }
+    ],
+    "date_derniere_decision": "2025-10-31T23:41:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T00:56:06Z",
+      "date_enregistrement": "2025-11-04T00:56:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-31T23:52:49Z",
+        "date_fin": "2025-11-01T19:41:35Z",
+        "duree_traitement_sec": 71326,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-01T19:41:35Z",
+        "date_fin": "2025-11-02T03:25:19Z",
+        "duree_traitement_sec": 27824,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-02T03:25:19Z",
+        "date_fin": "2025-11-04T00:56:06Z",
+        "duree_traitement_sec": 163847,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T00:56:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-04T16:37:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.22,
+      "prix_unitaire_ht": 416.47,
+      "montant_ligne_ht": 1737.47,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.61,
+      "prix_unitaire_ht": 288.92,
+      "montant_ligne_ht": 898.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.92,
+      "prix_unitaire_ht": 163.54,
+      "montant_ligne_ht": 236.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 17.46,
+      "prix_unitaire_ht": 1242.95,
+      "montant_ligne_ht": 1399.31,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 136175,
+    "depassement_sla": false,
+    "score_confiance": 0.503,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-02T08:58:49Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-372",
+    "contrat_ref": "CTR-941671",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

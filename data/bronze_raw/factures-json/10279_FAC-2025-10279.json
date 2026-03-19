@@ -1,0 +1,152 @@
+{
+  "_id": "008b1f32b66c4186a86b640b25dfbb82",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10279",
+    "fac_key": "FAC-2025-10279--ac84c2342782",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-02T17:35:46Z",
+    "Montant_TTC": 25018.62,
+    "Montant_HT": 22744.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "022785472"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-02T17:56:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 84
+      }
+    ],
+    "date_derniere_decision": "2025-07-02T17:56:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-04T18:46:20Z",
+      "date_enregistrement": "2025-07-04T18:46:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-02T18:01:46Z",
+        "date_fin": "2025-07-03T14:26:28Z",
+        "duree_traitement_sec": 73482,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-03T14:26:28Z",
+        "date_fin": "2025-07-03T21:53:37Z",
+        "duree_traitement_sec": 26829,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-03T21:53:37Z",
+        "date_fin": "2025-07-04T18:46:20Z",
+        "duree_traitement_sec": 75163,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-04T18:46:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-05T18:44:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.46,
+      "prix_unitaire_ht": 3760.28,
+      "montant_ligne_ht": 11487.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 14.07,
+      "prix_unitaire_ht": 438.61,
+      "montant_ligne_ht": 2076.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.67,
+      "prix_unitaire_ht": 513.36,
+      "montant_ligne_ht": 2276.82,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 13.26,
+      "prix_unitaire_ht": 2655.11,
+      "montant_ligne_ht": 6904.07,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-02T17:36:03Z",
+    "date_maj_technique": "2025-07-05T15:41:18Z",
+    "trace_id": "b738d67e-3d2b-4724-bf9f-fd9710a7334b",
+    "correlation_id": "3e07ef98-55d9-4c28-a122-ad2eae5a603f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-02T17:35:46Z",
+    "updated_at": "2025-07-11T20:32:46Z",
+    "events_count": 14
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "3b3a8cf318e64be6a4ea6a5f6fe8979e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03463",
+    "fac_key": "FAC-2025-03463--64e077ebc89f",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-23T15:35:03Z",
+    "Montant_TTC": 16212.08,
+    "Montant_HT": 16212.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "814294384"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "846201931"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-23T15:44:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 849
+      },
+      {
+        "date_retour": "2025-04-23T17:34:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 308
+      }
+    ],
+    "date_derniere_decision": "2025-04-23T17:34:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-27T06:07:04Z",
+      "date_enregistrement": "2025-04-27T06:07:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-23T18:04:03Z",
+        "date_fin": "2025-04-25T09:24:30Z",
+        "duree_traitement_sec": 141627,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-25T09:24:30Z",
+        "date_fin": "2025-04-25T13:01:04Z",
+        "duree_traitement_sec": 12994,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-25T13:01:04Z",
+        "date_fin": "2025-04-27T06:07:04Z",
+        "duree_traitement_sec": 147960,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-27T06:07:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-28T10:29:18Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-23T15:35:24Z",
+    "date_maj_technique": "2025-05-02T11:11:57Z",
+    "trace_id": "9af7e8da-6af4-46c7-9d77-3d309a7ae5d3",
+    "correlation_id": "2d2394cb-767c-4ddb-9323-48dcea447772"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-25T13:35:03Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-25T16:35:03Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-25T07:35:03Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "source": "API"
+}

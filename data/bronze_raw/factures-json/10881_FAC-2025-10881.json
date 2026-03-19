@@ -1,0 +1,117 @@
+{
+  "_id": "66ac7f195b414c05bf738fc2a9a930c3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10881",
+    "fac_key": "FAC-2025-10881--b54cec3387f7",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-02T23:22:04Z",
+    "Montant_TTC": 3897.23,
+    "Montant_HT": 3247.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "599977176"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "469012130"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-02T23:48:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 179
+      }
+    ],
+    "date_derniere_decision": "2025-11-02T23:48:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-05T04:09:50Z",
+      "date_enregistrement": "2025-11-05T04:09:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-03T00:13:04Z",
+        "date_fin": "2025-11-04T00:57:13Z",
+        "duree_traitement_sec": 89049,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-04T00:57:13Z",
+        "date_fin": "2025-11-05T04:09:50Z",
+        "duree_traitement_sec": 97957,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-05T04:09:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-05T13:38:47Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-02T23:22:08Z",
+    "date_maj_technique": "2025-11-21T05:16:50Z",
+    "trace_id": "da0a6cc8-61cf-4f42-8e72-cecbf5f29f1c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-11-02T23:22:04Z",
+    "updated_at": "2025-11-06T04:15:04Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 128943,
+    "depassement_sla": true,
+    "score_confiance": 0.626,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

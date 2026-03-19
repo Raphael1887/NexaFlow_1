@@ -1,0 +1,144 @@
+{
+  "_id": "8bc50d7bc00c4452b2fe7b75b593b3c5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12368",
+    "fac_key": "FAC-2025-12368--20343e3c1d47",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-13T17:59:23Z",
+    "Montant_TTC": 3392.77,
+    "Montant_HT": 3215.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "605382628"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "789544156"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-13T18:35:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 141
+      }
+    ],
+    "date_derniere_decision": "2025-04-13T18:35:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-16T17:20:02Z",
+      "date_enregistrement": "2025-04-16T17:20:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-13T18:41:23Z",
+        "date_fin": "2025-04-15T06:21:56Z",
+        "duree_traitement_sec": 128433,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T06:21:56Z",
+        "date_fin": "2025-04-15T21:21:52Z",
+        "duree_traitement_sec": 53996,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-15T21:21:52Z",
+        "date_fin": "2025-04-16T17:20:02Z",
+        "duree_traitement_sec": 71890,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-16T17:20:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-17T23:52:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-13T17:59:28Z",
+    "date_maj_technique": "2025-04-19T09:19:33Z",
+    "trace_id": "d8d35f1a-955f-49ed-9917-6e39b2122535",
+    "correlation_id": "e9ebe4b9-c8de-4291-9b6d-181c9cfe8025"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 900502,
+    "depassement_sla": false,
+    "score_confiance": 0.897,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-15T23:59:23Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-14T07:59:23Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-992",
+    "contrat_ref": "CTR-297508",
+    "commande_ref": "CMD-676255"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

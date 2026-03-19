@@ -1,0 +1,161 @@
+{
+  "_id": "0a0ebe65ad564b138fea68095362d8a2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12083",
+    "fac_key": "FAC-2025-12083--87b89f759819",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-13T08:34:40Z",
+    "Montant_TTC": 8193.4,
+    "Montant_HT": 8193.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "547038140"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": "439995605"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-13T08:39:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 804
+      }
+    ],
+    "date_derniere_decision": "2025-08-13T08:39:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-17T07:47:28Z",
+      "date_enregistrement": "2025-08-17T07:47:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-13T08:43:40Z",
+        "date_fin": "2025-08-14T18:40:15Z",
+        "duree_traitement_sec": 122195,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-14T18:40:15Z",
+        "date_fin": "2025-08-16T06:59:30Z",
+        "duree_traitement_sec": 130755,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-16T06:59:30Z",
+        "date_fin": "2025-08-17T07:47:28Z",
+        "duree_traitement_sec": 89278,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-17T07:47:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-18T08:56:53Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.87,
+      "prix_unitaire_ht": 2266.29,
+      "montant_ligne_ht": 8193.4,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-13T08:34:54Z",
+    "date_maj_technique": "2025-08-31T09:37:38Z",
+    "trace_id": "70053cef-5128-4673-a292-625160635492",
+    "correlation_id": "a92aa5a2-46b2-43a2-a7f9-96ec9b427d11"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-13T08:34:40Z",
+    "updated_at": "2025-08-23T12:08:40Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2966.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3698003,
+      "checksum": "a7b3a950279d4a3d81aed42a5be87078"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2049379,
+    "depassement_sla": true,
+    "score_confiance": 0.595,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-14T12:34:40Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

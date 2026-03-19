@@ -1,0 +1,158 @@
+{
+  "_id": "1fc4f6dc37f34a24acdec2627cfc1525",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19247",
+    "fac_key": "FAC-2025-19247--634245b29796",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-26T08:56:27Z",
+    "Montant_TTC": 15228.4,
+    "Montant_HT": 15228.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "286698495"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "035731732"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-26T09:00:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 189
+      }
+    ],
+    "date_derniere_decision": "2025-11-26T09:00:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-29T20:47:29Z",
+      "date_enregistrement": "2025-11-29T20:47:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-26T09:20:27Z",
+        "date_fin": "2025-11-28T07:32:28Z",
+        "duree_traitement_sec": 166321,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-28T07:32:28Z",
+        "date_fin": "2025-11-29T20:47:29Z",
+        "duree_traitement_sec": 134101,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-29T20:47:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-30T20:48:50Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-75003"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.13,
+      "prix_unitaire_ht": 701.85,
+      "montant_ligne_ht": 1176.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 5.07,
+      "prix_unitaire_ht": 1388.93,
+      "montant_ligne_ht": 5350.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.62,
+      "prix_unitaire_ht": 1595.9,
+      "montant_ligne_ht": 3636.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 19.07,
+      "prix_unitaire_ht": 2764.6,
+      "montant_ligne_ht": 5065.32,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-29T07:56:27Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-29T08:56:27Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-26T22:56:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-192",
+    "contrat_ref": "CTR-467177",
+    "commande_ref": "CMD-143778"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

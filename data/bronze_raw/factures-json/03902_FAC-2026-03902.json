@@ -1,0 +1,128 @@
+{
+  "_id": "8a4695597cad4d37ac4bf8e8166c5b0f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03902",
+    "fac_key": "FAC-2026-03902--90d97b920896",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-13T06:40:50Z",
+    "Montant_TTC": 20667.86,
+    "Montant_HT": 19590.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "610234803"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "307496714"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-13T06:57:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 595
+      }
+    ],
+    "date_derniere_decision": "2026-02-13T06:57:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-16T00:49:12Z",
+      "date_enregistrement": "2026-02-16T00:49:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-13T07:19:50Z",
+        "date_fin": "2026-02-14T16:16:08Z",
+        "duree_traitement_sec": 118578,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-14T16:16:08Z",
+        "date_fin": "2026-02-15T02:38:56Z",
+        "duree_traitement_sec": 37368,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-15T02:38:56Z",
+        "date_fin": "2026-02-16T00:49:12Z",
+        "duree_traitement_sec": 79816,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-16T00:49:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-17T16:22:19Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.27,
+      "prix_unitaire_ht": 4672.02,
+      "montant_ligne_ht": 19590.39,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-13T06:41:19Z",
+    "date_maj_technique": "2026-03-03T13:34:58Z",
+    "trace_id": "dd0b2190-7b4e-42ff-977b-dc9d24ff364a",
+    "correlation_id": "750b7ce2-1edc-4416-b2aa-b4adcc0dd7a9"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1273679,
+    "depassement_sla": false,
+    "score_confiance": 0.835,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

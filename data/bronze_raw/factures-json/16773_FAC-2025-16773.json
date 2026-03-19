@@ -1,0 +1,118 @@
+{
+  "_id": "36638a872a2e40c98f7bf5ec869af284",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16773",
+    "fac_key": "FAC-2025-16773--6cc5f5c9678f",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-04T11:43:18Z",
+    "Montant_TTC": 11285.7,
+    "Montant_HT": 10259.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "638337184"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T12:19:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 285
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T12:19:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-07T02:41:02Z",
+      "date_enregistrement": "2025-02-07T02:41:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T12:38:18Z",
+        "date_fin": "2025-02-04T15:12:06Z",
+        "duree_traitement_sec": 9228,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-04T15:12:06Z",
+        "date_fin": "2025-02-06T02:31:34Z",
+        "duree_traitement_sec": 127168,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-06T02:31:34Z",
+        "date_fin": "2025-02-07T02:41:02Z",
+        "duree_traitement_sec": 86968,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-07T02:41:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-09T05:27:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-05T11:43:18Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "_id": "b4cd38cc7ab84d5b8b957b1286abd8b7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18342",
+    "fac_key": "FAC-2025-18342--2003a7f4a826",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-29T23:39:58Z",
+    "Montant_TTC": 7418.0,
+    "Montant_HT": 6743.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "628770325"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "450552907"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T00:24:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 770
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T00:24:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-01T01:14:54Z",
+      "date_enregistrement": "2025-07-01T01:14:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-30T00:48:58Z",
+        "date_fin": "2025-06-30T04:55:31Z",
+        "duree_traitement_sec": 14793,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T04:55:31Z",
+        "date_fin": "2025-06-30T10:46:46Z",
+        "duree_traitement_sec": 21075,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-30T10:46:46Z",
+        "date_fin": "2025-07-01T01:14:54Z",
+        "duree_traitement_sec": 52088,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-01T01:14:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-03T18:51:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.04,
+      "prix_unitaire_ht": 2014.24,
+      "montant_ligne_ht": 6743.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-29T23:40:27Z",
+    "date_maj_technique": "2025-07-04T21:49:18Z",
+    "trace_id": "9a4bb3f7-5f2b-4cb5-a0c0-691a2c33a7f2",
+    "correlation_id": "6f64b81c-f3ce-42bc-9b80-2b6723d2d68c"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-29T23:39:58Z",
+    "updated_at": "2025-07-10T02:31:58Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 25655,
+    "depassement_sla": true,
+    "score_confiance": 0.705,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

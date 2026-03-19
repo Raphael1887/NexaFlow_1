@@ -1,0 +1,189 @@
+{
+  "_id": "e1946f556dc6493fae852ad822f78699",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00636",
+    "fac_key": "FAC-2025-00636--43407e97c2b8",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-01T12:11:06Z",
+    "Montant_TTC": 22702.7,
+    "Montant_HT": 21519.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "312524587"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "111751733"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-01T12:21:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 311
+      }
+    ],
+    "date_derniere_decision": "2025-11-01T12:21:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-05T03:58:45Z",
+      "date_enregistrement": "2025-11-05T03:58:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-01T12:24:06Z",
+        "date_fin": "2025-11-02T13:09:40Z",
+        "duree_traitement_sec": 89134,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T13:09:40Z",
+        "date_fin": "2025-11-03T11:40:49Z",
+        "duree_traitement_sec": 81069,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-03T11:40:49Z",
+        "date_fin": "2025-11-05T03:58:45Z",
+        "duree_traitement_sec": 145076,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-05T03:58:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-06T22:40:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.11,
+      "prix_unitaire_ht": 2166.78,
+      "montant_ligne_ht": 10079.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.6,
+      "prix_unitaire_ht": 2320.56,
+      "montant_ligne_ht": 7319.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.29,
+      "prix_unitaire_ht": 1360.21,
+      "montant_ligne_ht": 2225.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 12.61,
+      "prix_unitaire_ht": 290.88,
+      "montant_ligne_ht": 1205.48,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 4.84,
+      "prix_unitaire_ht": 66.76,
+      "montant_ligne_ht": 100.05,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 15.58,
+      "prix_unitaire_ht": 588.61,
+      "montant_ligne_ht": 589.07,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1319131,
+    "depassement_sla": true,
+    "score_confiance": 0.699,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-01T17:11:06Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-02T05:11:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-04T07:11:06Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP",
+  "fac_id": "FAC-2025-00636"
+}

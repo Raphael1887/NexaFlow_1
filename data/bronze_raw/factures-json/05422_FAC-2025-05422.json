@@ -1,0 +1,138 @@
+{
+  "_id": "fe47d2b6de9c4c57a9011900faa5ce70",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05422",
+    "fac_key": "FAC-2025-05422--b65fe63f459b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-03T20:17:58Z",
+    "Montant_TTC": 4617.64,
+    "Montant_HT": 3848.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "316056885"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "425918745"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-03T20:48:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 633
+      }
+    ],
+    "date_derniere_decision": "2025-05-03T20:48:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-06T13:01:51Z",
+      "date_enregistrement": "2025-05-06T13:01:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-03T21:14:58Z",
+        "date_fin": "2025-05-04T12:26:15Z",
+        "duree_traitement_sec": 54677,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-04T12:26:15Z",
+        "date_fin": "2025-05-06T01:03:01Z",
+        "duree_traitement_sec": 131806,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-06T01:03:01Z",
+        "date_fin": "2025-05-06T13:01:51Z",
+        "duree_traitement_sec": 43130,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-06T13:01:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-07T18:26:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.34,
+      "prix_unitaire_ht": 37.41,
+      "montant_ligne_ht": 130.26,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.16,
+      "prix_unitaire_ht": 53.6,
+      "montant_ligne_ht": 132.58,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.04,
+      "prix_unitaire_ht": 988.56,
+      "montant_ligne_ht": 3585.19,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2372543,
+    "depassement_sla": true,
+    "score_confiance": 0.749,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "source": "SFTP"
+}

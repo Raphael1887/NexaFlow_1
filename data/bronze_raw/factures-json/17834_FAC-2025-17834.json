@@ -1,0 +1,167 @@
+{
+  "_id": "851ea13688b340e791bf44f8ca5b88a4",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-17834",
+    "fac_key": "FAC-2025-17834--4944f6a4f762",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-01T09:42:11Z",
+    "Montant_TTC": 10653.35,
+    "Montant_HT": 8877.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "352411732"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "430651767"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-01T10:09:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 801
+      }
+    ],
+    "date_derniere_decision": "2025-10-01T10:09:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-05T09:33:31Z",
+      "date_enregistrement": "2025-10-05T09:33:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-01T10:27:11Z",
+        "date_fin": "2025-10-03T10:06:52Z",
+        "duree_traitement_sec": 171581,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-03T10:06:52Z",
+        "date_fin": "2025-10-03T21:46:19Z",
+        "duree_traitement_sec": 41967,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-03T21:46:19Z",
+        "date_fin": "2025-10-05T09:33:31Z",
+        "duree_traitement_sec": 128832,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-05T09:33:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-07T08:47:44Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.25,
+      "prix_unitaire_ht": 1924.8,
+      "montant_ligne_ht": 5982.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.7,
+      "prix_unitaire_ht": 598.32,
+      "montant_ligne_ht": 1323.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 12.77,
+      "prix_unitaire_ht": 486.89,
+      "montant_ligne_ht": 1572.31,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-01T09:42:38Z",
+    "date_maj_technique": "2025-10-12T13:57:30Z",
+    "trace_id": "07a71084-a162-4334-aca7-9e4eb11ea07d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-10-01T09:42:11Z",
+    "updated_at": "2025-10-03T18:08:11Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-01T12:42:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-03T21:42:11Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-17834",
+    "invoiceDate": "2025-10-01T09:42:11Z",
+    "issuerName": "Gamma Groupe"
+  }
+}

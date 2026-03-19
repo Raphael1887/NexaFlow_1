@@ -1,0 +1,145 @@
+{
+  "_id": "b0a9a988f2a24fd4b0b0c871946880e6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14370",
+    "fac_key": "FAC-2025-14370--eefd2bb48be6",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-07T10:00:37Z",
+    "Montant_TTC": 1777.62,
+    "Montant_HT": 1684.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "913345703"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "026079125"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-07T10:11:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 839
+      }
+    ],
+    "date_derniere_decision": "2025-03-07T10:11:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-10T13:06:46Z",
+      "date_enregistrement": "2025-03-10T13:06:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-07T10:24:37Z",
+        "date_fin": "2025-03-08T20:54:05Z",
+        "duree_traitement_sec": 124168,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-08T20:54:05Z",
+        "date_fin": "2025-03-10T13:06:46Z",
+        "duree_traitement_sec": 144761,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-10T13:06:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-10T19:33:06Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1280660,
+    "depassement_sla": false,
+    "score_confiance": 0.922,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-07T14:00:37Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-10T10:00:37Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-10T10:00:37Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-346",
+    "contrat_ref": "CTR-737037",
+    "commande_ref": "CMD-606591"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

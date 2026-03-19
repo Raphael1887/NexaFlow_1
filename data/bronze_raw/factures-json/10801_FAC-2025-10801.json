@@ -1,0 +1,93 @@
+{
+  "_id": "146175dfdb934001889d1d27d282d95a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10801",
+    "fac_key": "FAC-2025-10801--aa5b5e410529",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-31T22:12:13Z",
+    "Montant_TTC": 21703.64,
+    "Montant_HT": 20572.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "999872522"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "142996860"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.4,
+      "prix_unitaire_ht": 254.03,
+      "montant_ligne_ht": 1136.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 4020.4,
+      "montant_ligne_ht": 19435.87,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-31T22:12:18Z",
+    "date_maj_technique": "2025-09-02T21:16:51Z",
+    "trace_id": "055864d8-38fa-4dd5-8310-d64f97b3cdb2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-01T05:12:13Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-01T11:12:13Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-210",
+    "contrat_ref": "CTR-367696",
+    "commande_ref": "CMD-648632"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

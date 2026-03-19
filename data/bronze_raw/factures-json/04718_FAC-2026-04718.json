@@ -1,0 +1,159 @@
+{
+  "_id": "54f17006ca014a22913a387c4f5d3e3e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-04718",
+    "fac_key": "FAC-2026-04718--c2c608355409",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-02T00:23:15Z",
+    "Montant_TTC": 10610.73,
+    "Montant_HT": 10057.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "588684428"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "457411608"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-02T00:55:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 374
+      }
+    ],
+    "date_derniere_decision": "2026-02-02T00:55:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-04T22:15:54Z",
+      "date_enregistrement": "2026-02-04T22:15:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-02T01:21:15Z",
+        "date_fin": "2026-02-03T10:15:36Z",
+        "duree_traitement_sec": 118461,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-03T10:15:36Z",
+        "date_fin": "2026-02-04T15:53:46Z",
+        "duree_traitement_sec": 106690,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-04T15:53:46Z",
+        "date_fin": "2026-02-04T22:15:54Z",
+        "duree_traitement_sec": 22928,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-04T22:15:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-05T17:17:51Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 58.66,
+      "montant_ligne_ht": 153.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.39,
+      "prix_unitaire_ht": 693.32,
+      "montant_ligne_ht": 3214.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.78,
+      "prix_unitaire_ht": 2354.33,
+      "montant_ligne_ht": 6690.33,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-02T00:23:22Z",
+    "date_maj_technique": "2026-02-06T00:15:58Z",
+    "trace_id": "d3bacf88-6f9b-47b9-b84e-863e0d930291",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-135",
+    "contrat_ref": "CTR-698692",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

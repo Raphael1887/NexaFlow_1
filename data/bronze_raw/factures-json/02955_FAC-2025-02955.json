@@ -1,0 +1,124 @@
+{
+  "_id": "0eca3067e1b84d909dcf757c2837b314",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02955",
+    "fac_key": "FAC-2025-02955--c673a161d18e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-05T10:06:07Z",
+    "Montant_TTC": 17336.22,
+    "Montant_HT": 16432.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "605982165"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "449268856"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-05T10:58:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 476
+      }
+    ],
+    "date_derniere_decision": "2025-07-05T10:58:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-07T03:16:27Z",
+      "date_enregistrement": "2025-07-07T03:16:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-05T11:01:07Z",
+        "date_fin": "2025-07-07T00:29:52Z",
+        "duree_traitement_sec": 134925,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-07T00:29:52Z",
+        "date_fin": "2025-07-07T03:16:27Z",
+        "duree_traitement_sec": 9995,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-07T03:16:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-09T01:27:57Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-16520"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.56,
+      "prix_unitaire_ht": 9027.98,
+      "montant_ligne_ht": 16432.44,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-05T10:06:07Z",
+    "updated_at": "2025-07-06T16:25:07Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 734022,
+    "depassement_sla": true,
+    "score_confiance": 0.919,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-08T08:06:07Z"
+    }
+  ]
+}

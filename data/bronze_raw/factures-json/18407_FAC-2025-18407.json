@@ -1,0 +1,123 @@
+{
+  "_id": "314a9dadc9d24c56b2ca31dbb1928619",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18407",
+    "fac_key": "FAC-2025-18407--3082490d17af",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-06T12:21:10Z",
+    "Montant_TTC": 4116.52,
+    "Montant_HT": 3742.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "469535216"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "342625533"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-06T13:18:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 120
+      },
+      {
+        "date_retour": "2025-08-06T13:35:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 649
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T13:35:10Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.29,
+      "prix_unitaire_ht": 238.32,
+      "montant_ligne_ht": 1125.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 16.39,
+      "prix_unitaire_ht": 302.27,
+      "montant_ligne_ht": 1270.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.0,
+      "prix_unitaire_ht": 155.93,
+      "montant_ligne_ht": 615.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.99,
+      "prix_unitaire_ht": 211.7,
+      "montant_ligne_ht": 365.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 11.55,
+      "prix_unitaire_ht": 21.06,
+      "montant_ligne_ht": 71.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 17.92,
+      "prix_unitaire_ht": 109.0,
+      "montant_ligne_ht": 293.4,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-09T10:21:10Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-06T17:21:10Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-07T15:21:10Z"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "_id": "97642b8d575d4ee0b8b335edc90fc845",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07597",
+    "fac_key": "FAC-2025-07597--ec3f1ff3c9dd",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-04T11:34:41Z",
+    "Montant_TTC": 24460.69,
+    "Montant_HT": 23185.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "193496749"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-04T11:50:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 815
+      }
+    ],
+    "date_derniere_decision": "2025-08-04T11:50:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-05T08:41:13Z",
+      "date_enregistrement": "2025-08-05T08:41:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-04T11:51:41Z",
+        "date_fin": "2025-08-05T06:43:47Z",
+        "duree_traitement_sec": 67926,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-05T06:43:47Z",
+        "date_fin": "2025-08-05T08:41:13Z",
+        "duree_traitement_sec": 7046,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-05T08:41:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-07T09:16:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.9,
+      "prix_unitaire_ht": 1927.88,
+      "montant_ligne_ht": 5965.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 14.8,
+      "prix_unitaire_ht": 2311.7,
+      "montant_ligne_ht": 10344.05,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.48,
+      "prix_unitaire_ht": 1775.05,
+      "montant_ligne_ht": 3673.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 7.42,
+      "prix_unitaire_ht": 874.18,
+      "montant_ligne_ht": 1666.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 5.57,
+      "prix_unitaire_ht": 720.68,
+      "montant_ligne_ht": 1535.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-04T11:34:56Z",
+    "date_maj_technique": "2025-08-10T08:55:16Z",
+    "trace_id": "36ce90e4-39e4-4894-bc8e-af744ea40135",
+    "correlation_id": "1d92922d-65b5-4a80-89ee-7d0ee2077346"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-06T13:34:41Z"
+    }
+  ]
+}

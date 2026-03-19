@@ -1,0 +1,127 @@
+{
+  "_id": "75ceeff6120a4affa2edd3ecbfe14740",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15015",
+    "fac_key": "FAC-2025-15015--b45230ac5324",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-29T19:03:42Z",
+    "Montant_TTC": 6245.9,
+    "Montant_HT": 5678.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "465736175"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "657888080"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-29T19:27:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 474
+      }
+    ],
+    "date_derniere_decision": "2025-09-29T19:27:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-03T04:08:04Z",
+      "date_enregistrement": "2025-10-03T04:08:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-29T19:52:42Z",
+        "date_fin": "2025-10-01T14:19:43Z",
+        "duree_traitement_sec": 152821,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-01T14:19:43Z",
+        "date_fin": "2025-10-03T04:08:04Z",
+        "duree_traitement_sec": 136101,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-03T04:08:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-05T14:56:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-29T19:04:04Z",
+    "date_maj_technique": "2025-10-01T14:19:24Z",
+    "trace_id": "ac577c5c-e341-48bc-8fa9-b1d494d0613b",
+    "correlation_id": "14ddb301-197b-457d-8b49-80017a38c5ac"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-30T21:03:42Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-30T00:03:42Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-30T19:03:42Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

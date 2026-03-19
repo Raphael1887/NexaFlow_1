@@ -1,0 +1,142 @@
+{
+  "_id": "6c828e2d12bb4d25a1ad9ed8a1478c10",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06915",
+    "fac_key": "FAC-2025-06915--3abcdc6e2873",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-20T15:04:44Z",
+    "Montant_TTC": 1221.99,
+    "Montant_HT": 1110.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "971086221"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "988075413"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-20T15:14:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 717
+      }
+    ],
+    "date_derniere_decision": "2025-10-20T15:14:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-21T23:07:09Z",
+      "date_enregistrement": "2025-10-21T23:07:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-20T15:28:44Z",
+        "date_fin": "2025-10-20T16:14:08Z",
+        "duree_traitement_sec": 2724,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-20T16:14:08Z",
+        "date_fin": "2025-10-21T23:07:09Z",
+        "duree_traitement_sec": 111181,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-21T23:07:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-22T18:44:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.74,
+      "prix_unitaire_ht": 286.24,
+      "montant_ligne_ht": 1110.9,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-20T15:04:47Z",
+    "date_maj_technique": "2025-11-02T13:05:44Z",
+    "trace_id": "848685ba-9d0f-446b-b413-86fa8c1334cd",
+    "correlation_id": "f88ee4b1-e9e8-4849-9d4b-fa13ec1a744f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7451.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3191973,
+      "checksum": "6e982fff8c2c4a25931d18f55e8366f3"
+    },
+    {
+      "nom_fichier": "piece_2_1572.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 657225,
+      "checksum": "9a020f114d6145b7a8dd0234dbf2c10b"
+    },
+    {
+      "nom_fichier": "piece_3_8330.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2931925,
+      "checksum": "a42d543d14284d4d85dee9622e3c5f60"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06915",
+    "invoiceDate": "2025-10-20T15:04:44Z",
+    "issuerName": "Alpha Groupe"
+  }
+}

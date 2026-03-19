@@ -1,0 +1,159 @@
+{
+  "_id": "f568dcbce9bd48fe8cfede9fe8d0370f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13316",
+    "fac_key": "FAC-2025-13316--d659a1bd26a6",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-24T19:49:30Z",
+    "Montant_TTC": 23992.8,
+    "Montant_HT": 23992.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "755451483"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "069053636"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-24T19:50:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 233
+      }
+    ],
+    "date_derniere_decision": "2025-08-24T19:50:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-27T16:38:33Z",
+      "date_enregistrement": "2025-08-27T16:38:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-24T19:58:30Z",
+        "date_fin": "2025-08-26T00:28:07Z",
+        "duree_traitement_sec": 102577,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-26T00:28:07Z",
+        "date_fin": "2025-08-27T16:38:33Z",
+        "duree_traitement_sec": 144626,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-27T16:38:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-28T18:28:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.09,
+      "prix_unitaire_ht": 2327.56,
+      "montant_ligne_ht": 9091.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.07,
+      "prix_unitaire_ht": 6839.63,
+      "montant_ligne_ht": 14901.21,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-24T19:49:30Z",
+    "updated_at": "2025-08-26T03:52:30Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5845.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1374481,
+      "checksum": "673af23190814823ab06cbc7d3e11335"
+    },
+    {
+      "nom_fichier": "piece_2_3004.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1882338,
+      "checksum": "aca2759f88b24f2ba1a29e4febc51d64"
+    },
+    {
+      "nom_fichier": "piece_3_5575.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2010378,
+      "checksum": "8987da0e9410441ea80a358d3e8450e4"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-439",
+    "contrat_ref": "CTR-845504",
+    "commande_ref": "CMD-494193"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

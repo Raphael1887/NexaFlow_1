@@ -1,0 +1,189 @@
+{
+  "_id": "a27618b1604f4b3ca302379206b193be",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15012",
+    "fac_key": "FAC-2025-15012--0f66559c6185",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-28T05:48:50Z",
+    "Montant_TTC": 4488.93,
+    "Montant_HT": 4488.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "471898176"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "641104704"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-28T06:32:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 273
+      }
+    ],
+    "date_derniere_decision": "2025-04-28T06:32:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-30T17:17:31Z",
+      "date_enregistrement": "2025-04-30T17:17:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-28T06:55:50Z",
+        "date_fin": "2025-04-28T23:43:55Z",
+        "duree_traitement_sec": 60485,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-28T23:43:55Z",
+        "date_fin": "2025-04-30T17:17:31Z",
+        "duree_traitement_sec": 149616,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-30T17:17:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-01T22:26:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-02524"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.18,
+      "prix_unitaire_ht": 367.98,
+      "montant_ligne_ht": 414.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 7.34,
+      "prix_unitaire_ht": 723.38,
+      "montant_ligne_ht": 1416.82,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.31,
+      "prix_unitaire_ht": 18.53,
+      "montant_ligne_ht": 46.82,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.83,
+      "prix_unitaire_ht": 1287.09,
+      "montant_ligne_ht": 1689.77,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 10.27,
+      "prix_unitaire_ht": 438.3,
+      "montant_ligne_ht": 920.56,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-28T05:49:13Z",
+    "date_maj_technique": "2025-05-02T18:31:48Z",
+    "trace_id": "1309126f-8518-4344-ae7f-27e08f36700a",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8517.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3993350,
+      "checksum": "99a4da9dbebe44df8a646841e045a68f"
+    },
+    {
+      "nom_fichier": "piece_2_4167.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2700780,
+      "checksum": "a4c13f65cded4ce4884597fd4493dd4d"
+    },
+    {
+      "nom_fichier": "piece_3_3007.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1592261,
+      "checksum": "36426dd0e5ba430daa56b31e34b34405"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2082400,
+    "depassement_sla": true,
+    "score_confiance": 0.787,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-29T09:48:50Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-30T11:48:50Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "EDI"
+}

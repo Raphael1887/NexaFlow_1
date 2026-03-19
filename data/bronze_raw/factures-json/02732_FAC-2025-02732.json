@@ -1,0 +1,154 @@
+{
+  "_id": "5b06bb2393f744beabf3e9a90f915d9b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02732",
+    "fac_key": "FAC-2025-02732--ffbea6eb7eba",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-30T21:53:46Z",
+    "Montant_TTC": 12318.29,
+    "Montant_HT": 11676.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "005520603"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "163762554"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-30T22:05:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 580
+      },
+      {
+        "date_retour": "2025-10-31T01:05:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 250
+      },
+      {
+        "date_retour": "2025-10-31T03:53:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 359
+      }
+    ],
+    "date_derniere_decision": "2025-10-31T03:53:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T10:23:36Z",
+      "date_enregistrement": "2025-11-04T10:23:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-31T04:12:46Z",
+        "date_fin": "2025-11-02T00:09:01Z",
+        "duree_traitement_sec": 158175,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T00:09:01Z",
+        "date_fin": "2025-11-03T03:27:27Z",
+        "duree_traitement_sec": 98306,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-03T03:27:27Z",
+        "date_fin": "2025-11-04T10:23:36Z",
+        "duree_traitement_sec": 111369,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T10:23:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-05T22:26:27Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-30T21:54:11Z",
+    "date_maj_technique": "2025-11-09T15:53:34Z",
+    "trace_id": "e36da332-644a-4ea9-8072-09537a66124b",
+    "correlation_id": "883cc087-5026-4b01-afd0-25a64fe9030e"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1099.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2806931,
+      "checksum": "f3c49039e6cd4c7082d746b8ef67bf75"
+    },
+    {
+      "nom_fichier": "piece_2_6066.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1146075,
+      "checksum": "147e7a1e70ba402d9184c377333ff343"
+    },
+    {
+      "nom_fichier": "piece_3_7261.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1381593,
+      "checksum": "b180797d8fe34fa2b578d5572847f95d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2141526,
+    "depassement_sla": false,
+    "score_confiance": 0.787,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-02732"
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "8188a4d7456240bf843ae7e4a056e61a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08995",
+    "fac_key": "FAC-2025-08995--09420c54354d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-03T03:33:40Z",
+    "Montant_TTC": 6923.7,
+    "Montant_HT": 5769.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "095154041"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-03T04:25:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 775
+      }
+    ],
+    "date_derniere_decision": "2025-04-03T04:25:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-04T23:09:52Z",
+      "date_enregistrement": "2025-04-04T23:09:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-03T04:31:40Z",
+        "date_fin": "2025-04-03T10:35:50Z",
+        "duree_traitement_sec": 21850,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-03T10:35:50Z",
+        "date_fin": "2025-04-04T14:25:40Z",
+        "duree_traitement_sec": 100190,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-04T14:25:40Z",
+        "date_fin": "2025-04-04T23:09:52Z",
+        "duree_traitement_sec": 31452,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-04T23:09:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-05T21:17:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.8,
+      "prix_unitaire_ht": 957.39,
+      "montant_ligne_ht": 2216.45,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.32,
+      "prix_unitaire_ht": 374.74,
+      "montant_ligne_ht": 1724.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 10.35,
+      "prix_unitaire_ht": 828.5,
+      "montant_ligne_ht": 1829.3,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-03T03:34:06Z",
+    "date_maj_technique": "2025-04-07T07:45:39Z",
+    "trace_id": "1de2ce76-71e1-40bc-bf84-75e3a984fd76",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-03T03:33:40Z",
+    "updated_at": "2025-04-03T12:30:40Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 2302591,
+    "depassement_sla": false,
+    "score_confiance": 0.886,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-03T21:33:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-04T07:33:40Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "source": "API"
+}

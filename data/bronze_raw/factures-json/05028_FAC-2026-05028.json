@@ -1,0 +1,151 @@
+{
+  "_id": "d5298c5696ae4755b90d0a8f7cff6d24",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05028",
+    "fac_key": "FAC-2026-05028--f49b30ad6563",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-05T11:39:32Z",
+    "Montant_TTC": 16373.3,
+    "Montant_HT": 16373.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "881519185"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "413943760"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-05T11:54:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 410
+      }
+    ],
+    "date_derniere_decision": "2026-01-05T11:54:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-06T20:34:25Z",
+      "date_enregistrement": "2026-01-06T20:34:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-05T12:04:32Z",
+        "date_fin": "2026-01-06T09:08:51Z",
+        "duree_traitement_sec": 75859,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-06T09:08:51Z",
+        "date_fin": "2026-01-06T20:34:25Z",
+        "duree_traitement_sec": 41134,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-06T20:34:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-09T01:56:23Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.31,
+      "prix_unitaire_ht": 1993.44,
+      "montant_ligne_ht": 8147.4,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.84,
+      "prix_unitaire_ht": 1036.01,
+      "montant_ligne_ht": 4668.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.43,
+      "prix_unitaire_ht": 802.52,
+      "montant_ligne_ht": 1168.39,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 19.01,
+      "prix_unitaire_ht": 514.09,
+      "montant_ligne_ht": 2388.72,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-05T11:40:01Z",
+    "date_maj_technique": "2026-01-08T12:52:47Z",
+    "trace_id": "b85230d8-b8a2-4666-9213-5cfc438ebdb4",
+    "correlation_id": "b6ecf9cd-2618-4124-8741-c8f46742c5b9"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-05T11:39:32Z",
+    "updated_at": "2026-01-10T16:52:32Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2079214,
+    "depassement_sla": false,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

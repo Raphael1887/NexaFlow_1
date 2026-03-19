@@ -1,0 +1,112 @@
+{
+  "_id": "96ca8f801359486b939da19944471291",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08894",
+    "fac_key": "FAC-2026-08894--ba4910979216",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-11T00:25:17Z",
+    "Montant_TTC": 22899.29,
+    "Montant_HT": 19082.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "114075763"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "630652461"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-11T01:01:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 580
+      }
+    ],
+    "date_derniere_decision": "2026-02-11T01:01:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-12T08:08:29Z",
+      "date_enregistrement": "2026-02-12T08:08:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-11T01:18:17Z",
+        "date_fin": "2026-02-11T08:19:48Z",
+        "duree_traitement_sec": 25291,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-11T08:19:48Z",
+        "date_fin": "2026-02-12T08:08:29Z",
+        "duree_traitement_sec": 85721,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-12T08:08:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-14T05:50:37Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-13T23:25:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-11T20:25:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-13T22:25:17Z"
+    }
+  ]
+}

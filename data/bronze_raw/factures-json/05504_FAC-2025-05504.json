@@ -1,0 +1,117 @@
+{
+  "_id": "e8fe7a6205174f5dbebde2ebe5bc3b2e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05504",
+    "fac_key": "FAC-2025-05504--dfef2304d35a",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-18T05:12:46Z",
+    "Montant_TTC": 14138.24,
+    "Montant_HT": 14138.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "391163237"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-18T05:18:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 569
+      }
+    ],
+    "date_derniere_decision": "2025-09-18T05:18:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-19T06:32:45Z",
+      "date_enregistrement": "2025-09-19T06:32:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-18T05:26:46Z",
+        "date_fin": "2025-09-19T02:51:26Z",
+        "duree_traitement_sec": 77080,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-19T02:51:26Z",
+        "date_fin": "2025-09-19T06:32:45Z",
+        "duree_traitement_sec": 13279,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-19T06:32:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-21T00:38:13Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.19,
+      "prix_unitaire_ht": 3141.33,
+      "montant_ligne_ht": 14138.24,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-18T05:13:10Z",
+    "date_maj_technique": "2025-09-29T19:56:05Z",
+    "trace_id": "374bffd1-77c4-43d3-a0a0-11039477c991",
+    "correlation_id": "e28120b6-997d-4600-b766-0eabbd795c60"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

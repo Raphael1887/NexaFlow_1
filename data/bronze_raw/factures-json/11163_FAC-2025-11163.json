@@ -1,0 +1,153 @@
+{
+  "_id": "7e3d455199a44e3cad1de9ac89689c72",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11163",
+    "fac_key": "FAC-2025-11163--5d3d15a83895",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-18T18:04:53Z",
+    "Montant_TTC": 11939.73,
+    "Montant_HT": 11939.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "243047508"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "075006553"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-18T18:59:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 673
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T18:59:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-20T16:24:46Z",
+      "date_enregistrement": "2025-02-20T16:24:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-18T19:05:53Z",
+        "date_fin": "2025-02-19T18:29:15Z",
+        "duree_traitement_sec": 84202,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-19T18:29:15Z",
+        "date_fin": "2025-02-20T16:24:46Z",
+        "duree_traitement_sec": 78931,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-20T16:24:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-21T16:28:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.34,
+      "prix_unitaire_ht": 313.13,
+      "montant_ligne_ht": 803.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.76,
+      "prix_unitaire_ht": 2832.94,
+      "montant_ligne_ht": 11135.86,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-18T18:05:19Z",
+    "date_maj_technique": "2025-02-28T11:11:07Z",
+    "trace_id": "68532ab7-632c-489f-b45d-d0940a373d92",
+    "correlation_id": "d31f4568-8db9-448c-9c78-6fc4bf758617"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-21T12:04:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-19T15:04:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-19T22:04:53Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-668",
+    "contrat_ref": "CTR-589410",
+    "commande_ref": "CMD-289983"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

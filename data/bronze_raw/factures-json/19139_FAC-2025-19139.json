@@ -1,0 +1,108 @@
+{
+  "_id": "d83f6dd55d2c4a0c9b7aa7c563037c1a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19139",
+    "fac_key": "FAC-2025-19139--1ed6b8b623c5",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-05T15:26:02Z",
+    "Montant_TTC": 4483.45,
+    "Montant_HT": 4483.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "521901445"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "374335110"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-05T15:39:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 797
+      },
+      {
+        "date_retour": "2025-02-05T15:43:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 631
+      }
+    ],
+    "date_derniere_decision": "2025-02-05T15:43:02Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.42,
+      "prix_unitaire_ht": 997.54,
+      "montant_ligne_ht": 4483.45,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-05T15:26:21Z",
+    "date_maj_technique": "2025-02-21T05:03:44Z",
+    "trace_id": "a4bc5496-8f84-41f5-aba6-432768049b23",
+    "correlation_id": "a08ec7a1-f48c-4cbb-ba5a-1d5612e70cb7"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-02-05T15:26:02Z",
+    "updated_at": "2025-02-13T01:02:02Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6001.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3657591,
+      "checksum": "d52665d774fc4be58c72f42f47f3d6a3"
+    },
+    {
+      "nom_fichier": "piece_2_5867.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2212824,
+      "checksum": "844b4d90069e4aa6bc0e57e6e6f06643"
+    },
+    {
+      "nom_fichier": "piece_3_7763.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3823038,
+      "checksum": "c0bcbfc2618742b296d1732da8e98308"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1461518,
+    "depassement_sla": false,
+    "score_confiance": 0.834,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

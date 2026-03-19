@@ -1,0 +1,155 @@
+{
+  "_id": "6c7c36b3c6e74ee69f42e9f933736c87",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12117",
+    "fac_key": "FAC-2025-12117--52d3075a459c",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-27T23:59:33Z",
+    "Montant_TTC": 3481.52,
+    "Montant_HT": 3481.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "187331361"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-28T00:47:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 270
+      }
+    ],
+    "date_derniere_decision": "2025-03-28T00:47:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-29T18:22:31Z",
+      "date_enregistrement": "2025-03-29T18:22:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-28T01:17:33Z",
+        "date_fin": "2025-03-28T20:19:07Z",
+        "duree_traitement_sec": 68494,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-28T20:19:07Z",
+        "date_fin": "2025-03-29T18:22:31Z",
+        "duree_traitement_sec": 79404,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-29T18:22:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-03-31T16:59:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-73953"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.01,
+      "prix_unitaire_ht": 157.38,
+      "montant_ligne_ht": 242.14,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.35,
+      "prix_unitaire_ht": 10.05,
+      "montant_ligne_ht": 46.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 2.35,
+      "prix_unitaire_ht": 516.94,
+      "montant_ligne_ht": 1007.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.95,
+      "prix_unitaire_ht": 459.86,
+      "montant_ligne_ht": 1415.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 12.99,
+      "prix_unitaire_ht": 345.7,
+      "montant_ligne_ht": 769.8,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-27T23:59:54Z",
+    "date_maj_technique": "2025-04-01T19:00:49Z",
+    "trace_id": "f063d04e-4a83-4db4-9b1a-9f277bcc54d5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

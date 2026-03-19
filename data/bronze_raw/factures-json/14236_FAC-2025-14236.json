@@ -1,0 +1,150 @@
+{
+  "_id": "a5cd762ed13e4688905937facf213594",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14236",
+    "fac_key": "FAC-2025-14236--298754087a7e",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-16T15:56:34Z",
+    "Montant_TTC": 10453.67,
+    "Montant_HT": 9503.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "585890170"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "580719502"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-16T16:47:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 288
+      }
+    ],
+    "date_derniere_decision": "2025-11-16T16:47:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-19T18:00:52Z",
+      "date_enregistrement": "2025-11-19T18:00:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-16T16:59:34Z",
+        "date_fin": "2025-11-17T07:03:32Z",
+        "duree_traitement_sec": 50638,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-17T07:03:32Z",
+        "date_fin": "2025-11-18T20:01:56Z",
+        "duree_traitement_sec": 133104,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-18T20:01:56Z",
+        "date_fin": "2025-11-19T18:00:52Z",
+        "duree_traitement_sec": 79136,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-19T18:00:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-21T01:11:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.41,
+      "prix_unitaire_ht": 2497.79,
+      "montant_ligne_ht": 5454.26,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.22,
+      "prix_unitaire_ht": 85.16,
+      "montant_ligne_ht": 410.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.08,
+      "prix_unitaire_ht": 284.18,
+      "montant_ligne_ht": 1412.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 16.61,
+      "prix_unitaire_ht": 112.9,
+      "montant_ligne_ht": 516.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 10.73,
+      "prix_unitaire_ht": 450.42,
+      "montant_ligne_ht": 1708.99,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1510901,
+    "depassement_sla": false,
+    "score_confiance": 0.989,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "source": "PORTAIL"
+}

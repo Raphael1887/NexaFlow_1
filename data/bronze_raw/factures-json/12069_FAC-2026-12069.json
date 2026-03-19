@@ -1,0 +1,158 @@
+{
+  "_id": "78904a0e65334c14a2d61aabe3583ef7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-12069",
+    "fac_key": "FAC-2026-12069--98f1268a007c",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-19T09:09:59Z",
+    "Montant_TTC": 17927.8,
+    "Montant_HT": 14939.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "263693073"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "744038754"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-19T09:40:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 871
+      }
+    ],
+    "date_derniere_decision": "2026-02-19T09:40:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-19T16:56:37Z",
+      "date_enregistrement": "2026-02-19T16:56:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-19T10:02:59Z",
+        "date_fin": "2026-02-19T16:46:41Z",
+        "duree_traitement_sec": 24222,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-19T16:46:41Z",
+        "date_fin": "2026-02-19T16:56:37Z",
+        "duree_traitement_sec": 596,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-19T16:56:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-21T13:29:47Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.21,
+      "prix_unitaire_ht": 564.68,
+      "montant_ligne_ht": 1960.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.6,
+      "prix_unitaire_ht": 200.18,
+      "montant_ligne_ht": 853.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.75,
+      "prix_unitaire_ht": 5419.08,
+      "montant_ligne_ht": 12125.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-19T09:09:59Z",
+    "updated_at": "2026-02-26T12:48:59Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1123.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 843806,
+      "checksum": "c713751db3e740a387c64d62dc340041"
+    },
+    {
+      "nom_fichier": "piece_2_7351.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 916384,
+      "checksum": "ed50f393f88449b7b862ecea832a12c2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1249252,
+    "depassement_sla": true,
+    "score_confiance": 0.834,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-459",
+    "contrat_ref": "CTR-194651",
+    "commande_ref": "CMD-782885"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "_id": "0df8b8db609d48a59e4a747e166165d2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10489",
+    "fac_key": "FAC-2025-10489--b7e0dcd86f11",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-09T16:58:26Z",
+    "Montant_TTC": 10955.65,
+    "Montant_HT": 10955.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "267679809"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "066194929"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T17:04:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 596
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T17:04:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-12T07:49:26Z",
+      "date_enregistrement": "2025-10-12T07:49:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T17:31:26Z",
+        "date_fin": "2025-10-11T06:44:57Z",
+        "duree_traitement_sec": 134011,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T06:44:57Z",
+        "date_fin": "2025-10-12T07:49:26Z",
+        "duree_traitement_sec": 90269,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-12T07:49:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T08:14:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.31,
+      "prix_unitaire_ht": 238.91,
+      "montant_ligne_ht": 1135.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.25,
+      "prix_unitaire_ht": 999.82,
+      "montant_ligne_ht": 1287.16,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 422.86,
+      "montant_ligne_ht": 753.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 9.06,
+      "prix_unitaire_ht": 896.62,
+      "montant_ligne_ht": 4283.14,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 9.98,
+      "prix_unitaire_ht": 894.78,
+      "montant_ligne_ht": 3496.0,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1637063,
+    "depassement_sla": false,
+    "score_confiance": 0.552,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-187",
+    "contrat_ref": "CTR-210774",
+    "commande_ref": "CMD-288942"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

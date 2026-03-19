@@ -1,0 +1,161 @@
+{
+  "_id": "66535fad99df4f499594887d333a8e78",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02728",
+    "fac_key": "FAC-2025-02728--710cd8ce81e3",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-11T22:14:17Z",
+    "Montant_TTC": 8603.0,
+    "Montant_HT": 7820.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "092440715"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "737745975"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-11T22:53:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 168
+      }
+    ],
+    "date_derniere_decision": "2025-10-11T22:53:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-14T07:02:01Z",
+      "date_enregistrement": "2025-10-14T07:02:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-11T22:55:17Z",
+        "date_fin": "2025-10-13T04:42:49Z",
+        "duree_traitement_sec": 107252,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-13T04:42:49Z",
+        "date_fin": "2025-10-13T05:36:40Z",
+        "duree_traitement_sec": 3231,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-13T05:36:40Z",
+        "date_fin": "2025-10-14T07:02:01Z",
+        "duree_traitement_sec": 91521,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-14T07:02:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-15T23:59:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-11T22:14:32Z",
+    "date_maj_technique": "2025-10-22T19:51:03Z",
+    "trace_id": "ad261165-fbc7-46c7-9c2c-a59f777edf8e",
+    "correlation_id": "9f486d5f-830b-4f39-ae4e-2bf999836d52"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-11T22:14:17Z",
+    "updated_at": "2025-10-11T23:06:17Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 2160808,
+    "depassement_sla": true,
+    "score_confiance": 0.905,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-14T07:14:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-13T11:14:17Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-987",
+    "contrat_ref": "CTR-566573",
+    "commande_ref": "CMD-806064"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

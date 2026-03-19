@@ -1,0 +1,140 @@
+{
+  "_id": "df8212bf5add471bbbdfcf58c1bfdbef",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10291",
+    "fac_key": "FAC-2025-10291--25007df18722",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-07T08:58:41Z",
+    "Montant_TTC": 12911.15,
+    "Montant_HT": 12238.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "397235781"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "581256796"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T09:55:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 435
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T09:55:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-09T08:01:05Z",
+      "date_enregistrement": "2025-10-09T08:01:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-07T10:05:41Z",
+        "date_fin": "2025-10-08T16:44:05Z",
+        "duree_traitement_sec": 110304,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-08T16:44:05Z",
+        "date_fin": "2025-10-09T08:01:05Z",
+        "duree_traitement_sec": 55020,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-09T08:01:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-10T09:47:43Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.69,
+      "prix_unitaire_ht": 717.15,
+      "montant_ligne_ht": 1596.32,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.92,
+      "prix_unitaire_ht": 1044.62,
+      "montant_ligne_ht": 4999.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.96,
+      "prix_unitaire_ht": 305.08,
+      "montant_ligne_ht": 679.02,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 1.1,
+      "prix_unitaire_ht": 3364.49,
+      "montant_ligne_ht": 4962.96,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-10-07T08:58:41Z",
+    "updated_at": "2025-10-15T12:29:41Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 42272,
+    "depassement_sla": true,
+    "score_confiance": 0.898,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

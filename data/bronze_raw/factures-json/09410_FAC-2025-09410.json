@@ -1,0 +1,157 @@
+{
+  "_id": "07d6e2a24c1343ac93f26f17a40af631",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09410",
+    "fac_key": "FAC-2025-09410--e8c407f519df",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-14T11:05:14Z",
+    "Montant_TTC": 19488.71,
+    "Montant_HT": 19488.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "870956145"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "297159601"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-14T11:07:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 788
+      }
+    ],
+    "date_derniere_decision": "2025-07-14T11:07:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-17T00:09:35Z",
+      "date_enregistrement": "2025-07-17T00:09:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-14T11:14:14Z",
+        "date_fin": "2025-07-14T19:35:28Z",
+        "duree_traitement_sec": 30074,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-14T19:35:28Z",
+        "date_fin": "2025-07-16T08:41:54Z",
+        "duree_traitement_sec": 133586,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-16T08:41:54Z",
+        "date_fin": "2025-07-17T00:09:35Z",
+        "duree_traitement_sec": 55661,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-17T00:09:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-19T09:21:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.78,
+      "prix_unitaire_ht": 13.73,
+      "montant_ligne_ht": 48.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 1621.48,
+      "montant_ligne_ht": 7484.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.66,
+      "prix_unitaire_ht": 1636.06,
+      "montant_ligne_ht": 3556.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 1.67,
+      "prix_unitaire_ht": 1236.95,
+      "montant_ligne_ht": 4590.4,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 200.24,
+      "montant_ligne_ht": 488.51,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 10.15,
+      "prix_unitaire_ht": 1828.77,
+      "montant_ligne_ht": 3319.92,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2442809,
+    "depassement_sla": false,
+    "score_confiance": 0.759,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

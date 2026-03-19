@@ -1,0 +1,70 @@
+{
+  "_id": "5237fc55d204497fafa9bb750fa99afa",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14147",
+    "fac_key": "FAC-2025-14147--db530fc6d2d7",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-20T11:38:29Z",
+    "Montant_TTC": 25435.15,
+    "Montant_HT": 23122.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "201330009"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-20T12:38:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 719
+      },
+      {
+        "date_retour": "2025-10-20T15:18:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 303
+      }
+    ],
+    "date_derniere_decision": "2025-10-20T15:18:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.33,
+      "prix_unitaire_ht": 6680.31,
+      "montant_ligne_ht": 23122.86,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 840904,
+    "depassement_sla": true,
+    "score_confiance": 0.973,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

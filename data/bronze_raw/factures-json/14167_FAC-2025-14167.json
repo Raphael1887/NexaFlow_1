@@ -1,0 +1,161 @@
+{
+  "_id": "74a856ff8ad14d68a13f86af67d45f54",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14167",
+    "fac_key": "FAC-2025-14167--e8d95e4b2444",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-13T16:50:59Z",
+    "Montant_TTC": 8161.82,
+    "Montant_HT": 7736.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "600402317"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "660476691"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-13T17:45:59Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 232
+      },
+      {
+        "date_retour": "2025-02-13T19:56:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 533
+      },
+      {
+        "date_retour": "2025-02-13T20:06:59Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-02-13T20:06:59Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.88,
+      "prix_unitaire_ht": 746.36,
+      "montant_ligne_ht": 3529.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.39,
+      "prix_unitaire_ht": 277.53,
+      "montant_ligne_ht": 493.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 7.79,
+      "prix_unitaire_ht": 422.33,
+      "montant_ligne_ht": 2038.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 12.15,
+      "prix_unitaire_ht": 90.93,
+      "montant_ligne_ht": 137.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 7.63,
+      "prix_unitaire_ht": 571.05,
+      "montant_ligne_ht": 760.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 16.63,
+      "prix_unitaire_ht": 161.02,
+      "montant_ligne_ht": 775.92,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-02-13T16:50:59Z",
+    "updated_at": "2025-02-13T16:56:59Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8177.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2954313,
+      "checksum": "2e598bb577364e0cb9ceda1bf707fc71"
+    },
+    {
+      "nom_fichier": "piece_2_5136.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3551668,
+      "checksum": "cda50d0cc5de4d9da9f68b1b78ca62ba"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-15T02:50:59Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-722",
+    "contrat_ref": "CTR-911153",
+    "commande_ref": "CMD-976383"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

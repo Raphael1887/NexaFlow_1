@@ -1,0 +1,143 @@
+{
+  "_id": "f21e59e41bf44e928279eae9c442f4bb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13688",
+    "fac_key": "FAC-2025-13688--21cc6fa843c0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-23T00:37:09Z",
+    "Montant_TTC": 18348.02,
+    "Montant_HT": 17391.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "406432552"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "316075027"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-23T00:53:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 201
+      }
+    ],
+    "date_derniere_decision": "2025-11-23T00:53:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-27T09:21:02Z",
+      "date_enregistrement": "2025-11-27T09:21:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-23T00:58:09Z",
+        "date_fin": "2025-11-24T10:13:28Z",
+        "duree_traitement_sec": 119719,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-24T10:13:28Z",
+        "date_fin": "2025-11-25T21:34:29Z",
+        "duree_traitement_sec": 127261,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-25T21:34:29Z",
+        "date_fin": "2025-11-27T09:21:02Z",
+        "duree_traitement_sec": 128793,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-27T09:21:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-28T15:04:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-23T00:37:26Z",
+    "date_maj_technique": "2025-12-09T01:35:59Z",
+    "trace_id": "df458c5d-6fd6-4f21-be3d-d5f00b19d824",
+    "correlation_id": "d2de8bb9-861a-4057-94f8-bf9b21f038e8"
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1849.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3247867,
+      "checksum": "7349fc26abe94c23aa962226267b7ac6"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-23T07:37:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-24T22:37:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-23T01:37:09Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-735",
+    "contrat_ref": "CTR-847237",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "_id": "b58aae5b43f540baba9de61e0c7e1a66",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-00366",
+    "fac_key": "FAC-2026-00366--e9b42649f25d",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-27T08:04:47Z",
+    "Montant_TTC": 17988.28,
+    "Montant_HT": 16352.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "811171960"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "214441559"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-27T08:19:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 248
+      }
+    ],
+    "date_derniere_decision": "2026-01-27T08:19:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-29T10:03:10Z",
+      "date_enregistrement": "2026-01-29T10:03:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-27T08:38:47Z",
+        "date_fin": "2026-01-28T14:18:40Z",
+        "duree_traitement_sec": 106793,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-28T14:18:40Z",
+        "date_fin": "2026-01-29T02:06:24Z",
+        "duree_traitement_sec": 42464,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-29T02:06:24Z",
+        "date_fin": "2026-01-29T10:03:10Z",
+        "duree_traitement_sec": 28606,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-29T10:03:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-30T00:27:00Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "source": "API"
+}

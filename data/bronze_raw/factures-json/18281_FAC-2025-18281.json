@@ -1,0 +1,155 @@
+{
+  "_id": "fbbf6d64656443ecbacbae08c59f33fc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18281",
+    "fac_key": "FAC-2025-18281--b8885caedde8",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-08T01:42:45Z",
+    "Montant_TTC": 3793.51,
+    "Montant_HT": 3793.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "976747631"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "470468233"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-08T02:34:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      }
+    ],
+    "date_derniere_decision": "2025-06-08T02:34:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-09T09:01:30Z",
+      "date_enregistrement": "2025-06-09T09:01:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-08T02:47:45Z",
+        "date_fin": "2025-06-09T02:54:36Z",
+        "duree_traitement_sec": 86811,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-09T02:54:36Z",
+        "date_fin": "2025-06-09T09:01:30Z",
+        "duree_traitement_sec": 22014,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-09T09:01:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-10T23:41:24Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-15590"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-08T01:42:48Z",
+    "date_maj_technique": "2025-06-20T05:11:16Z",
+    "trace_id": "b7e549df-de94-46bf-8532-b2684531461d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7302.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 295192,
+      "checksum": "4db2e5723fac43e4a5903e5f43a2a413"
+    },
+    {
+      "nom_fichier": "piece_2_3291.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3189790,
+      "checksum": "96d49d59c3604eee840bd3fe6da39d66"
+    },
+    {
+      "nom_fichier": "piece_3_2120.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 803362,
+      "checksum": "809c16d5d60c4cfaa5d8219c070e328f"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-08T18:42:45Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-08T09:42:45Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-09T18:42:45Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-228",
+    "contrat_ref": "CTR-712935",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

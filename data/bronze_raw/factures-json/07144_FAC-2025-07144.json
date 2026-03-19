@@ -1,0 +1,157 @@
+{
+  "_id": "40363e62b98e4f7099d4642265cfb978",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07144",
+    "fac_key": "FAC-2025-07144--d7905cd50c71",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-23T09:02:52Z",
+    "Montant_TTC": 8869.01,
+    "Montant_HT": 8869.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "831748493"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "804924074"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T09:10:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 109
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T09:10:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-25T08:57:31Z",
+      "date_enregistrement": "2025-02-25T08:57:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T09:25:52Z",
+        "date_fin": "2025-02-23T13:34:15Z",
+        "duree_traitement_sec": 14903,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-23T13:34:15Z",
+        "date_fin": "2025-02-25T08:57:31Z",
+        "duree_traitement_sec": 156196,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-25T08:57:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-27T07:00:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-23T09:02:57Z",
+    "date_maj_technique": "2025-03-12T22:32:20Z",
+    "trace_id": "e4a1a5fb-65fd-453e-b85d-b26b2661e4a5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8188.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 428517,
+      "checksum": "0f8f63a6b04a42cdaacd27f2f4b97633"
+    },
+    {
+      "nom_fichier": "piece_2_7594.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 414345,
+      "checksum": "e80371a7a3564ece995fb979d095a593"
+    },
+    {
+      "nom_fichier": "piece_3_7246.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1509448,
+      "checksum": "ff3d3dcd403d4b10aedcdddc6648baed"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-23T18:02:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-24T03:02:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-25T09:02:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE"
+}

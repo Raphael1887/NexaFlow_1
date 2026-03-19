@@ -1,0 +1,149 @@
+{
+  "_id": "a91c40b3ec324e2181ca43e7d06594a0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02659",
+    "fac_key": "FAC-2026-02659--6cbc622d43f1",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-03T03:06:56Z",
+    "Montant_TTC": 926.94,
+    "Montant_HT": 878.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "193994149"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "273252471"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-03T03:45:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 275
+      }
+    ],
+    "date_derniere_decision": "2026-01-03T03:45:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-05T02:42:17Z",
+      "date_enregistrement": "2026-01-05T02:42:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-03T03:47:56Z",
+        "date_fin": "2026-01-04T19:48:17Z",
+        "duree_traitement_sec": 144021,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-04T19:48:17Z",
+        "date_fin": "2026-01-05T02:42:17Z",
+        "duree_traitement_sec": 24840,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-05T02:42:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-06T05:31:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-03T03:06:56Z",
+    "updated_at": "2026-01-09T07:40:56Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1125.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1065190,
+      "checksum": "45d573de10904abab0ad3905de9fb857"
+    },
+    {
+      "nom_fichier": "piece_2_2859.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1485558,
+      "checksum": "152bda9c948f43768121e87a1242ae41"
+    },
+    {
+      "nom_fichier": "piece_3_4319.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1277464,
+      "checksum": "099fa4ff89d8444e803e20bc136cc2f7"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-06T03:06:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-05T07:06:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-04T15:06:56Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

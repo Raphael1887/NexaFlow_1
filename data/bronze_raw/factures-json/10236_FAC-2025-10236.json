@@ -1,0 +1,165 @@
+{
+  "_id": "5b61946853594330b82a4bcd51d8c07d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10236",
+    "fac_key": "FAC-2025-10236--2ce6ce8b0a60",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-26T23:50:28Z",
+    "Montant_TTC": 20462.82,
+    "Montant_HT": 17052.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "379107653"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "822054839"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-27T00:15:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 232
+      },
+      {
+        "date_retour": "2025-02-27T02:53:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 154
+      },
+      {
+        "date_retour": "2025-02-27T05:39:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 410
+      }
+    ],
+    "date_derniere_decision": "2025-02-27T05:39:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-01T12:39:02Z",
+      "date_enregistrement": "2025-03-01T12:39:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-27T05:53:28Z",
+        "date_fin": "2025-02-28T15:38:01Z",
+        "duree_traitement_sec": 121473,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-28T15:38:01Z",
+        "date_fin": "2025-03-01T12:39:02Z",
+        "duree_traitement_sec": 75661,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-01T12:39:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-03T03:13:33Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-23758"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.45,
+      "prix_unitaire_ht": 2233.37,
+      "montant_ligne_ht": 4779.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.4,
+      "prix_unitaire_ht": 1086.56,
+      "montant_ligne_ht": 4985.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 9.74,
+      "prix_unitaire_ht": 121.17,
+      "montant_ligne_ht": 432.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 19.77,
+      "prix_unitaire_ht": 1614.35,
+      "montant_ligne_ht": 6855.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-02-26T23:50:28Z",
+    "updated_at": "2025-03-01T01:25:28Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-28T03:50:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

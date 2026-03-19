@@ -1,0 +1,152 @@
+{
+  "_id": "a439eb90ff4a43e2b4d2a36b3ed2c494",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18775",
+    "fac_key": "FAC-2025-18775--640f585fee92",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-09T15:42:31Z",
+    "Montant_TTC": 8782.48,
+    "Montant_HT": 7318.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "605378459"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T16:05:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 542
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T16:05:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-11T22:05:12Z",
+      "date_enregistrement": "2025-10-11T22:05:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T16:33:31Z",
+        "date_fin": "2025-10-11T16:13:59Z",
+        "duree_traitement_sec": 171628,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T16:13:59Z",
+        "date_fin": "2025-10-11T22:05:12Z",
+        "duree_traitement_sec": 21073,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-11T22:05:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T10:07:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.15,
+      "prix_unitaire_ht": 170.59,
+      "montant_ligne_ht": 835.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.27,
+      "prix_unitaire_ht": 1434.9,
+      "montant_ligne_ht": 3264.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.01,
+      "prix_unitaire_ht": 2826.25,
+      "montant_ligne_ht": 3219.03,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-12T07:42:31Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T01:42:31Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-10T20:42:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

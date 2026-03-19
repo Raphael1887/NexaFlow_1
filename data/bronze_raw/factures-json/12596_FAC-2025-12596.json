@@ -1,0 +1,133 @@
+{
+  "_id": "1f2e842951d046acb29d102f5a8e9e93",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12596",
+    "fac_key": "FAC-2025-12596--c363103eddaa",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-20T02:15:08Z",
+    "Montant_TTC": 23243.02,
+    "Montant_HT": 21130.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "752440143"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "425514142"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-20T02:49:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 427
+      }
+    ],
+    "date_derniere_decision": "2025-03-20T02:49:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-22T22:36:09Z",
+      "date_enregistrement": "2025-03-22T22:36:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-20T03:05:08Z",
+        "date_fin": "2025-03-22T01:59:30Z",
+        "duree_traitement_sec": 168862,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-22T01:59:30Z",
+        "date_fin": "2025-03-22T10:13:35Z",
+        "duree_traitement_sec": 29645,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-22T10:13:35Z",
+        "date_fin": "2025-03-22T22:36:09Z",
+        "duree_traitement_sec": 44554,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-22T22:36:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-23T12:58:14Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.27,
+      "prix_unitaire_ht": 2013.84,
+      "montant_ligne_ht": 9699.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.78,
+      "prix_unitaire_ht": 1949.42,
+      "montant_ligne_ht": 7414.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.07,
+      "prix_unitaire_ht": 2531.0,
+      "montant_ligne_ht": 4015.88,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-03-20T02:15:08Z",
+    "updated_at": "2025-03-20T06:58:08Z",
+    "events_count": 7
+  }
+}

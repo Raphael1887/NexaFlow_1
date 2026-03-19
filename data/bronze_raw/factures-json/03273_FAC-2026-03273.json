@@ -1,0 +1,169 @@
+{
+  "_id": "d651576f7dfd4c7cac8ffd037b5f64c4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03273",
+    "fac_key": "FAC-2026-03273--dfc278b4d925",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-14T03:23:21Z",
+    "Montant_TTC": 6269.03,
+    "Montant_HT": 5699.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "199131788"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "814999184"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-14T03:46:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 125
+      }
+    ],
+    "date_derniere_decision": "2026-01-14T03:46:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-17T05:07:00Z",
+      "date_enregistrement": "2026-01-17T05:07:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-14T03:52:21Z",
+        "date_fin": "2026-01-15T05:26:04Z",
+        "duree_traitement_sec": 92023,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-15T05:26:04Z",
+        "date_fin": "2026-01-15T17:43:29Z",
+        "duree_traitement_sec": 44245,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-15T17:43:29Z",
+        "date_fin": "2026-01-17T05:07:00Z",
+        "duree_traitement_sec": 127411,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-17T05:07:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-18T17:58:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.1,
+      "prix_unitaire_ht": 380.67,
+      "montant_ligne_ht": 1451.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 841.94,
+      "montant_ligne_ht": 2818.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.87,
+      "prix_unitaire_ht": 322.31,
+      "montant_ligne_ht": 1428.77,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-14T03:23:43Z",
+    "date_maj_technique": "2026-01-16T10:26:07Z",
+    "trace_id": "e366a8ef-f626-4d88-bfa8-bf6ae94df5d5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-14T03:23:21Z",
+    "updated_at": "2026-01-16T11:42:21Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 690379,
+    "depassement_sla": false,
+    "score_confiance": 0.778,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-15T19:23:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

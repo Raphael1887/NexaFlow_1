@@ -1,0 +1,129 @@
+{
+  "_id": "e29b58af492e4584859b6ed9c29a2eb9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-17901",
+    "fac_key": "FAC-2026-17901--2b0790526352",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-14T17:59:24Z",
+    "Montant_TTC": 18646.78,
+    "Montant_HT": 18646.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "705703917"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "311048112"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T18:19:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 101
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T18:19:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-20T06:18:10Z",
+      "date_enregistrement": "2026-02-20T06:18:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T18:45:24Z",
+        "date_fin": "2026-02-16T12:19:21Z",
+        "duree_traitement_sec": 149637,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-16T12:19:21Z",
+        "date_fin": "2026-02-18T10:07:54Z",
+        "duree_traitement_sec": 164913,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-18T10:07:54Z",
+        "date_fin": "2026-02-20T06:18:10Z",
+        "duree_traitement_sec": 159016,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-20T06:18:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-21T13:40:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.08,
+      "prix_unitaire_ht": 9700.49,
+      "montant_ligne_ht": 18646.78,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 858973,
+    "depassement_sla": true,
+    "score_confiance": 0.773,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-791",
+    "contrat_ref": "CTR-467145",
+    "commande_ref": "CMD-944553"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

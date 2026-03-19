@@ -1,0 +1,156 @@
+{
+  "_id": "dc6674a762524b85a002ea528b8f667a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19170",
+    "fac_key": "FAC-2025-19170--be7d3515a691",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-20T03:47:35Z",
+    "Montant_TTC": 20875.04,
+    "Montant_HT": 17395.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "456135425"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "192145452"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-20T04:41:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 498
+      }
+    ],
+    "date_derniere_decision": "2025-11-20T04:41:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-22T12:55:21Z",
+      "date_enregistrement": "2025-11-22T12:55:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-20T05:08:35Z",
+        "date_fin": "2025-11-21T18:31:39Z",
+        "duree_traitement_sec": 134584,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-21T18:31:39Z",
+        "date_fin": "2025-11-22T03:45:37Z",
+        "duree_traitement_sec": 33238,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-22T03:45:37Z",
+        "date_fin": "2025-11-22T12:55:21Z",
+        "duree_traitement_sec": 32984,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-22T12:55:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-24T02:41:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.07,
+      "prix_unitaire_ht": 2982.43,
+      "montant_ligne_ht": 8426.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.48,
+      "prix_unitaire_ht": 210.37,
+      "montant_ligne_ht": 852.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.07,
+      "prix_unitaire_ht": 3410.46,
+      "montant_ligne_ht": 8116.15,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-20T03:47:59Z",
+    "date_maj_technique": "2025-12-03T12:09:09Z",
+    "trace_id": "278986af-5e9b-4db1-9b58-a3bd336766ac",
+    "correlation_id": "cf83edfd-15e1-4495-bcbb-d58429d2d790"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 952603,
+    "depassement_sla": true,
+    "score_confiance": 0.918,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-104",
+    "contrat_ref": "CTR-656273",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

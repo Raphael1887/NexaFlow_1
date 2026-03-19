@@ -1,0 +1,156 @@
+{
+  "_id": "e25f3d66dac74c1f9f5b1d13b2412752",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07388",
+    "fac_key": "FAC-2025-07388--c08447a63514",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-13T00:27:01Z",
+    "Montant_TTC": 15579.68,
+    "Montant_HT": 14767.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "094623139"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "126264710"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-13T00:39:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 841
+      }
+    ],
+    "date_derniere_decision": "2025-08-13T00:39:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-14T07:18:53Z",
+      "date_enregistrement": "2025-08-14T07:18:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-13T00:59:01Z",
+        "date_fin": "2025-08-13T06:57:56Z",
+        "duree_traitement_sec": 21535,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-13T06:57:56Z",
+        "date_fin": "2025-08-14T07:18:53Z",
+        "duree_traitement_sec": 87657,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-14T07:18:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-16T16:39:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 8.02,
+      "prix_unitaire_ht": 3801.87,
+      "montant_ligne_ht": 9731.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.28,
+      "prix_unitaire_ht": 560.46,
+      "montant_ligne_ht": 1974.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.43,
+      "prix_unitaire_ht": 624.32,
+      "montant_ligne_ht": 3060.99,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-13T00:27:01Z",
+    "updated_at": "2025-08-18T00:35:01Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8683.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3594727,
+      "checksum": "1fd15dc51c3148a4b43b6e1f4ad70ed1"
+    },
+    {
+      "nom_fichier": "piece_2_8429.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2095918,
+      "checksum": "7ce79e8380e6456c895e93002c36f283"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 514801,
+    "depassement_sla": true,
+    "score_confiance": 0.714,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

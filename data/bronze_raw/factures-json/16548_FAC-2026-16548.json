@@ -1,0 +1,158 @@
+{
+  "_id": "f4b60f68a05c4f63983980afaffe2130",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-16548",
+    "fac_key": "FAC-2026-16548--699d8376a783",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T00:34:23Z",
+    "Montant_TTC": 13279.34,
+    "Montant_HT": 12587.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "473755182"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "136691616"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T00:59:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 251
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T00:59:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-27T22:32:46Z",
+      "date_enregistrement": "2026-01-27T22:32:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T01:17:23Z",
+        "date_fin": "2026-01-25T06:35:50Z",
+        "duree_traitement_sec": 105507,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-25T06:35:50Z",
+        "date_fin": "2026-01-26T00:03:39Z",
+        "duree_traitement_sec": 62869,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-26T00:03:39Z",
+        "date_fin": "2026-01-27T22:32:46Z",
+        "duree_traitement_sec": 167347,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-27T22:32:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-29T10:16:31Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.42,
+      "prix_unitaire_ht": 3256.39,
+      "montant_ligne_ht": 12587.05,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-24T00:34:29Z",
+    "date_maj_technique": "2026-02-02T10:04:37Z",
+    "trace_id": "7e2c7e83-6186-4d3b-9f01-94079571a71a",
+    "correlation_id": "863499ae-661c-4ffa-9c79-978fd498d493"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-24T00:34:23Z",
+    "updated_at": "2026-02-02T05:21:23Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 247301,
+    "depassement_sla": true,
+    "score_confiance": 0.871,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-24T17:34:23Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-26T02:34:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-25T21:34:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI"
+}

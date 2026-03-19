@@ -1,0 +1,157 @@
+{
+  "_id": "5e8b4fc017fd4608a7416096511a69c6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17007",
+    "fac_key": "FAC-2025-17007--97386644a6ee",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-25T01:24:26Z",
+    "Montant_TTC": 770.12,
+    "Montant_HT": 770.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "183562957"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "670212096"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-25T01:49:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 515
+      }
+    ],
+    "date_derniere_decision": "2025-01-25T01:49:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-28T15:08:30Z",
+      "date_enregistrement": "2025-01-28T15:08:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-25T02:12:26Z",
+        "date_fin": "2025-01-25T23:20:48Z",
+        "duree_traitement_sec": 76102,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-25T23:20:48Z",
+        "date_fin": "2025-01-27T04:13:56Z",
+        "duree_traitement_sec": 103988,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-27T04:13:56Z",
+        "date_fin": "2025-01-28T15:08:30Z",
+        "duree_traitement_sec": 125674,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-28T15:08:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-29T16:39:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 16.51,
+      "prix_unitaire_ht": 77.33,
+      "montant_ligne_ht": 161.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 4.07,
+      "prix_unitaire_ht": 189.81,
+      "montant_ligne_ht": 321.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.78,
+      "prix_unitaire_ht": 45.71,
+      "montant_ligne_ht": 162.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 8.02,
+      "prix_unitaire_ht": 55.28,
+      "montant_ligne_ht": 124.48,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-25T01:24:38Z",
+    "date_maj_technique": "2025-01-29T03:51:43Z",
+    "trace_id": "7b91d9c7-5ed1-4c55-b030-65c723cf805c",
+    "correlation_id": "d0bbf48a-f82f-4ecf-8486-2e10643a8780"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "source": "SFTP",
+  "fac_id": "FAC-2025-17007"
+}

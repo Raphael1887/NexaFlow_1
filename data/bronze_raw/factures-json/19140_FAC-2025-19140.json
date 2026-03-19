@@ -1,0 +1,187 @@
+{
+  "_id": "0cb5b67792a14d8cb0ffe4194b07536c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19140",
+    "fac_key": "FAC-2025-19140--56b300dcff9e",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-07T04:27:16Z",
+    "Montant_TTC": 14312.58,
+    "Montant_HT": 11927.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "722668066"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "010014544"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T04:49:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 766
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T04:49:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-09T01:24:45Z",
+      "date_enregistrement": "2025-10-09T01:24:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-07T04:51:16Z",
+        "date_fin": "2025-10-07T23:37:58Z",
+        "duree_traitement_sec": 67602,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-07T23:37:58Z",
+        "date_fin": "2025-10-08T14:45:37Z",
+        "duree_traitement_sec": 54459,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-08T14:45:37Z",
+        "date_fin": "2025-10-09T01:24:45Z",
+        "duree_traitement_sec": 38348,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-09T01:24:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-11T12:37:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.26,
+      "prix_unitaire_ht": 38.93,
+      "montant_ligne_ht": 131.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.22,
+      "prix_unitaire_ht": 509.17,
+      "montant_ligne_ht": 2131.8,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.19,
+      "prix_unitaire_ht": 2371.58,
+      "montant_ligne_ht": 6673.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 13.08,
+      "prix_unitaire_ht": 521.58,
+      "montant_ligne_ht": 1418.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 303.67,
+      "montant_ligne_ht": 959.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 18.53,
+      "prix_unitaire_ht": 218.45,
+      "montant_ligne_ht": 611.33,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-10-07T04:27:16Z",
+    "updated_at": "2025-10-07T05:49:16Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-08T16:27:16Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-07T16:27:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-09T13:27:16Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

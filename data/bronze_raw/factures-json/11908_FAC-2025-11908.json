@@ -1,0 +1,186 @@
+{
+  "_id": "9dd9541dbdef4015aa296254ff3508bf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11908",
+    "fac_key": "FAC-2025-11908--03cc3a2e30b8",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-20T02:34:57Z",
+    "Montant_TTC": 3117.62,
+    "Montant_HT": 2834.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "990281991"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "357472849"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-20T02:56:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 739
+      }
+    ],
+    "date_derniere_decision": "2025-04-20T02:56:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-21T08:59:42Z",
+      "date_enregistrement": "2025-04-21T08:59:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-20T03:15:57Z",
+        "date_fin": "2025-04-21T07:29:01Z",
+        "duree_traitement_sec": 101584,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-21T07:29:01Z",
+        "date_fin": "2025-04-21T08:59:42Z",
+        "duree_traitement_sec": 5441,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-21T08:59:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-23T08:58:08Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-88288"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 64.96,
+      "montant_ligne_ht": 247.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.61,
+      "prix_unitaire_ht": 304.14,
+      "montant_ligne_ht": 394.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 8.21,
+      "prix_unitaire_ht": 6.7,
+      "montant_ligne_ht": 8.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 2.91,
+      "prix_unitaire_ht": 503.1,
+      "montant_ligne_ht": 2183.88,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-20T02:35:00Z",
+    "date_maj_technique": "2025-05-09T11:01:21Z",
+    "trace_id": "629fda43-87e8-4a39-96e9-da69d809eed1",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1426.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 785904,
+      "checksum": "47121f88151a4065929fc1f9f8d1f053"
+    },
+    {
+      "nom_fichier": "piece_2_4603.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 961848,
+      "checksum": "2fe4f336a9694e6aa040f0427fff243a"
+    },
+    {
+      "nom_fichier": "piece_3_8271.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2800698,
+      "checksum": "12eb8b46bc8b410293051d0497e0f31c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 535842,
+    "depassement_sla": false,
+    "score_confiance": 0.968,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-22T15:34:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-22T20:34:57Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-657",
+    "contrat_ref": "CTR-818904",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

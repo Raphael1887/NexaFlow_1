@@ -1,0 +1,161 @@
+{
+  "_id": "614fd28eb382462a809754b9f36964de",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08673",
+    "fac_key": "FAC-2025-08673--409a3984f70a",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-01T05:54:53Z",
+    "Montant_TTC": 14510.24,
+    "Montant_HT": 12091.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "334063855"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "888557983"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T05:59:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 619
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T05:59:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-03T20:06:50Z",
+      "date_enregistrement": "2025-08-03T20:06:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T06:07:53Z",
+        "date_fin": "2025-08-01T19:58:31Z",
+        "duree_traitement_sec": 49838,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-01T19:58:31Z",
+        "date_fin": "2025-08-02T03:56:32Z",
+        "duree_traitement_sec": 28681,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-02T03:56:32Z",
+        "date_fin": "2025-08-03T20:06:50Z",
+        "duree_traitement_sec": 144618,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-03T20:06:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-05T06:07:01Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-01T05:55:02Z",
+    "date_maj_technique": "2025-08-15T07:16:03Z",
+    "trace_id": "e078fbdd-921b-4ae5-b307-66a103ed2b1d",
+    "correlation_id": "0c737242-5c65-4868-8e77-4f4c6d6e7a4d"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2484.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2380218,
+      "checksum": "e1318396bb834202ab45c0088d90833f"
+    },
+    {
+      "nom_fichier": "piece_2_1861.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1309058,
+      "checksum": "852e8784adfd434eb40ac2c17d028565"
+    },
+    {
+      "nom_fichier": "piece_3_7947.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3827338,
+      "checksum": "f724b5577b274d51a45b13cf9fdde911"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-03T08:54:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-03T16:54:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-03T09:54:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

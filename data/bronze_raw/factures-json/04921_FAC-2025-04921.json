@@ -1,0 +1,122 @@
+{
+  "_id": "8b9e9c0a9c2f48b399b741056b7f1311",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04921",
+    "fac_key": "FAC-2025-04921--104f3908ed03",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-15T20:48:58Z",
+    "Montant_TTC": 17365.52,
+    "Montant_HT": 14471.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "527573553"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-15T21:48:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 847
+      },
+      {
+        "date_retour": "2025-08-15T22:36:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 489
+      },
+      {
+        "date_retour": "2025-08-15T23:33:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 660
+      }
+    ],
+    "date_derniere_decision": "2025-08-15T23:33:58Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.78,
+      "prix_unitaire_ht": 2218.25,
+      "montant_ligne_ht": 8457.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.53,
+      "prix_unitaire_ht": 3096.49,
+      "montant_ligne_ht": 6014.21,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-15T20:49:11Z",
+    "date_maj_technique": "2025-09-04T22:11:18Z",
+    "trace_id": "8a5c9c2a-60c7-4890-a550-ecedd0cda06f",
+    "correlation_id": "5912f514-2901-46d1-8c79-9857c46ed0c0"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1971195,
+    "depassement_sla": false,
+    "score_confiance": 0.743,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-16T10:48:58Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-18T15:48:58Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-780",
+    "contrat_ref": "CTR-345456",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

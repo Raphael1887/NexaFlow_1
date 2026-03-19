@@ -1,0 +1,141 @@
+{
+  "_id": "baf2b59c0e234334b4f15115f6e7cecb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01857",
+    "fac_key": "FAC-2026-01857--9da3504144eb",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-22T16:11:37Z",
+    "Montant_TTC": 19499.35,
+    "Montant_HT": 18482.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "310236781"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "580940572"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-22T16:23:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 456
+      }
+    ],
+    "date_derniere_decision": "2026-01-22T16:23:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-24T10:52:10Z",
+      "date_enregistrement": "2026-01-24T10:52:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-22T16:39:37Z",
+        "date_fin": "2026-01-23T02:43:15Z",
+        "duree_traitement_sec": 36218,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-23T02:43:15Z",
+        "date_fin": "2026-01-24T10:52:10Z",
+        "duree_traitement_sec": 115735,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-24T10:52:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-26T01:34:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.34,
+      "prix_unitaire_ht": 931.68,
+      "montant_ligne_ht": 4137.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 7.13,
+      "prix_unitaire_ht": 50.52,
+      "montant_ligne_ht": 198.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 3617.99,
+      "montant_ligne_ht": 4756.35,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 1.29,
+      "prix_unitaire_ht": 303.88,
+      "montant_ligne_ht": 751.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 5.73,
+      "prix_unitaire_ht": 3224.23,
+      "montant_ligne_ht": 8638.2,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 6882,
+    "depassement_sla": false,
+    "score_confiance": 0.935,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

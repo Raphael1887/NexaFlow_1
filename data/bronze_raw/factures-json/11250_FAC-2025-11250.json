@@ -1,0 +1,142 @@
+{
+  "_id": "096443d5a7494192a626ead9aa9f1b28",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11250",
+    "fac_key": "FAC-2025-11250--1696f882eb55",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-14T11:32:29Z",
+    "Montant_TTC": 15135.75,
+    "Montant_HT": 13759.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "344392670"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "888743459"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T11:34:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 260
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T11:34:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-17T13:17:12Z",
+      "date_enregistrement": "2025-10-17T13:17:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T11:51:29Z",
+        "date_fin": "2025-10-15T22:55:41Z",
+        "duree_traitement_sec": 126252,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T22:55:41Z",
+        "date_fin": "2025-10-16T10:10:25Z",
+        "duree_traitement_sec": 40484,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T10:10:25Z",
+        "date_fin": "2025-10-17T13:17:12Z",
+        "duree_traitement_sec": 97607,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-17T13:17:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-18T10:47:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.14,
+      "prix_unitaire_ht": 2428.94,
+      "montant_ligne_ht": 3086.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 4409.64,
+      "montant_ligne_ht": 10673.66,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-10-14T11:32:29Z",
+    "updated_at": "2025-10-16T15:03:29Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 2347319,
+    "depassement_sla": true,
+    "score_confiance": 0.668,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

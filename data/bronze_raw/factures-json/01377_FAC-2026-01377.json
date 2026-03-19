@@ -1,0 +1,102 @@
+{
+  "_id": "b5d1386f79524cbbb3a45706dd3e4078",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01377",
+    "fac_key": "FAC-2026-01377--ebb43ce674a2",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-06T20:40:23Z",
+    "Montant_TTC": 6554.66,
+    "Montant_HT": 6554.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "717853563"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "002650180"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-06T20:44:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 341
+      }
+    ],
+    "date_derniere_decision": "2026-02-06T20:44:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-09T20:12:52Z",
+      "date_enregistrement": "2026-02-09T20:12:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-06T21:04:23Z",
+        "date_fin": "2026-02-07T20:40:51Z",
+        "duree_traitement_sec": 84988,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-07T20:40:51Z",
+        "date_fin": "2026-02-09T20:12:52Z",
+        "duree_traitement_sec": 171121,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-09T20:12:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-10T16:15:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.04,
+      "prix_unitaire_ht": 1479.01,
+      "montant_ligne_ht": 6554.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  }
+}

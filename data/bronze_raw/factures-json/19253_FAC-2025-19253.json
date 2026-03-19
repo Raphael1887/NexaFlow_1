@@ -1,0 +1,152 @@
+{
+  "_id": "d756ee30078e45b18d60324c3c2586dd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19253",
+    "fac_key": "FAC-2025-19253--cae12b5c8e81",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-20T01:55:32Z",
+    "Montant_TTC": 21399.92,
+    "Montant_HT": 17833.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "463548751"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "288126678"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T02:46:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 560
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T02:46:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-21T20:43:37Z",
+      "date_enregistrement": "2025-06-21T20:43:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T03:13:32Z",
+        "date_fin": "2025-06-20T08:26:32Z",
+        "duree_traitement_sec": 18780,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-20T08:26:32Z",
+        "date_fin": "2025-06-21T20:43:37Z",
+        "duree_traitement_sec": 130625,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-21T20:43:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-23T10:18:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.27,
+      "prix_unitaire_ht": 1229.27,
+      "montant_ligne_ht": 3926.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.03,
+      "prix_unitaire_ht": 5592.34,
+      "montant_ligne_ht": 13906.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-06-20T01:55:32Z",
+    "updated_at": "2025-06-24T09:05:32Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1589404,
+    "depassement_sla": true,
+    "score_confiance": 0.942,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-20T05:55:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-22T23:55:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE"
+}

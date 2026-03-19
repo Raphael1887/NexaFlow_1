@@ -1,0 +1,105 @@
+{
+  "_id": "5bf42ee6dc0d4b549f3d8865c9b6d2ae",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06182",
+    "fac_key": "FAC-2025-06182--74a5676931a0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-04T02:09:20Z",
+    "Montant_TTC": 13402.55,
+    "Montant_HT": 12184.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "193672618"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "730471251"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-04T02:47:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 412
+      },
+      {
+        "date_retour": "2025-08-04T04:45:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 599
+      },
+      {
+        "date_retour": "2025-08-04T06:39:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 525
+      }
+    ],
+    "date_derniere_decision": "2025-08-04T06:39:20Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.07,
+      "prix_unitaire_ht": 3206.54,
+      "montant_ligne_ht": 3294.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.28,
+      "prix_unitaire_ht": 2224.65,
+      "montant_ligne_ht": 3376.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.02,
+      "prix_unitaire_ht": 1143.8,
+      "montant_ligne_ht": 5512.46,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-04T02:09:20Z",
+    "updated_at": "2025-08-12T07:22:20Z",
+    "events_count": 14
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-652",
+    "contrat_ref": "CTR-959006",
+    "commande_ref": "CMD-807873"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

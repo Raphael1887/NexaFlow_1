@@ -1,0 +1,158 @@
+{
+  "_id": "fa54c48f1c3b493195f327b4f1f4f687",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17358",
+    "fac_key": "FAC-2025-17358--cfb3213058d8",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-05T08:14:55Z",
+    "Montant_TTC": 13980.6,
+    "Montant_HT": 12709.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "142117642"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "219146853"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T08:40:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 675
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T08:40:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-07T01:57:21Z",
+      "date_enregistrement": "2025-04-07T01:57:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T08:45:55Z",
+        "date_fin": "2025-04-06T13:52:05Z",
+        "duree_traitement_sec": 104770,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-06T13:52:05Z",
+        "date_fin": "2025-04-07T01:57:21Z",
+        "duree_traitement_sec": 43516,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-07T01:57:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-07T14:45:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.4,
+      "prix_unitaire_ht": 3029.48,
+      "montant_ligne_ht": 12709.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-05T08:14:57Z",
+    "date_maj_technique": "2025-04-11T18:16:47Z",
+    "trace_id": "a6922776-ea65-4274-949c-79c6b64a6bde",
+    "correlation_id": "544ffca9-c6e5-4060-8d8d-d9929e4bd088"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-05T08:14:55Z",
+    "updated_at": "2025-04-09T14:30:55Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1148.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1454616,
+      "checksum": "8d1fdc8551ce48dda79fb0755c796569"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-07T14:14:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-770",
+    "contrat_ref": "CTR-254895",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

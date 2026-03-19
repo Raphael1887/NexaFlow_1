@@ -1,0 +1,154 @@
+{
+  "_id": "e22b154f84bd4cc3a7c5d91b1a9926d9",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-16593",
+    "fac_key": "FAC-2025-16593--a217916e294b",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-21T03:52:48Z",
+    "Montant_TTC": 2169.19,
+    "Montant_HT": 1807.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "947912185"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "113474081"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-21T04:04:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 522
+      }
+    ],
+    "date_derniere_decision": "2025-02-21T04:04:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-23T06:22:04Z",
+      "date_enregistrement": "2025-02-23T06:22:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-21T04:07:48Z",
+        "date_fin": "2025-02-21T05:30:19Z",
+        "duree_traitement_sec": 4951,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-21T05:30:19Z",
+        "date_fin": "2025-02-21T17:22:35Z",
+        "duree_traitement_sec": 42736,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-21T17:22:35Z",
+        "date_fin": "2025-02-23T06:22:04Z",
+        "duree_traitement_sec": 133169,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-23T06:22:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-23T17:55:17Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.03,
+      "prix_unitaire_ht": 714.71,
+      "montant_ligne_ht": 1807.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-21T03:53:16Z",
+    "date_maj_technique": "2025-03-11T04:04:09Z",
+    "trace_id": "34ab2c07-ea4e-48cf-8708-ec259db40097",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-21T03:52:48Z",
+    "updated_at": "2025-02-27T13:51:48Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9472.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3216850,
+      "checksum": "c63c01455e6248c0844ef65d7eb8c80e"
+    },
+    {
+      "nom_fichier": "piece_2_3544.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 42447,
+      "checksum": "d292786a1fd2470096dbf26f765e944d"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-16593"
+}

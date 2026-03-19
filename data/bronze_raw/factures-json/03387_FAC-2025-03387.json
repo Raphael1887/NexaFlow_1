@@ -1,0 +1,115 @@
+{
+  "_id": "e81b798d4864475ba457133039aef9e2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03387",
+    "fac_key": "FAC-2025-03387--f188e14f2405",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-11T00:24:24Z",
+    "Montant_TTC": 8974.42,
+    "Montant_HT": 8506.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "918512653"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "958538326"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T01:19:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 386
+      },
+      {
+        "date_retour": "2025-11-11T04:00:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 569
+      }
+    ],
+    "date_derniere_decision": "2025-11-11T04:00:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.44,
+      "prix_unitaire_ht": 1185.5,
+      "montant_ligne_ht": 5314.36,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.53,
+      "prix_unitaire_ht": 444.74,
+      "montant_ligne_ht": 2064.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.99,
+      "prix_unitaire_ht": 275.17,
+      "montant_ligne_ht": 1127.44,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-11T00:24:50Z",
+    "date_maj_technique": "2025-11-25T21:01:19Z",
+    "trace_id": "7cc413ca-718c-4dec-aff9-acad743b701d",
+    "correlation_id": "d0162450-bb3b-41e1-a6f9-41dc344a2ab5"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-11T00:24:24Z",
+    "updated_at": "2025-11-12T08:59:24Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-14T00:24:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-13T08:24:24Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-663",
+    "contrat_ref": "CTR-458808",
+    "commande_ref": "CMD-518247"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

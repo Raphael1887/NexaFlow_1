@@ -1,0 +1,167 @@
+{
+  "_id": "46f0eca90cc84b0688cc2edccb7d6111",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13344",
+    "fac_key": "FAC-2026-13344--c4812e5286d3",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T01:24:31Z",
+    "Montant_TTC": 14424.28,
+    "Montant_HT": 13672.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "700357171"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T02:17:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 414
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T02:17:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-07T07:52:41Z",
+      "date_enregistrement": "2026-03-07T07:52:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T02:45:31Z",
+        "date_fin": "2026-03-06T15:30:20Z",
+        "duree_traitement_sec": 45889,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-06T15:30:20Z",
+        "date_fin": "2026-03-06T18:17:18Z",
+        "duree_traitement_sec": 10018,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-06T18:17:18Z",
+        "date_fin": "2026-03-07T07:52:41Z",
+        "duree_traitement_sec": 48923,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-07T07:52:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-09T00:37:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.31,
+      "prix_unitaire_ht": 1604.01,
+      "montant_ligne_ht": 5774.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 5.82,
+      "prix_unitaire_ht": 361.23,
+      "montant_ligne_ht": 1163.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 8.45,
+      "prix_unitaire_ht": 1500.92,
+      "montant_ligne_ht": 1761.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 2224.93,
+      "montant_ligne_ht": 4972.21,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-06T01:24:49Z",
+    "date_maj_technique": "2026-03-26T03:59:06Z",
+    "trace_id": "e60ae431-30e0-4d2b-9316-27925bdcd2e1",
+    "correlation_id": "b51d6583-b6b2-4143-a8d3-364224d66803"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-03-06T01:24:31Z",
+    "updated_at": "2026-03-16T03:32:31Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7625.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3433074,
+      "checksum": "e3d78044271b479ca1b30b09d71ae734"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 656448,
+    "depassement_sla": true,
+    "score_confiance": 0.794,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

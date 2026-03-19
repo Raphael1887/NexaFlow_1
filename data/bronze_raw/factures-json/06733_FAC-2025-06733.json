@@ -1,0 +1,173 @@
+{
+  "_id": "800347b0d4234e2396b2305489c3ea7a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06733",
+    "fac_key": "FAC-2025-06733--69d631c43e50",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-04T05:36:58Z",
+    "Montant_TTC": 20277.96,
+    "Montant_HT": 20277.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "290993073"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "104103595"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-04T06:34:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 700
+      }
+    ],
+    "date_derniere_decision": "2025-09-04T06:34:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-05T23:48:11Z",
+      "date_enregistrement": "2025-09-05T23:48:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-04T06:35:58Z",
+        "date_fin": "2025-09-05T07:37:10Z",
+        "duree_traitement_sec": 90072,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-05T07:37:10Z",
+        "date_fin": "2025-09-05T23:48:11Z",
+        "duree_traitement_sec": 58261,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-05T23:48:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-08T06:11:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-70244"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.94,
+      "prix_unitaire_ht": 2091.92,
+      "montant_ligne_ht": 2246.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 6.43,
+      "prix_unitaire_ht": 1911.61,
+      "montant_ligne_ht": 8605.86,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.24,
+      "prix_unitaire_ht": 2714.35,
+      "montant_ligne_ht": 9425.31,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-04T05:37:15Z",
+    "date_maj_technique": "2025-09-06T04:08:15Z",
+    "trace_id": "987c0a21-47b6-415f-b026-91d40fbd3d8c",
+    "correlation_id": "488ae178-2098-4c5f-99f9-aebca58af5b9"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9282.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3435230,
+      "checksum": "75317ab2b4704f47a82d6f2394ab1d61"
+    },
+    {
+      "nom_fichier": "piece_2_4637.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2343880,
+      "checksum": "a73940ef45f64605b7cd805d1d17670e"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-04T06:36:58Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-05T14:36:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-04T08:36:58Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

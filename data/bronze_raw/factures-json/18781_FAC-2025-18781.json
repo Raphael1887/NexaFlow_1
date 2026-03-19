@@ -1,0 +1,153 @@
+{
+  "_id": "e0d25c047a1647b59aab3056a0f57917",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18781",
+    "fac_key": "FAC-2025-18781--260b91be56b7",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-14T16:01:33Z",
+    "Montant_TTC": 17074.17,
+    "Montant_HT": 15521.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "904840801"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "940395079"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T16:57:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 839
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T16:57:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-19T20:57:10Z",
+      "date_enregistrement": "2025-10-19T20:57:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T17:26:33Z",
+        "date_fin": "2025-10-16T08:52:49Z",
+        "duree_traitement_sec": 141976,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-16T08:52:49Z",
+        "date_fin": "2025-10-18T06:14:31Z",
+        "duree_traitement_sec": 163302,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-18T06:14:31Z",
+        "date_fin": "2025-10-19T20:57:10Z",
+        "duree_traitement_sec": 139359,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-19T20:57:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-21T14:57:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.92,
+      "prix_unitaire_ht": 1440.04,
+      "montant_ligne_ht": 5665.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.29,
+      "prix_unitaire_ht": 6595.7,
+      "montant_ligne_ht": 9856.95,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 51783,
+    "depassement_sla": true,
+    "score_confiance": 0.559,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-16T11:01:33Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-16T08:01:33Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

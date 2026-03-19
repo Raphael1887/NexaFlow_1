@@ -1,0 +1,146 @@
+{
+  "_id": "2d9f8fb7aeb849baba21b22aa841877b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18930",
+    "fac_key": "FAC-2025-18930--95a647f82dba",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-31T13:11:41Z",
+    "Montant_TTC": 21159.96,
+    "Montant_HT": 21159.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "671109948"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "928082048"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-31T13:16:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 351
+      },
+      {
+        "date_retour": "2025-10-31T15:27:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 783
+      }
+    ],
+    "date_derniere_decision": "2025-10-31T15:27:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-03T07:25:15Z",
+      "date_enregistrement": "2025-11-03T07:25:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-31T15:50:41Z",
+        "date_fin": "2025-11-02T14:18:50Z",
+        "duree_traitement_sec": 167289,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T14:18:50Z",
+        "date_fin": "2025-11-03T07:25:15Z",
+        "duree_traitement_sec": 61585,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-03T07:25:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-04T15:04:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.25,
+      "prix_unitaire_ht": 797.96,
+      "montant_ligne_ht": 1065.19,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.07,
+      "prix_unitaire_ht": 4553.46,
+      "montant_ligne_ht": 20094.77,
+      "taux_tva": 0.0
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 613375,
+    "depassement_sla": false,
+    "score_confiance": 0.754,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-31T16:11:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-02T09:11:41Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-429",
+    "contrat_ref": "CTR-930372",
+    "commande_ref": "CMD-755227"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

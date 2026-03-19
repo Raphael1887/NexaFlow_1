@@ -1,0 +1,192 @@
+{
+  "_id": "8b4a61ed13a349c388fb7e70dc1622c6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06111",
+    "fac_key": "FAC-2025-06111--87652e3e4f1c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-24T17:45:35Z",
+    "Montant_TTC": 7054.16,
+    "Montant_HT": 6412.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "131103486"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "610193079"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T18:20:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 897
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T18:20:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-27T21:59:08Z",
+      "date_enregistrement": "2025-03-27T21:59:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-24T18:44:35Z",
+        "date_fin": "2025-03-25T09:56:11Z",
+        "duree_traitement_sec": 54696,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T09:56:11Z",
+        "date_fin": "2025-03-26T09:38:25Z",
+        "duree_traitement_sec": 85334,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-26T09:38:25Z",
+        "date_fin": "2025-03-27T21:59:08Z",
+        "duree_traitement_sec": 130843,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-27T21:59:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-29T08:23:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.59,
+      "prix_unitaire_ht": 1301.69,
+      "montant_ligne_ht": 2948.59,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 288.08,
+      "montant_ligne_ht": 441.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 2.66,
+      "prix_unitaire_ht": 1589.2,
+      "montant_ligne_ht": 2081.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 3.22,
+      "prix_unitaire_ht": 94.66,
+      "montant_ligne_ht": 100.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 19.33,
+      "prix_unitaire_ht": 410.39,
+      "montant_ligne_ht": 840.95,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2260.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 616191,
+      "checksum": "b27bc67e9d664bd68841f7e02feb6a35"
+    },
+    {
+      "nom_fichier": "piece_2_7140.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3036759,
+      "checksum": "fb08db7147354c148c50d3bc83d733b1"
+    },
+    {
+      "nom_fichier": "piece_3_8390.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3069683,
+      "checksum": "b1845083472a4cf9bfef492f009b21c8"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-26T12:45:35Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-25T22:45:35Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-24T19:45:35Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

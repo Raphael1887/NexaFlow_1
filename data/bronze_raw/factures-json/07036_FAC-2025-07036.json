@@ -1,0 +1,171 @@
+{
+  "_id": "1822b23dde614a61805a159e13d9b26d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07036",
+    "fac_key": "FAC-2025-07036--0b45a93780bf",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-25T01:26:40Z",
+    "Montant_TTC": 14077.1,
+    "Montant_HT": 11730.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "244429859"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "849388222"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-25T01:49:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 778
+      }
+    ],
+    "date_derniere_decision": "2025-06-25T01:49:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-27T19:58:35Z",
+      "date_enregistrement": "2025-06-27T19:58:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-25T02:11:40Z",
+        "date_fin": "2025-06-25T19:29:50Z",
+        "duree_traitement_sec": 62290,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-25T19:29:50Z",
+        "date_fin": "2025-06-27T01:07:42Z",
+        "duree_traitement_sec": 106672,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-27T01:07:42Z",
+        "date_fin": "2025-06-27T19:58:35Z",
+        "duree_traitement_sec": 67853,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-27T19:58:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-28T23:55:08Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.04,
+      "prix_unitaire_ht": 2463.16,
+      "montant_ligne_ht": 11730.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-25T01:26:41Z",
+    "date_maj_technique": "2025-07-01T15:03:30Z",
+    "trace_id": "84da7c47-e768-4d8a-8a44-b9ec87226e73",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-25T01:26:40Z",
+    "updated_at": "2025-07-01T02:07:40Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6226.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1815173,
+      "checksum": "91467b30157e4c6c883eded100f1c810"
+    },
+    {
+      "nom_fichier": "piece_2_9367.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2343976,
+      "checksum": "24a869dac8124590910f4fc72aae16a8"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-25T19:26:40Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-26T01:26:40Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "source": "API"
+}

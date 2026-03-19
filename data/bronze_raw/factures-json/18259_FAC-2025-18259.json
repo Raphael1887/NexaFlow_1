@@ -1,0 +1,128 @@
+{
+  "_id": "ce955fe862554b14a820406881be2c54",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-18259",
+    "fac_key": "FAC-2025-18259--6b16f1845ff5",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-15T22:13:29Z",
+    "Montant_TTC": 452.67,
+    "Montant_HT": 452.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "200070462"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "245663663"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-15T22:38:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 440
+      },
+      {
+        "date_retour": "2025-03-15T22:42:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 244
+      },
+      {
+        "date_retour": "2025-03-16T00:18:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 613
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T00:18:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.26,
+      "prix_unitaire_ht": 44.06,
+      "montant_ligne_ht": 91.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.13,
+      "prix_unitaire_ht": 64.22,
+      "montant_ligne_ht": 219.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 80.05,
+      "montant_ligne_ht": 140.81,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-03-15T22:13:30Z",
+    "date_maj_technique": "2025-03-24T13:36:55Z",
+    "trace_id": "1cff7b44-3357-45b7-adcf-72c4698c4ee5",
+    "correlation_id": "ea7a5acd-3747-40a3-8703-96ed8617b194"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-17T01:13:29Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-18259",
+    "invoiceDate": "2025-03-15T22:13:29Z",
+    "issuerName": "Gamma Retail"
+  }
+}

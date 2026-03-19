@@ -1,0 +1,139 @@
+{
+  "_id": "7a3d7f06e98443ae9c4f5faa5e870f79",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19406",
+    "fac_key": "FAC-2025-19406--c9d9f62b3731",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-16T04:57:34Z",
+    "Montant_TTC": 25856.11,
+    "Montant_HT": 21546.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "580066222"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "860966475"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-16T05:12:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 530
+      }
+    ],
+    "date_derniere_decision": "2025-05-16T05:12:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-18T05:13:17Z",
+      "date_enregistrement": "2025-05-18T05:13:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-16T05:28:34Z",
+        "date_fin": "2025-05-17T15:33:02Z",
+        "duree_traitement_sec": 122668,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-17T15:33:02Z",
+        "date_fin": "2025-05-18T05:13:17Z",
+        "duree_traitement_sec": 49215,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-18T05:13:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-20T04:29:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.35,
+      "prix_unitaire_ht": 5542.95,
+      "montant_ligne_ht": 21546.76,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-16T04:57:34Z",
+    "updated_at": "2025-05-17T06:27:34Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9478.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3442605,
+      "checksum": "f5d0f91f69604278a5a36652ffe67f3c"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-17T04:57:34Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-18T13:57:34Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-16T13:57:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

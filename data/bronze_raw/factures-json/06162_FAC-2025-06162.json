@@ -1,0 +1,150 @@
+{
+  "_id": "d4594a2988ee4a56bf3a93df7ac3704c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06162",
+    "fac_key": "FAC-2025-06162--925269d25807",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-14T06:42:03Z",
+    "Montant_TTC": 20365.72,
+    "Montant_HT": 18514.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "888431690"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "270154639"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-14T06:52:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 392
+      }
+    ],
+    "date_derniere_decision": "2025-08-14T06:52:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-18T03:54:45Z",
+      "date_enregistrement": "2025-08-18T03:54:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-14T07:03:03Z",
+        "date_fin": "2025-08-15T16:34:00Z",
+        "duree_traitement_sec": 120657,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-15T16:34:00Z",
+        "date_fin": "2025-08-17T10:39:36Z",
+        "duree_traitement_sec": 151536,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-17T10:39:36Z",
+        "date_fin": "2025-08-18T03:54:45Z",
+        "duree_traitement_sec": 62109,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-18T03:54:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-18T11:58:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.82,
+      "prix_unitaire_ht": 14065.75,
+      "montant_ligne_ht": 18514.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-14T06:42:10Z",
+    "date_maj_technique": "2025-08-30T00:01:29Z",
+    "trace_id": "5e6fb34f-2ac9-4ebd-83f5-4e8aa97d8ed1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-14T06:42:03Z",
+    "updated_at": "2025-08-24T14:13:03Z",
+    "events_count": 8
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-943",
+    "contrat_ref": "CTR-709588",
+    "commande_ref": "CMD-853831"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

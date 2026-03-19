@@ -1,0 +1,156 @@
+{
+  "_id": "8c006de5855545fd9b90ad08a27bb96a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07976",
+    "fac_key": "FAC-2025-07976--26227bb258ba",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-20T06:05:38Z",
+    "Montant_TTC": 16728.14,
+    "Montant_HT": 16728.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "721338791"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T06:26:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 769
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T06:26:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-22T21:03:36Z",
+      "date_enregistrement": "2025-09-22T21:03:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T06:33:38Z",
+        "date_fin": "2025-09-20T22:52:04Z",
+        "duree_traitement_sec": 58706,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T22:52:04Z",
+        "date_fin": "2025-09-22T21:03:36Z",
+        "duree_traitement_sec": 166292,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-22T21:03:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-25T07:21:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.65,
+      "prix_unitaire_ht": 7941.68,
+      "montant_ligne_ht": 9477.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.58,
+      "prix_unitaire_ht": 36.15,
+      "montant_ligne_ht": 169.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 2.97,
+      "prix_unitaire_ht": 1807.77,
+      "montant_ligne_ht": 7080.91,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-20T06:05:38Z",
+    "updated_at": "2025-09-30T15:35:38Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 647604,
+    "depassement_sla": false,
+    "score_confiance": 0.633,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-23T02:05:38Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-22T13:05:38Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-20T21:05:38Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

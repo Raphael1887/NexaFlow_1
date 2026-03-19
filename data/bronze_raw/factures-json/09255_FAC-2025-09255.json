@@ -1,0 +1,195 @@
+{
+  "_id": "3f6a87119a314031aff939942e685a3e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09255",
+    "fac_key": "FAC-2025-09255--fd816dc0e0b6",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-02T10:10:15Z",
+    "Montant_TTC": 13427.82,
+    "Montant_HT": 11189.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "465310219"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "632841706"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T10:32:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 352
+      }
+    ],
+    "date_derniere_decision": "2025-05-02T10:32:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-05T10:52:03Z",
+      "date_enregistrement": "2025-05-05T10:52:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-02T10:35:15Z",
+        "date_fin": "2025-05-03T07:11:32Z",
+        "duree_traitement_sec": 74177,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-03T07:11:32Z",
+        "date_fin": "2025-05-04T02:21:36Z",
+        "duree_traitement_sec": 69004,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-04T02:21:36Z",
+        "date_fin": "2025-05-05T10:52:03Z",
+        "duree_traitement_sec": 117027,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-05T10:52:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-06T08:22:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.38,
+      "prix_unitaire_ht": 534.24,
+      "montant_ligne_ht": 1618.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.67,
+      "prix_unitaire_ht": 1721.08,
+      "montant_ligne_ht": 4178.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 9.05,
+      "prix_unitaire_ht": 424.27,
+      "montant_ligne_ht": 1372.42,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 5.49,
+      "prix_unitaire_ht": 241.12,
+      "montant_ligne_ht": 644.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 10.2,
+      "prix_unitaire_ht": 1106.06,
+      "montant_ligne_ht": 3375.37,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-02T10:10:30Z",
+    "date_maj_technique": "2025-05-03T10:19:17Z",
+    "trace_id": "2e033d5e-d49a-4eb4-ae9e-553c493f6ca1",
+    "correlation_id": "865c41c4-f8cf-4493-ae1f-d0798566ff53"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-02T22:10:15Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-02T19:10:15Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-04T16:10:15Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-923",
+    "contrat_ref": "CTR-543492",
+    "commande_ref": "CMD-394602"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

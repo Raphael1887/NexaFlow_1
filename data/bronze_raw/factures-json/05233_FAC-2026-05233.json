@@ -1,0 +1,164 @@
+{
+  "_id": "7b08f9b7819340f69b9c471939c7abc9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05233",
+    "fac_key": "FAC-2026-05233--99c6cafd503a",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-04T05:53:53Z",
+    "Montant_TTC": 9588.26,
+    "Montant_HT": 7990.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "651634814"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-04T06:26:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 128
+      },
+      {
+        "date_retour": "2026-02-04T07:26:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 790
+      },
+      {
+        "date_retour": "2026-02-04T09:21:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 405
+      }
+    ],
+    "date_derniere_decision": "2026-02-04T09:21:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-06T10:34:27Z",
+      "date_enregistrement": "2026-02-06T10:34:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-04T09:23:53Z",
+        "date_fin": "2026-02-04T10:46:43Z",
+        "duree_traitement_sec": 4970,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-04T10:46:43Z",
+        "date_fin": "2026-02-06T10:34:27Z",
+        "duree_traitement_sec": 172064,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-06T10:34:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-07T23:15:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 10.1,
+      "prix_unitaire_ht": 773.02,
+      "montant_ligne_ht": 2905.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.77,
+      "prix_unitaire_ht": 427.16,
+      "montant_ligne_ht": 2131.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.97,
+      "prix_unitaire_ht": 246.04,
+      "montant_ligne_ht": 1080.21,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.71,
+      "prix_unitaire_ht": 398.15,
+      "montant_ligne_ht": 1873.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-02-04T05:53:53Z",
+    "updated_at": "2026-02-12T06:14:53Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1245367,
+    "depassement_sla": true,
+    "score_confiance": 0.992,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

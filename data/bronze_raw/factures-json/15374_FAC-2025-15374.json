@@ -1,0 +1,162 @@
+{
+  "_id": "3761111494554d3c8b17525e8106de0d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15374",
+    "fac_key": "FAC-2025-15374--234f68a659c4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-07T09:12:34Z",
+    "Montant_TTC": 10465.82,
+    "Montant_HT": 9514.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "659782821"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "142451353"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-07T09:21:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 765
+      }
+    ],
+    "date_derniere_decision": "2025-12-07T09:21:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-10T18:27:03Z",
+      "date_enregistrement": "2025-12-10T18:27:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-07T09:29:34Z",
+        "date_fin": "2025-12-07T14:52:19Z",
+        "duree_traitement_sec": 19365,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-07T14:52:19Z",
+        "date_fin": "2025-12-09T12:24:17Z",
+        "duree_traitement_sec": 163918,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-09T12:24:17Z",
+        "date_fin": "2025-12-10T18:27:03Z",
+        "duree_traitement_sec": 108166,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-10T18:27:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-12T20:07:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.94,
+      "prix_unitaire_ht": 2583.13,
+      "montant_ligne_ht": 3449.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.07,
+      "prix_unitaire_ht": 1372.12,
+      "montant_ligne_ht": 2282.16,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 1.81,
+      "prix_unitaire_ht": 1299.6,
+      "montant_ligne_ht": 3782.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-08T23:12:34Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-09T09:12:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-472",
+    "contrat_ref": "CTR-760361",
+    "commande_ref": "CMD-972817"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "e35bbf441ac04b0a93b568dc05a1c1fc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08898",
+    "fac_key": "FAC-2025-08898--b7d0653157aa",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-15T05:58:36Z",
+    "Montant_TTC": 22544.64,
+    "Montant_HT": 21369.33
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "933326937"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "711831501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-15T06:45:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 663
+      }
+    ],
+    "date_derniere_decision": "2025-08-15T06:45:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-17T01:48:02Z",
+      "date_enregistrement": "2025-08-17T01:48:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-15T07:15:36Z",
+        "date_fin": "2025-08-16T16:17:50Z",
+        "duree_traitement_sec": 118934,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-16T16:17:50Z",
+        "date_fin": "2025-08-17T01:48:02Z",
+        "duree_traitement_sec": 34212,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-17T01:48:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-17T21:53:51Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1511765,
+    "depassement_sla": true,
+    "score_confiance": 0.51,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-17T16:58:36Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-17T09:58:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

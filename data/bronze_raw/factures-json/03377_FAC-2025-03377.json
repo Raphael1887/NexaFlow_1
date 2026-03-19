@@ -1,0 +1,155 @@
+{
+  "_id": "386ed87f8f9e4ac2ad819fe49cfedd3e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03377",
+    "fac_key": "FAC-2025-03377--87884ebccd04",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-28T05:56:49Z",
+    "Montant_TTC": 2516.21,
+    "Montant_HT": 2516.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "646385949"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "582548035"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-28T06:39:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 514
+      }
+    ],
+    "date_derniere_decision": "2025-12-28T06:39:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-31T16:01:11Z",
+      "date_enregistrement": "2025-12-31T16:01:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-28T06:50:49Z",
+        "date_fin": "2025-12-29T08:10:28Z",
+        "duree_traitement_sec": 91179,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-29T08:10:28Z",
+        "date_fin": "2025-12-31T04:42:58Z",
+        "duree_traitement_sec": 160350,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-31T04:42:58Z",
+        "date_fin": "2025-12-31T16:01:11Z",
+        "duree_traitement_sec": 40693,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-31T16:01:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-01T01:08:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.93,
+      "prix_unitaire_ht": 510.77,
+      "montant_ligne_ht": 1116.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.67,
+      "prix_unitaire_ht": 146.53,
+      "montant_ligne_ht": 668.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 1.22,
+      "prix_unitaire_ht": 42.76,
+      "montant_ligne_ht": 161.2,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.37,
+      "prix_unitaire_ht": 125.03,
+      "montant_ligne_ht": 569.51,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-28T05:56:49Z",
+    "updated_at": "2026-01-05T15:20:49Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-29T14:56:49Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-31T00:56:49Z"
+    }
+  ]
+}

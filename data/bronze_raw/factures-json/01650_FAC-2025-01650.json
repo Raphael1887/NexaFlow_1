@@ -1,0 +1,172 @@
+{
+  "_id": "af561b5d80444489a09ebf32e92217cf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01650",
+    "fac_key": "FAC-2025-01650--cc2f6a93c959",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-27T18:22:56Z",
+    "Montant_TTC": 9939.24,
+    "Montant_HT": 8282.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "444235953"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "654085155"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-27T18:49:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 880
+      }
+    ],
+    "date_derniere_decision": "2025-11-27T18:49:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-29T02:24:46Z",
+      "date_enregistrement": "2025-11-29T02:24:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-27T19:11:56Z",
+        "date_fin": "2025-11-27T21:49:22Z",
+        "duree_traitement_sec": 9446,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-27T21:49:22Z",
+        "date_fin": "2025-11-29T02:24:46Z",
+        "duree_traitement_sec": 102924,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-29T02:24:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-01T09:18:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-66295"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.93,
+      "prix_unitaire_ht": 254.7,
+      "montant_ligne_ht": 985.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.66,
+      "prix_unitaire_ht": 1690.54,
+      "montant_ligne_ht": 5098.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.47,
+      "prix_unitaire_ht": 312.27,
+      "montant_ligne_ht": 1449.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 19.01,
+      "prix_unitaire_ht": 161.23,
+      "montant_ligne_ht": 418.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 4.35,
+      "prix_unitaire_ht": 68.22,
+      "montant_ligne_ht": 331.23,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-27T18:23:13Z",
+    "date_maj_technique": "2025-12-04T10:45:15Z",
+    "trace_id": "2d3767fa-e6e7-4382-bc3d-57ef4a0ab7b2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1363733,
+    "depassement_sla": true,
+    "score_confiance": 0.942,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-29T21:22:56Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-28T05:22:56Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-28T14:22:56Z"
+    }
+  ]
+}

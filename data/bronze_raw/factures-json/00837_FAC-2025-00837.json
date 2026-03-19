@@ -1,0 +1,164 @@
+{
+  "_id": "2e831d49c27845578c48a06147e005a2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00837",
+    "fac_key": "FAC-2025-00837--b7f2aeee3f60",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-31T13:57:42Z",
+    "Montant_TTC": 5602.86,
+    "Montant_HT": 5602.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "758483639"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "138988102"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-31T14:33:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 542
+      }
+    ],
+    "date_derniere_decision": "2025-12-31T14:33:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-02T15:15:35Z",
+      "date_enregistrement": "2026-01-02T15:15:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-31T15:03:42Z",
+        "date_fin": "2026-01-01T07:58:38Z",
+        "duree_traitement_sec": 60896,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-01T07:58:38Z",
+        "date_fin": "2026-01-02T15:15:35Z",
+        "duree_traitement_sec": 112617,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-02T15:15:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-03T19:07:48Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.91,
+      "prix_unitaire_ht": 144.48,
+      "montant_ligne_ht": 303.23,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.99,
+      "prix_unitaire_ht": 1210.53,
+      "montant_ligne_ht": 2969.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.42,
+      "prix_unitaire_ht": 991.56,
+      "montant_ligne_ht": 2330.06,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-31T13:58:02Z",
+    "date_maj_technique": "2026-01-20T19:28:14Z",
+    "trace_id": "97222a40-c0b3-4a17-963f-1f694ab70300",
+    "correlation_id": "0b9bac34-ac98-42b4-a3d3-65405ed7b5a3"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9790.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3918816,
+      "checksum": "6b249fa8eba04f98b1b19f7d33132959"
+    },
+    {
+      "nom_fichier": "piece_2_4275.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2388620,
+      "checksum": "7c57fba2ef184c65b2bc6936838f91c3"
+    },
+    {
+      "nom_fichier": "piece_3_1437.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2967178,
+      "checksum": "a26704590bc44ee7b9298d4c4b6fe4b3"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2536248,
+    "depassement_sla": false,
+    "score_confiance": 0.631,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-02T03:57:42Z"
+    }
+  ]
+}

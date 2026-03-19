@@ -1,0 +1,134 @@
+{
+  "_id": "6fad884fe6fd4df78cdedce077b0be20",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07290",
+    "fac_key": "FAC-2025-07290--fd97d2233d06",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-12T17:15:45Z",
+    "Montant_TTC": 8581.8,
+    "Montant_HT": 7801.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "916677158"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "186200256"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-12T18:13:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 578
+      }
+    ],
+    "date_derniere_decision": "2025-04-12T18:13:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-15T06:48:51Z",
+      "date_enregistrement": "2025-04-15T06:48:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-12T18:43:45Z",
+        "date_fin": "2025-04-14T01:43:03Z",
+        "duree_traitement_sec": 111558,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-14T01:43:03Z",
+        "date_fin": "2025-04-15T05:42:22Z",
+        "duree_traitement_sec": 100759,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-15T05:42:22Z",
+        "date_fin": "2025-04-15T06:48:51Z",
+        "duree_traitement_sec": 3989,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-15T06:48:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-16T07:04:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-12T17:15:55Z",
+    "date_maj_technique": "2025-04-23T05:00:06Z",
+    "trace_id": "bd293153-ded7-4ced-a814-fd44202de5ea",
+    "correlation_id": "112f1910-12b1-4377-8157-60b16e574cfe"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-12T17:15:45Z",
+    "updated_at": "2025-04-18T02:40:45Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9238.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1999705,
+      "checksum": "20ff3fad55be4db4a8d99f2c7a555eb0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 87194,
+    "depassement_sla": false,
+    "score_confiance": 0.812,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "source": "EMAIL"
+}

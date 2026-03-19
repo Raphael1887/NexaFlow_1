@@ -1,0 +1,124 @@
+{
+  "_id": "43f95b3898c74932a935d67c89fcf2f6",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-06095",
+    "fac_key": "FAC-2026-06095--86ffd057478c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-19T23:28:21Z",
+    "Montant_TTC": 24285.35,
+    "Montant_HT": 22077.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "542200795"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "785778161"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T00:16:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 524
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T00:16:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-21T07:15:56Z",
+      "date_enregistrement": "2026-02-21T07:15:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T00:40:21Z",
+        "date_fin": "2026-02-20T09:11:37Z",
+        "duree_traitement_sec": 30676,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-20T09:11:37Z",
+        "date_fin": "2026-02-20T13:33:03Z",
+        "duree_traitement_sec": 15686,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-20T13:33:03Z",
+        "date_fin": "2026-02-21T07:15:56Z",
+        "duree_traitement_sec": 63773,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-21T07:15:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-21T20:31:09Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 873689,
+    "depassement_sla": false,
+    "score_confiance": 0.57,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-20T03:28:21Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-06095",
+    "invoiceDate": "2026-02-19T23:28:21Z",
+    "issuerName": "Nova Groupe"
+  }
+}

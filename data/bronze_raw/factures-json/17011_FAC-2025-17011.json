@@ -1,0 +1,145 @@
+{
+  "_id": "e3e6920ea0fe432a8a71227f3ee8dd3d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17011",
+    "fac_key": "FAC-2025-17011--08e3eb7c12be",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-21T19:36:59Z",
+    "Montant_TTC": 7109.21,
+    "Montant_HT": 5924.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "412109778"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "364819799"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-21T19:45:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 489
+      }
+    ],
+    "date_derniere_decision": "2025-10-21T19:45:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-24T10:57:14Z",
+      "date_enregistrement": "2025-10-24T10:57:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-21T19:57:59Z",
+        "date_fin": "2025-10-22T23:18:51Z",
+        "duree_traitement_sec": 98452,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-22T23:18:51Z",
+        "date_fin": "2025-10-24T07:30:46Z",
+        "duree_traitement_sec": 115915,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-24T07:30:46Z",
+        "date_fin": "2025-10-24T10:57:14Z",
+        "duree_traitement_sec": 12388,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-24T10:57:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T06:55:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.39,
+      "prix_unitaire_ht": 621.17,
+      "montant_ligne_ht": 2837.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 963.4,
+      "montant_ligne_ht": 3086.87,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1341036,
+    "depassement_sla": true,
+    "score_confiance": 0.765,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-21T21:36:59Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-22T15:36:59Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-23T09:36:59Z"
+    }
+  ]
+}

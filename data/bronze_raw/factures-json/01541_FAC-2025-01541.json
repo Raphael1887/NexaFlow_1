@@ -1,0 +1,189 @@
+{
+  "_id": "7a5d4f341fb7476691759311a89ecf61",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01541",
+    "fac_key": "FAC-2025-01541--ff9ab097cc25",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-16T20:50:49Z",
+    "Montant_TTC": 620.84,
+    "Montant_HT": 620.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "578028012"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "246398885"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-16T21:43:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 223
+      }
+    ],
+    "date_derniere_decision": "2025-12-16T21:43:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-18T19:15:00Z",
+      "date_enregistrement": "2025-12-18T19:15:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-16T22:12:49Z",
+        "date_fin": "2025-12-18T10:18:05Z",
+        "duree_traitement_sec": 129916,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-18T10:18:05Z",
+        "date_fin": "2025-12-18T19:15:00Z",
+        "duree_traitement_sec": 32215,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-18T19:15:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-21T09:14:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-43923"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.92,
+      "prix_unitaire_ht": 66.97,
+      "montant_ligne_ht": 328.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 59.45,
+      "montant_ligne_ht": 178.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.88,
+      "prix_unitaire_ht": 33.57,
+      "montant_ligne_ht": 70.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 8.63,
+      "prix_unitaire_ht": 29.94,
+      "montant_ligne_ht": 43.19,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-16T20:51:14Z",
+    "date_maj_technique": "2025-12-25T20:52:38Z",
+    "trace_id": "521b085e-1111-491e-893b-8728b013c850",
+    "correlation_id": "25fce1ba-3dc0-40df-adee-e314a6c6fdb3"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-12-16T20:50:49Z",
+    "updated_at": "2025-12-21T04:21:49Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 1760293,
+    "depassement_sla": true,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-19T15:50:49Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-19T08:50:49Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-17T13:50:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-829",
+    "contrat_ref": "CTR-675441",
+    "commande_ref": "CMD-112800"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

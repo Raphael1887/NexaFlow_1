@@ -1,0 +1,165 @@
+{
+  "_id": "361d9217889444f8884399913d6aabee",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04111",
+    "fac_key": "FAC-2025-04111--fc225eae0128",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-06T17:30:32Z",
+    "Montant_TTC": 19180.27,
+    "Montant_HT": 19180.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "912915446"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "595453350"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T18:13:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 12
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T18:13:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T16:22:33Z",
+      "date_enregistrement": "2025-01-08T16:22:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T18:27:32Z",
+        "date_fin": "2025-01-06T19:47:06Z",
+        "duree_traitement_sec": 4774,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-06T19:47:06Z",
+        "date_fin": "2025-01-08T05:53:57Z",
+        "duree_traitement_sec": 122811,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-08T05:53:57Z",
+        "date_fin": "2025-01-08T16:22:33Z",
+        "duree_traitement_sec": 37716,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T16:22:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-09T18:20:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.51,
+      "prix_unitaire_ht": 2065.44,
+      "montant_ligne_ht": 7951.16,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 1.04,
+      "prix_unitaire_ht": 3054.75,
+      "montant_ligne_ht": 11229.11,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 706469,
+    "depassement_sla": false,
+    "score_confiance": 0.747,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-08T21:30:32Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-07T22:30:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-763",
+    "contrat_ref": "CTR-952430",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

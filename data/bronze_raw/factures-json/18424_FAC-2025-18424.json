@@ -1,0 +1,143 @@
+{
+  "_id": "f97c8d585d9646e383f439530c2eabb7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18424",
+    "fac_key": "FAC-2025-18424--de0e10df4fc4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-01T08:29:48Z",
+    "Montant_TTC": 22511.29,
+    "Montant_HT": 20464.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "813661769"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "841916606"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T08:40:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 441
+      },
+      {
+        "date_retour": "2025-02-01T08:43:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 845
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T08:43:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-04T19:56:54Z",
+      "date_enregistrement": "2025-02-04T19:56:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T09:08:48Z",
+        "date_fin": "2025-02-01T18:45:15Z",
+        "duree_traitement_sec": 34587,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-01T18:45:15Z",
+        "date_fin": "2025-02-03T06:51:24Z",
+        "duree_traitement_sec": 129969,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-03T06:51:24Z",
+        "date_fin": "2025-02-04T19:56:54Z",
+        "duree_traitement_sec": 133530,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-04T19:56:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-06T01:58:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.95,
+      "prix_unitaire_ht": 4957.29,
+      "montant_ligne_ht": 20464.81,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-01T08:30:03Z",
+    "date_maj_technique": "2025-02-12T23:45:20Z",
+    "trace_id": "77a316ae-5d6d-42a8-94a4-daabe63dba59",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-01T08:29:48Z",
+    "updated_at": "2025-02-09T16:06:48Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-03T10:29:48Z"
+    }
+  ]
+}

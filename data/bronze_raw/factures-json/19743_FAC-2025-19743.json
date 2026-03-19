@@ -1,0 +1,162 @@
+{
+  "_id": "f3e9ff14136049359f79a1a4a6df3817",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19743",
+    "fac_key": "FAC-2025-19743--10aa875850f0",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-12T00:34:46Z",
+    "Montant_TTC": 6910.96,
+    "Montant_HT": 5759.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "349936658"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "287236192"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T00:38:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 572
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T00:38:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-16T06:38:29Z",
+      "date_enregistrement": "2025-01-16T06:38:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T00:45:46Z",
+        "date_fin": "2025-01-13T22:15:29Z",
+        "duree_traitement_sec": 163783,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T22:15:29Z",
+        "date_fin": "2025-01-14T09:27:15Z",
+        "duree_traitement_sec": 40306,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-14T09:27:15Z",
+        "date_fin": "2025-01-16T06:38:29Z",
+        "duree_traitement_sec": 162674,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-16T06:38:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-17T10:41:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.51,
+      "prix_unitaire_ht": 212.17,
+      "montant_ligne_ht": 447.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.9,
+      "prix_unitaire_ht": 1421.88,
+      "montant_ligne_ht": 5311.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-12T00:35:14Z",
+    "date_maj_technique": "2025-01-25T12:42:27Z",
+    "trace_id": "8be6a957-9174-41ef-b23c-54785083099c",
+    "correlation_id": "02cb025f-ea36-4813-a0f8-7ff2e8be06c1"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-01-12T00:34:46Z",
+    "updated_at": "2025-01-21T01:06:46Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-13T15:34:46Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-12T19:34:46Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-810",
+    "contrat_ref": "CTR-114994",
+    "commande_ref": "CMD-315647"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

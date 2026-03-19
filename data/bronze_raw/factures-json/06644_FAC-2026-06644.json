@@ -1,0 +1,188 @@
+{
+  "_id": "735fd0fd5688476ca1db5f5f69951ba5",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-06644",
+    "fac_key": "FAC-2026-06644--9e0f6e7fe95d",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T18:06:06Z",
+    "Montant_TTC": 20794.23,
+    "Montant_HT": 19710.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "779589111"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "145453970"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T18:44:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 10
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T18:44:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-09T23:20:56Z",
+      "date_enregistrement": "2026-03-09T23:21:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T18:50:06Z",
+        "date_fin": "2026-03-08T04:36:29Z",
+        "duree_traitement_sec": 121583,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T04:36:29Z",
+        "date_fin": "2026-03-08T22:27:59Z",
+        "duree_traitement_sec": 64290,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-08T22:27:59Z",
+        "date_fin": "2026-03-09T23:20:56Z",
+        "duree_traitement_sec": 89577,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-09T23:20:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-10T11:04:02Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.69,
+      "prix_unitaire_ht": 3208.78,
+      "montant_ligne_ht": 12106.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.8,
+      "prix_unitaire_ht": 1046.07,
+      "montant_ligne_ht": 3010.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.11,
+      "prix_unitaire_ht": 331.65,
+      "montant_ligne_ht": 1584.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 13.88,
+      "prix_unitaire_ht": 324.64,
+      "montant_ligne_ht": 428.95,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 12.23,
+      "prix_unitaire_ht": 989.86,
+      "montant_ligne_ht": 2580.49,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-06T18:06:11Z",
+    "date_maj_technique": "2026-03-22T21:51:23Z",
+    "trace_id": "76c793fe-8be3-4e96-ae36-f8890f9980e7",
+    "correlation_id": "b007cc09-a887-4728-b645-eb085e59d339"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1890.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 307324,
+      "checksum": "86332b7e36b84aa3beca074c58b67e31"
+    },
+    {
+      "nom_fichier": "piece_2_8614.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3497854,
+      "checksum": "60b5e76232904196b02c4bcd77461abc"
+    },
+    {
+      "nom_fichier": "piece_3_2772.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 339976,
+      "checksum": "fb0304dedb9c4e289aa6e991a57ebc1a"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-07T13:06:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-07T06:06:06Z"
+    }
+  ],
+  "source": "EMAIL"
+}

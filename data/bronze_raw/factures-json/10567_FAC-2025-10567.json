@@ -1,0 +1,106 @@
+{
+  "_id": "5029fad0379b48b68f0fd222f0093941",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10567",
+    "fac_key": "FAC-2025-10567--30033775e57a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-11T21:29:52Z",
+    "Montant_TTC": 23317.99,
+    "Montant_HT": 19431.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "949060698"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "135905837"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T22:26:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 810
+      }
+    ],
+    "date_derniere_decision": "2025-11-11T22:26:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-13T11:59:13Z",
+      "date_enregistrement": "2025-11-13T11:59:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-11T22:45:52Z",
+        "date_fin": "2025-11-12T08:13:22Z",
+        "duree_traitement_sec": 34050,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-12T08:13:22Z",
+        "date_fin": "2025-11-13T11:59:13Z",
+        "duree_traitement_sec": 99951,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-13T11:59:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-15T13:28:30Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-11T21:29:52Z",
+    "updated_at": "2025-11-22T03:22:52Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 314360,
+    "depassement_sla": true,
+    "score_confiance": 0.778,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

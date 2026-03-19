@@ -1,0 +1,186 @@
+{
+  "_id": "726aa8b2098a4e0a9375d77cb955dec5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16212",
+    "fac_key": "FAC-2025-16212--349d5a4837cb",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-13T08:14:38Z",
+    "Montant_TTC": 20209.5,
+    "Montant_HT": 19155.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "302435464"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "849033608"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-13T08:17:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 671
+      }
+    ],
+    "date_derniere_decision": "2025-10-13T08:17:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-15T18:32:59Z",
+      "date_enregistrement": "2025-10-15T18:33:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-13T08:27:38Z",
+        "date_fin": "2025-10-15T07:58:25Z",
+        "duree_traitement_sec": 171047,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T07:58:25Z",
+        "date_fin": "2025-10-15T18:32:59Z",
+        "duree_traitement_sec": 38074,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-15T18:32:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-17T04:09:52Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.12,
+      "prix_unitaire_ht": 791.31,
+      "montant_ligne_ht": 3180.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.57,
+      "prix_unitaire_ht": 6415.61,
+      "montant_ligne_ht": 6873.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 17.22,
+      "prix_unitaire_ht": 1051.11,
+      "montant_ligne_ht": 3759.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.46,
+      "prix_unitaire_ht": 523.3,
+      "montant_ligne_ht": 2213.71,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 19.5,
+      "prix_unitaire_ht": 208.16,
+      "montant_ligne_ht": 915.31,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 1.44,
+      "prix_unitaire_ht": 615.91,
+      "montant_ligne_ht": 2213.54,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-13T08:14:40Z",
+    "date_maj_technique": "2025-10-15T21:06:17Z",
+    "trace_id": "beae696b-d496-49b3-8c45-9cd30de0ee47",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 518282,
+    "depassement_sla": true,
+    "score_confiance": 0.803,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-744",
+    "contrat_ref": "CTR-191385",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

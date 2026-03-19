@@ -1,0 +1,181 @@
+{
+  "_id": "3da8e4c59cce498fbbe5900c48b7a68e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03720",
+    "fac_key": "FAC-2025-03720--70b43019aa09",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-14T22:18:20Z",
+    "Montant_TTC": 20950.36,
+    "Montant_HT": 20950.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "183863961"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "298725805"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T22:41:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 201
+      }
+    ],
+    "date_derniere_decision": "2025-12-14T22:41:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-16T09:05:51Z",
+      "date_enregistrement": "2025-12-16T09:05:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-14T22:51:20Z",
+        "date_fin": "2025-12-15T17:06:14Z",
+        "duree_traitement_sec": 65694,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T17:06:14Z",
+        "date_fin": "2025-12-16T09:05:51Z",
+        "duree_traitement_sec": 57577,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-16T09:05:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-18T00:11:17Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.71,
+      "prix_unitaire_ht": 2395.27,
+      "montant_ligne_ht": 11858.29,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 4.25,
+      "prix_unitaire_ht": 1271.46,
+      "montant_ligne_ht": 3833.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.72,
+      "prix_unitaire_ht": 31.75,
+      "montant_ligne_ht": 80.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 14.27,
+      "prix_unitaire_ht": 787.2,
+      "montant_ligne_ht": 3316.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 12.89,
+      "prix_unitaire_ht": 195.86,
+      "montant_ligne_ht": 371.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 9.8,
+      "prix_unitaire_ht": 503.81,
+      "montant_ligne_ht": 1489.75,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-14T22:18:46Z",
+    "date_maj_technique": "2025-12-24T16:08:29Z",
+    "trace_id": "a9ff17e1-f2c3-4c2a-a311-4051accd4ab0",
+    "correlation_id": "b91377c3-d223-48ee-8966-9a67bfc17bea"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-16T07:18:20Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-15T00:18:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE"
+}

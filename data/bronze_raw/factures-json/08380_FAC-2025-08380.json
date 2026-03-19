@@ -1,0 +1,144 @@
+{
+  "_id": "864b3b77928b4d6388c7fb9387210f88",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08380",
+    "fac_key": "FAC-2025-08380--66d1a1e8e233",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-14T18:46:34Z",
+    "Montant_TTC": 1400.57,
+    "Montant_HT": 1327.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "561656548"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "247027324"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-14T18:54:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 827
+      }
+    ],
+    "date_derniere_decision": "2025-02-14T18:54:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-17T08:22:23Z",
+      "date_enregistrement": "2025-02-17T08:22:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-14T19:21:34Z",
+        "date_fin": "2025-02-15T09:20:15Z",
+        "duree_traitement_sec": 50321,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-15T09:20:15Z",
+        "date_fin": "2025-02-15T21:05:49Z",
+        "duree_traitement_sec": 42334,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-15T21:05:49Z",
+        "date_fin": "2025-02-17T08:22:23Z",
+        "duree_traitement_sec": 126994,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-17T08:22:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-18T12:01:07Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.91,
+      "prix_unitaire_ht": 78.17,
+      "montant_ligne_ht": 113.15,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 100.72,
+      "montant_ligne_ht": 301.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 12.35,
+      "prix_unitaire_ht": 71.36,
+      "montant_ligne_ht": 245.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.16,
+      "prix_unitaire_ht": 13.91,
+      "montant_ligne_ht": 36.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 18.5,
+      "prix_unitaire_ht": 212.74,
+      "montant_ligne_ht": 631.39,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-08380"
+}

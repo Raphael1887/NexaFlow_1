@@ -1,0 +1,150 @@
+{
+  "_id": "ef0715d1f5d044ddbc0e6919050c7ef0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17284",
+    "fac_key": "FAC-2025-17284--17e089654ae7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-27T14:19:26Z",
+    "Montant_TTC": 797.44,
+    "Montant_HT": 755.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "833199801"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "029243690"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-27T14:31:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 689
+      }
+    ],
+    "date_derniere_decision": "2025-03-27T14:31:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-29T13:09:46Z",
+      "date_enregistrement": "2025-03-29T13:09:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-27T14:41:26Z",
+        "date_fin": "2025-03-28T22:12:14Z",
+        "duree_traitement_sec": 113448,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-28T22:12:14Z",
+        "date_fin": "2025-03-29T13:09:46Z",
+        "duree_traitement_sec": 53852,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-29T13:09:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-31T01:50:51Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-27T14:19:28Z",
+    "date_maj_technique": "2025-04-11T07:03:45Z",
+    "trace_id": "bb542cdb-d44b-4710-a29f-74b727079558",
+    "correlation_id": "e20aa4ba-c0d1-4889-a9e0-fec774cbeff5"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-27T14:19:26Z",
+    "updated_at": "2025-03-28T23:26:26Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-28T23:19:26Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-30T07:19:26Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-359",
+    "contrat_ref": "CTR-766828",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "_id": "fa5b18b1569e4245b91c47434df314c3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16469",
+    "fac_key": "FAC-2025-16469--eaa4348940a0",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-22T21:34:22Z",
+    "Montant_TTC": 19015.21,
+    "Montant_HT": 15846.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "301080127"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "260281769"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-22T22:19:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 39
+      },
+      {
+        "date_retour": "2025-04-22T23:05:22Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 585
+      }
+    ],
+    "date_derniere_decision": "2025-04-22T23:05:22Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.1,
+      "prix_unitaire_ht": 1622.63,
+      "montant_ligne_ht": 7110.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.32,
+      "prix_unitaire_ht": 2460.0,
+      "montant_ligne_ht": 5115.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.27,
+      "prix_unitaire_ht": 2328.98,
+      "montant_ligne_ht": 3620.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-23T11:34:22Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-23T16:34:22Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-170",
+    "contrat_ref": "CTR-648218",
+    "commande_ref": "CMD-888385"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

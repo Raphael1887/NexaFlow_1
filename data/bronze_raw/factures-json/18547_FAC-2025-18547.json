@@ -1,0 +1,160 @@
+{
+  "_id": "45601756ba354f0e8e53732b642b03d9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-18547",
+    "fac_key": "FAC-2025-18547--ac095d691fa8",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-11T15:42:37Z",
+    "Montant_TTC": 9480.89,
+    "Montant_HT": 8986.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "730414645"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "769471254"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-11T15:58:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 892
+      }
+    ],
+    "date_derniere_decision": "2025-04-11T15:58:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-15T04:23:45Z",
+      "date_enregistrement": "2025-04-15T04:23:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-11T16:16:37Z",
+        "date_fin": "2025-04-12T12:59:07Z",
+        "duree_traitement_sec": 74550,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-12T12:59:07Z",
+        "date_fin": "2025-04-13T22:15:07Z",
+        "duree_traitement_sec": 119760,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-13T22:15:07Z",
+        "date_fin": "2025-04-15T04:23:45Z",
+        "duree_traitement_sec": 108518,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-15T04:23:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-16T09:54:30Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.33,
+      "prix_unitaire_ht": 2736.62,
+      "montant_ligne_ht": 5613.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 4.65,
+      "prix_unitaire_ht": 858.26,
+      "montant_ligne_ht": 2114.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 15.71,
+      "prix_unitaire_ht": 604.15,
+      "montant_ligne_ht": 1258.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2130461,
+    "depassement_sla": false,
+    "score_confiance": 0.573,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-13T01:42:37Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-18547",
+    "invoiceDate": "2025-04-11T15:42:37Z",
+    "issuerName": "Gamma Logistics"
+  }
+}

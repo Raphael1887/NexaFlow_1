@@ -1,0 +1,177 @@
+{
+  "_id": "2e617e6dee1742f191d669b1ad5cbe78",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06682",
+    "fac_key": "FAC-2025-06682--4f5909bd74b4",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T18:12:45Z",
+    "Montant_TTC": 23468.82,
+    "Montant_HT": 19557.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "932629582"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "019205519"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T18:15:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 424
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T18:15:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-06T20:13:44Z",
+      "date_enregistrement": "2025-02-06T20:13:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T18:41:45Z",
+        "date_fin": "2025-02-06T14:50:34Z",
+        "duree_traitement_sec": 158929,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-06T14:50:34Z",
+        "date_fin": "2025-02-06T17:09:44Z",
+        "duree_traitement_sec": 8350,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-06T17:09:44Z",
+        "date_fin": "2025-02-06T20:13:44Z",
+        "duree_traitement_sec": 11040,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-06T20:13:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-07T20:24:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.62,
+      "prix_unitaire_ht": 1794.73,
+      "montant_ligne_ht": 5178.99,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 4.95,
+      "prix_unitaire_ht": 1408.34,
+      "montant_ligne_ht": 6918.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.51,
+      "prix_unitaire_ht": 158.53,
+      "montant_ligne_ht": 774.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 19.04,
+      "prix_unitaire_ht": 1080.22,
+      "montant_ligne_ht": 3400.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 9.5,
+      "prix_unitaire_ht": 1215.98,
+      "montant_ligne_ht": 1794.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 16.82,
+      "prix_unitaire_ht": 415.67,
+      "montant_ligne_ht": 1491.26,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-04T18:12:47Z",
+    "date_maj_technique": "2025-02-05T23:52:48Z",
+    "trace_id": "346f2b62-1046-48cb-89a6-78a6e03077dd",
+    "correlation_id": "25d589fb-c352-405e-aea7-fe13ad5e8c62"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 373075,
+    "depassement_sla": true,
+    "score_confiance": 0.948,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06682",
+    "invoiceDate": "2025-02-04T18:12:45Z",
+    "issuerName": "Alpha Santé"
+  }
+}

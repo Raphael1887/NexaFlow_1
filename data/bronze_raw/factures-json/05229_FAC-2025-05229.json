@@ -1,0 +1,138 @@
+{
+  "_id": "d222756145a24a5d8752f0e5ecaba38b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05229",
+    "fac_key": "FAC-2025-05229--a3fa044b53c1",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-02T20:04:02Z",
+    "Montant_TTC": 9925.93,
+    "Montant_HT": 9925.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "604989749"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "812378009"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-02T20:31:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 823
+      }
+    ],
+    "date_derniere_decision": "2025-06-02T20:31:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-06T13:13:58Z",
+      "date_enregistrement": "2025-06-06T13:14:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-02T20:43:02Z",
+        "date_fin": "2025-06-04T06:38:51Z",
+        "duree_traitement_sec": 122149,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-04T06:38:51Z",
+        "date_fin": "2025-06-05T06:00:11Z",
+        "duree_traitement_sec": 84080,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-05T06:00:11Z",
+        "date_fin": "2025-06-06T13:13:58Z",
+        "duree_traitement_sec": 112427,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-06T13:13:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-08T01:30:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.95,
+      "prix_unitaire_ht": 5527.97,
+      "montant_ligne_ht": 9925.93,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-04T06:04:02Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-03T14:04:02Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

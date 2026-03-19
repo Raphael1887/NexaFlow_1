@@ -1,0 +1,179 @@
+{
+  "_id": "305d4ae3303a4467b68a6bba6e4ca97d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03801",
+    "fac_key": "FAC-2025-03801--900ba2b4f858",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-11T19:04:58Z",
+    "Montant_TTC": 13267.37,
+    "Montant_HT": 11056.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "115871043"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "867480489"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-11T19:24:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 808
+      }
+    ],
+    "date_derniere_decision": "2025-12-11T19:24:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-14T09:26:10Z",
+      "date_enregistrement": "2025-12-14T09:26:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-11T19:42:58Z",
+        "date_fin": "2025-12-12T12:18:41Z",
+        "duree_traitement_sec": 59743,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-12T12:18:41Z",
+        "date_fin": "2025-12-13T12:50:05Z",
+        "duree_traitement_sec": 88284,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-13T12:50:05Z",
+        "date_fin": "2025-12-14T09:26:10Z",
+        "duree_traitement_sec": 74165,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-14T09:26:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-16T10:58:39Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.84,
+      "prix_unitaire_ht": 1639.64,
+      "montant_ligne_ht": 5220.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.93,
+      "prix_unitaire_ht": 1777.7,
+      "montant_ligne_ht": 3407.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 6.3,
+      "prix_unitaire_ht": 731.97,
+      "montant_ligne_ht": 895.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 13.23,
+      "prix_unitaire_ht": 215.37,
+      "montant_ligne_ht": 831.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 7.64,
+      "prix_unitaire_ht": 175.22,
+      "montant_ligne_ht": 438.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 1.4,
+      "prix_unitaire_ht": 55.24,
+      "montant_ligne_ht": 262.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-11T19:05:17Z",
+    "date_maj_technique": "2026-01-01T00:58:01Z",
+    "trace_id": "e2f9e131-760f-4680-aaed-3aabcf2ce2f1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-14T17:04:58Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

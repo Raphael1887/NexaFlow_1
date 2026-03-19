@@ -1,0 +1,176 @@
+{
+  "_id": "8f6d4159cdcb42c281fabfcaab66b802",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07176",
+    "fac_key": "FAC-2025-07176--35e1180dd681",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T21:04:36Z",
+    "Montant_TTC": 17748.01,
+    "Montant_HT": 16134.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "313794049"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T21:32:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 309
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T21:32:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-10T07:22:59Z",
+      "date_enregistrement": "2025-02-10T07:23:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T21:42:36Z",
+        "date_fin": "2025-02-06T19:25:16Z",
+        "duree_traitement_sec": 164560,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-06T19:25:16Z",
+        "date_fin": "2025-02-08T14:25:54Z",
+        "duree_traitement_sec": 154838,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-08T14:25:54Z",
+        "date_fin": "2025-02-10T07:22:59Z",
+        "duree_traitement_sec": 147425,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-10T07:22:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-12T11:43:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.08,
+      "prix_unitaire_ht": 894.76,
+      "montant_ligne_ht": 2326.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.11,
+      "prix_unitaire_ht": 3129.07,
+      "montant_ligne_ht": 3225.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 16.96,
+      "prix_unitaire_ht": 2428.79,
+      "montant_ligne_ht": 7242.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 15.38,
+      "prix_unitaire_ht": 255.66,
+      "montant_ligne_ht": 456.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 6.32,
+      "prix_unitaire_ht": 959.54,
+      "montant_ligne_ht": 1331.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 11.82,
+      "prix_unitaire_ht": 1319.13,
+      "montant_ligne_ht": 1551.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-04T21:04:59Z",
+    "date_maj_technique": "2025-02-22T13:14:38Z",
+    "trace_id": "eb61213e-597f-4288-a960-0f0a5f90a95c",
+    "correlation_id": null
+  },
+  "kpi": {
+    "delai_total_sec": 1159977,
+    "depassement_sla": false,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-07T11:04:36Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-07T06:04:36Z"
+    }
+  ],
+  "source": "API",
+  "fac_id": "FAC-2025-07176"
+}

@@ -1,0 +1,161 @@
+{
+  "_id": "1be92968cadb46f09dc972488273700a",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15715",
+    "fac_key": "FAC-2025-15715--a29956b6ac82",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-23T00:20:53Z",
+    "Montant_TTC": 12460.59,
+    "Montant_HT": 11327.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "927230935"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T00:24:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 842
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T00:24:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-25T13:49:29Z",
+      "date_enregistrement": "2025-08-25T13:49:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-23T00:47:53Z",
+        "date_fin": "2025-08-23T08:54:08Z",
+        "duree_traitement_sec": 29175,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-23T08:54:08Z",
+        "date_fin": "2025-08-24T20:54:34Z",
+        "duree_traitement_sec": 129626,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-24T20:54:34Z",
+        "date_fin": "2025-08-25T13:49:29Z",
+        "duree_traitement_sec": 60895,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-25T13:49:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-26T10:41:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.97,
+      "prix_unitaire_ht": 1411.34,
+      "montant_ligne_ht": 5784.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 420.37,
+      "montant_ligne_ht": 1723.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 12.54,
+      "prix_unitaire_ht": 102.89,
+      "montant_ligne_ht": 501.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 16.5,
+      "prix_unitaire_ht": 1340.36,
+      "montant_ligne_ht": 3317.99,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-23T00:21:15Z",
+    "date_maj_technique": "2025-09-12T06:17:37Z",
+    "trace_id": "c9267033-ae40-4395-bb5a-44ae8c3e340b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-23T00:20:53Z",
+    "updated_at": "2025-08-23T02:36:53Z",
+    "events_count": 4
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15715",
+    "invoiceDate": "2025-08-23T00:20:53Z",
+    "issuerName": "Gamma Logistics"
+  }
+}

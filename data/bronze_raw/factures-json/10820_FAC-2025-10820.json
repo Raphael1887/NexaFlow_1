@@ -1,0 +1,168 @@
+{
+  "_id": "703360eb50ce498a8b731476dcefa8c4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10820",
+    "fac_key": "FAC-2025-10820--2d20fe0280e4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-17T08:50:35Z",
+    "Montant_TTC": 656.63,
+    "Montant_HT": 547.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "079281134"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "761830845"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-17T09:05:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 11
+      }
+    ],
+    "date_derniere_decision": "2025-08-17T09:05:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-19T09:49:31Z",
+      "date_enregistrement": "2025-08-19T09:49:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-17T09:17:35Z",
+        "date_fin": "2025-08-19T09:01:30Z",
+        "duree_traitement_sec": 171835,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-19T09:01:30Z",
+        "date_fin": "2025-08-19T09:49:31Z",
+        "duree_traitement_sec": 2881,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-19T09:49:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-20T00:51:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.95,
+      "prix_unitaire_ht": 79.36,
+      "montant_ligne_ht": 372.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.37,
+      "prix_unitaire_ht": 35.17,
+      "montant_ligne_ht": 77.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.01,
+      "prix_unitaire_ht": 8.24,
+      "montant_ligne_ht": 10.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 17.25,
+      "prix_unitaire_ht": 11.34,
+      "montant_ligne_ht": 50.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 4.39,
+      "prix_unitaire_ht": 12.32,
+      "montant_ligne_ht": 36.24,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-08-17T08:50:35Z",
+    "updated_at": "2025-08-23T18:39:35Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6047.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2970113,
+      "checksum": "70076fb349654a68aaea75e6f4e520c0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 115769,
+    "depassement_sla": false,
+    "score_confiance": 0.662,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-514",
+    "contrat_ref": "CTR-715514",
+    "commande_ref": "CMD-575722"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

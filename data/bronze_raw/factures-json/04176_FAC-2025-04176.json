@@ -1,0 +1,134 @@
+{
+  "_id": "799945c6002a479ebe62bbfba6060a0c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04176",
+    "fac_key": "FAC-2025-04176--de007b368d27",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-16T23:17:11Z",
+    "Montant_TTC": 20246.74,
+    "Montant_HT": 18406.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "433912521"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "585718501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-16T23:22:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 775
+      }
+    ],
+    "date_derniere_decision": "2025-04-16T23:22:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-17T14:58:32Z",
+      "date_enregistrement": "2025-04-17T14:58:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-16T23:31:11Z",
+        "date_fin": "2025-04-17T07:20:01Z",
+        "duree_traitement_sec": 28130,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-17T07:20:01Z",
+        "date_fin": "2025-04-17T14:58:32Z",
+        "duree_traitement_sec": 27511,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-17T14:58:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-18T14:11:36Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.63,
+      "prix_unitaire_ht": 907.5,
+      "montant_ligne_ht": 4385.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.98,
+      "prix_unitaire_ht": 4895.88,
+      "montant_ligne_ht": 14020.33,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-04-16T23:17:12Z",
+    "date_maj_technique": "2025-05-03T05:15:03Z",
+    "trace_id": "15ec62ba-547f-4596-841e-892512d22497",
+    "correlation_id": "9d496508-e463-45a7-80fe-57ef1615ea00"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-16T23:17:11Z",
+    "updated_at": "2025-04-20T01:56:11Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-18T14:17:11Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-18T11:17:11Z"
+    }
+  ]
+}

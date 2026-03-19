@@ -1,0 +1,167 @@
+{
+  "_id": "b15ad06cd0494fed917228397da03575",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06554",
+    "fac_key": "FAC-2025-06554--9d3f20dc8c5f",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-31T09:57:24Z",
+    "Montant_TTC": 969.37,
+    "Montant_HT": 918.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "873139661"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "900485319"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-31T10:43:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 135
+      }
+    ],
+    "date_derniere_decision": "2025-08-31T10:43:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-02T14:48:41Z",
+      "date_enregistrement": "2025-09-02T14:48:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-31T11:01:24Z",
+        "date_fin": "2025-08-31T15:25:46Z",
+        "duree_traitement_sec": 15862,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-31T15:25:46Z",
+        "date_fin": "2025-09-01T21:49:36Z",
+        "duree_traitement_sec": 109430,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-01T21:49:36Z",
+        "date_fin": "2025-09-02T14:48:41Z",
+        "duree_traitement_sec": 61145,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-02T14:48:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-05T06:54:19Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.52,
+      "prix_unitaire_ht": 233.76,
+      "montant_ligne_ht": 918.83,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-31T09:57:24Z",
+    "date_maj_technique": "2025-09-14T11:06:11Z",
+    "trace_id": "c11ecfa3-0100-4fd0-a7c4-755f0c23f3f2",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5949.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2909752,
+      "checksum": "511d24380c204995824f13cb465934c4"
+    },
+    {
+      "nom_fichier": "piece_2_9202.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3752661,
+      "checksum": "55e15fe8003246b0a382c94961a4c0f5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1307384,
+    "depassement_sla": true,
+    "score_confiance": 0.53,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-03T03:57:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-01T19:57:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-31T16:57:24Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06554",
+    "invoiceDate": "2025-08-31T09:57:24Z",
+    "issuerName": "Alpha Logistics"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "_id": "20038de1cc054268bdef7e2e6f467ca4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13204",
+    "fac_key": "FAC-2026-13204--5984702a1fd9",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-04T17:58:12Z",
+    "Montant_TTC": 9849.62,
+    "Montant_HT": 9849.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "890663761"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "348067571"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T18:42:12Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 278
+      },
+      {
+        "date_retour": "2026-01-04T20:21:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 627
+      },
+      {
+        "date_retour": "2026-01-04T22:53:12Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 411
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T22:53:12Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.28,
+      "prix_unitaire_ht": 287.91,
+      "montant_ligne_ht": 1023.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.66,
+      "prix_unitaire_ht": 770.81,
+      "montant_ligne_ht": 3194.93,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.57,
+      "prix_unitaire_ht": 150.3,
+      "montant_ligne_ht": 380.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 3.15,
+      "prix_unitaire_ht": 1870.37,
+      "montant_ligne_ht": 5250.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-01-04T17:58:12Z",
+    "updated_at": "2026-01-10T02:35:12Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 636680,
+    "depassement_sla": false,
+    "score_confiance": 0.915,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-07T17:58:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-05T11:58:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-06T13:58:12Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-547",
+    "contrat_ref": "CTR-233854",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

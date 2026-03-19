@@ -1,0 +1,160 @@
+{
+  "_id": "f40eb04459c044e09a42b0236d0c5b07",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02234",
+    "fac_key": "FAC-2026-02234--b22d63deb639",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-03T19:49:06Z",
+    "Montant_TTC": 20420.88,
+    "Montant_HT": 18564.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "437358486"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-03T20:11:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 336
+      }
+    ],
+    "date_derniere_decision": "2026-01-03T20:11:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-05T20:28:20Z",
+      "date_enregistrement": "2026-01-05T20:28:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-03T20:15:06Z",
+        "date_fin": "2026-01-05T07:55:33Z",
+        "duree_traitement_sec": 128427,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-05T07:55:33Z",
+        "date_fin": "2026-01-05T20:28:20Z",
+        "duree_traitement_sec": 45167,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-05T20:28:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-07T12:15:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-62530"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.59,
+      "prix_unitaire_ht": 7790.9,
+      "montant_ligne_ht": 9949.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.03,
+      "prix_unitaire_ht": 873.7,
+      "montant_ligne_ht": 3311.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.12,
+      "prix_unitaire_ht": 1442.64,
+      "montant_ligne_ht": 2629.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 9.95,
+      "prix_unitaire_ht": 756.91,
+      "montant_ligne_ht": 2673.99,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3575.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1753679,
+      "checksum": "bf5f49f2954840a1b9de7ddf9702dbed"
+    },
+    {
+      "nom_fichier": "piece_2_8284.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 893462,
+      "checksum": "8faa0f453f964726a21b2947b40bfdca"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-05T23:49:06Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-06T15:49:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-04T20:49:06Z"
+    }
+  ]
+}

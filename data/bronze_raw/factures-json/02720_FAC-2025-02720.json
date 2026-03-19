@@ -1,0 +1,161 @@
+{
+  "_id": "8966776e356c4f4097e9e7c1a2df8066",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02720",
+    "fac_key": "FAC-2025-02720--becb3ed0a66c",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-06T21:27:51Z",
+    "Montant_TTC": 20994.95,
+    "Montant_HT": 19900.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "185175049"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "078741183"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-06T21:51:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 514
+      }
+    ],
+    "date_derniere_decision": "2025-12-06T21:51:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-09T12:56:53Z",
+      "date_enregistrement": "2025-12-09T12:56:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-06T22:10:51Z",
+        "date_fin": "2025-12-08T14:41:20Z",
+        "duree_traitement_sec": 145829,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-08T14:41:20Z",
+        "date_fin": "2025-12-09T12:56:53Z",
+        "duree_traitement_sec": 80133,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-09T12:56:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-11T06:51:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-61205"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.33,
+      "prix_unitaire_ht": 1309.19,
+      "montant_ligne_ht": 4307.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.94,
+      "prix_unitaire_ht": 3.78,
+      "montant_ligne_ht": 15.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.45,
+      "prix_unitaire_ht": 3461.71,
+      "montant_ligne_ht": 9019.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 13.36,
+      "prix_unitaire_ht": 1338.15,
+      "montant_ligne_ht": 6557.4,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-06T21:28:13Z",
+    "date_maj_technique": "2025-12-08T03:39:30Z",
+    "trace_id": "bf3c73ad-dc73-4fb3-8ff1-cb3d28511354",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-07T11:27:51Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-527",
+    "contrat_ref": "CTR-299656",
+    "commande_ref": "CMD-830053"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

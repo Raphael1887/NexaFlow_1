@@ -1,0 +1,161 @@
+{
+  "_id": "22ba31a9d16648e3893851757947b0a4",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-07970",
+    "fac_key": "FAC-2025-07970--854eb35b451b",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-12T11:20:34Z",
+    "Montant_TTC": 4874.34,
+    "Montant_HT": 4061.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "567300818"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "827317491"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T12:05:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 111
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T12:05:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-13T12:32:32Z",
+      "date_enregistrement": "2025-01-13T12:32:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T12:16:34Z",
+        "date_fin": "2025-01-12T18:26:58Z",
+        "duree_traitement_sec": 22224,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-12T18:26:58Z",
+        "date_fin": "2025-01-13T08:11:42Z",
+        "duree_traitement_sec": 49484,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-13T08:11:42Z",
+        "date_fin": "2025-01-13T12:32:32Z",
+        "duree_traitement_sec": 15650,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-13T12:32:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-15T05:39:59Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.57,
+      "prix_unitaire_ht": 970.89,
+      "montant_ligne_ht": 4061.95,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-12T11:20:41Z",
+    "date_maj_technique": "2025-01-23T06:46:12Z",
+    "trace_id": "8928aea1-e319-41b9-a77b-1737f0579aa4",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8023.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3767903,
+      "checksum": "2f70912c3bfd49c68826a6ce1fcb7d00"
+    },
+    {
+      "nom_fichier": "piece_2_5115.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2005203,
+      "checksum": "efa4c017e8b74a5eaef121c21defb048"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 634871,
+    "depassement_sla": true,
+    "score_confiance": 0.943,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-07970",
+    "invoiceDate": "2025-01-12T11:20:34Z",
+    "issuerName": "Sigma Santé"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "_id": "e419cfa599e24362966797ba6477c3b1",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-04422",
+    "fac_key": "FAC-2026-04422--5ad0e07ed402",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-24T17:15:29Z",
+    "Montant_TTC": 10708.99,
+    "Montant_HT": 8924.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "807619661"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "536436003"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T17:50:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 153
+      },
+      {
+        "date_retour": "2026-01-24T19:07:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 116
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T19:07:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 8.94,
+      "prix_unitaire_ht": 188.7,
+      "montant_ligne_ht": 305.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.12,
+      "prix_unitaire_ht": 426.36,
+      "montant_ligne_ht": 1172.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.72,
+      "prix_unitaire_ht": 4227.56,
+      "montant_ligne_ht": 7445.86,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-24T17:15:49Z",
+    "date_maj_technique": "2026-01-30T03:19:38Z",
+    "trace_id": "0c7ba349-4653-4bdd-9c7f-fff5129509dc",
+    "correlation_id": "bda379f3-20d4-4e0f-94b0-914f50ed5e5e"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-01-24T17:15:29Z",
+    "updated_at": "2026-01-29T23:29:29Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 2537978,
+    "depassement_sla": true,
+    "score_confiance": 0.827,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-26T20:15:29Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

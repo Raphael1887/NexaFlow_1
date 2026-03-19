@@ -1,0 +1,193 @@
+{
+  "_id": "f0a5469bd59f482e92f21fc6329aa659",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10477",
+    "fac_key": "FAC-2025-10477--85e92b70ad8f",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-23T19:38:57Z",
+    "Montant_TTC": 25077.19,
+    "Montant_HT": 20897.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "915073695"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "768297968"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-23T19:43:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 724
+      }
+    ],
+    "date_derniere_decision": "2025-11-23T19:43:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-27T10:37:53Z",
+      "date_enregistrement": "2025-11-27T10:37:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-23T20:10:57Z",
+        "date_fin": "2025-11-24T11:32:16Z",
+        "duree_traitement_sec": 55279,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-24T11:32:16Z",
+        "date_fin": "2025-11-25T20:17:51Z",
+        "duree_traitement_sec": 117935,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-25T20:17:51Z",
+        "date_fin": "2025-11-27T10:37:53Z",
+        "duree_traitement_sec": 138002,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-27T10:37:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-27T20:37:51Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.06,
+      "prix_unitaire_ht": 1891.28,
+      "montant_ligne_ht": 4590.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 14.96,
+      "prix_unitaire_ht": 416.4,
+      "montant_ligne_ht": 1478.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 5305.01,
+      "montant_ligne_ht": 14828.47,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-23T19:39:17Z",
+    "date_maj_technique": "2025-11-25T03:42:26Z",
+    "trace_id": "bd0c53f0-f50e-4c15-93cf-d41c6c3a661e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-23T19:38:57Z",
+    "updated_at": "2025-11-26T01:17:57Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1874527,
+    "depassement_sla": true,
+    "score_confiance": 0.773,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-26T13:38:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-25T10:38:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-24T23:38:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-200",
+    "contrat_ref": "CTR-376844",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

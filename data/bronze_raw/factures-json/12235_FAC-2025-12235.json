@@ -1,0 +1,164 @@
+{
+  "_id": "3f14a23e3653427fbda4926d96654867",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12235",
+    "fac_key": "FAC-2025-12235--6bb167b63bf8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-05T23:56:47Z",
+    "Montant_TTC": 24348.2,
+    "Montant_HT": 24348.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "351072246"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "108749424"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-06T00:30:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 128
+      },
+      {
+        "date_retour": "2025-05-06T02:25:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 452
+      }
+    ],
+    "date_derniere_decision": "2025-05-06T02:25:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-10T10:07:42Z",
+      "date_enregistrement": "2025-05-10T10:07:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-06T02:32:47Z",
+        "date_fin": "2025-05-07T04:21:56Z",
+        "duree_traitement_sec": 92949,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-07T04:21:56Z",
+        "date_fin": "2025-05-09T01:06:17Z",
+        "duree_traitement_sec": 161061,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-09T01:06:17Z",
+        "date_fin": "2025-05-10T10:07:42Z",
+        "duree_traitement_sec": 118885,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-10T10:07:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-10T19:31:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.16,
+      "prix_unitaire_ht": 20762.0,
+      "montant_ligne_ht": 24348.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-05T23:56:59Z",
+    "date_maj_technique": "2025-05-09T20:53:19Z",
+    "trace_id": "49eac5f7-1866-4040-9bf0-2194b9bad817",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-05-05T23:56:47Z",
+    "updated_at": "2025-05-06T04:03:47Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2216453,
+    "depassement_sla": true,
+    "score_confiance": 0.574,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-265",
+    "contrat_ref": "CTR-669745",
+    "commande_ref": "CMD-577365"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

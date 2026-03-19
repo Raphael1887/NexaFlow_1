@@ -1,0 +1,170 @@
+{
+  "_id": "e48d070d04ea4a7e8bfad6432855f3e8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03251",
+    "fac_key": "FAC-2026-03251--33d200f4258e",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-10T22:44:00Z",
+    "Montant_TTC": 15232.08,
+    "Montant_HT": 14437.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "655616552"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "430054664"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-10T22:47:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 258
+      }
+    ],
+    "date_derniere_decision": "2026-01-10T22:47:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-13T16:13:20Z",
+      "date_enregistrement": "2026-01-13T16:13:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-10T22:59:00Z",
+        "date_fin": "2026-01-11T05:44:10Z",
+        "duree_traitement_sec": 24310,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-11T05:44:10Z",
+        "date_fin": "2026-01-12T04:24:47Z",
+        "duree_traitement_sec": 81637,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-12T04:24:47Z",
+        "date_fin": "2026-01-13T16:13:20Z",
+        "duree_traitement_sec": 128913,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-13T16:13:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-14T16:10:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.91,
+      "prix_unitaire_ht": 2842.38,
+      "montant_ligne_ht": 4258.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.52,
+      "prix_unitaire_ht": 2909.64,
+      "montant_ligne_ht": 5334.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.66,
+      "prix_unitaire_ht": 26.22,
+      "montant_ligne_ht": 26.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.98,
+      "prix_unitaire_ht": 605.82,
+      "montant_ligne_ht": 2205.65,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 1.93,
+      "prix_unitaire_ht": 687.42,
+      "montant_ligne_ht": 2613.6,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-10T22:44:14Z",
+    "date_maj_technique": "2026-01-31T01:19:37Z",
+    "trace_id": "2aed604a-377c-4089-a778-783114e4e6d7",
+    "correlation_id": "fd31febe-2cd8-4736-b39e-ccff27fd6dd6"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2026-01-10T22:44:00Z",
+    "updated_at": "2026-01-14T05:31:00Z",
+    "events_count": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

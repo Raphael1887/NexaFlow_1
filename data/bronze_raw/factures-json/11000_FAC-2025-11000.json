@@ -1,0 +1,172 @@
+{
+  "_id": "a4128b5e2b3c4006854f769bf9781716",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11000",
+    "fac_key": "FAC-2025-11000--49879a4ecd05",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-30T12:16:04Z",
+    "Montant_TTC": 18560.67,
+    "Montant_HT": 18560.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "088280575"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "279131035"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T12:46:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 66
+      }
+    ],
+    "date_derniere_decision": "2025-03-30T12:46:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-03T15:22:28Z",
+      "date_enregistrement": "2025-04-03T15:22:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-30T13:16:04Z",
+        "date_fin": "2025-04-01T10:07:36Z",
+        "duree_traitement_sec": 161492,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T10:07:36Z",
+        "date_fin": "2025-04-01T21:34:18Z",
+        "duree_traitement_sec": 41202,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-01T21:34:18Z",
+        "date_fin": "2025-04-03T15:22:28Z",
+        "duree_traitement_sec": 150490,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-03T15:22:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-04T16:23:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.97,
+      "prix_unitaire_ht": 3417.41,
+      "montant_ligne_ht": 10140.51,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.74,
+      "prix_unitaire_ht": 733.9,
+      "montant_ligne_ht": 2685.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.54,
+      "prix_unitaire_ht": 2096.8,
+      "montant_ligne_ht": 5734.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8301.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1122869,
+      "checksum": "4e018e39448042f789d0c9da1ff033cf"
+    },
+    {
+      "nom_fichier": "piece_2_3326.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3833349,
+      "checksum": "a291a5ec27584acb90f4229e4abdad59"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-30T21:16:04Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-30T22:16:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-30T16:16:04Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-482",
+    "contrat_ref": "CTR-370121",
+    "commande_ref": "CMD-305513"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

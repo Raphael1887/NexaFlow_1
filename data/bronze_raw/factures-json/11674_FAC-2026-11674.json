@@ -1,0 +1,129 @@
+{
+  "_id": "ea223cbdbbbe4805b44df0b4290fb31c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-11674",
+    "fac_key": "FAC-2026-11674--5ba8d74b3f36",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-06T18:53:37Z",
+    "Montant_TTC": 23368.38,
+    "Montant_HT": 22150.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "160142384"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "425535154"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-06T19:40:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 272
+      }
+    ],
+    "date_derniere_decision": "2026-02-06T19:40:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-09T21:56:51Z",
+      "date_enregistrement": "2026-02-09T21:56:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-06T19:43:37Z",
+        "date_fin": "2026-02-08T00:25:13Z",
+        "duree_traitement_sec": 103296,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-08T00:25:13Z",
+        "date_fin": "2026-02-09T21:56:51Z",
+        "duree_traitement_sec": 163898,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-09T21:56:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-11T05:58:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-40010"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 13.16,
+      "prix_unitaire_ht": 1344.04,
+      "montant_ligne_ht": 3955.4,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 6.83,
+      "prix_unitaire_ht": 11699.16,
+      "montant_ligne_ht": 18194.72,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2417571,
+    "depassement_sla": true,
+    "score_confiance": 0.642,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-728",
+    "contrat_ref": "CTR-208326",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

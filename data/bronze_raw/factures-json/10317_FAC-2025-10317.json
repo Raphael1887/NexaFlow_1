@@ -1,0 +1,111 @@
+{
+  "_id": "06acf2443a0f47caa151816443fdec2b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10317",
+    "fac_key": "FAC-2025-10317--3ce2c1a7c82b",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-07T06:09:36Z",
+    "Montant_TTC": 16483.78,
+    "Montant_HT": 13736.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "768222844"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "639440460"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T06:52:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 434
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T06:52:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-08T11:49:58Z",
+      "date_enregistrement": "2025-10-08T11:50:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-07T06:53:36Z",
+        "date_fin": "2025-10-07T08:07:48Z",
+        "duree_traitement_sec": 4452,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-07T08:07:48Z",
+        "date_fin": "2025-10-08T11:49:58Z",
+        "duree_traitement_sec": 99730,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-08T11:49:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-10T16:39:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-07T06:10:06Z",
+    "date_maj_technique": "2025-10-07T14:32:57Z",
+    "trace_id": "632deb4e-06af-4c06-8f86-fbd348ba117f",
+    "correlation_id": "2bd140f6-0c10-4143-8116-2e3ef19337b4"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-09T23:09:36Z"
+    }
+  ]
+}

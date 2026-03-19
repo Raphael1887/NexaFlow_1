@@ -1,0 +1,171 @@
+{
+  "_id": "ec1b9850f03141d5b14127d557f1e855",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06655",
+    "fac_key": "FAC-2025-06655--6a034d62e625",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-30T19:04:13Z",
+    "Montant_TTC": 1726.45,
+    "Montant_HT": 1569.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "672962458"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "864433851"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-30T19:41:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 467
+      }
+    ],
+    "date_derniere_decision": "2025-04-30T19:41:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-04T14:47:40Z",
+      "date_enregistrement": "2025-05-04T14:47:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-30T19:57:13Z",
+        "date_fin": "2025-05-02T09:47:47Z",
+        "duree_traitement_sec": 136234,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-02T09:47:47Z",
+        "date_fin": "2025-05-04T04:29:33Z",
+        "duree_traitement_sec": 153706,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-04T04:29:33Z",
+        "date_fin": "2025-05-04T14:47:40Z",
+        "duree_traitement_sec": 37087,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-04T14:47:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-06T16:01:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.44,
+      "prix_unitaire_ht": 118.4,
+      "montant_ligne_ht": 339.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.08,
+      "prix_unitaire_ht": 400.95,
+      "montant_ligne_ht": 1230.12,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-04-30T19:04:13Z",
+    "updated_at": "2025-05-07T03:59:13Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5577.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2208969,
+      "checksum": "d79ffea03b2a4f458addcc065b6b7bc6"
+    },
+    {
+      "nom_fichier": "piece_2_1813.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1194926,
+      "checksum": "40a0b07af8104c798e8ca9afd1c9326d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 533748,
+    "depassement_sla": true,
+    "score_confiance": 0.813,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-02T22:04:13Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-01T06:04:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-01T00:04:13Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

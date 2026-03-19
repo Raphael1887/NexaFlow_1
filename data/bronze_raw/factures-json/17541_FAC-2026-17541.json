@@ -1,0 +1,163 @@
+{
+  "_id": "9f8aa3e905d1413aa507200f4cafcdfc",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-17541",
+    "fac_key": "FAC-2026-17541--1844377ae241",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-06T02:00:40Z",
+    "Montant_TTC": 9115.11,
+    "Montant_HT": 8639.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "439760512"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-06T02:42:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 710
+      }
+    ],
+    "date_derniere_decision": "2026-01-06T02:42:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-07T19:01:32Z",
+      "date_enregistrement": "2026-01-07T19:01:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-06T02:44:40Z",
+        "date_fin": "2026-01-06T15:36:20Z",
+        "duree_traitement_sec": 46300,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-06T15:36:20Z",
+        "date_fin": "2026-01-07T19:01:32Z",
+        "duree_traitement_sec": 98712,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-07T19:01:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-08T16:56:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.1,
+      "prix_unitaire_ht": 20.37,
+      "montant_ligne_ht": 69.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.96,
+      "prix_unitaire_ht": 2792.04,
+      "montant_ligne_ht": 8570.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-06T02:00:40Z",
+    "date_maj_technique": "2026-01-20T17:52:18Z",
+    "trace_id": "0b819a5b-7907-4985-a990-7f279fa2d868",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 521056,
+    "depassement_sla": true,
+    "score_confiance": 0.908,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-08T04:00:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-08T14:00:40Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-08T22:00:40Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "source": "EMAIL"
+}

@@ -1,0 +1,179 @@
+{
+  "_id": "b6b65d05e3ba4045bd3a4c9a50428336",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01002",
+    "fac_key": "FAC-2025-01002--b01220416bde",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-02T11:17:38Z",
+    "Montant_TTC": 3960.92,
+    "Montant_HT": 3300.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "228155156"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "372995204"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T11:21:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 305
+      }
+    ],
+    "date_derniere_decision": "2025-05-02T11:21:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-04T22:21:58Z",
+      "date_enregistrement": "2025-05-04T22:22:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-02T11:33:38Z",
+        "date_fin": "2025-05-04T09:01:11Z",
+        "duree_traitement_sec": 163653,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-04T09:01:11Z",
+        "date_fin": "2025-05-04T22:21:58Z",
+        "duree_traitement_sec": 48047,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-04T22:21:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-06T14:37:59Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-48627"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.48,
+      "prix_unitaire_ht": 329.77,
+      "montant_ligne_ht": 1088.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.97,
+      "prix_unitaire_ht": 113.77,
+      "montant_ligne_ht": 561.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 11.81,
+      "prix_unitaire_ht": 333.86,
+      "montant_ligne_ht": 1650.57,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-02T11:17:46Z",
+    "date_maj_technique": "2025-05-18T20:26:35Z",
+    "trace_id": "d55bfd97-77b5-4d7f-bfb3-40480718b020",
+    "correlation_id": "c102f9e4-d4f3-4a21-9b7b-5b243cff7a09"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-02T11:17:38Z",
+    "updated_at": "2025-05-02T18:51:38Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 6240,
+    "depassement_sla": false,
+    "score_confiance": 0.626,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-02T23:17:38Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-05T04:17:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-654",
+    "contrat_ref": "CTR-481115",
+    "commande_ref": "CMD-123202"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

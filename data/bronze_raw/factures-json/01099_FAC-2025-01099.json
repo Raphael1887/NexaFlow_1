@@ -1,0 +1,169 @@
+{
+  "_id": "fb1533b2d0df47d89e874fb2bbdec027",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01099",
+    "fac_key": "FAC-2025-01099--ad196451fd98",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-08T09:48:26Z",
+    "Montant_TTC": 9273.34,
+    "Montant_HT": 7727.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "726044909"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "280390988"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T10:10:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 670
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T10:10:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-11T07:47:43Z",
+      "date_enregistrement": "2025-02-11T07:47:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T10:20:26Z",
+        "date_fin": "2025-02-10T02:37:10Z",
+        "duree_traitement_sec": 145004,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-10T02:37:10Z",
+        "date_fin": "2025-02-10T09:48:12Z",
+        "duree_traitement_sec": 25862,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-10T09:48:12Z",
+        "date_fin": "2025-02-11T07:47:43Z",
+        "duree_traitement_sec": 79171,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-11T07:47:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-13T14:01:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.27,
+      "prix_unitaire_ht": 1827.95,
+      "montant_ligne_ht": 4452.74,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.5,
+      "prix_unitaire_ht": 298.85,
+      "montant_ligne_ht": 310.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.64,
+      "prix_unitaire_ht": 692.01,
+      "montant_ligne_ht": 2964.54,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-08T09:48:27Z",
+    "date_maj_technique": "2025-02-16T08:06:13Z",
+    "trace_id": "69f671a5-fa72-4c4e-a67b-9c77e7c4a0fb",
+    "correlation_id": "64487ac7-96ff-4254-8003-845d14b6fb28"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-10T03:48:26Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-11T06:48:26Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-09T23:48:26Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-588",
+    "contrat_ref": "CTR-996594",
+    "commande_ref": "CMD-518446"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

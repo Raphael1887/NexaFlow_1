@@ -1,0 +1,150 @@
+{
+  "_id": "0edb178e5e56432f914015846402b600",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01235",
+    "fac_key": "FAC-2026-01235--b8264876ba38",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T17:34:22Z",
+    "Montant_TTC": 1979.51,
+    "Montant_HT": 1799.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "284881590"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "922142648"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T18:23:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 438
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T18:23:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-02T23:12:01Z",
+      "date_enregistrement": "2026-03-02T23:12:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T18:32:22Z",
+        "date_fin": "2026-03-01T01:39:57Z",
+        "duree_traitement_sec": 25655,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-01T01:39:57Z",
+        "date_fin": "2026-03-02T23:12:01Z",
+        "duree_traitement_sec": 163924,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-02T23:12:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-03-05T00:29:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-23991"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.1,
+      "prix_unitaire_ht": 393.74,
+      "montant_ligne_ht": 862.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.62,
+      "prix_unitaire_ht": 150.7,
+      "montant_ligne_ht": 153.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.14,
+      "prix_unitaire_ht": 642.39,
+      "montant_ligne_ht": 783.85,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-28T17:34:47Z",
+    "date_maj_technique": "2026-03-08T17:53:53Z",
+    "trace_id": "935ef7bf-3c6d-4202-a889-cc594d05b744",
+    "correlation_id": "81eb88f1-16cf-42e0-8c0b-38b5ad4f8513"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T17:34:22Z",
+    "updated_at": "2026-03-05T00:04:22Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

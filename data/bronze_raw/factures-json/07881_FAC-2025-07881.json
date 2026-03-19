@@ -1,0 +1,125 @@
+{
+  "_id": "981acca3b0e64d49ba159392d00bb27b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07881",
+    "fac_key": "FAC-2025-07881--90696a81c1ef",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-16T16:17:28Z",
+    "Montant_TTC": 5731.48,
+    "Montant_HT": 4776.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "010574456"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "471187928"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T17:13:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 869
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T17:13:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-18T00:50:29Z",
+      "date_enregistrement": "2025-03-18T00:50:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T17:32:28Z",
+        "date_fin": "2025-03-17T02:03:21Z",
+        "duree_traitement_sec": 30653,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-17T02:03:21Z",
+        "date_fin": "2025-03-18T00:50:29Z",
+        "duree_traitement_sec": 82028,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-18T00:50:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-18T12:34:24Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-80012"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-03-16T16:17:56Z",
+    "date_maj_technique": "2025-04-03T16:24:11Z",
+    "trace_id": "5a7a4cf3-31df-45cd-a46c-5bdaa1266e1a",
+    "correlation_id": "4edfe36e-628d-4d61-8c34-35b27bfd733c"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-18T16:17:28Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-17T05:17:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-17T22:17:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

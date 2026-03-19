@@ -1,0 +1,137 @@
+{
+  "_id": "336515540a0e4e32ac4e44dbeb4fc46f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13460",
+    "fac_key": "FAC-2025-13460--1be22faeb0f8",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-08T11:51:57Z",
+    "Montant_TTC": 20752.43,
+    "Montant_HT": 19670.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "974323789"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "692731493"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-08T12:18:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 738
+      },
+      {
+        "date_retour": "2025-03-08T13:39:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 392
+      },
+      {
+        "date_retour": "2025-03-08T14:06:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 568
+      }
+    ],
+    "date_derniere_decision": "2025-03-08T14:06:57Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.97,
+      "prix_unitaire_ht": 2749.01,
+      "montant_ligne_ht": 11653.86,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.18,
+      "prix_unitaire_ht": 227.53,
+      "montant_ligne_ht": 1052.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.65,
+      "prix_unitaire_ht": 1334.77,
+      "montant_ligne_ht": 2789.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 3.17,
+      "prix_unitaire_ht": 141.52,
+      "montant_ligne_ht": 223.02,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 16.29,
+      "prix_unitaire_ht": 1069.36,
+      "montant_ligne_ht": 3952.06,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-03-08T11:51:57Z",
+    "updated_at": "2025-03-10T16:32:57Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3251.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2164310,
+      "checksum": "7669e839fceb42c0a48a1e79c99f9644"
+    },
+    {
+      "nom_fichier": "piece_2_8065.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2871923,
+      "checksum": "a5c590501d5343bfaea1fa8e3753f9bd"
+    },
+    {
+      "nom_fichier": "piece_3_2476.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2114946,
+      "checksum": "5c8fc4273c044ad78eaf5d2a4d1c7782"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 846932,
+    "depassement_sla": true,
+    "score_confiance": 0.655,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "source": "SFTP"
+}

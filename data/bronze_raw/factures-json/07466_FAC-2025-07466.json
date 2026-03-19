@@ -1,0 +1,158 @@
+{
+  "_id": "5195bfd9b55d493d9dfbac386d030381",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07466",
+    "fac_key": "FAC-2025-07466--3c9e84f5537d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-15T20:11:47Z",
+    "Montant_TTC": 24198.26,
+    "Montant_HT": 20165.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "298968653"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "597813628"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-15T21:11:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 173
+      }
+    ],
+    "date_derniere_decision": "2025-12-15T21:11:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-18T21:02:06Z",
+      "date_enregistrement": "2025-12-18T21:02:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-15T21:31:47Z",
+        "date_fin": "2025-12-17T09:45:33Z",
+        "duree_traitement_sec": 130426,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-17T09:45:33Z",
+        "date_fin": "2025-12-18T21:02:06Z",
+        "duree_traitement_sec": 126993,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-18T21:02:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-20T23:10:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 12.21,
+      "prix_unitaire_ht": 3354.25,
+      "montant_ligne_ht": 4422.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 5.69,
+      "prix_unitaire_ht": 701.38,
+      "montant_ligne_ht": 2564.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.25,
+      "prix_unitaire_ht": 3703.16,
+      "montant_ligne_ht": 13178.03,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-15T20:12:02Z",
+    "date_maj_technique": "2025-12-18T23:24:51Z",
+    "trace_id": "74e9bea9-2c10-45f3-8b7e-02088864d135",
+    "correlation_id": "6633e90c-2f81-4381-81bc-81c691f99efd"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-12-15T20:11:47Z",
+    "updated_at": "2025-12-20T04:14:47Z",
+    "events_count": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-223",
+    "contrat_ref": "CTR-996851",
+    "commande_ref": "CMD-233189"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

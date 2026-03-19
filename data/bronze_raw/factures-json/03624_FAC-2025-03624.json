@@ -1,0 +1,131 @@
+{
+  "_id": "59843d2414d540939c7d121352729423",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03624",
+    "fac_key": "FAC-2025-03624--8743c4b6d8b0",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-17T18:03:20Z",
+    "Montant_TTC": 13784.11,
+    "Montant_HT": 11486.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "485590745"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-17T18:17:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 559
+      }
+    ],
+    "date_derniere_decision": "2025-06-17T18:17:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-19T18:52:38Z",
+      "date_enregistrement": "2025-06-19T18:52:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-17T18:42:20Z",
+        "date_fin": "2025-06-18T19:18:33Z",
+        "duree_traitement_sec": 88573,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T19:18:33Z",
+        "date_fin": "2025-06-19T18:52:38Z",
+        "duree_traitement_sec": 84845,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-19T18:52:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-20T06:10:01Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-59549"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.9,
+      "prix_unitaire_ht": 5212.34,
+      "montant_ligne_ht": 11486.76,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-17T18:03:46Z",
+    "date_maj_technique": "2025-06-30T11:14:47Z",
+    "trace_id": "1b74e298-53bf-4e5d-a2fe-efb215f186a9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-17T18:03:20Z",
+    "updated_at": "2025-06-27T22:46:20Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1440851,
+    "depassement_sla": false,
+    "score_confiance": 0.771,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

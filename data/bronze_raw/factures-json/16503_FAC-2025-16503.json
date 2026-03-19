@@ -1,0 +1,109 @@
+{
+  "_id": "541aae13c37e4aeba8814fb138082eb6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16503",
+    "fac_key": "FAC-2025-16503--1538ce3ed6b6",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-29T13:56:23Z",
+    "Montant_TTC": 12674.23,
+    "Montant_HT": 10561.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "826158209"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "556579842"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T14:27:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 673
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T14:27:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-01T16:04:19Z",
+      "date_enregistrement": "2025-08-01T16:04:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T14:33:23Z",
+        "date_fin": "2025-07-30T20:07:40Z",
+        "duree_traitement_sec": 106457,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-30T20:07:40Z",
+        "date_fin": "2025-08-01T16:04:19Z",
+        "duree_traitement_sec": 158199,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-01T16:04:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-02T02:44:47Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-77478"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-29T13:56:23Z",
+    "updated_at": "2025-08-01T21:34:23Z",
+    "events_count": 7
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

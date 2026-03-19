@@ -1,0 +1,109 @@
+{
+  "_id": "2c85aee78440424ea185c02df9f44a6d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09723",
+    "fac_key": "FAC-2025-09723--cde37eacb15b",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-11T10:29:24Z",
+    "Montant_TTC": 5088.45,
+    "Montant_HT": 5088.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "251171391"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "018063838"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-11T10:52:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 367
+      },
+      {
+        "date_retour": "2025-04-11T11:46:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 152
+      }
+    ],
+    "date_derniere_decision": "2025-04-11T11:46:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.25,
+      "prix_unitaire_ht": 2685.56,
+      "montant_ligne_ht": 3396.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 132.07,
+      "montant_ligne_ht": 524.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.46,
+      "prix_unitaire_ht": 254.29,
+      "montant_ligne_ht": 1167.04,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-11T10:29:45Z",
+    "date_maj_technique": "2025-04-29T14:46:24Z",
+    "trace_id": "4ddfd96d-7ce3-4c11-a49b-555455126cc8",
+    "correlation_id": "92ccef8d-4768-4458-8c8c-85d4f3a5d9cf"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1655973,
+    "depassement_sla": true,
+    "score_confiance": 0.6,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-986",
+    "contrat_ref": "CTR-471910",
+    "commande_ref": "CMD-555987"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

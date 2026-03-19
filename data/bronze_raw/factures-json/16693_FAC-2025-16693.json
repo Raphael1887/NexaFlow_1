@@ -1,0 +1,166 @@
+{
+  "_id": "c4c93120eafd48b4ac8e0752e1fe4c65",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16693",
+    "fac_key": "FAC-2025-16693--92de318f2804",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-06T19:20:22Z",
+    "Montant_TTC": 8901.4,
+    "Montant_HT": 8437.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "939293010"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "119010709"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-06T20:06:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 869
+      }
+    ],
+    "date_derniere_decision": "2025-09-06T20:06:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-10T11:33:25Z",
+      "date_enregistrement": "2025-09-10T11:33:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-06T20:15:22Z",
+        "date_fin": "2025-09-08T14:24:37Z",
+        "duree_traitement_sec": 151755,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-08T14:24:37Z",
+        "date_fin": "2025-09-09T09:50:10Z",
+        "duree_traitement_sec": 69933,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-09T09:50:10Z",
+        "date_fin": "2025-09-10T11:33:25Z",
+        "duree_traitement_sec": 92595,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-10T11:33:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-11T18:13:41Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.4,
+      "prix_unitaire_ht": 4101.35,
+      "montant_ligne_ht": 5518.52,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 6.73,
+      "prix_unitaire_ht": 416.93,
+      "montant_ligne_ht": 1823.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.26,
+      "prix_unitaire_ht": 278.69,
+      "montant_ligne_ht": 330.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 8.73,
+      "prix_unitaire_ht": 261.81,
+      "montant_ligne_ht": 765.74,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-06T19:20:52Z",
+    "date_maj_technique": "2025-09-12T19:17:04Z",
+    "trace_id": "12890d7d-1b0a-43fc-abf5-f00b1d56f000",
+    "correlation_id": "7d466122-e726-4247-957c-4099691991bb"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1822332,
+    "depassement_sla": false,
+    "score_confiance": 0.904,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-07T03:20:22Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-09T19:20:22Z"
+    }
+  ]
+}

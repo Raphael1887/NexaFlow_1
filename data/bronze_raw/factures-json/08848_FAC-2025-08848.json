@@ -1,0 +1,158 @@
+{
+  "_id": "24578d6b716f42519f77df4787fdc9fa",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08848",
+    "fac_key": "FAC-2025-08848--ab7a433ab626",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-17T21:24:53Z",
+    "Montant_TTC": 21881.44,
+    "Montant_HT": 21881.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "383310277"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "133092454"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-17T21:42:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 668
+      }
+    ],
+    "date_derniere_decision": "2025-09-17T21:42:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-18T23:11:32Z",
+      "date_enregistrement": "2025-09-18T23:11:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-17T21:56:53Z",
+        "date_fin": "2025-09-18T02:07:56Z",
+        "duree_traitement_sec": 15063,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-18T02:07:56Z",
+        "date_fin": "2025-09-18T15:56:57Z",
+        "duree_traitement_sec": 49741,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-18T15:56:57Z",
+        "date_fin": "2025-09-18T23:11:32Z",
+        "duree_traitement_sec": 26075,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-18T23:11:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-20T05:21:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.59,
+      "prix_unitaire_ht": 5193.22,
+      "montant_ligne_ht": 21881.44,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-17T21:25:20Z",
+    "date_maj_technique": "2025-09-24T11:34:18Z",
+    "trace_id": "f0e7d8bc-9048-4183-a4c1-1902a1dc3106",
+    "correlation_id": "60999642-ee94-4ec4-b020-99c548e715d9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1939996,
+    "depassement_sla": true,
+    "score_confiance": 0.506,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-20T11:24:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-18T04:24:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-20T04:24:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

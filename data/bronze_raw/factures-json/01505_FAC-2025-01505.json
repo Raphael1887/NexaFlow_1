@@ -1,0 +1,133 @@
+{
+  "_id": "0ff484bb604d4c179952d0a8a4ab8010",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01505",
+    "fac_key": "FAC-2025-01505--8d0dd79f6c90",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-16T14:38:54Z",
+    "Montant_TTC": 10322.78,
+    "Montant_HT": 9784.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "758406182"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "225282151"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-16T14:51:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 727
+      }
+    ],
+    "date_derniere_decision": "2025-06-16T14:51:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-19T06:32:56Z",
+      "date_enregistrement": "2025-06-19T06:33:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-16T15:20:54Z",
+        "date_fin": "2025-06-17T13:56:36Z",
+        "duree_traitement_sec": 81342,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-17T13:56:36Z",
+        "date_fin": "2025-06-19T06:32:56Z",
+        "duree_traitement_sec": 146180,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-19T06:32:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-20T07:36:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-83808"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 1595.05,
+      "montant_ligne_ht": 6565.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.42,
+      "prix_unitaire_ht": 694.36,
+      "montant_ligne_ht": 3219.36,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-16T14:38:54Z",
+    "date_maj_technique": "2025-06-20T08:45:34Z",
+    "trace_id": "21dffb4a-51bf-416c-9f18-7e5c28ec5bb7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-245",
+    "contrat_ref": "CTR-992639",
+    "commande_ref": "CMD-312293"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

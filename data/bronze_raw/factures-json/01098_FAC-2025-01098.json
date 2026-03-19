@@ -1,0 +1,176 @@
+{
+  "_id": "7640a48b8420456d85c9f20d80f7b89f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01098",
+    "fac_key": "FAC-2025-01098--ef866194d643",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-12T14:31:24Z",
+    "Montant_TTC": 21426.92,
+    "Montant_HT": 19479.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "834492073"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "708905377"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-12T15:06:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 337
+      }
+    ],
+    "date_derniere_decision": "2025-07-12T15:06:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-14T05:28:13Z",
+      "date_enregistrement": "2025-07-14T05:28:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-12T15:18:24Z",
+        "date_fin": "2025-07-13T02:25:11Z",
+        "duree_traitement_sec": 40007,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-13T02:25:11Z",
+        "date_fin": "2025-07-14T01:01:01Z",
+        "duree_traitement_sec": 81350,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T01:01:01Z",
+        "date_fin": "2025-07-14T05:28:13Z",
+        "duree_traitement_sec": 16032,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-14T05:28:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T20:40:53Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.99,
+      "prix_unitaire_ht": 927.2,
+      "montant_ligne_ht": 3000.82,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.28,
+      "prix_unitaire_ht": 6426.93,
+      "montant_ligne_ht": 6672.19,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.25,
+      "prix_unitaire_ht": 1345.82,
+      "montant_ligne_ht": 5290.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.94,
+      "prix_unitaire_ht": 509.14,
+      "montant_ligne_ht": 1228.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 11.86,
+      "prix_unitaire_ht": 115.04,
+      "montant_ligne_ht": 195.59,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 17.86,
+      "prix_unitaire_ht": 957.01,
+      "montant_ligne_ht": 3091.53,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-12T14:31:24Z",
+    "updated_at": "2025-07-15T22:10:24Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-15T06:31:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-13T08:31:24Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "source": "GED"
+}

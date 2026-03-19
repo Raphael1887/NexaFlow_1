@@ -1,0 +1,140 @@
+{
+  "_id": "c5d7920e4ebb4ac48e579c57e21fea78",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12514",
+    "fac_key": "FAC-2025-12514--a0d1f65ddc44",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-01T13:11:09Z",
+    "Montant_TTC": 26355.17,
+    "Montant_HT": 24981.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "804983077"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "810601417"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-01T13:20:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 422
+      },
+      {
+        "date_retour": "2025-10-01T16:19:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 83
+      }
+    ],
+    "date_derniere_decision": "2025-10-01T16:19:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-04T22:47:01Z",
+      "date_enregistrement": "2025-10-04T22:47:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-01T16:20:09Z",
+        "date_fin": "2025-10-03T12:04:20Z",
+        "duree_traitement_sec": 157451,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-03T12:04:20Z",
+        "date_fin": "2025-10-03T18:05:33Z",
+        "duree_traitement_sec": 21673,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-03T18:05:33Z",
+        "date_fin": "2025-10-04T22:47:01Z",
+        "duree_traitement_sec": 103288,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-04T22:47:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-06T03:00:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.16,
+      "prix_unitaire_ht": 19821.15,
+      "montant_ligne_ht": 24981.2,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-01T13:11:17Z",
+    "date_maj_technique": "2025-10-03T02:57:21Z",
+    "trace_id": "2e9193f0-4847-4009-a625-f1c9aff4f88d",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-03T13:11:09Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-102",
+    "contrat_ref": "CTR-560733",
+    "commande_ref": "CMD-368895"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "_id": "7976a8330ed24e9687350c00944a7f4d",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-00790",
+    "fac_key": "FAC-2025-00790--691aa71c1557",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-21T16:32:54Z",
+    "Montant_TTC": 5032.29,
+    "Montant_HT": 4769.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "241134148"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "892658352"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-21T17:27:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      }
+    ],
+    "date_derniere_decision": "2025-02-21T17:27:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-24T07:04:14Z",
+      "date_enregistrement": "2025-02-24T07:04:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-21T17:44:54Z",
+        "date_fin": "2025-02-23T09:32:10Z",
+        "duree_traitement_sec": 143236,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-23T09:32:10Z",
+        "date_fin": "2025-02-23T11:30:41Z",
+        "duree_traitement_sec": 7111,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-23T11:30:41Z",
+        "date_fin": "2025-02-24T07:04:14Z",
+        "duree_traitement_sec": 70413,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-24T07:04:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-26T17:09:38Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.15,
+      "prix_unitaire_ht": 581.88,
+      "montant_ligne_ht": 1897.39,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.64,
+      "prix_unitaire_ht": 91.96,
+      "montant_ligne_ht": 366.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.28,
+      "prix_unitaire_ht": 425.14,
+      "montant_ligne_ht": 1527.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.85,
+      "prix_unitaire_ht": 522.85,
+      "montant_ligne_ht": 978.08,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-21T16:33:13Z",
+    "date_maj_technique": "2025-03-13T18:48:14Z",
+    "trace_id": "1b7c5847-2efe-472a-8205-5bf205989d11",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-21T18:32:54Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-24T01:32:54Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-21T21:32:54Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-00790",
+    "invoiceDate": "2025-02-21T16:32:54Z",
+    "issuerName": "Nova Retail"
+  }
+}

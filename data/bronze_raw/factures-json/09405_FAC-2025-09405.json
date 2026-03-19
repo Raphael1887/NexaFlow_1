@@ -1,0 +1,102 @@
+{
+  "_id": "9777e905f33b4277becb4e8712d85531",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09405",
+    "fac_key": "FAC-2025-09405--d3c2dba37a82",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-20T21:31:28Z",
+    "Montant_TTC": 23794.35,
+    "Montant_HT": 21631.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "740026319"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "950004805"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.57,
+      "prix_unitaire_ht": 9454.52,
+      "montant_ligne_ht": 10216.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.97,
+      "prix_unitaire_ht": 359.62,
+      "montant_ligne_ht": 1298.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.03,
+      "prix_unitaire_ht": 2541.58,
+      "montant_ligne_ht": 10115.48,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-20T21:31:37Z",
+    "date_maj_technique": "2025-07-30T22:40:35Z",
+    "trace_id": "6a9daf02-f301-4617-87d3-38329b496448",
+    "correlation_id": "6ef25fda-145a-4b37-a7af-3bfa211444ae"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2343557,
+    "depassement_sla": true,
+    "score_confiance": 0.532,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-21T05:31:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-21T04:31:28Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-21T23:31:28Z"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "96cb6fbb6850440a8e0f4bac777cc4e8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16355",
+    "fac_key": "FAC-2025-16355--d1d9ed64e099",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-16T02:04:41Z",
+    "Montant_TTC": 26787.37,
+    "Montant_HT": 24352.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "138069635"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "375275501"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-16T02:56:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 534
+      }
+    ],
+    "date_derniere_decision": "2025-04-16T02:56:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-21T15:08:49Z",
+      "date_enregistrement": "2025-04-21T15:08:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-16T03:05:41Z",
+        "date_fin": "2025-04-17T23:23:53Z",
+        "duree_traitement_sec": 159492,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-17T23:23:53Z",
+        "date_fin": "2025-04-19T18:19:12Z",
+        "duree_traitement_sec": 154519,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-19T18:19:12Z",
+        "date_fin": "2025-04-21T15:08:49Z",
+        "duree_traitement_sec": 161377,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-21T15:08:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-22T07:28:59Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 3721.04,
+      "montant_ligne_ht": 15961.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.66,
+      "prix_unitaire_ht": 1767.3,
+      "montant_ligne_ht": 8390.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-16T02:05:07Z",
+    "date_maj_technique": "2025-04-18T02:48:51Z",
+    "trace_id": "1d029741-7e1a-4305-9b8f-3ca4e1917875",
+    "correlation_id": "bacc0533-80ff-41d4-857e-8e7e2cba8203"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3757.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1561320,
+      "checksum": "695efc1f101349c79a24bb666fafae08"
+    },
+    {
+      "nom_fichier": "piece_2_2757.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2995448,
+      "checksum": "78febfd8df9d421daf02668183f3bad5"
+    },
+    {
+      "nom_fichier": "piece_3_2328.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3088385,
+      "checksum": "afce857695734c119018143f34e3e0d8"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1828488,
+    "depassement_sla": true,
+    "score_confiance": 0.564,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "e6bc39c04455457db05688a5fff26ec6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11420",
+    "fac_key": "FAC-2026-11420--0506967bd5fd",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T11:19:10Z",
+    "Montant_TTC": 16866.11,
+    "Montant_HT": 15986.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "327007605"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "051552167"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T12:05:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 779
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T12:05:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-25T22:09:55Z",
+      "date_enregistrement": "2026-01-25T22:09:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T12:16:10Z",
+        "date_fin": "2026-01-24T23:40:14Z",
+        "duree_traitement_sec": 41044,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-24T23:40:14Z",
+        "date_fin": "2026-01-25T22:09:55Z",
+        "duree_traitement_sec": 80981,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-25T22:09:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-01-28T03:04:35Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-40026"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.93,
+      "prix_unitaire_ht": 3240.73,
+      "montant_ligne_ht": 5294.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.55,
+      "prix_unitaire_ht": 1244.42,
+      "montant_ligne_ht": 2910.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 12.84,
+      "prix_unitaire_ht": 1859.89,
+      "montant_ligne_ht": 7782.02,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-24T11:19:39Z",
+    "date_maj_technique": "2026-02-02T20:27:31Z",
+    "trace_id": "fb04e36e-723b-4ffb-8d7b-d41992d89cb9",
+    "correlation_id": "65f83edf-8a8f-4c39-9f8e-a804504d6e76"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-01-24T11:19:10Z",
+    "updated_at": "2026-01-29T13:49:10Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1898001,
+    "depassement_sla": true,
+    "score_confiance": 0.631,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-24T15:19:10Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-26T18:19:10Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-24T21:19:10Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE"
+}

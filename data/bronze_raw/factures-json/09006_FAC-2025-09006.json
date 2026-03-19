@@ -1,0 +1,114 @@
+{
+  "_id": "cf8527908d4743b2a9ff674a1af7dca4",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09006",
+    "fac_key": "FAC-2025-09006--8f3f67c291b3",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-08T02:36:04Z",
+    "Montant_TTC": 23513.64,
+    "Montant_HT": 22287.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "007971272"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "409275962"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T03:18:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 754
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T03:18:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-10T17:35:19Z",
+      "date_enregistrement": "2025-10-10T17:35:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T03:45:04Z",
+        "date_fin": "2025-10-09T12:33:09Z",
+        "duree_traitement_sec": 118085,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-09T12:33:09Z",
+        "date_fin": "2025-10-10T17:35:19Z",
+        "duree_traitement_sec": 104530,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-10T17:35:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-12T23:14:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.92,
+      "prix_unitaire_ht": 11564.63,
+      "montant_ligne_ht": 22287.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-10-08T02:36:04Z",
+    "updated_at": "2025-10-17T08:13:04Z",
+    "events_count": 12
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "source": "EDI"
+}

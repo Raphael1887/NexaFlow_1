@@ -1,0 +1,162 @@
+{
+  "_id": "9408b30ea77e4871a41dad49a60d1e09",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11275",
+    "fac_key": "FAC-2025-11275--aa3967d9cec6",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-26T08:56:30Z",
+    "Montant_TTC": 2577.76,
+    "Montant_HT": 2343.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "865888468"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-26T09:45:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 146
+      }
+    ],
+    "date_derniere_decision": "2025-09-26T09:45:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-29T00:54:18Z",
+      "date_enregistrement": "2025-09-29T00:54:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-26T10:01:30Z",
+        "date_fin": "2025-09-28T08:21:54Z",
+        "duree_traitement_sec": 166824,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-28T08:21:54Z",
+        "date_fin": "2025-09-29T00:20:30Z",
+        "duree_traitement_sec": 57516,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-29T00:20:30Z",
+        "date_fin": "2025-09-29T00:54:18Z",
+        "duree_traitement_sec": 2028,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-29T00:54:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-30T01:09:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.37,
+      "prix_unitaire_ht": 519.53,
+      "montant_ligne_ht": 1542.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.94,
+      "prix_unitaire_ht": 239.94,
+      "montant_ligne_ht": 801.33,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6425.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 936731,
+      "checksum": "3965ed9026e943d7bc22f8ac98d9d77c"
+    },
+    {
+      "nom_fichier": "piece_2_4988.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1338124,
+      "checksum": "d921a076297346e094c36e3e615258cf"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-27T06:56:30Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-27T11:56:30Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-26T21:56:30Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

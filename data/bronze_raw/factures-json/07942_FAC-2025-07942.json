@@ -1,0 +1,161 @@
+{
+  "_id": "48f6c6c6baf949bca09a7d6dfbac89eb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07942",
+    "fac_key": "FAC-2025-07942--65b6533b9dd7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-26T16:30:07Z",
+    "Montant_TTC": 26322.06,
+    "Montant_HT": 24949.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "521110449"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "837852558"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-26T17:05:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 861
+      }
+    ],
+    "date_derniere_decision": "2025-01-26T17:05:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-31T09:13:14Z",
+      "date_enregistrement": "2025-01-31T09:13:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-26T17:35:07Z",
+        "date_fin": "2025-01-28T15:11:50Z",
+        "duree_traitement_sec": 164203,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-28T15:11:50Z",
+        "date_fin": "2025-01-29T11:14:25Z",
+        "duree_traitement_sec": 72155,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-29T11:14:25Z",
+        "date_fin": "2025-01-31T09:13:14Z",
+        "duree_traitement_sec": 165529,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-31T09:13:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-02T01:41:45Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.27,
+      "prix_unitaire_ht": 3941.37,
+      "montant_ligne_ht": 12919.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.63,
+      "prix_unitaire_ht": 659.78,
+      "montant_ligne_ht": 2905.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 6019.83,
+      "montant_ligne_ht": 9123.99,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-26T16:30:22Z",
+    "date_maj_technique": "2025-01-28T22:57:11Z",
+    "trace_id": "f6d1bf42-05eb-4875-8804-68531192c748",
+    "correlation_id": "8a340352-00cc-4c8f-a089-abc1f9b01c70"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-26T16:30:07Z",
+    "updated_at": "2025-02-04T00:44:07Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 2403024,
+    "depassement_sla": true,
+    "score_confiance": 0.711,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

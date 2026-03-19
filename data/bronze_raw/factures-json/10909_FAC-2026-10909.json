@@ -1,0 +1,169 @@
+{
+  "_id": "99eb9f78ec0d4bd687dd64de4baeb956",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-10909",
+    "fac_key": "FAC-2026-10909--565c1191ab1e",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T21:39:30Z",
+    "Montant_TTC": 20993.41,
+    "Montant_HT": 19084.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "003626380"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "075217002"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T22:39:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 231
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T22:39:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-27T16:04:49Z",
+      "date_enregistrement": "2026-01-27T16:04:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T23:02:30Z",
+        "date_fin": "2026-01-25T10:57:06Z",
+        "duree_traitement_sec": 42876,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-25T10:57:06Z",
+        "date_fin": "2026-01-26T08:34:19Z",
+        "duree_traitement_sec": 77833,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-26T08:34:19Z",
+        "date_fin": "2026-01-27T16:04:49Z",
+        "duree_traitement_sec": 113430,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-27T16:04:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-28T04:33:53Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 16.61,
+      "prix_unitaire_ht": 185.5,
+      "montant_ligne_ht": 733.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.36,
+      "prix_unitaire_ht": 2237.71,
+      "montant_ligne_ht": 6974.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.97,
+      "prix_unitaire_ht": 33.22,
+      "montant_ligne_ht": 102.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 6.27,
+      "prix_unitaire_ht": 86.62,
+      "montant_ligne_ht": 125.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 5.65,
+      "prix_unitaire_ht": 4375.72,
+      "montant_ligne_ht": 11148.88,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-01-24T21:39:30Z",
+    "updated_at": "2026-02-02T02:46:30Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-27T14:39:30Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-966",
+    "contrat_ref": "CTR-402694",
+    "commande_ref": "CMD-609956"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

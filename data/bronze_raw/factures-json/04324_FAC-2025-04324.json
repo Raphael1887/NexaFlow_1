@@ -1,0 +1,197 @@
+{
+  "_id": "1ade96820cfc4c949943be2e3b8733ab",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-04324",
+    "fac_key": "FAC-2025-04324--fa768b64cab3",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-25T18:01:21Z",
+    "Montant_TTC": 13727.03,
+    "Montant_HT": 13011.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "929729820"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "812264511"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T18:30:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 482
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T18:30:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-28T11:02:49Z",
+      "date_enregistrement": "2025-03-28T11:02:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T18:39:21Z",
+        "date_fin": "2025-03-25T23:18:36Z",
+        "duree_traitement_sec": 16755,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T23:18:36Z",
+        "date_fin": "2025-03-27T03:08:31Z",
+        "duree_traitement_sec": 100195,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-27T03:08:31Z",
+        "date_fin": "2025-03-28T11:02:49Z",
+        "duree_traitement_sec": 114858,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-28T11:02:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-29T05:47:07Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.49,
+      "prix_unitaire_ht": 3841.33,
+      "montant_ligne_ht": 4006.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.23,
+      "prix_unitaire_ht": 771.05,
+      "montant_ligne_ht": 3093.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.78,
+      "prix_unitaire_ht": 18.53,
+      "montant_ligne_ht": 82.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 10.37,
+      "prix_unitaire_ht": 554.97,
+      "montant_ligne_ht": 2064.11,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 16.86,
+      "prix_unitaire_ht": 59.04,
+      "montant_ligne_ht": 286.99,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 13.18,
+      "prix_unitaire_ht": 756.84,
+      "montant_ligne_ht": 3477.92,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-25T18:01:21Z",
+    "updated_at": "2025-03-25T20:15:21Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 915391,
+    "depassement_sla": false,
+    "score_confiance": 0.715,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-26T06:01:21Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-27T04:01:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-04324",
+    "invoiceDate": "2025-03-25T18:01:21Z",
+    "issuerName": "Atlas Énergie"
+  }
+}

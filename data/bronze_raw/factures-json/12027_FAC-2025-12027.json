@@ -1,0 +1,158 @@
+{
+  "_id": "de5e2825728442b4ab3a80823d1be813",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12027",
+    "fac_key": "FAC-2025-12027--863403b8a1f6",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-18T11:02:00Z",
+    "Montant_TTC": 21567.67,
+    "Montant_HT": 17973.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "271837836"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "667684496"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-18T11:26:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 733
+      }
+    ],
+    "date_derniere_decision": "2025-04-18T11:26:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-20T21:12:35Z",
+      "date_enregistrement": "2025-04-20T21:12:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-18T11:53:00Z",
+        "date_fin": "2025-04-18T14:59:30Z",
+        "duree_traitement_sec": 11190,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-18T14:59:30Z",
+        "date_fin": "2025-04-20T09:21:14Z",
+        "duree_traitement_sec": 152504,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-20T09:21:14Z",
+        "date_fin": "2025-04-20T21:12:35Z",
+        "duree_traitement_sec": 42681,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-20T21:12:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-22T11:02:31Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.28,
+      "prix_unitaire_ht": 4546.37,
+      "montant_ligne_ht": 10051.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.52,
+      "prix_unitaire_ht": 2557.7,
+      "montant_ligne_ht": 4312.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 3.96,
+      "prix_unitaire_ht": 612.56,
+      "montant_ligne_ht": 2262.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.23,
+      "prix_unitaire_ht": 900.97,
+      "montant_ligne_ht": 1346.22,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-04-18T11:02:00Z",
+    "updated_at": "2025-04-20T16:32:00Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 2102125,
+    "depassement_sla": false,
+    "score_confiance": 0.684,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

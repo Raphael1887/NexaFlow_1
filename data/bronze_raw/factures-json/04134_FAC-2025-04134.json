@@ -1,0 +1,149 @@
+{
+  "_id": "2d3066c196c74a6099bbb06dfd563033",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04134",
+    "fac_key": "FAC-2025-04134--a76632a4fa6b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-19T17:30:32Z",
+    "Montant_TTC": 10211.29,
+    "Montant_HT": 9678.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "872934780"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "338954040"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-19T17:37:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2025-04-19T17:37:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-22T06:39:37Z",
+      "date_enregistrement": "2025-04-22T06:39:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-19T17:55:32Z",
+        "date_fin": "2025-04-20T21:08:40Z",
+        "duree_traitement_sec": 97988,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-20T21:08:40Z",
+        "date_fin": "2025-04-22T06:39:37Z",
+        "duree_traitement_sec": 120657,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-22T06:39:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-04-22T07:47:30Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-73168"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.88,
+      "prix_unitaire_ht": 1548.07,
+      "montant_ligne_ht": 4591.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.16,
+      "prix_unitaire_ht": 219.85,
+      "montant_ligne_ht": 1071.77,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.09,
+      "prix_unitaire_ht": 922.65,
+      "montant_ligne_ht": 4015.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-04-19T17:30:32Z",
+    "updated_at": "2025-04-26T01:34:32Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-21T21:30:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-20T02:30:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "66bb7ad9e4334bf391779f3c25d32fe3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03038",
+    "fac_key": "FAC-2025-03038--bb21ffe107b9",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-04T17:22:12Z",
+    "Montant_TTC": 3076.61,
+    "Montant_HT": 2916.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "771749852"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "325552070"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-04T17:52:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 423
+      }
+    ],
+    "date_derniere_decision": "2025-01-04T17:52:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-07T17:55:00Z",
+      "date_enregistrement": "2025-01-07T17:55:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-04T18:17:12Z",
+        "date_fin": "2025-01-05T12:25:44Z",
+        "duree_traitement_sec": 65312,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-05T12:25:44Z",
+        "date_fin": "2025-01-06T22:20:40Z",
+        "duree_traitement_sec": 122096,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-06T22:20:40Z",
+        "date_fin": "2025-01-07T17:55:00Z",
+        "duree_traitement_sec": 70460,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-07T17:55:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-09T15:44:22Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.53,
+      "prix_unitaire_ht": 43.32,
+      "montant_ligne_ht": 156.58,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.55,
+      "prix_unitaire_ht": 173.21,
+      "montant_ligne_ht": 763.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 6.44,
+      "prix_unitaire_ht": 266.31,
+      "montant_ligne_ht": 721.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.99,
+      "prix_unitaire_ht": 526.87,
+      "montant_ligne_ht": 1275.03,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4868.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2187606,
+      "checksum": "4d3813f662964fa8939f9abe3b7028e6"
+    },
+    {
+      "nom_fichier": "piece_2_2430.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3601515,
+      "checksum": "00e6378258ad4cd29c36b3fa7ee538f3"
+    },
+    {
+      "nom_fichier": "piece_3_2636.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3499243,
+      "checksum": "b8fdd0a045fa44a8a8af92d95b47a7f3"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

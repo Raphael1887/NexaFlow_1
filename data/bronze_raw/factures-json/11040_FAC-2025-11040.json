@@ -1,0 +1,122 @@
+{
+  "_id": "6936b2a8c3e74a1b89ad49fe46390a76",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11040",
+    "fac_key": "FAC-2025-11040--ed2379327eb8",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-02T20:07:42Z",
+    "Montant_TTC": 17399.1,
+    "Montant_HT": 15817.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "479672055"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "528337164"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T20:36:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 568
+      },
+      {
+        "date_retour": "2025-05-02T22:16:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 232
+      },
+      {
+        "date_retour": "2025-05-03T00:00:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 395
+      }
+    ],
+    "date_derniere_decision": "2025-05-03T00:00:42Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 5750.4,
+      "montant_ligne_ht": 7721.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 424.26,
+      "montant_ligne_ht": 1944.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 1.04,
+      "prix_unitaire_ht": 3157.16,
+      "montant_ligne_ht": 6151.21,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-02T20:07:42Z",
+    "updated_at": "2025-05-12T01:47:42Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1110943,
+    "depassement_sla": false,
+    "score_confiance": 0.661,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-123",
+    "contrat_ref": "CTR-667868",
+    "commande_ref": "CMD-576112"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "_id": "6601003901904f88a905b549f5b1ce6c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01944",
+    "fac_key": "FAC-2025-01944--5feca2244b07",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-03T02:53:16Z",
+    "Montant_TTC": 11881.4,
+    "Montant_HT": 10801.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "828602535"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "460308394"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-03T03:47:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 187
+      }
+    ],
+    "date_derniere_decision": "2025-01-03T03:47:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-04T22:26:11Z",
+      "date_enregistrement": "2025-01-04T22:26:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-03T03:56:16Z",
+        "date_fin": "2025-01-03T10:40:28Z",
+        "duree_traitement_sec": 24252,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-03T10:40:28Z",
+        "date_fin": "2025-01-04T18:00:19Z",
+        "duree_traitement_sec": 112791,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-04T18:00:19Z",
+        "date_fin": "2025-01-04T22:26:11Z",
+        "duree_traitement_sec": 15952,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-04T22:26:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-06T14:02:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.87,
+      "prix_unitaire_ht": 686.66,
+      "montant_ligne_ht": 2328.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.57,
+      "prix_unitaire_ht": 396.9,
+      "montant_ligne_ht": 1522.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.02,
+      "prix_unitaire_ht": 704.35,
+      "montant_ligne_ht": 2377.74,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 7.18,
+      "prix_unitaire_ht": 341.15,
+      "montant_ligne_ht": 1584.74,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 3.22,
+      "prix_unitaire_ht": 698.27,
+      "montant_ligne_ht": 2987.33,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-03T02:53:23Z",
+    "date_maj_technique": "2025-01-20T01:01:13Z",
+    "trace_id": "8a4f07bb-9d57-4ab4-adec-1085ef684a75",
+    "correlation_id": "450c8737-1195-47fa-bdde-aba3bca89fd3"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-03T03:53:16Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-03T07:53:16Z"
+    }
+  ]
+}

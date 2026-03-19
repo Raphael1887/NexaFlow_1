@@ -1,0 +1,176 @@
+{
+  "_id": "5ebd6e7519144f81891d9b4921d1eaec",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-18395",
+    "fac_key": "FAC-2026-18395--fba5130d74cf",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-20T03:02:13Z",
+    "Montant_TTC": 9107.15,
+    "Montant_HT": 8279.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "385535607"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "872668322"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T03:37:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 144
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T03:37:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-22T02:02:15Z",
+      "date_enregistrement": "2026-02-22T02:02:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T03:56:13Z",
+        "date_fin": "2026-02-21T04:53:36Z",
+        "duree_traitement_sec": 89843,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-21T04:53:36Z",
+        "date_fin": "2026-02-22T02:02:15Z",
+        "duree_traitement_sec": 76119,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-22T02:02:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-22T23:07:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.44,
+      "prix_unitaire_ht": 100.64,
+      "montant_ligne_ht": 483.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.73,
+      "prix_unitaire_ht": 1941.87,
+      "montant_ligne_ht": 3842.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.13,
+      "prix_unitaire_ht": 368.13,
+      "montant_ligne_ht": 896.34,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 10.22,
+      "prix_unitaire_ht": 276.47,
+      "montant_ligne_ht": 1021.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 5.39,
+      "prix_unitaire_ht": 1481.35,
+      "montant_ligne_ht": 2034.67,
+      "taux_tva": 0.1
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-20T03:02:13Z",
+    "updated_at": "2026-02-25T06:38:13Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1367590,
+    "depassement_sla": false,
+    "score_confiance": 0.651,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-20T15:02:13Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-21T18:02:13Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-422",
+    "contrat_ref": "CTR-606647",
+    "commande_ref": "CMD-567433"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

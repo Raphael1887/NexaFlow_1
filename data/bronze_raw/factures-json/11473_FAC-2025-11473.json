@@ -1,0 +1,127 @@
+{
+  "_id": "cdbba10a826f4f12af19a8dd19a295b3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11473",
+    "fac_key": "FAC-2025-11473--36b4d060ff9f",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-12T01:20:21Z",
+    "Montant_TTC": 22706.22,
+    "Montant_HT": 18921.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "035394630"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": "486011384"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.43,
+      "prix_unitaire_ht": 493.55,
+      "montant_ligne_ht": 2073.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.07,
+      "prix_unitaire_ht": 7227.4,
+      "montant_ligne_ht": 16848.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-12T01:20:32Z",
+    "date_maj_technique": "2025-04-22T14:07:55Z",
+    "trace_id": "4a8b37d0-fe72-4cc9-9c85-a0858455d75e",
+    "correlation_id": "469298f6-346e-47cc-b19e-6c5ef69aef8e"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-12T01:20:21Z",
+    "updated_at": "2025-04-19T01:28:21Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6868.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1250887,
+      "checksum": "862c03239f0b4810b99a6c88b18af113"
+    },
+    {
+      "nom_fichier": "piece_2_8626.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2179260,
+      "checksum": "a7bc99cea2e54defbb17446aa08248c2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 592442,
+    "depassement_sla": false,
+    "score_confiance": 0.714,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-12T15:20:21Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-14T09:20:21Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-13T21:20:21Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-933",
+    "contrat_ref": "CTR-698238",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

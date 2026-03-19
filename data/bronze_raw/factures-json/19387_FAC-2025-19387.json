@@ -1,0 +1,124 @@
+{
+  "_id": "2462a44c330e4d1a88fde4edba0007ee",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19387",
+    "fac_key": "FAC-2025-19387--4614dbc677ed",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-07T09:08:59Z",
+    "Montant_TTC": 29771.23,
+    "Montant_HT": 24809.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "601647704"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "769452822"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-07T09:36:59Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 378
+      },
+      {
+        "date_retour": "2025-09-07T10:38:59Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 714
+      },
+      {
+        "date_retour": "2025-09-07T11:05:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 145
+      }
+    ],
+    "date_derniere_decision": "2025-09-07T11:05:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-10T04:04:38Z",
+      "date_enregistrement": "2025-09-10T04:04:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-07T11:10:59Z",
+        "date_fin": "2025-09-08T19:54:26Z",
+        "duree_traitement_sec": 117807,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-08T19:54:26Z",
+        "date_fin": "2025-09-10T04:04:38Z",
+        "duree_traitement_sec": 115812,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-10T04:04:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-11T10:34:39Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-07T09:09:27Z",
+    "date_maj_technique": "2025-09-25T00:32:14Z",
+    "trace_id": "70d33cef-9d81-47fe-9fc5-ff23bb9b0bc7",
+    "correlation_id": "00474643-f0aa-4798-ac60-cddbb3fcd09e"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-09-07T09:08:59Z",
+    "updated_at": "2025-09-15T10:11:59Z",
+    "events_count": 7
+  }
+}

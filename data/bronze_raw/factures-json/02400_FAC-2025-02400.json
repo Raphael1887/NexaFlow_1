@@ -1,0 +1,154 @@
+{
+  "_id": "24282574c54945dfa4154ce1b616a299",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02400",
+    "fac_key": "FAC-2025-02400--5d7778ff6661",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-19T22:36:57Z",
+    "Montant_TTC": 1153.28,
+    "Montant_HT": 961.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "031890171"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "176235938"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-19T23:36:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 157
+      }
+    ],
+    "date_derniere_decision": "2025-01-19T23:36:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-22T20:06:10Z",
+      "date_enregistrement": "2025-01-22T20:06:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-19T23:51:57Z",
+        "date_fin": "2025-01-21T01:31:57Z",
+        "duree_traitement_sec": 92400,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-21T01:31:57Z",
+        "date_fin": "2025-01-21T09:07:54Z",
+        "duree_traitement_sec": 27357,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-21T09:07:54Z",
+        "date_fin": "2025-01-22T20:06:10Z",
+        "duree_traitement_sec": 125896,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-22T20:06:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-22T23:19:16Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.43,
+      "prix_unitaire_ht": 201.99,
+      "montant_ligne_ht": 477.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.16,
+      "prix_unitaire_ht": 74.59,
+      "montant_ligne_ht": 246.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.24,
+      "prix_unitaire_ht": 137.31,
+      "montant_ligne_ht": 236.68,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-19T22:37:22Z",
+    "date_maj_technique": "2025-01-27T14:15:56Z",
+    "trace_id": "e14e33f6-8707-440c-a38e-1502b029d50f",
+    "correlation_id": "b9fb1b1b-2409-44c3-8205-807ce3b89b1b"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-19T22:36:57Z",
+    "updated_at": "2025-01-22T05:31:57Z",
+    "events_count": 5
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

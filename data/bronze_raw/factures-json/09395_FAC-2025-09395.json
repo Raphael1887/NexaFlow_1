@@ -1,0 +1,154 @@
+{
+  "_id": "746ef790ee2148029ae8ba77b3a7d8af",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09395",
+    "fac_key": "FAC-2025-09395--337aed283390",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-24T19:14:53Z",
+    "Montant_TTC": 14871.0,
+    "Montant_HT": 12392.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "617937512"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "275980748"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-24T19:15:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 68
+      }
+    ],
+    "date_derniere_decision": "2025-02-24T19:15:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-26T18:58:48Z",
+      "date_enregistrement": "2025-02-26T18:58:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-24T19:30:53Z",
+        "date_fin": "2025-02-25T23:51:39Z",
+        "duree_traitement_sec": 102046,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-25T23:51:39Z",
+        "date_fin": "2025-02-26T18:58:48Z",
+        "duree_traitement_sec": 68829,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-26T18:58:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-27T19:22:35Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-55362"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.71,
+      "prix_unitaire_ht": 2034.0,
+      "montant_ligne_ht": 4531.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 956.72,
+      "montant_ligne_ht": 3810.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 15.15,
+      "prix_unitaire_ht": 410.11,
+      "montant_ligne_ht": 1534.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.38,
+      "prix_unitaire_ht": 428.54,
+      "montant_ligne_ht": 1288.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 3.63,
+      "prix_unitaire_ht": 457.69,
+      "montant_ligne_ht": 1227.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-24T19:15:16Z",
+    "date_maj_technique": "2025-03-07T22:12:44Z",
+    "trace_id": "43b25982-1e85-4c9d-b9c7-c3934a25d782",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 560774,
+    "depassement_sla": true,
+    "score_confiance": 0.823,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-09395"
+}

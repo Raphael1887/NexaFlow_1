@@ -1,0 +1,172 @@
+{
+  "_id": "d83d58a62a954e4f98cc9d791bffdc89",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-19002",
+    "fac_key": "FAC-2025-19002--f8d3b1c19818",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-16T02:52:59Z",
+    "Montant_TTC": 21323.04,
+    "Montant_HT": 19384.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "958621141"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-16T03:31:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 177
+      }
+    ],
+    "date_derniere_decision": "2025-04-16T03:31:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-18T02:39:01Z",
+      "date_enregistrement": "2025-04-18T02:39:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-16T03:52:59Z",
+        "date_fin": "2025-04-18T02:28:28Z",
+        "duree_traitement_sec": 167729,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-18T02:28:28Z",
+        "date_fin": "2025-04-18T02:39:01Z",
+        "duree_traitement_sec": 633,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-18T02:39:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-20T18:08:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.74,
+      "prix_unitaire_ht": 3130.25,
+      "montant_ligne_ht": 11977.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.69,
+      "prix_unitaire_ht": 168.87,
+      "montant_ligne_ht": 661.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.91,
+      "prix_unitaire_ht": 1664.93,
+      "montant_ligne_ht": 2307.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 6.46,
+      "prix_unitaire_ht": 578.69,
+      "montant_ligne_ht": 1557.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 13.86,
+      "prix_unitaire_ht": 580.6,
+      "montant_ligne_ht": 2880.87,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-16T02:53:20Z",
+    "date_maj_technique": "2025-05-04T03:12:37Z",
+    "trace_id": "bdcf0bee-2219-4450-88e6-80514d9511e6",
+    "correlation_id": "fa633593-151a-4396-ade1-9e1b7e5dd5f4"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-16T02:52:59Z",
+    "updated_at": "2025-04-26T04:52:59Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2038082,
+    "depassement_sla": true,
+    "score_confiance": 0.927,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "fac_id": "FAC-2025-19002",
+  "fac_key": "FAC-2025-19002--f8d3b1c19818",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": false,
+  "fac_sdate": "2025-04-16T02:52:59Z",
+  "montant_ttc": 21323.04,
+  "montant_ht": 19384.58,
+  "emetteur_nom": "Hexa Services",
+  "emetteur_siren": "958621141",
+  "recepteur_nom": "Beta Holding",
+  "recepteur_siren": null
+}

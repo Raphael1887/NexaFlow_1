@@ -1,0 +1,151 @@
+{
+  "_id": "8dfbc98dee5447fca546ed1a5012cd70",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19549",
+    "fac_key": "FAC-2025-19549--596b761555f6",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-14T07:45:37Z",
+    "Montant_TTC": 15380.84,
+    "Montant_HT": 13982.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "995287678"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "598882543"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-14T08:36:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 96
+      }
+    ],
+    "date_derniere_decision": "2025-07-14T08:36:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-16T20:34:16Z",
+      "date_enregistrement": "2025-07-16T20:34:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-14T08:39:37Z",
+        "date_fin": "2025-07-14T23:19:17Z",
+        "duree_traitement_sec": 52780,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-14T23:19:17Z",
+        "date_fin": "2025-07-16T20:34:16Z",
+        "duree_traitement_sec": 162899,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-16T20:34:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-17T19:48:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.28,
+      "prix_unitaire_ht": 788.4,
+      "montant_ligne_ht": 1095.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.73,
+      "prix_unitaire_ht": 108.21,
+      "montant_ligne_ht": 187.78,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 12.25,
+      "prix_unitaire_ht": 311.29,
+      "montant_ligne_ht": 734.36,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.17,
+      "prix_unitaire_ht": 919.14,
+      "montant_ligne_ht": 1238.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 13.16,
+      "prix_unitaire_ht": 4790.92,
+      "montant_ligne_ht": 10726.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-07-14T07:45:37Z",
+    "updated_at": "2025-07-22T07:58:37Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

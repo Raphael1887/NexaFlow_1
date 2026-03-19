@@ -1,0 +1,160 @@
+{
+  "_id": "0f9b0c2b70904bb198538de14553d108",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17534",
+    "fac_key": "FAC-2025-17534--d1f1be17e505",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-06T22:53:04Z",
+    "Montant_TTC": 4346.45,
+    "Montant_HT": 4119.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "701969726"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "332365925"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-06T23:39:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 295
+      }
+    ],
+    "date_derniere_decision": "2025-11-06T23:39:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-08T08:48:09Z",
+      "date_enregistrement": "2025-11-08T08:48:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-07T00:00:04Z",
+        "date_fin": "2025-11-08T02:12:31Z",
+        "duree_traitement_sec": 94347,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-08T02:12:31Z",
+        "date_fin": "2025-11-08T08:48:09Z",
+        "duree_traitement_sec": 23738,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-08T08:48:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-10T02:02:19Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-56416"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.29,
+      "prix_unitaire_ht": 45.98,
+      "montant_ligne_ht": 211.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.39,
+      "prix_unitaire_ht": 156.0,
+      "montant_ligne_ht": 573.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.76,
+      "prix_unitaire_ht": 712.03,
+      "montant_ligne_ht": 3334.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-06T22:53:19Z",
+    "date_maj_technique": "2025-11-16T08:32:34Z",
+    "trace_id": "6f2074ea-c66a-4a30-a7b0-c0a379e0c0e4",
+    "correlation_id": null
+  },
+  "kpi": {
+    "delai_total_sec": 2349748,
+    "depassement_sla": true,
+    "score_confiance": 0.68,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-07T12:53:04Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-08T04:53:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-09T11:53:04Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-294",
+    "contrat_ref": "CTR-730594",
+    "commande_ref": "CMD-889237"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

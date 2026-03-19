@@ -1,0 +1,160 @@
+{
+  "_id": "768312c96d3342fb8cd2c6167f424744",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19040",
+    "fac_key": "FAC-2025-19040--73cc8f28c85a",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-11T03:35:41Z",
+    "Montant_TTC": 26898.98,
+    "Montant_HT": 22415.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "570427057"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "362764866"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-11T04:29:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 111
+      }
+    ],
+    "date_derniere_decision": "2025-02-11T04:29:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-13T07:06:32Z",
+      "date_enregistrement": "2025-02-13T07:06:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-11T04:35:41Z",
+        "date_fin": "2025-02-11T08:35:45Z",
+        "duree_traitement_sec": 14404,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-11T08:35:45Z",
+        "date_fin": "2025-02-13T05:40:59Z",
+        "duree_traitement_sec": 162314,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-13T05:40:59Z",
+        "date_fin": "2025-02-13T07:06:32Z",
+        "duree_traitement_sec": 5133,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-13T07:06:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-14T15:02:05Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.87,
+      "prix_unitaire_ht": 27.39,
+      "montant_ligne_ht": 106.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 5.52,
+      "prix_unitaire_ht": 7052.55,
+      "montant_ligne_ht": 22309.53,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-11T03:36:07Z",
+    "date_maj_technique": "2025-03-02T14:42:09Z",
+    "trace_id": "71964616-b0e9-4901-925a-98b8de6595ca",
+    "correlation_id": "20a2cd8f-acae-43b8-81a0-c483faf650bf"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9794.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3901535,
+      "checksum": "7b30b954ccaf4d6380a3c8a98a811faf"
+    },
+    {
+      "nom_fichier": "piece_2_3855.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2391382,
+      "checksum": "bd4a7538a24d4febac5582e4714467e0"
+    },
+    {
+      "nom_fichier": "piece_3_3688.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 236721,
+      "checksum": "6c4e7b36f2e24523b0d220a52511e56e"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "GED"
+}

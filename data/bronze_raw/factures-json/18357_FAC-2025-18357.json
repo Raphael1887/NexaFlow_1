@@ -1,0 +1,148 @@
+{
+  "_id": "ed56d38d666b4b729c05d39e6362f2ee",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18357",
+    "fac_key": "FAC-2025-18357--48dc3462183e",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-03T04:48:06Z",
+    "Montant_TTC": 1477.42,
+    "Montant_HT": 1231.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "657496769"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "955479415"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-03T05:07:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 213
+      }
+    ],
+    "date_derniere_decision": "2025-12-03T05:07:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-06T07:27:39Z",
+      "date_enregistrement": "2025-12-06T07:27:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-03T05:12:06Z",
+        "date_fin": "2025-12-04T21:28:25Z",
+        "duree_traitement_sec": 144979,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-04T21:28:25Z",
+        "date_fin": "2025-12-06T07:27:39Z",
+        "duree_traitement_sec": 122354,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-06T07:27:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-07T22:58:12Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-19410"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-03T04:48:08Z",
+    "date_maj_technique": "2025-12-18T13:35:48Z",
+    "trace_id": "ddafe95f-1048-41f8-92b0-ebef16500320",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-03T04:48:06Z",
+    "updated_at": "2025-12-13T06:47:06Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7963.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 878665,
+      "checksum": "bbd65157872f4cb9be54e313909a2524"
+    },
+    {
+      "nom_fichier": "piece_2_7557.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2457175,
+      "checksum": "1a3331d70ef4470a84eff8644b1c12bf"
+    },
+    {
+      "nom_fichier": "piece_3_3861.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 376090,
+      "checksum": "73af583a2aaa479b8ca40d835c0e1937"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-05T04:48:06Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-04T14:48:06Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE"
+}

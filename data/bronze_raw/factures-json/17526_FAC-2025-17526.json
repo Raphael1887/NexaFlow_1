@@ -1,0 +1,144 @@
+{
+  "_id": "79e82d4dad6e4a15bf0d1ac9c567884a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17526",
+    "fac_key": "FAC-2025-17526--e9155cf5194c",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-29T01:20:36Z",
+    "Montant_TTC": 24972.12,
+    "Montant_HT": 24972.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "756766785"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "969802232"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-29T01:30:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 804
+      }
+    ],
+    "date_derniere_decision": "2025-05-29T01:30:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-31T20:05:38Z",
+      "date_enregistrement": "2025-05-31T20:05:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-29T01:56:36Z",
+        "date_fin": "2025-05-30T15:24:38Z",
+        "duree_traitement_sec": 134882,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-30T15:24:38Z",
+        "date_fin": "2025-05-31T05:57:51Z",
+        "duree_traitement_sec": 52393,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-31T05:57:51Z",
+        "date_fin": "2025-05-31T20:05:38Z",
+        "duree_traitement_sec": 50867,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-31T20:05:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-01T17:40:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-29T01:20:58Z",
+    "date_maj_technique": "2025-06-01T11:06:39Z",
+    "trace_id": "e1c24e18-2a52-4c1d-b816-b65acf4aca6b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 42700,
+    "depassement_sla": false,
+    "score_confiance": 0.875,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-31T11:20:36Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-30T22:20:36Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-126",
+    "contrat_ref": "CTR-582281",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "76997959dff54789925c787660eb4b0b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10715",
+    "fac_key": "FAC-2025-10715--1a98d53dee9c",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-30T23:49:12Z",
+    "Montant_TTC": 39.9,
+    "Montant_HT": 33.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "177794197"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "130229717"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-31T00:40:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 380
+      }
+    ],
+    "date_derniere_decision": "2025-05-31T00:40:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-02T23:39:04Z",
+      "date_enregistrement": "2025-06-02T23:39:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-31T00:49:12Z",
+        "date_fin": "2025-06-01T09:01:25Z",
+        "duree_traitement_sec": 115933,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T09:01:25Z",
+        "date_fin": "2025-06-01T13:44:22Z",
+        "duree_traitement_sec": 16977,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-01T13:44:22Z",
+        "date_fin": "2025-06-02T23:39:04Z",
+        "duree_traitement_sec": 122082,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-02T23:39:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-04T01:51:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.43,
+      "prix_unitaire_ht": 6.0,
+      "montant_ligne_ht": 19.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.52,
+      "prix_unitaire_ht": 1.41,
+      "montant_ligne_ht": 6.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 2.42,
+      "prix_unitaire_ht": 2.46,
+      "montant_ligne_ht": 5.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 6.92,
+      "prix_unitaire_ht": 1,
+      "montant_ligne_ht": 2.41,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  }
+}

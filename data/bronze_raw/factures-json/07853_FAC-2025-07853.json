@@ -1,0 +1,140 @@
+{
+  "_id": "1a63ae05d0884063ac2e2a92168beabb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07853",
+    "fac_key": "FAC-2025-07853--9e1eff165aeb",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-31T02:24:12Z",
+    "Montant_TTC": 17459.78,
+    "Montant_HT": 14549.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "254588133"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "692114443"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-31T02:43:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 894
+      }
+    ],
+    "date_derniere_decision": "2025-03-31T02:43:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-02T07:58:06Z",
+      "date_enregistrement": "2025-04-02T07:58:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-31T03:11:12Z",
+        "date_fin": "2025-04-02T00:29:02Z",
+        "duree_traitement_sec": 163070,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-02T00:29:02Z",
+        "date_fin": "2025-04-02T07:58:06Z",
+        "duree_traitement_sec": 26944,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-02T07:58:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-05T02:52:59Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.39,
+      "prix_unitaire_ht": 4593.43,
+      "montant_ligne_ht": 14549.82,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-31T02:24:31Z",
+    "date_maj_technique": "2025-04-10T00:14:03Z",
+    "trace_id": "5e6fcc8f-77cf-4438-98c7-70eb6dfadbb9",
+    "correlation_id": "239121db-f4c6-46ff-8778-5c7fe0b6b40c"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6396.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3230531,
+      "checksum": "4bff1513172440199c4b38c8460fb8d3"
+    },
+    {
+      "nom_fichier": "piece_2_5105.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 87379,
+      "checksum": "25cd29e8188c4805b1ee50307947e749"
+    },
+    {
+      "nom_fichier": "piece_3_9737.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3823905,
+      "checksum": "20064590192441e5bf4d264e015152a0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 99839,
+    "depassement_sla": false,
+    "score_confiance": 0.834,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

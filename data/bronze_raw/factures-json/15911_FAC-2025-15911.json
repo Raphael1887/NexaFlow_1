@@ -1,0 +1,183 @@
+{
+  "_id": "a9b65318e01a4d77b3a8fcda91260136",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-15911",
+    "fac_key": "FAC-2025-15911--4e56d869ec93",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-23T16:03:04Z",
+    "Montant_TTC": 5954.1,
+    "Montant_HT": 5412.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "340596028"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "248637328"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-23T16:04:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 842
+      }
+    ],
+    "date_derniere_decision": "2025-09-23T16:04:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-26T03:42:23Z",
+      "date_enregistrement": "2025-09-26T03:42:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-23T16:30:04Z",
+        "date_fin": "2025-09-25T05:40:53Z",
+        "duree_traitement_sec": 133849,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-25T05:40:53Z",
+        "date_fin": "2025-09-26T03:42:23Z",
+        "duree_traitement_sec": 79290,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-26T03:42:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-27T13:29:35Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-28911"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.11,
+      "prix_unitaire_ht": 27.49,
+      "montant_ligne_ht": 61.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 11.95,
+      "prix_unitaire_ht": 1484.7,
+      "montant_ligne_ht": 2662.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.0,
+      "prix_unitaire_ht": 258.51,
+      "montant_ligne_ht": 1142.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 3.89,
+      "prix_unitaire_ht": 162.14,
+      "montant_ligne_ht": 670.78,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 9.84,
+      "montant_ligne_ht": 22.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 188.0,
+      "montant_ligne_ht": 852.37,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-23T16:03:04Z",
+    "date_maj_technique": "2025-10-07T03:18:29Z",
+    "trace_id": "860a4f87-847a-48ee-98d2-294f4097d429",
+    "correlation_id": "99db047a-a99e-413d-a85a-a5d5148cb13a"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-23T16:03:04Z",
+    "updated_at": "2025-09-30T00:18:04Z",
+    "events_count": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-15911",
+    "invoiceDate": "2025-09-23T16:03:04Z",
+    "issuerName": "Delta Énergie"
+  }
+}

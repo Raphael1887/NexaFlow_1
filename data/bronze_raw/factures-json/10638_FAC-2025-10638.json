@@ -1,0 +1,89 @@
+{
+  "_id": "fceff74b3c834e66b6914e1067520d36",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10638",
+    "fac_key": "FAC-2025-10638--4987b9baec3e",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-10T10:55:30Z",
+    "Montant_TTC": 10215.94,
+    "Montant_HT": 10215.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "712819195"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "355870068"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T11:35:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 227
+      },
+      {
+        "date_retour": "2025-01-10T12:32:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 757
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T12:32:30Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.41,
+      "prix_unitaire_ht": 2392.37,
+      "montant_ligne_ht": 10215.94,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-10T10:56:00Z",
+    "date_maj_technique": "2025-01-27T13:28:03Z",
+    "trace_id": "7c430318-86ce-41eb-a37d-91703ef39ec5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 528840,
+    "depassement_sla": true,
+    "score_confiance": 0.872,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-10T14:55:30Z"
+    }
+  ]
+}

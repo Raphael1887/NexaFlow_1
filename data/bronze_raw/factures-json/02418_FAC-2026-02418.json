@@ -1,0 +1,166 @@
+{
+  "_id": "c25eddefd32b4814a16c2c5fb772fa30",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-02418",
+    "fac_key": "FAC-2026-02418--31f477118f44",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-18T23:43:08Z",
+    "Montant_TTC": 17366.43,
+    "Montant_HT": 17366.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "461685595"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "693341762"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-19T00:11:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 223
+      }
+    ],
+    "date_derniere_decision": "2026-01-19T00:11:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-21T20:09:37Z",
+      "date_enregistrement": "2026-01-21T20:09:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-19T00:30:08Z",
+        "date_fin": "2026-01-20T20:44:55Z",
+        "duree_traitement_sec": 159287,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-20T20:44:55Z",
+        "date_fin": "2026-01-21T20:09:37Z",
+        "duree_traitement_sec": 84282,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-21T20:09:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-22T14:20:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-95791"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.23,
+      "prix_unitaire_ht": 2870.89,
+      "montant_ligne_ht": 10247.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 13.41,
+      "prix_unitaire_ht": 1126.05,
+      "montant_ligne_ht": 3553.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 9.93,
+      "prix_unitaire_ht": 819.55,
+      "montant_ligne_ht": 1976.08,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 16.6,
+      "prix_unitaire_ht": 616.49,
+      "montant_ligne_ht": 1589.38,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-18T23:43:28Z",
+    "date_maj_technique": "2026-01-19T21:01:50Z",
+    "trace_id": "5e623ff2-b287-41a6-9695-0ab5d05e892e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2026-01-18T23:43:08Z",
+    "updated_at": "2026-01-26T03:17:08Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 421747,
+    "depassement_sla": false,
+    "score_confiance": 0.991,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "source": "API"
+}

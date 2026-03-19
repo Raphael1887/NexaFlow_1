@@ -1,0 +1,160 @@
+{
+  "_id": "a4f83b1584f948b687b3eb991d9c6467",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18298",
+    "fac_key": "FAC-2025-18298--3a4f25bd8601",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-01T23:04:08Z",
+    "Montant_TTC": 8205.64,
+    "Montant_HT": 7777.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "236723623"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "278510762"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-01T23:10:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 318
+      }
+    ],
+    "date_derniere_decision": "2025-11-01T23:10:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T00:36:15Z",
+      "date_enregistrement": "2025-11-04T00:36:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-01T23:24:08Z",
+        "date_fin": "2025-11-02T02:16:12Z",
+        "duree_traitement_sec": 10324,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T02:16:12Z",
+        "date_fin": "2025-11-02T15:20:41Z",
+        "duree_traitement_sec": 47069,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-02T15:20:41Z",
+        "date_fin": "2025-11-04T00:36:15Z",
+        "duree_traitement_sec": 119734,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T00:36:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-06T03:38:42Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.09,
+      "prix_unitaire_ht": 1924.28,
+      "montant_ligne_ht": 2583.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 16.72,
+      "prix_unitaire_ht": 885.25,
+      "montant_ligne_ht": 1914.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.41,
+      "prix_unitaire_ht": 743.67,
+      "montant_ligne_ht": 3279.32,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-01T23:04:15Z",
+    "date_maj_technique": "2025-11-06T09:53:20Z",
+    "trace_id": "626380d6-18c4-479b-b761-4c86602e2a89",
+    "correlation_id": "fec7485a-e16f-4313-8f78-7675eede8304"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-01T23:04:08Z",
+    "updated_at": "2025-11-02T23:53:08Z",
+    "events_count": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-04T09:04:08Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-04T11:04:08Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-18298"
+}

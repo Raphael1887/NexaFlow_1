@@ -1,0 +1,153 @@
+{
+  "_id": "7682b05161204128adcfc6fb1e70ab9c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00310",
+    "fac_key": "FAC-2025-00310--5d574af785a9",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-03T00:16:34Z",
+    "Montant_TTC": 4639.96,
+    "Montant_HT": 4639.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "333593797"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "002956162"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T01:02:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 745
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T01:02:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-06T11:26:46Z",
+      "date_enregistrement": "2025-07-06T11:26:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T01:19:34Z",
+        "date_fin": "2025-07-04T04:10:25Z",
+        "duree_traitement_sec": 96651,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-04T04:10:25Z",
+        "date_fin": "2025-07-05T02:41:54Z",
+        "duree_traitement_sec": 81089,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-05T02:41:54Z",
+        "date_fin": "2025-07-06T11:26:46Z",
+        "duree_traitement_sec": 117892,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-06T11:26:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-06T19:03:49Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.84,
+      "prix_unitaire_ht": 512.63,
+      "montant_ligne_ht": 2115.82,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.3,
+      "prix_unitaire_ht": 629.52,
+      "montant_ligne_ht": 1358.81,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 5.66,
+      "prix_unitaire_ht": 570.68,
+      "montant_ligne_ht": 600.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 3.25,
+      "prix_unitaire_ht": 258.98,
+      "montant_ligne_ht": 565.32,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1445420,
+    "depassement_sla": true,
+    "score_confiance": 0.829,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-04T18:16:34Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE"
+}

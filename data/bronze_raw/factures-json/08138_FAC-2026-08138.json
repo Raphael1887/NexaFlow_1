@@ -1,0 +1,168 @@
+{
+  "_id": "897c9ba372284352a560a0cc5f3675fc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-08138",
+    "fac_key": "FAC-2026-08138--c9f333fc2b55",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-26T12:13:26Z",
+    "Montant_TTC": 2293.24,
+    "Montant_HT": 2084.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "268832755"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "523801292"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-26T13:02:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 318
+      }
+    ],
+    "date_derniere_decision": "2026-02-26T13:02:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-03T13:00:56Z",
+      "date_enregistrement": "2026-03-03T13:00:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-26T13:31:26Z",
+        "date_fin": "2026-02-28T12:23:31Z",
+        "duree_traitement_sec": 168725,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-28T12:23:31Z",
+        "date_fin": "2026-03-01T18:58:59Z",
+        "duree_traitement_sec": 110128,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-01T18:58:59Z",
+        "date_fin": "2026-03-03T13:00:56Z",
+        "duree_traitement_sec": 151317,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-03T13:00:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-04T22:18:42Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.73,
+      "prix_unitaire_ht": 33.87,
+      "montant_ligne_ht": 64.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.8,
+      "prix_unitaire_ht": 620.34,
+      "montant_ligne_ht": 2019.83,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-26T12:13:36Z",
+    "date_maj_technique": "2026-03-10T05:27:16Z",
+    "trace_id": "05dba020-f1af-43f1-b668-27981899c6b1",
+    "correlation_id": "84f50b1e-73a7-413f-9b3a-9cccf464fbfd"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-02-26T12:13:26Z",
+    "updated_at": "2026-03-02T12:31:26Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-27T17:13:26Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-01T02:13:26Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-28T16:13:26Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-253",
+    "contrat_ref": "CTR-619335",
+    "commande_ref": "CMD-620771"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

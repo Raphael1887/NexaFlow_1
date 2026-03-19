@@ -1,0 +1,162 @@
+{
+  "_id": "e8646a7e352f4eccaa79c243fa0d7530",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08406",
+    "fac_key": "FAC-2025-08406--26ac2a3b17de",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-19T03:01:43Z",
+    "Montant_TTC": 26364.68,
+    "Montant_HT": 23967.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "785806838"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "242706495"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-19T03:36:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 19
+      }
+    ],
+    "date_derniere_decision": "2025-04-19T03:36:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-22T04:59:48Z",
+      "date_enregistrement": "2025-04-22T04:59:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-19T03:59:43Z",
+        "date_fin": "2025-04-20T22:22:18Z",
+        "duree_traitement_sec": 152555,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-20T22:22:18Z",
+        "date_fin": "2025-04-22T04:59:48Z",
+        "duree_traitement_sec": 110250,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-22T04:59:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-04-24T15:05:34Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-62070"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.78,
+      "prix_unitaire_ht": 635.02,
+      "montant_ligne_ht": 3114.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.3,
+      "prix_unitaire_ht": 1965.44,
+      "montant_ligne_ht": 6590.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.92,
+      "prix_unitaire_ht": 2853.01,
+      "montant_ligne_ht": 14262.86,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-19T03:01:56Z",
+    "date_maj_technique": "2025-04-23T18:55:53Z",
+    "trace_id": "086fb2a0-7995-4ed9-b59c-5a5da3c3ee31",
+    "correlation_id": "8a288457-c4e3-4503-88b4-0303ea38d923"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-04-19T03:01:43Z",
+    "updated_at": "2025-04-20T06:58:43Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-22T01:01:43Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-21T16:01:43Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-338",
+    "contrat_ref": "CTR-191239",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

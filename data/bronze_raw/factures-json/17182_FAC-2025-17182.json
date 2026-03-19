@@ -1,0 +1,145 @@
+{
+  "_id": "9a61ee6d7fa34bf8986a1efc764da5b5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17182",
+    "fac_key": "FAC-2025-17182--883e0228f41f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-06T22:51:06Z",
+    "Montant_TTC": 23163.38,
+    "Montant_HT": 19302.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "955124950"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "494580370"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-06T23:45:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 503
+      }
+    ],
+    "date_derniere_decision": "2025-05-06T23:45:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-09T09:58:24Z",
+      "date_enregistrement": "2025-05-09T09:58:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-06T23:52:06Z",
+        "date_fin": "2025-05-08T10:38:41Z",
+        "duree_traitement_sec": 125195,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-08T10:38:41Z",
+        "date_fin": "2025-05-09T09:58:24Z",
+        "duree_traitement_sec": 83983,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-09T09:58:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-10T16:18:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-75496"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.92,
+      "prix_unitaire_ht": 2667.24,
+      "montant_ligne_ht": 10067.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.58,
+      "prix_unitaire_ht": 3658.29,
+      "montant_ligne_ht": 9235.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-06T22:51:35Z",
+    "date_maj_technique": "2025-05-21T09:59:00Z",
+    "trace_id": "f7fd3a05-7f6e-4d40-9942-34b15f23ac2d",
+    "correlation_id": "ae5966a5-21d0-41a1-a097-b7284f710942"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-07T16:51:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-09T18:51:06Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-07T11:51:06Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

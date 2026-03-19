@@ -1,0 +1,111 @@
+{
+  "_id": "e07e7561821041e8990ab8d6ce92cf58",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09260",
+    "fac_key": "FAC-2025-09260--22f93718947e",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-21T11:47:36Z",
+    "Montant_TTC": 1684.12,
+    "Montant_HT": 1596.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "127241348"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "517723124"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-21T12:41:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 663
+      },
+      {
+        "date_retour": "2025-06-21T15:25:36Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 441
+      },
+      {
+        "date_retour": "2025-06-21T17:51:36Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 737
+      }
+    ],
+    "date_derniere_decision": "2025-06-21T17:51:36Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.38,
+      "prix_unitaire_ht": 411.35,
+      "montant_ligne_ht": 1077.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.72,
+      "prix_unitaire_ht": 225.03,
+      "montant_ligne_ht": 518.66,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-21T11:48:05Z",
+    "date_maj_technique": "2025-06-28T09:45:29Z",
+    "trace_id": "9e5b3a70-3956-4c37-9dd9-b5bcaff264e8",
+    "correlation_id": "6ef1f55e-aeee-4941-8d00-9118e807fd40"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-766",
+    "contrat_ref": "CTR-213161",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "a12e657e1ed34da7b744c26005ab1168",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07676",
+    "fac_key": "FAC-2025-07676--b5fac699cc08",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-04T08:13:53Z",
+    "Montant_TTC": 5044.81,
+    "Montant_HT": 4586.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "827900967"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "719004990"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-04T08:59:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 49
+      }
+    ],
+    "date_derniere_decision": "2025-06-04T08:59:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-06T19:22:38Z",
+      "date_enregistrement": "2025-06-06T19:22:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-04T09:15:53Z",
+        "date_fin": "2025-06-05T23:27:22Z",
+        "duree_traitement_sec": 137489,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-05T23:27:22Z",
+        "date_fin": "2025-06-06T02:14:54Z",
+        "duree_traitement_sec": 10052,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-06T02:14:54Z",
+        "date_fin": "2025-06-06T19:22:38Z",
+        "duree_traitement_sec": 61664,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-06T19:22:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-07T20:00:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.77,
+      "prix_unitaire_ht": 953.9,
+      "montant_ligne_ht": 4586.19,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-04T08:14:07Z",
+    "date_maj_technique": "2025-06-04T13:21:21Z",
+    "trace_id": "87f664b9-e1f9-4093-8630-194410a17696",
+    "correlation_id": "ac9bba38-da1c-4a29-84c8-e05de4f57a14"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-06-04T08:13:53Z",
+    "updated_at": "2025-06-10T13:07:53Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7827.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 224402,
+      "checksum": "47934877f6d24105be0e81b2d1c40b72"
+    },
+    {
+      "nom_fichier": "piece_2_2927.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 691226,
+      "checksum": "509e41afb06640438be6433a4ea8f4c1"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-06T23:13:53Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-05T05:13:53Z"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "d0de3e2205624e3ca0e146eb103ab92d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04682",
+    "fac_key": "FAC-2025-04682--ad0ea17e3503",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-26T14:33:47Z",
+    "Montant_TTC": 25720.39,
+    "Montant_HT": 23382.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "866761817"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "654819665"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-26T15:29:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 186
+      }
+    ],
+    "date_derniere_decision": "2025-07-26T15:29:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-29T05:31:23Z",
+      "date_enregistrement": "2025-07-29T05:31:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-26T15:34:47Z",
+        "date_fin": "2025-07-27T11:20:08Z",
+        "duree_traitement_sec": 71121,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-27T11:20:08Z",
+        "date_fin": "2025-07-29T05:31:23Z",
+        "duree_traitement_sec": 151875,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-29T05:31:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-30T17:06:40Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-34192"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.16,
+      "prix_unitaire_ht": 5610.22,
+      "montant_ligne_ht": 23382.17,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9331.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3763252,
+      "checksum": "8b0a5d844f3b4f7c9efbdf84e24e2bef"
+    },
+    {
+      "nom_fichier": "piece_2_5436.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2088749,
+      "checksum": "3b5e4d1457574c7d89631da2f4ab3812"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-28T17:33:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-29T05:33:47Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE"
+}

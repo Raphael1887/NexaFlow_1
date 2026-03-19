@@ -1,0 +1,116 @@
+{
+  "_id": "47f7e58d53da4a2ebd8c64ffe19c77ec",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05626",
+    "fac_key": "FAC-2025-05626--604b54d8f63c",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-19T00:21:41Z",
+    "Montant_TTC": 18675.54,
+    "Montant_HT": 16977.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "283093701"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T01:02:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 780
+      },
+      {
+        "date_retour": "2025-05-19T03:12:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 771
+      },
+      {
+        "date_retour": "2025-05-19T03:40:41Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 416
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T03:40:41Z"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-05-19T00:21:41Z",
+    "updated_at": "2025-05-21T01:14:41Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1154746,
+    "depassement_sla": false,
+    "score_confiance": 0.706,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-21T10:21:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-19T12:21:41Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-19T13:21:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-557",
+    "contrat_ref": "CTR-231414",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

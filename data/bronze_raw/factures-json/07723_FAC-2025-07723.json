@@ -1,0 +1,181 @@
+{
+  "_id": "d4bd804e3edb4f278637e784fff34bf9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07723",
+    "fac_key": "FAC-2025-07723--0f212bf5b354",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-27T06:39:54Z",
+    "Montant_TTC": 977.19,
+    "Montant_HT": 926.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "005381024"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "407388484"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-27T07:35:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 182
+      }
+    ],
+    "date_derniere_decision": "2025-05-27T07:35:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-31T22:16:01Z",
+      "date_enregistrement": "2025-05-31T22:16:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-27T07:49:54Z",
+        "date_fin": "2025-05-29T07:39:22Z",
+        "duree_traitement_sec": 172168,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-29T07:39:22Z",
+        "date_fin": "2025-05-30T08:51:21Z",
+        "duree_traitement_sec": 90719,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-30T08:51:21Z",
+        "date_fin": "2025-05-31T22:16:01Z",
+        "duree_traitement_sec": 134680,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-31T22:16:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-02T07:05:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.16,
+      "prix_unitaire_ht": 195.59,
+      "montant_ligne_ht": 501.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.96,
+      "prix_unitaire_ht": 14.87,
+      "montant_ligne_ht": 57.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.11,
+      "prix_unitaire_ht": 23.13,
+      "montant_ligne_ht": 99.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 35.67,
+      "montant_ligne_ht": 156.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 18.64,
+      "prix_unitaire_ht": 9.29,
+      "montant_ligne_ht": 38.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 11.76,
+      "prix_unitaire_ht": 27.07,
+      "montant_ligne_ht": 72.19,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2218749,
+    "depassement_sla": true,
+    "score_confiance": 0.645,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-29T17:39:54Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-27T15:39:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "_id": "c263176678cc4097a80308c65329cbb6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11601",
+    "fac_key": "FAC-2026-11601--6dfee3c3caa6",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-23T22:52:33Z",
+    "Montant_TTC": 14915.11,
+    "Montant_HT": 12429.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "128624133"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-23T23:18:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 571
+      }
+    ],
+    "date_derniere_decision": "2026-01-23T23:18:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-27T19:12:59Z",
+      "date_enregistrement": "2026-01-27T19:13:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-23T23:30:33Z",
+        "date_fin": "2026-01-25T00:12:53Z",
+        "duree_traitement_sec": 88940,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-25T00:12:53Z",
+        "date_fin": "2026-01-26T18:29:00Z",
+        "duree_traitement_sec": 152167,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-26T18:29:00Z",
+        "date_fin": "2026-01-27T19:12:59Z",
+        "duree_traitement_sec": 89039,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-27T19:12:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-30T13:41:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.64,
+      "prix_unitaire_ht": 2176.49,
+      "montant_ligne_ht": 7945.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.68,
+      "prix_unitaire_ht": 421.56,
+      "montant_ligne_ht": 1401.45,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.96,
+      "prix_unitaire_ht": 687.79,
+      "montant_ligne_ht": 3082.43,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-23T22:52:39Z",
+    "date_maj_technique": "2026-02-03T05:44:41Z",
+    "trace_id": "aeb98624-d9aa-4105-b97e-484af4d93187",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-23T22:52:33Z",
+    "updated_at": "2026-01-28T04:10:33Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2581203,
+    "depassement_sla": true,
+    "score_confiance": 0.908,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-24T15:52:33Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-25T09:52:33Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-25T11:52:33Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE"
+}

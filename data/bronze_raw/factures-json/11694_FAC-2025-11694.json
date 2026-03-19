@@ -1,0 +1,152 @@
+{
+  "_id": "298807402ad141ad8694fd1b02dbd42e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11694",
+    "fac_key": "FAC-2025-11694--9e7b9c2b21e5",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-19T16:02:35Z",
+    "Montant_TTC": 16184.91,
+    "Montant_HT": 14713.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "102528127"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "465305441"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-19T17:01:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 840
+      }
+    ],
+    "date_derniere_decision": "2025-12-19T17:01:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-19T22:36:17Z",
+      "date_enregistrement": "2025-12-19T22:36:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-19T17:20:35Z",
+        "date_fin": "2025-12-19T18:58:09Z",
+        "duree_traitement_sec": 5854,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T18:58:09Z",
+        "date_fin": "2025-12-19T22:36:17Z",
+        "duree_traitement_sec": 13088,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-19T22:36:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-22T08:41:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-03033"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 3747.22,
+      "montant_ligne_ht": 10266.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 1.96,
+      "prix_unitaire_ht": 452.74,
+      "montant_ligne_ht": 1870.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.55,
+      "prix_unitaire_ht": 271.62,
+      "montant_ligne_ht": 1351.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 14.5,
+      "prix_unitaire_ht": 453.44,
+      "montant_ligne_ht": 1224.48,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-19T16:02:43Z",
+    "date_maj_technique": "2026-01-01T04:32:14Z",
+    "trace_id": "e96a4be1-0448-461c-919c-7a7693ce9832",
+    "correlation_id": "fb17355b-25b5-48c3-b4bd-c09ee135ae2f"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9487.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1658107,
+      "checksum": "298466233dcd4481afd89928f90854e9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1292381,
+    "depassement_sla": true,
+    "score_confiance": 0.622,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "7f0a6863170f46689bf883809ba9e7d8",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-05393",
+    "fac_key": "FAC-2026-05393--c22ca914c36d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-19T07:25:42Z",
+    "Montant_TTC": 18111.49,
+    "Montant_HT": 16464.99
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "489640666"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "016737109"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-19T08:23:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 794
+      }
+    ],
+    "date_derniere_decision": "2026-02-19T08:23:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-21T20:25:11Z",
+      "date_enregistrement": "2026-02-21T20:25:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-19T08:42:42Z",
+        "date_fin": "2026-02-20T09:55:33Z",
+        "duree_traitement_sec": 90771,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-20T09:55:33Z",
+        "date_fin": "2026-02-21T20:25:11Z",
+        "duree_traitement_sec": 124178,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-21T20:25:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-23T21:25:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-08731"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.56,
+      "prix_unitaire_ht": 116.58,
+      "montant_ligne_ht": 450.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.32,
+      "prix_unitaire_ht": 931.48,
+      "montant_ligne_ht": 2057.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 17.6,
+      "prix_unitaire_ht": 2504.28,
+      "montant_ligne_ht": 6983.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 12.2,
+      "prix_unitaire_ht": 1232.2,
+      "montant_ligne_ht": 3170.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 12.6,
+      "prix_unitaire_ht": 1463.54,
+      "montant_ligne_ht": 3803.02,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-19T07:25:57Z",
+    "date_maj_technique": "2026-03-01T21:49:57Z",
+    "trace_id": "e99436ba-3f9b-48bd-8bcd-1356935cc80f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1109008,
+    "depassement_sla": true,
+    "score_confiance": 0.595,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-19T22:25:42Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-20T07:25:42Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-19T08:25:42Z"
+    }
+  ],
+  "fac_id": "FAC-2026-05393",
+  "fac_key": "FAC-2026-05393--c22ca914c36d",
+  "fac_type": "O2C",
+  "fac_emet": "SAT1",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": true,
+  "fac_sdate": "2026-02-19T07:25:42Z",
+  "montant_ttc": 18111.49,
+  "montant_ht": 16464.99,
+  "emetteur_nom": "Gamma Groupe",
+  "emetteur_siren": "489640666",
+  "recepteur_nom": "Atlas Retail",
+  "recepteur_siren": "016737109"
+}

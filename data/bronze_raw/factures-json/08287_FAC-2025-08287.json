@@ -1,0 +1,182 @@
+{
+  "_id": "cb04f4bf1d384c9e83f3864ea35989c2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08287",
+    "fac_key": "FAC-2025-08287--7843da3ffd91",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-19T03:24:39Z",
+    "Montant_TTC": 10510.37,
+    "Montant_HT": 8758.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "350264024"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "270998223"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-19T03:48:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 750
+      }
+    ],
+    "date_derniere_decision": "2025-11-19T03:48:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-22T20:31:43Z",
+      "date_enregistrement": "2025-11-22T20:31:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-19T03:59:39Z",
+        "date_fin": "2025-11-20T22:21:14Z",
+        "duree_traitement_sec": 152495,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-20T22:21:14Z",
+        "date_fin": "2025-11-21T07:11:33Z",
+        "duree_traitement_sec": 31819,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-21T07:11:33Z",
+        "date_fin": "2025-11-22T20:31:43Z",
+        "duree_traitement_sec": 134410,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-22T20:31:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-24T11:57:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 1585.44,
+      "montant_ligne_ht": 4335.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.86,
+      "prix_unitaire_ht": 538.29,
+      "montant_ligne_ht": 2447.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.84,
+      "prix_unitaire_ht": 112.16,
+      "montant_ligne_ht": 359.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 9.48,
+      "prix_unitaire_ht": 411.25,
+      "montant_ligne_ht": 1057.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 16.2,
+      "prix_unitaire_ht": 197.34,
+      "montant_ligne_ht": 558.0,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-11-19T03:24:39Z",
+    "updated_at": "2025-11-26T10:11:39Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 1543241,
+    "depassement_sla": true,
+    "score_confiance": 0.77,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-730",
+    "contrat_ref": "CTR-301537",
+    "commande_ref": "CMD-782847"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

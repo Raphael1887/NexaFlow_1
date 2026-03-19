@@ -1,0 +1,135 @@
+{
+  "_id": "5c9dd443a1d14cb98fda6ed4615822db",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-00865",
+    "fac_key": "FAC-2026-00865--9ceb7c40b344",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-05T04:16:24Z",
+    "Montant_TTC": 17125.4,
+    "Montant_HT": 17125.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "311402153"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "402761778"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-05T05:01:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 535
+      }
+    ],
+    "date_derniere_decision": "2026-02-05T05:01:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-07T01:13:36Z",
+      "date_enregistrement": "2026-02-07T01:13:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-05T05:10:24Z",
+        "date_fin": "2026-02-06T08:21:22Z",
+        "duree_traitement_sec": 97858,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-06T08:21:22Z",
+        "date_fin": "2026-02-06T19:00:01Z",
+        "duree_traitement_sec": 38319,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-06T19:00:01Z",
+        "date_fin": "2026-02-07T01:13:36Z",
+        "duree_traitement_sec": 22415,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-07T01:13:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-08T19:49:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-05T04:16:39Z",
+    "date_maj_technique": "2026-02-18T09:45:58Z",
+    "trace_id": "12a89a56-9127-4d5e-8cd7-eb98cf9468f0",
+    "correlation_id": "7b4aaf32-3e45-443a-a07a-ae41f3aa8dc8"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-05T04:16:24Z",
+    "updated_at": "2026-02-06T04:39:24Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1105349,
+    "depassement_sla": true,
+    "score_confiance": 0.991,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_id": "6fe9eed6c06f49c9b9a413b35ee5e82e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13380",
+    "fac_key": "FAC-2026-13380--6740d065780b",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-20T04:01:40Z",
+    "Montant_TTC": 17698.84,
+    "Montant_HT": 16776.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "807505091"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "929882154"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T04:46:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 827
+      }
+    ],
+    "date_derniere_decision": "2026-01-20T04:46:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-22T11:02:30Z",
+      "date_enregistrement": "2026-01-22T11:02:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-20T04:58:40Z",
+        "date_fin": "2026-01-20T05:47:31Z",
+        "duree_traitement_sec": 2931,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-20T05:47:31Z",
+        "date_fin": "2026-01-20T21:03:04Z",
+        "duree_traitement_sec": 54933,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-20T21:03:04Z",
+        "date_fin": "2026-01-22T11:02:30Z",
+        "duree_traitement_sec": 136766,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-22T11:02:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-24T10:13:07Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.87,
+      "prix_unitaire_ht": 355.52,
+      "montant_ligne_ht": 1096.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.99,
+      "prix_unitaire_ht": 310.32,
+      "montant_ligne_ht": 750.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.96,
+      "prix_unitaire_ht": 4159.7,
+      "montant_ligne_ht": 7389.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 4.58,
+      "prix_unitaire_ht": 3415.11,
+      "montant_ligne_ht": 7539.19,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-20T04:01:47Z",
+    "date_maj_technique": "2026-01-25T20:18:44Z",
+    "trace_id": "b7ea5e8b-4b0c-4634-a486-10bde3532e0a",
+    "correlation_id": "a7753d8b-ce45-4880-b21a-c6089959a3bd"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-01-20T04:01:40Z",
+    "updated_at": "2026-01-28T12:26:40Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE"
+}

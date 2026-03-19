@@ -1,0 +1,158 @@
+{
+  "_id": "a6bfff4a8aa64485afc3d6dcd9159594",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17226",
+    "fac_key": "FAC-2025-17226--e4f47650038f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-08T12:13:49Z",
+    "Montant_TTC": 17328.0,
+    "Montant_HT": 17328.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "251219961"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "197550594"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-08T12:20:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 724
+      }
+    ],
+    "date_derniere_decision": "2025-03-08T12:20:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-12T21:37:54Z",
+      "date_enregistrement": "2025-03-12T21:37:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-08T12:22:49Z",
+        "date_fin": "2025-03-10T09:03:37Z",
+        "duree_traitement_sec": 160848,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-10T09:03:37Z",
+        "date_fin": "2025-03-10T23:24:47Z",
+        "duree_traitement_sec": 51670,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-10T23:24:47Z",
+        "date_fin": "2025-03-12T21:37:54Z",
+        "duree_traitement_sec": 166387,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-12T21:37:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-14T01:02:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.62,
+      "prix_unitaire_ht": 2312.92,
+      "montant_ligne_ht": 8270.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 8.09,
+      "prix_unitaire_ht": 578.58,
+      "montant_ligne_ht": 1086.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.71,
+      "prix_unitaire_ht": 888.55,
+      "montant_ligne_ht": 2084.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.13,
+      "prix_unitaire_ht": 2253.4,
+      "montant_ligne_ht": 5885.96,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-03-08T12:13:49Z",
+    "updated_at": "2025-03-12T21:34:49Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 680349,
+    "depassement_sla": true,
+    "score_confiance": 0.921,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-10T17:13:49Z"
+    }
+  ],
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-17226"
+}

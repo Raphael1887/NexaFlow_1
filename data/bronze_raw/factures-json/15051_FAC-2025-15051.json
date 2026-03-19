@@ -1,0 +1,185 @@
+{
+  "_id": "5d69cd60dcc54245b94bd797bdf21982",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15051",
+    "fac_key": "FAC-2025-15051--b6061ce11433",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-28T07:39:25Z",
+    "Montant_TTC": 24969.72,
+    "Montant_HT": 23667.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "099619285"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "239721837"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-28T07:57:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 736
+      }
+    ],
+    "date_derniere_decision": "2025-12-28T07:57:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-31T03:05:23Z",
+      "date_enregistrement": "2025-12-31T03:05:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-28T08:06:25Z",
+        "date_fin": "2025-12-28T14:38:32Z",
+        "duree_traitement_sec": 23527,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T14:38:32Z",
+        "date_fin": "2025-12-29T03:25:26Z",
+        "duree_traitement_sec": 46014,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-29T03:25:26Z",
+        "date_fin": "2025-12-31T03:05:23Z",
+        "duree_traitement_sec": 171597,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-31T03:05:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T03:55:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.12,
+      "prix_unitaire_ht": 1222.49,
+      "montant_ligne_ht": 5430.99,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.09,
+      "prix_unitaire_ht": 3479.92,
+      "montant_ligne_ht": 11021.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.78,
+      "prix_unitaire_ht": 1004.19,
+      "montant_ligne_ht": 3684.98,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 12.42,
+      "prix_unitaire_ht": 762.83,
+      "montant_ligne_ht": 2165.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 12.07,
+      "prix_unitaire_ht": 262.13,
+      "montant_ligne_ht": 770.83,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 15.83,
+      "prix_unitaire_ht": 278.95,
+      "montant_ligne_ht": 594.7,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-28T07:39:25Z",
+    "updated_at": "2025-12-30T17:39:25Z",
+    "events_count": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-28T16:39:25Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-30T17:39:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

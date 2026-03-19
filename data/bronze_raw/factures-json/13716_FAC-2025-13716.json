@@ -1,0 +1,142 @@
+{
+  "_id": "6f25ef3502fb46bfa8329af6bdd5c90d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13716",
+    "fac_key": "FAC-2025-13716--6db21c2913e7",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-31T12:59:44Z",
+    "Montant_TTC": 24553.93,
+    "Montant_HT": 20461.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "518802179"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "440205884"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-31T13:48:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 513
+      }
+    ],
+    "date_derniere_decision": "2025-03-31T13:48:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-02T06:45:22Z",
+      "date_enregistrement": "2025-04-02T06:45:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-31T13:49:44Z",
+        "date_fin": "2025-04-01T15:24:28Z",
+        "duree_traitement_sec": 92084,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T15:24:28Z",
+        "date_fin": "2025-04-02T06:45:22Z",
+        "duree_traitement_sec": 55254,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-02T06:45:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-02T22:16:48Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.81,
+      "prix_unitaire_ht": 282.25,
+      "montant_ligne_ht": 893.16,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.86,
+      "prix_unitaire_ht": 1172.3,
+      "montant_ligne_ht": 4942.7,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.64,
+      "prix_unitaire_ht": 3807.48,
+      "montant_ligne_ht": 14625.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-31T12:59:44Z",
+    "updated_at": "2025-03-31T18:21:44Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 174490,
+    "depassement_sla": false,
+    "score_confiance": 0.807,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

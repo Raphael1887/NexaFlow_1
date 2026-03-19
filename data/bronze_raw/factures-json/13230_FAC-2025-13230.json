@@ -1,0 +1,162 @@
+{
+  "_id": "eadeec94eb9c49dc94502aa9660d83f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13230",
+    "fac_key": "FAC-2025-13230--551fba329fa4",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-11T03:55:03Z",
+    "Montant_TTC": 1134.08,
+    "Montant_HT": 945.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "583931445"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "110296671"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T04:37:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 504
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T04:37:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-14T21:15:26Z",
+      "date_enregistrement": "2025-07-14T21:15:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T04:51:03Z",
+        "date_fin": "2025-07-12T12:24:43Z",
+        "duree_traitement_sec": 113620,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-12T12:24:43Z",
+        "date_fin": "2025-07-13T09:25:09Z",
+        "duree_traitement_sec": 75626,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-13T09:25:09Z",
+        "date_fin": "2025-07-14T21:15:26Z",
+        "duree_traitement_sec": 129017,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-14T21:15:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T19:46:47Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.2,
+      "prix_unitaire_ht": 150.79,
+      "montant_ligne_ht": 518.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.47,
+      "prix_unitaire_ht": 49.05,
+      "montant_ligne_ht": 59.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.37,
+      "prix_unitaire_ht": 9.22,
+      "montant_ligne_ht": 13.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.82,
+      "prix_unitaire_ht": 343.69,
+      "montant_ligne_ht": 352.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-11T03:55:07Z",
+    "date_maj_technique": "2025-07-16T02:49:04Z",
+    "trace_id": "4bc0a556-1732-4c00-a497-7562658e1b1f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-11T03:55:03Z",
+    "updated_at": "2025-07-15T13:15:03Z",
+    "events_count": 13
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

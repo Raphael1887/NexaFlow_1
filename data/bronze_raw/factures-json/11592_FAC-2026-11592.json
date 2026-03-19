@@ -1,0 +1,142 @@
+{
+  "_id": "00ada256f4504f0f8aaa22f81ae3b47b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11592",
+    "fac_key": "FAC-2026-11592--5c8721ae563c",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-09T19:17:44Z",
+    "Montant_TTC": 18736.8,
+    "Montant_HT": 15614.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "243459732"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-09T19:57:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 325
+      }
+    ],
+    "date_derniere_decision": "2026-02-09T19:57:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-13T10:21:19Z",
+      "date_enregistrement": "2026-02-13T10:21:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-09T20:10:44Z",
+        "date_fin": "2026-02-10T14:07:42Z",
+        "duree_traitement_sec": 64618,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-10T14:07:42Z",
+        "date_fin": "2026-02-12T06:32:17Z",
+        "duree_traitement_sec": 145475,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-12T06:32:17Z",
+        "date_fin": "2026-02-13T10:21:19Z",
+        "duree_traitement_sec": 100142,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-13T10:21:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-14T12:46:50Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.36,
+      "prix_unitaire_ht": 13473.81,
+      "montant_ligne_ht": 15614.0,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-09T19:18:13Z",
+    "date_maj_technique": "2026-02-15T11:32:38Z",
+    "trace_id": "b3a8c11c-6e57-43fa-8c11-078618e21a3d",
+    "correlation_id": "ae3abb5d-ba5f-4450-accc-3138c991156f"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1418.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1596587,
+      "checksum": "629ea271b0a04b1d977f0be9f34a0e61"
+    },
+    {
+      "nom_fichier": "piece_2_9273.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 92588,
+      "checksum": "578a5ef7c8c949c59ab991f2884fb597"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1278325,
+    "depassement_sla": false,
+    "score_confiance": 0.86,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

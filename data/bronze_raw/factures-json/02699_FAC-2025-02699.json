@@ -1,0 +1,162 @@
+{
+  "_id": "92e15af676a0444d9f8df3157b5c0826",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02699",
+    "fac_key": "FAC-2025-02699--b95f56435a4e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-09T04:12:03Z",
+    "Montant_TTC": 7529.75,
+    "Montant_HT": 7529.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "026174027"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T04:25:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 635
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T04:25:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-12T06:00:17Z",
+      "date_enregistrement": "2025-10-12T06:00:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T04:43:03Z",
+        "date_fin": "2025-10-11T00:44:58Z",
+        "duree_traitement_sec": 158515,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T00:44:58Z",
+        "date_fin": "2025-10-11T22:36:11Z",
+        "duree_traitement_sec": 78673,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-11T22:36:11Z",
+        "date_fin": "2025-10-12T06:00:17Z",
+        "duree_traitement_sec": 26646,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-12T06:00:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-13T12:34:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.97,
+      "prix_unitaire_ht": 702.44,
+      "montant_ligne_ht": 1430.32,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.68,
+      "prix_unitaire_ht": 1442.14,
+      "montant_ligne_ht": 6099.43,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-09T04:12:23Z",
+    "date_maj_technique": "2025-10-26T09:10:02Z",
+    "trace_id": "88c876a4-cb4a-4431-b2fa-607f7394fc1e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-09T04:12:03Z",
+    "updated_at": "2025-10-17T04:21:03Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-11T08:12:03Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-11T06:12:03Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-246",
+    "contrat_ref": "CTR-761440",
+    "commande_ref": "CMD-142936"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "_id": "2612bae455654cbe8b4ae6480dd7772f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00809",
+    "fac_key": "FAC-2025-00809--2be03ef82b42",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-26T15:07:48Z",
+    "Montant_TTC": 4913.24,
+    "Montant_HT": 4657.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "733360107"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "053450358"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-26T15:14:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 448
+      }
+    ],
+    "date_derniere_decision": "2025-06-26T15:14:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-29T12:25:41Z",
+      "date_enregistrement": "2025-06-29T12:25:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-26T15:26:48Z",
+        "date_fin": "2025-06-27T13:59:20Z",
+        "duree_traitement_sec": 81152,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T13:59:20Z",
+        "date_fin": "2025-06-29T12:25:41Z",
+        "duree_traitement_sec": 167181,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-29T12:25:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-01T06:14:41Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.26,
+      "prix_unitaire_ht": 473.42,
+      "montant_ligne_ht": 2180.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 16.9,
+      "prix_unitaire_ht": 294.05,
+      "montant_ligne_ht": 533.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.56,
+      "prix_unitaire_ht": 113.61,
+      "montant_ligne_ht": 514.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.19,
+      "prix_unitaire_ht": 78.51,
+      "montant_ligne_ht": 134.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 2.87,
+      "prix_unitaire_ht": 371.06,
+      "montant_ligne_ht": 1293.75,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-06-26T15:07:48Z",
+    "updated_at": "2025-07-02T15:52:48Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2075474,
+    "depassement_sla": true,
+    "score_confiance": 0.964,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-570",
+    "contrat_ref": "CTR-832229",
+    "commande_ref": "CMD-469763"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

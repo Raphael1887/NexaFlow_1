@@ -1,0 +1,110 @@
+{
+  "_id": "d071d63bc7c34408bce835b57de590c7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14809",
+    "fac_key": "FAC-2025-14809--639533ef4de6",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-16T09:53:55Z",
+    "Montant_TTC": 1749.91,
+    "Montant_HT": 1590.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "645785318"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "890029932"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-16T10:38:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 14
+      },
+      {
+        "date_retour": "2025-10-16T12:05:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 690
+      }
+    ],
+    "date_derniere_decision": "2025-10-16T12:05:55Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.96,
+      "prix_unitaire_ht": 90.17,
+      "montant_ligne_ht": 248.07,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.89,
+      "prix_unitaire_ht": 45.92,
+      "montant_ligne_ht": 180.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 4.39,
+      "prix_unitaire_ht": 156.46,
+      "montant_ligne_ht": 412.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 12.48,
+      "prix_unitaire_ht": 740.13,
+      "montant_ligne_ht": 749.77,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-16T09:53:58Z",
+    "date_maj_technique": "2025-11-05T10:41:41Z",
+    "trace_id": "e1980bbf-898a-40dc-b18b-94a54ea38880",
+    "correlation_id": "919df732-1ce7-470a-b4cd-485e2f54704e"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-490",
+    "contrat_ref": "CTR-152438",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "_id": "712aab35330448e6818e81d72366358e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11528",
+    "fac_key": "FAC-2025-11528--664f65db2e9d",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-09T10:44:26Z",
+    "Montant_TTC": 9746.94,
+    "Montant_HT": 8860.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "882202963"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "508929610"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T11:21:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 354
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T11:21:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-13T20:41:23Z",
+      "date_enregistrement": "2025-10-13T20:41:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T11:46:26Z",
+        "date_fin": "2025-10-11T06:45:21Z",
+        "duree_traitement_sec": 154735,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T06:45:21Z",
+        "date_fin": "2025-10-12T20:08:34Z",
+        "duree_traitement_sec": 134593,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-12T20:08:34Z",
+        "date_fin": "2025-10-13T20:41:23Z",
+        "duree_traitement_sec": 88369,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-13T20:41:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-15T09:26:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.67,
+      "prix_unitaire_ht": 2471.95,
+      "montant_ligne_ht": 2808.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.83,
+      "prix_unitaire_ht": 1751.82,
+      "montant_ligne_ht": 2170.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.91,
+      "prix_unitaire_ht": 167.24,
+      "montant_ligne_ht": 633.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 18.29,
+      "prix_unitaire_ht": 2964.21,
+      "montant_ligne_ht": 3248.12,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-09T10:44:48Z",
+    "date_maj_technique": "2025-10-16T14:06:46Z",
+    "trace_id": "c243336d-dbfc-4e3a-927d-3df0f6173785",
+    "correlation_id": "cedee8f4-7b3c-456f-a0ca-b209c1e1872b"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-11T05:44:26Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-12T00:44:26Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-102",
+    "contrat_ref": "CTR-144339",
+    "commande_ref": "CMD-937816"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

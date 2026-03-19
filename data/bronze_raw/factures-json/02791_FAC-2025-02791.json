@@ -1,0 +1,188 @@
+{
+  "_id": "559e186f78f6409289e1900b6b8fd743",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-02791",
+    "fac_key": "FAC-2025-02791--9fdac9464c64",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-15T08:28:10Z",
+    "Montant_TTC": 2361.36,
+    "Montant_HT": 1967.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "613881636"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "970267569"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-15T09:18:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 798
+      },
+      {
+        "date_retour": "2025-04-15T12:15:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 542
+      }
+    ],
+    "date_derniere_decision": "2025-04-15T12:15:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-19T02:51:28Z",
+      "date_enregistrement": "2025-04-19T02:51:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-15T12:34:10Z",
+        "date_fin": "2025-04-17T03:38:41Z",
+        "duree_traitement_sec": 140671,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-17T03:38:41Z",
+        "date_fin": "2025-04-19T02:51:28Z",
+        "duree_traitement_sec": 169967,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-19T02:51:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-20T14:59:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 8.56,
+      "prix_unitaire_ht": 313.59,
+      "montant_ligne_ht": 1218.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.17,
+      "prix_unitaire_ht": 22.7,
+      "montant_ligne_ht": 68.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.82,
+      "prix_unitaire_ht": 56.05,
+      "montant_ligne_ht": 216.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.24,
+      "prix_unitaire_ht": 60.33,
+      "montant_ligne_ht": 285.07,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 15.43,
+      "prix_unitaire_ht": 24.13,
+      "montant_ligne_ht": 61.91,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 15.14,
+      "prix_unitaire_ht": 39.91,
+      "montant_ligne_ht": 117.8,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-15T08:28:34Z",
+    "date_maj_technique": "2025-04-29T00:33:40Z",
+    "trace_id": "df679775-ec2e-445d-bfbe-d7e0486a0bbb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 87992,
+    "depassement_sla": true,
+    "score_confiance": 0.781,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-16T20:28:10Z"
+    }
+  ],
+  "fac_id": "FAC-2025-02791",
+  "fac_key": "FAC-2025-02791--9fdac9464c64",
+  "fac_type": "O2C",
+  "fac_emet": "GED",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": true,
+  "fac_sdate": "2025-04-15T08:28:10Z",
+  "montant_ttc": 2361.36,
+  "montant_ht": 1967.8,
+  "emetteur_nom": "Delta Services",
+  "emetteur_siren": "613881636",
+  "recepteur_nom": "Nova Services",
+  "recepteur_siren": "970267569"
+}

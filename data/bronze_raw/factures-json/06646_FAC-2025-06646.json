@@ -1,0 +1,161 @@
+{
+  "_id": "f074ae769185471f8afbae887aff5ae0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06646",
+    "fac_key": "FAC-2025-06646--67921aeddef2",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-20T08:38:14Z",
+    "Montant_TTC": 24159.7,
+    "Montant_HT": 21963.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "437297011"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "190565782"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-20T09:04:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 464
+      }
+    ],
+    "date_derniere_decision": "2025-04-20T09:04:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-24T12:12:20Z",
+      "date_enregistrement": "2025-04-24T12:12:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-20T09:32:14Z",
+        "date_fin": "2025-04-22T05:14:10Z",
+        "duree_traitement_sec": 157316,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-22T05:14:10Z",
+        "date_fin": "2025-04-24T00:16:52Z",
+        "duree_traitement_sec": 154962,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-24T00:16:52Z",
+        "date_fin": "2025-04-24T12:12:20Z",
+        "duree_traitement_sec": 42928,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-24T12:12:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-26T01:03:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 1914.14,
+      "montant_ligne_ht": 5519.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.84,
+      "prix_unitaire_ht": 5516.73,
+      "montant_ligne_ht": 6622.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.59,
+      "prix_unitaire_ht": 1359.49,
+      "montant_ligne_ht": 4950.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 3.22,
+      "prix_unitaire_ht": 648.58,
+      "montant_ligne_ht": 1850.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 6.9,
+      "prix_unitaire_ht": 759.9,
+      "montant_ligne_ht": 3020.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-20T08:38:14Z",
+    "updated_at": "2025-04-21T12:26:14Z",
+    "events_count": 9
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-935",
+    "contrat_ref": "CTR-540322",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

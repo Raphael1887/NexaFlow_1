@@ -1,0 +1,141 @@
+{
+  "_id": "7451d22b02e44ba08d6397d8a1ef8679",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07950",
+    "fac_key": "FAC-2025-07950--67e726abe7d7",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-25T20:38:09Z",
+    "Montant_TTC": 1334.42,
+    "Montant_HT": 1264.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "034899037"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "775245348"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-25T21:06:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 834
+      }
+    ],
+    "date_derniere_decision": "2025-07-25T21:06:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-28T18:25:08Z",
+      "date_enregistrement": "2025-07-28T18:25:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-25T21:23:09Z",
+        "date_fin": "2025-07-27T20:58:59Z",
+        "duree_traitement_sec": 171350,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-27T20:58:59Z",
+        "date_fin": "2025-07-28T13:47:29Z",
+        "duree_traitement_sec": 60510,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-28T13:47:29Z",
+        "date_fin": "2025-07-28T18:25:08Z",
+        "duree_traitement_sec": 16659,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-28T18:25:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-30T18:41:32Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 109.41,
+      "montant_ligne_ht": 311.24,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 14.91,
+      "prix_unitaire_ht": 24.94,
+      "montant_ligne_ht": 80.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.72,
+      "prix_unitaire_ht": 529.78,
+      "montant_ligne_ht": 872.82,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-07-25T20:38:09Z",
+    "updated_at": "2025-08-01T05:32:09Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1245916,
+    "depassement_sla": false,
+    "score_confiance": 0.599,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "source": "EMAIL"
+}

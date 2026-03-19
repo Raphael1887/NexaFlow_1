@@ -1,0 +1,153 @@
+{
+  "_id": "7888a930d9ea4950a4cfaf1f48d406ca",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08679",
+    "fac_key": "FAC-2025-08679--36fc5e9e6cc3",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-12T21:57:48Z",
+    "Montant_TTC": 10066.4,
+    "Montant_HT": 9151.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "926605645"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "215698562"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-12T22:37:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 900
+      }
+    ],
+    "date_derniere_decision": "2025-10-12T22:37:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-16T22:26:34Z",
+      "date_enregistrement": "2025-10-16T22:26:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-12T22:46:48Z",
+        "date_fin": "2025-10-14T16:42:17Z",
+        "duree_traitement_sec": 150929,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-14T16:42:17Z",
+        "date_fin": "2025-10-16T05:53:10Z",
+        "duree_traitement_sec": 133853,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T05:53:10Z",
+        "date_fin": "2025-10-16T22:26:34Z",
+        "duree_traitement_sec": 59604,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-16T22:26:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-18T15:21:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.45,
+      "prix_unitaire_ht": 2586.95,
+      "montant_ligne_ht": 9151.27,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2472445,
+    "depassement_sla": true,
+    "score_confiance": 0.879,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-15T07:57:48Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-15T05:57:48Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-15T16:57:48Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-854",
+    "contrat_ref": "CTR-402310",
+    "commande_ref": "CMD-860420"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

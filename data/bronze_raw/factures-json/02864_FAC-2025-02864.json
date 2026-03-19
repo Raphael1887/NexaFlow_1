@@ -1,0 +1,183 @@
+{
+  "_id": "05a8b2d23ba640dfbcb9028cd21a4b39",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02864",
+    "fac_key": "FAC-2025-02864--c73312ccd4a8",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-14T12:09:33Z",
+    "Montant_TTC": 28920.43,
+    "Montant_HT": 24100.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "471801829"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "735980680"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T12:36:33Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 374
+      },
+      {
+        "date_retour": "2025-10-14T13:44:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 433
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T13:44:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-15T19:17:33Z",
+      "date_enregistrement": "2025-10-15T19:17:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T13:55:33Z",
+        "date_fin": "2025-10-14T23:14:42Z",
+        "duree_traitement_sec": 33549,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-14T23:14:42Z",
+        "date_fin": "2025-10-15T17:35:58Z",
+        "duree_traitement_sec": 66076,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-15T17:35:58Z",
+        "date_fin": "2025-10-15T19:17:33Z",
+        "duree_traitement_sec": 6095,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-15T19:17:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-17T20:29:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 9888.69,
+      "montant_ligne_ht": 14507.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.67,
+      "prix_unitaire_ht": 1114.9,
+      "montant_ligne_ht": 2467.42,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.63,
+      "prix_unitaire_ht": 1649.51,
+      "montant_ligne_ht": 2323.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.37,
+      "prix_unitaire_ht": 746.67,
+      "montant_ligne_ht": 2834.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 3.56,
+      "prix_unitaire_ht": 593.74,
+      "montant_ligne_ht": 1968.42,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-10-14T12:09:33Z",
+    "updated_at": "2025-10-15T19:23:33Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1637055,
+    "depassement_sla": true,
+    "score_confiance": 0.96,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-16T02:09:33Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-15T06:09:33Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-14T19:09:33Z"
+    }
+  ]
+}

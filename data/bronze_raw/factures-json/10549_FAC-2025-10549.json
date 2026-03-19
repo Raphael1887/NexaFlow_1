@@ -1,0 +1,142 @@
+{
+  "_id": "70eaf1fb31d64248928b7a3d8135a385",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10549",
+    "fac_key": "FAC-2025-10549--680275f1bec9",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-11T18:00:57Z",
+    "Montant_TTC": 6097.02,
+    "Montant_HT": 5080.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "425656913"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "941950157"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-11T18:43:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 651
+      }
+    ],
+    "date_derniere_decision": "2025-06-11T18:43:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-14T00:38:07Z",
+      "date_enregistrement": "2025-06-14T00:38:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-11T19:02:57Z",
+        "date_fin": "2025-06-13T03:00:45Z",
+        "duree_traitement_sec": 115068,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-13T03:00:45Z",
+        "date_fin": "2025-06-14T00:38:07Z",
+        "duree_traitement_sec": 77842,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-14T00:38:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-14T17:15:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-46737"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.55,
+      "prix_unitaire_ht": 743.79,
+      "montant_ligne_ht": 1784.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.66,
+      "prix_unitaire_ht": 861.21,
+      "montant_ligne_ht": 3296.01,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-11T18:01:14Z",
+    "date_maj_technique": "2025-06-12T11:55:03Z",
+    "trace_id": "925a55d9-39b3-4c09-8ee2-65a820b903db",
+    "correlation_id": "9dbfc8c6-6fe6-4731-9aa7-6e8e4c7cf6ae"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-06-11T18:00:57Z",
+    "updated_at": "2025-06-12T22:39:57Z",
+    "events_count": 15
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

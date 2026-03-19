@@ -1,0 +1,172 @@
+{
+  "_id": "e33913cece5d4878bc1cda115e671086",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19432",
+    "fac_key": "FAC-2025-19432--d8a024e00348",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-29T05:03:09Z",
+    "Montant_TTC": 10619.59,
+    "Montant_HT": 10065.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "613911163"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "895347499"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-29T05:56:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 298
+      },
+      {
+        "date_retour": "2025-06-29T07:46:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 147
+      }
+    ],
+    "date_derniere_decision": "2025-06-29T07:46:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-01T10:45:32Z",
+      "date_enregistrement": "2025-07-01T10:45:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-29T08:10:09Z",
+        "date_fin": "2025-06-30T20:08:27Z",
+        "duree_traitement_sec": 129498,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T20:08:27Z",
+        "date_fin": "2025-07-01T10:45:32Z",
+        "duree_traitement_sec": 52625,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-01T10:45:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-01T22:00:38Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-87538"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.86,
+      "prix_unitaire_ht": 2122.42,
+      "montant_ligne_ht": 6966.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.48,
+      "prix_unitaire_ht": 475.84,
+      "montant_ligne_ht": 695.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.95,
+      "prix_unitaire_ht": 108.45,
+      "montant_ligne_ht": 443.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.82,
+      "prix_unitaire_ht": 768.88,
+      "montant_ligne_ht": 1961.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-29T05:03:30Z",
+    "date_maj_technique": "2025-07-10T12:15:08Z",
+    "trace_id": "97cf58e5-8b41-4d3a-9f31-7dcdc91bfe97",
+    "correlation_id": "11290df7-734f-4a21-822f-4096a21f6836"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-29T05:03:09Z",
+    "updated_at": "2025-07-06T08:23:09Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6174.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2211202,
+      "checksum": "2b5be20447d849acaed59bc843f6bdb0"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1702899,
+    "depassement_sla": false,
+    "score_confiance": 0.592,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-01T22:03:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-29T23:03:09Z"
+    }
+  ]
+}

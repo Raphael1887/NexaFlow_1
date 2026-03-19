@@ -1,0 +1,129 @@
+{
+  "_id": "2e16b22d67334b53974790a6ebb83d80",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06870",
+    "fac_key": "FAC-2025-06870--7aec8f2b3ecd",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-22T21:27:00Z",
+    "Montant_TTC": 22152.52,
+    "Montant_HT": 20138.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "866020809"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-22T21:56:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 368
+      }
+    ],
+    "date_derniere_decision": "2025-05-22T21:56:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-27T05:35:05Z",
+      "date_enregistrement": "2025-05-27T05:35:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-22T22:22:00Z",
+        "date_fin": "2025-05-24T09:55:37Z",
+        "duree_traitement_sec": 128017,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-24T09:55:37Z",
+        "date_fin": "2025-05-25T07:10:28Z",
+        "duree_traitement_sec": 76491,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-25T07:10:28Z",
+        "date_fin": "2025-05-27T05:35:05Z",
+        "duree_traitement_sec": 167077,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-27T05:35:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-28T06:50:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.99,
+      "prix_unitaire_ht": 6520.77,
+      "montant_ligne_ht": 20138.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2486829,
+    "depassement_sla": true,
+    "score_confiance": 0.745,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-575",
+    "contrat_ref": "CTR-994350",
+    "commande_ref": "CMD-300529"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

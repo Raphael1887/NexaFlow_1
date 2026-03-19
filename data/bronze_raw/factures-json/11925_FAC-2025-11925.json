@@ -1,0 +1,102 @@
+{
+  "_id": "1d9c11d650d14ad9a1870d77b1b8f309",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11925",
+    "fac_key": "FAC-2025-11925--dd17700a17de",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-05T14:23:14Z",
+    "Montant_TTC": 729.42,
+    "Montant_HT": 691.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "278207530"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-05T15:02:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 628
+      },
+      {
+        "date_retour": "2025-09-05T16:12:14Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 38
+      },
+      {
+        "date_retour": "2025-09-05T17:53:14Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 203
+      }
+    ],
+    "date_derniere_decision": "2025-09-05T17:53:14Z"
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-05T14:23:31Z",
+    "date_maj_technique": "2025-09-07T23:36:03Z",
+    "trace_id": "dff4f5fd-e335-42c3-990b-3b328d2eac3e",
+    "correlation_id": "5e569d20-b95d-42ba-b54d-5abff819dfbc"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1197367,
+    "depassement_sla": true,
+    "score_confiance": 0.872,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-06T16:23:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-06T04:23:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

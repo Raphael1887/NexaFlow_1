@@ -1,0 +1,134 @@
+{
+  "_id": "75da553e7a754d2c96d0e76b67dedcc0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08000",
+    "fac_key": "FAC-2025-08000--e85a7b08d38f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-15T08:09:47Z",
+    "Montant_TTC": 13556.3,
+    "Montant_HT": 11296.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "255595537"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "468693470"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-15T08:55:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 798
+      },
+      {
+        "date_retour": "2025-09-15T10:30:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 521
+      }
+    ],
+    "date_derniere_decision": "2025-09-15T10:30:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-17T17:48:53Z",
+      "date_enregistrement": "2025-09-17T17:48:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-15T10:50:47Z",
+        "date_fin": "2025-09-17T07:01:06Z",
+        "duree_traitement_sec": 159019,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-17T07:01:06Z",
+        "date_fin": "2025-09-17T17:48:53Z",
+        "duree_traitement_sec": 38867,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-17T17:48:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-19T23:34:42Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.42,
+      "prix_unitaire_ht": 2911.22,
+      "montant_ligne_ht": 11296.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-15T08:09:59Z",
+    "date_maj_technique": "2025-09-19T09:01:39Z",
+    "trace_id": "b53d6012-788a-4c99-9d0a-114d4e10963a",
+    "correlation_id": "a9586373-0e91-4518-8810-943fc913712e"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-15T08:09:47Z",
+    "updated_at": "2025-09-22T10:43:47Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1656991,
+    "depassement_sla": false,
+    "score_confiance": 0.812,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

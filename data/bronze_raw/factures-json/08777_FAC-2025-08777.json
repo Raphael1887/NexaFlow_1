@@ -1,0 +1,164 @@
+{
+  "_id": "70a9d26bdfbf40848d4e847d29042e18",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08777",
+    "fac_key": "FAC-2025-08777--6da8b89452d3",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-16T04:34:24Z",
+    "Montant_TTC": 14566.42,
+    "Montant_HT": 13242.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "485692530"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-16T05:04:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 227
+      }
+    ],
+    "date_derniere_decision": "2025-02-16T05:04:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-18T15:40:24Z",
+      "date_enregistrement": "2025-02-18T15:40:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-16T05:07:24Z",
+        "date_fin": "2025-02-17T20:59:35Z",
+        "duree_traitement_sec": 143531,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-17T20:59:35Z",
+        "date_fin": "2025-02-18T15:40:24Z",
+        "duree_traitement_sec": 67249,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-18T15:40:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-20T07:51:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.47,
+      "prix_unitaire_ht": 2488.21,
+      "montant_ligne_ht": 5216.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.92,
+      "prix_unitaire_ht": 1217.26,
+      "montant_ligne_ht": 5434.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.94,
+      "prix_unitaire_ht": 601.24,
+      "montant_ligne_ht": 2591.51,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-02-16T04:34:24Z",
+    "updated_at": "2025-02-26T05:18:24Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2385.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 545518,
+      "checksum": "5a7bf540205c483cbd807e6166ac07d5"
+    },
+    {
+      "nom_fichier": "piece_2_4497.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2164562,
+      "checksum": "c290ce5c6b9c4ff1a42825935dc1ca7a"
+    },
+    {
+      "nom_fichier": "piece_3_4994.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1877901,
+      "checksum": "5d1426ce6ef345c792b9c27a5d721d88"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2402445,
+    "depassement_sla": true,
+    "score_confiance": 0.551,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-230",
+    "contrat_ref": "CTR-684828",
+    "commande_ref": "CMD-698578"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

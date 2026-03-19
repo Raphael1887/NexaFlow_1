@@ -1,0 +1,148 @@
+{
+  "_id": "dea80c0282e14cafb826d4880dead5d1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10005",
+    "fac_key": "FAC-2026-10005--34f2258fd7e0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-04T22:54:32Z",
+    "Montant_TTC": 29692.27,
+    "Montant_HT": 24743.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "213581115"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "702987202"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T23:39:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 107
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T23:39:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-08T13:23:00Z",
+      "date_enregistrement": "2026-01-08T13:23:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-04T23:52:32Z",
+        "date_fin": "2026-01-06T15:04:15Z",
+        "duree_traitement_sec": 141103,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-06T15:04:15Z",
+        "date_fin": "2026-01-08T13:23:00Z",
+        "duree_traitement_sec": 166725,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-08T13:23:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-10T10:32:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.3,
+      "prix_unitaire_ht": 3916.79,
+      "montant_ligne_ht": 4933.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.68,
+      "prix_unitaire_ht": 4816.04,
+      "montant_ligne_ht": 19810.17,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2026-01-04T22:54:32Z",
+    "updated_at": "2026-01-05T02:38:32Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4397.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 197864,
+      "checksum": "f517f5e272934fc2a1a6279d9b24e227"
+    },
+    {
+      "nom_fichier": "piece_2_4420.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3775801,
+      "checksum": "cc46e285bd5f4198b16fcd5201215345"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 258131,
+    "depassement_sla": true,
+    "score_confiance": 0.679,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

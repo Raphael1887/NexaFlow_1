@@ -1,0 +1,141 @@
+{
+  "_id": "4983f3b35b2b455bbe6ec09cf67cd100",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18688",
+    "fac_key": "FAC-2025-18688--7775650736f6",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-13T10:03:15Z",
+    "Montant_TTC": 15133.63,
+    "Montant_HT": 12611.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "472856847"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "507980846"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-13T10:21:15Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 220
+      },
+      {
+        "date_retour": "2025-10-13T10:45:15Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 521
+      },
+      {
+        "date_retour": "2025-10-13T13:19:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 489
+      }
+    ],
+    "date_derniere_decision": "2025-10-13T13:19:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-14T15:18:29Z",
+      "date_enregistrement": "2025-10-14T15:18:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-13T13:24:15Z",
+        "date_fin": "2025-10-14T12:05:00Z",
+        "duree_traitement_sec": 81645,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-14T12:05:00Z",
+        "date_fin": "2025-10-14T13:28:44Z",
+        "duree_traitement_sec": 5024,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-14T13:28:44Z",
+        "date_fin": "2025-10-14T15:18:29Z",
+        "duree_traitement_sec": 6585,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-14T15:18:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-15T14:20:02Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-13T10:03:39Z",
+    "date_maj_technique": "2025-10-25T17:48:37Z",
+    "trace_id": "d1966803-7e01-4f1e-b526-defef7218dc9",
+    "correlation_id": "13531d19-8e44-4e54-92c3-490ea5225c7c"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-10-13T10:03:15Z",
+    "updated_at": "2025-10-18T11:34:15Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1223974,
+    "depassement_sla": true,
+    "score_confiance": 0.946,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-18688"
+}

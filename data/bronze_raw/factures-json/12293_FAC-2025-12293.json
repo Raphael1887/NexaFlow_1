@@ -1,0 +1,152 @@
+{
+  "_id": "c8ff8bcdc7224d5d9cc8cd294df65cbd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12293",
+    "fac_key": "FAC-2025-12293--fd3828fd6999",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-16T17:04:37Z",
+    "Montant_TTC": 17077.23,
+    "Montant_HT": 15524.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "026925793"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "357802703"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-16T17:36:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 730
+      },
+      {
+        "date_retour": "2025-01-16T17:55:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 603
+      },
+      {
+        "date_retour": "2025-01-16T18:00:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 157
+      }
+    ],
+    "date_derniere_decision": "2025-01-16T18:00:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-19T21:52:25Z",
+      "date_enregistrement": "2025-01-19T21:52:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-16T18:18:37Z",
+        "date_fin": "2025-01-18T13:59:17Z",
+        "duree_traitement_sec": 157240,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T13:59:17Z",
+        "date_fin": "2025-01-19T21:52:25Z",
+        "duree_traitement_sec": 114788,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-19T21:52:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-21T16:23:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.77,
+      "prix_unitaire_ht": 1300.68,
+      "montant_ligne_ht": 2393.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.69,
+      "prix_unitaire_ht": 3928.03,
+      "montant_ligne_ht": 13130.9,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-16T17:04:59Z",
+    "date_maj_technique": "2025-01-23T08:13:22Z",
+    "trace_id": "ce3db3e9-9e0b-4675-81f3-f96c92039f9e",
+    "correlation_id": "12307aee-8fb8-40a0-afb8-b971757602a8"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-16T17:04:37Z",
+    "updated_at": "2025-01-17T22:00:37Z",
+    "events_count": 12
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

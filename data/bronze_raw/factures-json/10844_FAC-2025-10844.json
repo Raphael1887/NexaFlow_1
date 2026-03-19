@@ -1,0 +1,138 @@
+{
+  "_id": "ed2ed1af6cfb44baaaef416ef52d2b88",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10844",
+    "fac_key": "FAC-2025-10844--5d7ae5f8ee28",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-15T17:25:35Z",
+    "Montant_TTC": 15284.0,
+    "Montant_HT": 14487.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "975489204"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "285345882"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-15T17:52:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 802
+      },
+      {
+        "date_retour": "2025-01-15T20:11:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 865
+      }
+    ],
+    "date_derniere_decision": "2025-01-15T20:11:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T16:14:03Z",
+      "date_enregistrement": "2025-01-18T16:14:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-15T20:26:35Z",
+        "date_fin": "2025-01-17T07:03:26Z",
+        "duree_traitement_sec": 124611,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-17T07:03:26Z",
+        "date_fin": "2025-01-17T16:13:44Z",
+        "duree_traitement_sec": 33018,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-17T16:13:44Z",
+        "date_fin": "2025-01-18T16:14:03Z",
+        "duree_traitement_sec": 86419,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T16:14:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-21T06:16:13Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.24,
+      "prix_unitaire_ht": 3714.73,
+      "montant_ligne_ht": 14487.2,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-01-15T17:25:35Z",
+    "updated_at": "2025-01-19T17:56:35Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-18T00:25:35Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-17T06:25:35Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-17T15:25:35Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-10844"
+}

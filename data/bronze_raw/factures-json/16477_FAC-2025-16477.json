@@ -1,0 +1,142 @@
+{
+  "_id": "485b84b30b7e4f6387187c3f5e135e31",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16477",
+    "fac_key": "FAC-2025-16477--60e7ee262e8c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-03T19:13:16Z",
+    "Montant_TTC": 5076.59,
+    "Montant_HT": 4615.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "508380574"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "751452194"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T20:07:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 802
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T20:07:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-06T08:02:38Z",
+      "date_enregistrement": "2025-09-06T08:02:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-03T20:30:16Z",
+        "date_fin": "2025-09-04T20:28:45Z",
+        "duree_traitement_sec": 86309,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-04T20:28:45Z",
+        "date_fin": "2025-09-06T08:02:38Z",
+        "duree_traitement_sec": 128033,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-06T08:02:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-06T22:58:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.52,
+      "prix_unitaire_ht": 330.12,
+      "montant_ligne_ht": 910.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 18.98,
+      "prix_unitaire_ht": 207.16,
+      "montant_ligne_ht": 353.78,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 2730.41,
+      "montant_ligne_ht": 3350.91,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-03T19:13:36Z",
+    "date_maj_technique": "2025-09-04T02:57:25Z",
+    "trace_id": "9809d66c-714e-4632-ab1a-4c37990dc70f",
+    "correlation_id": "62d6361d-06bf-4e2d-b3b5-e1c105d4c443"
+  },
+  "kpi": {
+    "delai_total_sec": 29075,
+    "depassement_sla": true,
+    "score_confiance": 0.997,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-03T23:13:16Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-04T01:13:16Z"
+    }
+  ]
+}

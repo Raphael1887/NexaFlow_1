@@ -1,0 +1,152 @@
+{
+  "_id": "fb3252d2785548f09f0938b74b8bf26d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07001",
+    "fac_key": "FAC-2025-07001--594581a9a3a9",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-02T07:20:16Z",
+    "Montant_TTC": 4814.95,
+    "Montant_HT": 4563.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "610767190"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "576399231"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T07:48:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 742
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T07:48:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-07T06:36:52Z",
+      "date_enregistrement": "2025-03-07T06:36:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-02T07:52:16Z",
+        "date_fin": "2025-03-04T02:55:01Z",
+        "duree_traitement_sec": 154965,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-04T02:55:01Z",
+        "date_fin": "2025-03-05T19:49:22Z",
+        "duree_traitement_sec": 147261,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-05T19:49:22Z",
+        "date_fin": "2025-03-07T06:36:52Z",
+        "duree_traitement_sec": 125250,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-07T06:36:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-08T20:11:36Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.56,
+      "prix_unitaire_ht": 658.13,
+      "montant_ligne_ht": 2575.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.14,
+      "prix_unitaire_ht": 11.78,
+      "montant_ligne_ht": 44.25,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 586.32,
+      "montant_ligne_ht": 1944.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-02T07:20:16Z",
+    "date_maj_technique": "2025-03-10T21:09:29Z",
+    "trace_id": "107842d1-4654-4aeb-bd50-3438da7c713e",
+    "correlation_id": "0d262090-5660-4f96-b169-0c7612e370c3"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 642737,
+    "depassement_sla": false,
+    "score_confiance": 0.771,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-03T15:20:16Z"
+    }
+  ]
+}

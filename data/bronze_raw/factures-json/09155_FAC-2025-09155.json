@@ -1,0 +1,158 @@
+{
+  "_id": "15f54f40287543f6956a5378479e1d90",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09155",
+    "fac_key": "FAC-2025-09155--9dd55310ec8e",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-06T04:15:21Z",
+    "Montant_TTC": 18030.67,
+    "Montant_HT": 17090.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "618087902"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "678097756"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-06T04:21:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 236
+      }
+    ],
+    "date_derniere_decision": "2025-07-06T04:21:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-08T11:07:24Z",
+      "date_enregistrement": "2025-07-08T11:07:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-06T04:50:21Z",
+        "date_fin": "2025-07-06T17:58:34Z",
+        "duree_traitement_sec": 47293,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-06T17:58:34Z",
+        "date_fin": "2025-07-07T23:38:11Z",
+        "duree_traitement_sec": 106777,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-07T23:38:11Z",
+        "date_fin": "2025-07-08T11:07:24Z",
+        "duree_traitement_sec": 41353,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-08T11:07:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-10T19:10:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.63,
+      "prix_unitaire_ht": 4068.57,
+      "montant_ligne_ht": 4345.05,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.91,
+      "prix_unitaire_ht": 3894.93,
+      "montant_ligne_ht": 12745.63,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-06T04:15:33Z",
+    "date_maj_technique": "2025-07-26T10:44:23Z",
+    "trace_id": "c3384fce-0ac0-4534-9ed0-92f469ed2c2f",
+    "correlation_id": "716c8e6f-52de-4a81-936c-e072e41d9373"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-06T04:15:21Z",
+    "updated_at": "2025-07-07T13:02:21Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8068.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3553640,
+      "checksum": "425d5202fd1943f0b25c8db6cb65338e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 670574,
+    "depassement_sla": false,
+    "score_confiance": 0.853,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-06T19:15:21Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-08T08:15:21Z"
+    }
+  ],
+  "source": "EMAIL"
+}

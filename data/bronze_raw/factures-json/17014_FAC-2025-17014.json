@@ -1,0 +1,78 @@
+{
+  "_id": "2ce3fbea05c2467e8c32e87bc5bae48d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17014",
+    "fac_key": "FAC-2025-17014--4be97169a7df",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-06T03:38:00Z",
+    "Montant_TTC": 12292.81,
+    "Montant_HT": 11651.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "858201874"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "589108334"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-06T04:33:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 146
+      },
+      {
+        "date_retour": "2025-06-06T05:43:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 59
+      },
+      {
+        "date_retour": "2025-06-06T07:53:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 112
+      }
+    ],
+    "date_derniere_decision": "2025-06-06T07:53:00Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.2,
+      "prix_unitaire_ht": 8690.23,
+      "montant_ligne_ht": 11651.95,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-07T04:38:00Z"
+    }
+  ]
+}

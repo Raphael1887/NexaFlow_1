@@ -1,0 +1,169 @@
+{
+  "_id": "60560739f30943fea70c7e3989c7a55d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18798",
+    "fac_key": "FAC-2026-18798--e16791301373",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-07T22:39:01Z",
+    "Montant_TTC": 8125.18,
+    "Montant_HT": 6770.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "223274022"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "884638684"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T22:54:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 343
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T22:54:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-11T08:25:45Z",
+      "date_enregistrement": "2026-03-11T08:25:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-07T23:12:01Z",
+        "date_fin": "2026-03-08T07:24:08Z",
+        "duree_traitement_sec": 29527,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T07:24:08Z",
+        "date_fin": "2026-03-09T21:29:25Z",
+        "duree_traitement_sec": 137117,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-09T21:29:25Z",
+        "date_fin": "2026-03-11T08:25:45Z",
+        "duree_traitement_sec": 125780,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-11T08:25:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-12T22:57:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.33,
+      "prix_unitaire_ht": 1002.79,
+      "montant_ligne_ht": 2690.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.13,
+      "prix_unitaire_ht": 1759.69,
+      "montant_ligne_ht": 2681.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.1,
+      "prix_unitaire_ht": 318.56,
+      "montant_ligne_ht": 668.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 17.65,
+      "prix_unitaire_ht": 230.51,
+      "montant_ligne_ht": 496.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 6.41,
+      "prix_unitaire_ht": 119.08,
+      "montant_ligne_ht": 234.78,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-07T22:39:10Z",
+    "date_maj_technique": "2026-03-16T19:45:20Z",
+    "trace_id": "aeb83741-951e-45fc-9893-9e41df33be77",
+    "correlation_id": "62afb8cd-0565-4f79-83e6-91eb95e7e146"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-07T22:39:01Z",
+    "updated_at": "2026-03-16T02:57:01Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 189817,
+    "depassement_sla": false,
+    "score_confiance": 0.629,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2026-18798"
+}

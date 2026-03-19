@@ -1,0 +1,152 @@
+{
+  "_id": "2c43ffb3f3cc447a813cdd615a358b55",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18378",
+    "fac_key": "FAC-2025-18378--321ff6c4f882",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-24T15:15:44Z",
+    "Montant_TTC": 23470.58,
+    "Montant_HT": 19558.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "556353212"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "734238512"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-24T15:39:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 403
+      }
+    ],
+    "date_derniere_decision": "2025-10-24T15:39:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-27T05:45:37Z",
+      "date_enregistrement": "2025-10-27T05:45:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-24T16:01:44Z",
+        "date_fin": "2025-10-26T08:22:08Z",
+        "duree_traitement_sec": 145224,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-26T08:22:08Z",
+        "date_fin": "2025-10-27T05:45:37Z",
+        "duree_traitement_sec": 77009,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-27T05:45:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-28T14:48:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.26,
+      "prix_unitaire_ht": 703.11,
+      "montant_ligne_ht": 1526.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.77,
+      "prix_unitaire_ht": 5403.36,
+      "montant_ligne_ht": 7356.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 2.51,
+      "prix_unitaire_ht": 2530.56,
+      "montant_ligne_ht": 10675.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-27T02:15:44Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-398",
+    "contrat_ref": "CTR-348287",
+    "commande_ref": "CMD-229288"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "_id": "dc1bc7054d3f4f8695039e44258755f8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03252",
+    "fac_key": "FAC-2025-03252--c5ba7e447833",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-25T03:47:21Z",
+    "Montant_TTC": 8412.79,
+    "Montant_HT": 7974.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "655899634"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "002065239"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-25T04:43:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 733
+      }
+    ],
+    "date_derniere_decision": "2025-10-25T04:43:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-28T16:16:15Z",
+      "date_enregistrement": "2025-10-28T16:16:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-25T04:56:21Z",
+        "date_fin": "2025-10-25T20:28:52Z",
+        "duree_traitement_sec": 55951,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-25T20:28:52Z",
+        "date_fin": "2025-10-26T21:12:08Z",
+        "duree_traitement_sec": 88996,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-26T21:12:08Z",
+        "date_fin": "2025-10-28T16:16:15Z",
+        "duree_traitement_sec": 155047,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-28T16:16:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-30T04:08:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-25T03:47:24Z",
+    "date_maj_technique": "2025-11-14T03:41:55Z",
+    "trace_id": "e2f9958a-b0f3-4696-8d24-a03252b3e224",
+    "correlation_id": "f0ec266d-e498-44ef-9a98-0574d56d6db1"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-10-25T03:47:21Z",
+    "updated_at": "2025-10-29T11:00:21Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4801.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 176352,
+      "checksum": "9e19a424287f4a19be9a5c6c9b549683"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 123950,
+    "depassement_sla": false,
+    "score_confiance": 0.654,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-26T03:47:21Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-27T12:47:21Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-714",
+    "contrat_ref": "CTR-503301",
+    "commande_ref": "CMD-322983"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

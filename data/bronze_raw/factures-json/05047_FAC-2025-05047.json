@@ -1,0 +1,185 @@
+{
+  "_id": "e5f8a19cd92740388a66d62ce71cc3d2",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-05047",
+    "fac_key": "FAC-2025-05047--e5df79a015f3",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-20T20:43:06Z",
+    "Montant_TTC": 14362.93,
+    "Montant_HT": 11969.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "120766721"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "001651263"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-20T20:59:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 430
+      }
+    ],
+    "date_derniere_decision": "2025-03-20T20:59:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T17:05:01Z",
+      "date_enregistrement": "2025-03-23T17:05:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-20T21:12:06Z",
+        "date_fin": "2025-03-21T06:12:59Z",
+        "duree_traitement_sec": 32453,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-21T06:12:59Z",
+        "date_fin": "2025-03-22T16:41:40Z",
+        "duree_traitement_sec": 124121,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-22T16:41:40Z",
+        "date_fin": "2025-03-23T17:05:01Z",
+        "duree_traitement_sec": 87801,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T17:05:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-25T19:01:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.85,
+      "prix_unitaire_ht": 1396.67,
+      "montant_ligne_ht": 4146.28,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 18.31,
+      "prix_unitaire_ht": 1654.6,
+      "montant_ligne_ht": 2134.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.55,
+      "prix_unitaire_ht": 585.83,
+      "montant_ligne_ht": 2241.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 1.91,
+      "prix_unitaire_ht": 692.1,
+      "montant_ligne_ht": 3446.55,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-03-20T20:43:06Z",
+    "updated_at": "2025-03-24T05:10:06Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5546.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 676133,
+      "checksum": "a374efaab5e7413780e92bf4535eded2"
+    },
+    {
+      "nom_fichier": "piece_2_5042.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3176831,
+      "checksum": "ba4083799f1448e4aa671afb60f7e357"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 393679,
+    "depassement_sla": false,
+    "score_confiance": 0.871,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_id": "FAC-2025-05047",
+  "fac_key": "FAC-2025-05047--e5df79a015f3",
+  "fac_type": "P2P",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": true,
+  "fac_sdate": "2025-03-20T20:43:06Z",
+  "montant_ttc": 14362.93,
+  "montant_ht": 11969.11,
+  "emetteur_nom": "Gamma Consulting",
+  "emetteur_siren": "120766721",
+  "recepteur_nom": "Delta Logistics",
+  "recepteur_siren": "001651263"
+}

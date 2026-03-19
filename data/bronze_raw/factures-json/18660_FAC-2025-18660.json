@@ -1,0 +1,146 @@
+{
+  "_id": "0471450ee52b41b7a2230b372c45a3d5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18660",
+    "fac_key": "FAC-2025-18660--2ef026089a57",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-01T00:10:26Z",
+    "Montant_TTC": 11322.47,
+    "Montant_HT": 10732.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "116490684"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "454077865"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-01T00:16:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2025-05-01T00:16:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-02T16:33:21Z",
+      "date_enregistrement": "2025-05-02T16:33:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-01T00:36:26Z",
+        "date_fin": "2025-05-01T09:23:54Z",
+        "duree_traitement_sec": 31648,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-01T09:23:54Z",
+        "date_fin": "2025-05-02T16:33:21Z",
+        "duree_traitement_sec": 112167,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-02T16:33:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-03T19:55:57Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-95572"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 6.87,
+      "prix_unitaire_ht": 1486.93,
+      "montant_ligne_ht": 4794.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.85,
+      "prix_unitaire_ht": 3082.45,
+      "montant_ligne_ht": 3918.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.96,
+      "prix_unitaire_ht": 82.02,
+      "montant_ligne_ht": 116.65,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.79,
+      "prix_unitaire_ht": 313.72,
+      "montant_ligne_ht": 572.83,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 13.23,
+      "prix_unitaire_ht": 284.38,
+      "montant_ligne_ht": 1330.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-261",
+    "contrat_ref": "CTR-544622",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

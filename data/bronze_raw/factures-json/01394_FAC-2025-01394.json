@@ -1,0 +1,136 @@
+{
+  "_id": "e6aa4bc0b91b42279f25aaa7f60883cb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01394",
+    "fac_key": "FAC-2025-01394--6ec29bc1bc5f",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-05T16:52:27Z",
+    "Montant_TTC": 1984.51,
+    "Montant_HT": 1881.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "021770305"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "940645125"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T17:11:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 357
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T17:11:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-07T17:00:12Z",
+      "date_enregistrement": "2025-04-07T17:00:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T17:19:27Z",
+        "date_fin": "2025-04-06T14:05:10Z",
+        "duree_traitement_sec": 74743,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-06T14:05:10Z",
+        "date_fin": "2025-04-07T12:15:28Z",
+        "duree_traitement_sec": 79818,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-07T12:15:28Z",
+        "date_fin": "2025-04-07T17:00:12Z",
+        "duree_traitement_sec": 17084,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-07T17:00:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-09T17:49:33Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-05T16:52:37Z",
+    "date_maj_technique": "2025-04-14T17:47:54Z",
+    "trace_id": "48bd7c48-765e-4963-9455-91eb808aa29c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-05T16:52:27Z",
+    "updated_at": "2025-04-14T00:57:27Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T06:52:27Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-08T16:52:27Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

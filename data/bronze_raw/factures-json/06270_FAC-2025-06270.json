@@ -1,0 +1,158 @@
+{
+  "_id": "e0ab9b6cd23a4b2381866a9bc6fa2368",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06270",
+    "fac_key": "FAC-2025-06270--4492ce796ca4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-16T14:01:59Z",
+    "Montant_TTC": 6466.97,
+    "Montant_HT": 6466.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "863128083"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "679608087"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-16T14:14:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 262
+      }
+    ],
+    "date_derniere_decision": "2025-10-16T14:14:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-18T23:54:57Z",
+      "date_enregistrement": "2025-10-18T23:55:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-16T14:17:59Z",
+        "date_fin": "2025-10-17T03:50:43Z",
+        "duree_traitement_sec": 48764,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-17T03:50:43Z",
+        "date_fin": "2025-10-18T08:51:38Z",
+        "duree_traitement_sec": 104455,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-18T08:51:38Z",
+        "date_fin": "2025-10-18T23:54:57Z",
+        "duree_traitement_sec": 54199,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-18T23:54:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-20T06:10:18Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.51,
+      "prix_unitaire_ht": 1282.32,
+      "montant_ligne_ht": 2953.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.82,
+      "prix_unitaire_ht": 683.15,
+      "montant_ligne_ht": 2366.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.62,
+      "prix_unitaire_ht": 253.12,
+      "montant_ligne_ht": 1146.8,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-16T14:01:59Z",
+    "updated_at": "2025-10-16T16:31:59Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 2220620,
+    "depassement_sla": false,
+    "score_confiance": 0.983,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-19T05:01:59Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-17T06:01:59Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE"
+}

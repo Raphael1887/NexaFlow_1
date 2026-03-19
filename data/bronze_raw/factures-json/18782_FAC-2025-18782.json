@@ -1,0 +1,138 @@
+{
+  "_id": "a7469ea6f32c46a6b6b9dfc5f35bacb1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18782",
+    "fac_key": "FAC-2025-18782--61a816284480",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-03T18:27:10Z",
+    "Montant_TTC": 3163.28,
+    "Montant_HT": 2998.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "370268222"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "954035010"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-03T19:13:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 430
+      },
+      {
+        "date_retour": "2025-06-03T21:54:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 62
+      },
+      {
+        "date_retour": "2025-06-03T23:07:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 800
+      }
+    ],
+    "date_derniere_decision": "2025-06-03T23:07:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-05T15:11:48Z",
+      "date_enregistrement": "2025-06-05T15:11:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-03T23:16:10Z",
+        "date_fin": "2025-06-04T11:11:03Z",
+        "duree_traitement_sec": 42893,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-04T11:11:03Z",
+        "date_fin": "2025-06-04T12:40:35Z",
+        "duree_traitement_sec": 5372,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-04T12:40:35Z",
+        "date_fin": "2025-06-05T15:11:48Z",
+        "duree_traitement_sec": 95473,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-05T15:11:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-06T08:25:19Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.3,
+      "prix_unitaire_ht": 855.31,
+      "montant_ligne_ht": 1961.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.76,
+      "prix_unitaire_ht": 547.52,
+      "montant_ligne_ht": 1036.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-03T18:27:10Z",
+    "updated_at": "2025-06-14T00:29:10Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 2295158,
+    "depassement_sla": false,
+    "score_confiance": 0.668,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

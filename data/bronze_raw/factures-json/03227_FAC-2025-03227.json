@@ -1,0 +1,86 @@
+{
+  "_id": "4703ecd49fbe48b4b7954e0483d097d9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03227",
+    "fac_key": "FAC-2025-03227--48658a3d2254",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-04T23:13:30Z",
+    "Montant_TTC": 26300.35,
+    "Montant_HT": 24929.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "085373830"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "815935810"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-04T23:17:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 678
+      },
+      {
+        "date_retour": "2025-07-05T01:00:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 894
+      },
+      {
+        "date_retour": "2025-07-05T01:19:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2025-07-05T01:19:30Z"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-04T23:13:30Z",
+    "updated_at": "2025-07-10T03:44:30Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1230104,
+    "depassement_sla": false,
+    "score_confiance": 0.959,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-522",
+    "contrat_ref": "CTR-585821",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

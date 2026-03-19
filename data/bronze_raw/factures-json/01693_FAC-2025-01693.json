@@ -1,0 +1,139 @@
+{
+  "_id": "3112f3b5e8f74e7ca79d803de18a01ee",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01693",
+    "fac_key": "FAC-2025-01693--a7cf2f481154",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-10T01:22:52Z",
+    "Montant_TTC": 19141.63,
+    "Montant_HT": 19141.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "420290842"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-10T01:56:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 162
+      }
+    ],
+    "date_derniere_decision": "2025-02-10T01:56:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-12T23:38:51Z",
+      "date_enregistrement": "2025-02-12T23:38:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-10T02:20:52Z",
+        "date_fin": "2025-02-11T10:05:41Z",
+        "duree_traitement_sec": 114289,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-11T10:05:41Z",
+        "date_fin": "2025-02-12T23:38:51Z",
+        "duree_traitement_sec": 135190,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-12T23:38:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-14T12:09:02Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-32724"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.62,
+      "prix_unitaire_ht": 935.4,
+      "montant_ligne_ht": 1587.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.45,
+      "prix_unitaire_ht": 5856.96,
+      "montant_ligne_ht": 17554.26,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-10T01:23:20Z",
+    "date_maj_technique": "2025-02-19T22:40:06Z",
+    "trace_id": "4bf0f08f-e347-48c2-a8b6-997886728b83",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-10T01:22:52Z",
+    "updated_at": "2025-02-14T05:10:52Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1507026,
+    "depassement_sla": false,
+    "score_confiance": 0.793,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE"
+}

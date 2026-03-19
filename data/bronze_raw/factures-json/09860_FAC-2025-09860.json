@@ -1,0 +1,167 @@
+{
+  "_id": "d95cba8cbba847f098346c79783955f6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09860",
+    "fac_key": "FAC-2025-09860--ab76adae1b18",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-12T23:02:29Z",
+    "Montant_TTC": 181.67,
+    "Montant_HT": 165.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "895440075"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-12T23:32:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 194
+      },
+      {
+        "date_retour": "2025-10-13T01:44:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 571
+      }
+    ],
+    "date_derniere_decision": "2025-10-13T01:44:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.95,
+      "prix_unitaire_ht": 38.81,
+      "montant_ligne_ht": 86.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.56,
+      "prix_unitaire_ht": 8.23,
+      "montant_ligne_ht": 39.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.61,
+      "prix_unitaire_ht": 3.22,
+      "montant_ligne_ht": 13.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 2.04,
+      "prix_unitaire_ht": 4.76,
+      "montant_ligne_ht": 8.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 17.95,
+      "prix_unitaire_ht": 5.26,
+      "montant_ligne_ht": 7.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 2.65,
+      "montant_ligne_ht": 10.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-12T23:02:54Z",
+    "date_maj_technique": "2025-10-31T14:59:01Z",
+    "trace_id": "5c51aa5e-6d6c-4cb1-97e2-7927d081d0c2",
+    "correlation_id": "62adca44-b695-4053-acc5-af4a041ef9a9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-10-12T23:02:29Z",
+    "updated_at": "2025-10-13T05:19:29Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1565.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 88950,
+      "checksum": "e22e4a02a00440fcad308cc7162c0456"
+    },
+    {
+      "nom_fichier": "piece_2_7360.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 908963,
+      "checksum": "96329689f28c41cbaee4d652e1c260da"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-14T23:02:29Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-15T03:02:29Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-15T05:02:29Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-530",
+    "contrat_ref": "CTR-565117",
+    "commande_ref": "CMD-346311"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

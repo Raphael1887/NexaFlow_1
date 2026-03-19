@@ -1,0 +1,107 @@
+{
+  "_id": "32a3aea9373c40ebb909cc6ee64d7a6e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03542",
+    "fac_key": "FAC-2025-03542--5929a064df9e",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-18T10:54:46Z",
+    "Montant_TTC": 14043.0,
+    "Montant_HT": 13310.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "355596020"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "879456776"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T11:23:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 651
+      },
+      {
+        "date_retour": "2025-10-18T11:35:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 723
+      },
+      {
+        "date_retour": "2025-10-18T14:16:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 484
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T14:16:46Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 6.34,
+      "prix_unitaire_ht": 2326.12,
+      "montant_ligne_ht": 3890.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.99,
+      "prix_unitaire_ht": 176.84,
+      "montant_ligne_ht": 395.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.66,
+      "prix_unitaire_ht": 4364.0,
+      "montant_ligne_ht": 9025.21,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-18T10:55:09Z",
+    "date_maj_technique": "2025-11-01T00:08:51Z",
+    "trace_id": "ef43b5d9-927a-41e3-a7a4-d8bd255a54d8",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

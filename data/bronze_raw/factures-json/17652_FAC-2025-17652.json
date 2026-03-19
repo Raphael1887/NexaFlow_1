@@ -1,0 +1,193 @@
+{
+  "_id": "fe8bd1ff4270465e980ff9a45233056c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17652",
+    "fac_key": "FAC-2025-17652--14ca60d08ad0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-19T17:17:13Z",
+    "Montant_TTC": 25923.23,
+    "Montant_HT": 23566.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "256342913"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "823613545"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-19T18:05:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 568
+      }
+    ],
+    "date_derniere_decision": "2025-11-19T18:05:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-23T06:32:36Z",
+      "date_enregistrement": "2025-11-23T06:32:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-19T18:31:13Z",
+        "date_fin": "2025-11-20T07:10:47Z",
+        "duree_traitement_sec": 45574,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-20T07:10:47Z",
+        "date_fin": "2025-11-21T18:41:56Z",
+        "duree_traitement_sec": 127869,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-21T18:41:56Z",
+        "date_fin": "2025-11-23T06:32:36Z",
+        "duree_traitement_sec": 129040,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-23T06:32:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-25T04:06:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.28,
+      "prix_unitaire_ht": 446.42,
+      "montant_ligne_ht": 610.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.8,
+      "prix_unitaire_ht": 955.67,
+      "montant_ligne_ht": 2692.15,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 5.56,
+      "prix_unitaire_ht": 2506.2,
+      "montant_ligne_ht": 5744.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 1.93,
+      "prix_unitaire_ht": 1716.91,
+      "montant_ligne_ht": 6128.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 10.78,
+      "prix_unitaire_ht": 1472.63,
+      "montant_ligne_ht": 2043.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 1486.77,
+      "montant_ligne_ht": 6347.6,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-19T17:17:27Z",
+    "date_maj_technique": "2025-11-22T08:20:50Z",
+    "trace_id": "91de0fb8-91d6-4534-8586-224fbc249789",
+    "correlation_id": "0d57844c-4107-4c12-a49c-5b8960b9308d"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-21T03:17:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-19T22:17:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-20T00:17:13Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-486",
+    "contrat_ref": "CTR-908497",
+    "commande_ref": "CMD-894061"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

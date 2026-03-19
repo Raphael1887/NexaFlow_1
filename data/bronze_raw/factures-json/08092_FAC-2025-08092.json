@@ -1,0 +1,172 @@
+{
+  "_id": "cef272b0948f439e948e2ab56f0de364",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08092",
+    "fac_key": "FAC-2025-08092--75446d6062c5",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-01T02:53:42Z",
+    "Montant_TTC": 4252.54,
+    "Montant_HT": 3543.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "852084048"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "676924839"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T03:17:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 719
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T03:17:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-03T20:54:30Z",
+      "date_enregistrement": "2025-06-03T20:54:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T03:36:42Z",
+        "date_fin": "2025-06-02T21:39:31Z",
+        "duree_traitement_sec": 151369,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-02T21:39:31Z",
+        "date_fin": "2025-06-03T20:54:30Z",
+        "duree_traitement_sec": 83699,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-03T20:54:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-04T11:22:38Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-78770"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.0,
+      "prix_unitaire_ht": 47.62,
+      "montant_ligne_ht": 136.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 994.39,
+      "montant_ligne_ht": 1060.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.73,
+      "prix_unitaire_ht": 124.76,
+      "montant_ligne_ht": 409.8,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.76,
+      "prix_unitaire_ht": 3.43,
+      "montant_ligne_ht": 10.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 6.9,
+      "prix_unitaire_ht": 624.13,
+      "montant_ligne_ht": 1926.86,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-01T02:53:42Z",
+    "updated_at": "2025-06-04T07:49:42Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 638994,
+    "depassement_sla": true,
+    "score_confiance": 0.814,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-01T05:53:42Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "source": "GED",
+  "fac_id": "FAC-2025-08092"
+}

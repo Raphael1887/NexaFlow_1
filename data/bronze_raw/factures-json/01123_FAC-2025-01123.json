@@ -1,0 +1,146 @@
+{
+  "_id": "eb8354d2be8746a78a2ce80054b0d6a8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01123",
+    "fac_key": "FAC-2025-01123--3d4426e32264",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-14T09:29:01Z",
+    "Montant_TTC": 11808.11,
+    "Montant_HT": 9840.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "082681542"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "196988049"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T10:00:01Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 27
+      },
+      {
+        "date_retour": "2025-05-14T10:30:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 393
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T10:30:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T14:58:16Z",
+      "date_enregistrement": "2025-05-18T14:58:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T10:45:01Z",
+        "date_fin": "2025-05-15T19:22:23Z",
+        "duree_traitement_sec": 117442,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-15T19:22:23Z",
+        "date_fin": "2025-05-16T17:06:31Z",
+        "duree_traitement_sec": 78248,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-16T17:06:31Z",
+        "date_fin": "2025-05-18T14:58:16Z",
+        "duree_traitement_sec": 165105,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T14:58:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-21T04:47:09Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.18,
+      "prix_unitaire_ht": 31.9,
+      "montant_ligne_ht": 71.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 5976.61,
+      "montant_ligne_ht": 6368.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 6.1,
+      "prix_unitaire_ht": 1532.8,
+      "montant_ligne_ht": 3400.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1425953,
+    "depassement_sla": true,
+    "score_confiance": 0.968,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-14T11:29:01Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-17T06:29:01Z"
+    }
+  ]
+}

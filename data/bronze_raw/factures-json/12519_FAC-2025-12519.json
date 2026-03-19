@@ -1,0 +1,116 @@
+{
+  "_id": "7e456bbf53be4cca9ded958c04622263",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12519",
+    "fac_key": "FAC-2025-12519--470c95e24605",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-22T05:32:44Z",
+    "Montant_TTC": 3623.91,
+    "Montant_HT": 3294.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "222828342"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "399545715"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.4,
+      "prix_unitaire_ht": 622.3,
+      "montant_ligne_ht": 2183.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 8.88,
+      "prix_unitaire_ht": 69.23,
+      "montant_ligne_ht": 297.92,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.12,
+      "prix_unitaire_ht": 210.79,
+      "montant_ligne_ht": 812.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-22T05:32:51Z",
+    "date_maj_technique": "2025-12-30T03:09:43Z",
+    "trace_id": "95603d71-f131-4400-a589-31c1f31f113a",
+    "correlation_id": "bd96ebf5-d571-4bc6-afc7-ddbff3c5beb7"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-12-22T05:32:44Z",
+    "updated_at": "2025-12-27T06:37:44Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8030.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2679818,
+      "checksum": "f870d459ba65480bb2f4d6d68719cd1c"
+    },
+    {
+      "nom_fichier": "piece_2_4755.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1210028,
+      "checksum": "e9e830357ca24c21b6a578a7c0477e9c"
+    },
+    {
+      "nom_fichier": "piece_3_5624.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2053700,
+      "checksum": "57e75b01dd3b41b7aa7809f6bfc2e79f"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-22T13:32:44Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-24T05:32:44Z"
+    }
+  ]
+}

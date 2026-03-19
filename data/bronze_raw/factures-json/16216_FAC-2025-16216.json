@@ -1,0 +1,155 @@
+{
+  "_id": "7ac74469bf374c858ece0fe455c7efe7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16216",
+    "fac_key": "FAC-2025-16216--af234262b8ab",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-17T22:39:03Z",
+    "Montant_TTC": 11589.61,
+    "Montant_HT": 11589.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "286957382"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-17T23:20:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 302
+      }
+    ],
+    "date_derniere_decision": "2025-06-17T23:20:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-20T13:47:09Z",
+      "date_enregistrement": "2025-06-20T13:47:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-17T23:29:03Z",
+        "date_fin": "2025-06-18T00:20:53Z",
+        "duree_traitement_sec": 3110,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T00:20:53Z",
+        "date_fin": "2025-06-19T15:11:10Z",
+        "duree_traitement_sec": 139817,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-19T15:11:10Z",
+        "date_fin": "2025-06-20T13:47:09Z",
+        "duree_traitement_sec": 81359,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-20T13:47:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-20T17:51:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 548.61,
+      "montant_ligne_ht": 1975.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.29,
+      "prix_unitaire_ht": 81.39,
+      "montant_ligne_ht": 104.93,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 2302.68,
+      "montant_ligne_ht": 9508.93,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 404889,
+    "depassement_sla": false,
+    "score_confiance": 0.958,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-663",
+    "contrat_ref": "CTR-445817",
+    "commande_ref": "CMD-905375"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

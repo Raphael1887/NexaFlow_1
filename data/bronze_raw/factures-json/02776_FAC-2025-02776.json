@@ -1,0 +1,182 @@
+{
+  "_id": "845af368ea564301aff1dbe7c541adec",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02776",
+    "fac_key": "FAC-2025-02776--335b7260efc2",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-20T14:37:20Z",
+    "Montant_TTC": 15494.67,
+    "Montant_HT": 14086.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "037981862"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "116662374"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-20T14:42:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 415
+      }
+    ],
+    "date_derniere_decision": "2025-05-20T14:42:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-20T20:33:34Z",
+      "date_enregistrement": "2025-05-20T20:33:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-20T14:50:20Z",
+        "date_fin": "2025-05-20T16:31:10Z",
+        "duree_traitement_sec": 6050,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-20T16:31:10Z",
+        "date_fin": "2025-05-20T20:33:34Z",
+        "duree_traitement_sec": 14544,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-20T20:33:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-23T16:31:42Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.07,
+      "prix_unitaire_ht": 2313.56,
+      "montant_ligne_ht": 9232.89,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.37,
+      "prix_unitaire_ht": 73.54,
+      "montant_ligne_ht": 361.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 1.96,
+      "prix_unitaire_ht": 771.33,
+      "montant_ligne_ht": 2824.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.47,
+      "prix_unitaire_ht": 111.1,
+      "montant_ligne_ht": 551.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 16.37,
+      "prix_unitaire_ht": 99.51,
+      "montant_ligne_ht": 441.51,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 4.39,
+      "prix_unitaire_ht": 138.75,
+      "montant_ligne_ht": 674.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-20T14:37:30Z",
+    "date_maj_technique": "2025-06-03T03:57:38Z",
+    "trace_id": "7543383d-ff9a-4a4b-935a-fa64b563116e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2785.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3786526,
+      "checksum": "719c773430b24be79543087e2e1256d9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 37650,
+    "depassement_sla": true,
+    "score_confiance": 0.585,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE"
+}

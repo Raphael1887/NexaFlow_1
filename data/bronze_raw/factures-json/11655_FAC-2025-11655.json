@@ -1,0 +1,163 @@
+{
+  "_id": "af2f49281adc49db855c286af9bda7a3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11655",
+    "fac_key": "FAC-2025-11655--60d644fc122f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-20T22:47:11Z",
+    "Montant_TTC": 13993.0,
+    "Montant_HT": 11660.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "030013063"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "982719045"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-20T23:11:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 745
+      }
+    ],
+    "date_derniere_decision": "2025-04-20T23:11:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-23T07:02:08Z",
+      "date_enregistrement": "2025-04-23T07:02:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-20T23:15:11Z",
+        "date_fin": "2025-04-21T20:38:26Z",
+        "duree_traitement_sec": 76995,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-21T20:38:26Z",
+        "date_fin": "2025-04-22T22:00:46Z",
+        "duree_traitement_sec": 91340,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-22T22:00:46Z",
+        "date_fin": "2025-04-23T07:02:08Z",
+        "duree_traitement_sec": 32482,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-23T07:02:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-25T09:21:14Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.84,
+      "prix_unitaire_ht": 1229.14,
+      "montant_ligne_ht": 2724.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.51,
+      "prix_unitaire_ht": 640.27,
+      "montant_ligne_ht": 2778.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 5.97,
+      "prix_unitaire_ht": 156.15,
+      "montant_ligne_ht": 722.66,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 9.29,
+      "prix_unitaire_ht": 169.5,
+      "montant_ligne_ht": 594.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 2.76,
+      "prix_unitaire_ht": 1216.09,
+      "montant_ligne_ht": 4840.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-20T22:47:12Z",
+    "date_maj_technique": "2025-05-02T05:55:53Z",
+    "trace_id": "737eac21-ec3c-4cd0-a436-c56fc3520afc",
+    "correlation_id": "88dd8c23-786a-4470-8505-a29539737402"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

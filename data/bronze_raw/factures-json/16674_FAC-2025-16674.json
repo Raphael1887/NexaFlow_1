@@ -1,0 +1,147 @@
+{
+  "_id": "e47425dafe1d44b4959d7468321c5472",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16674",
+    "fac_key": "FAC-2025-16674--f020a4a8eb45",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-01T14:56:11Z",
+    "Montant_TTC": 9549.35,
+    "Montant_HT": 8681.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "683509301"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "104548950"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T15:35:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 496
+      },
+      {
+        "date_retour": "2025-08-01T17:16:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 784
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T17:16:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-04T23:17:26Z",
+      "date_enregistrement": "2025-08-04T23:17:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T17:31:11Z",
+        "date_fin": "2025-08-03T12:26:58Z",
+        "duree_traitement_sec": 154547,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-03T12:26:58Z",
+        "date_fin": "2025-08-04T09:32:09Z",
+        "duree_traitement_sec": 75911,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-04T09:32:09Z",
+        "date_fin": "2025-08-04T23:17:26Z",
+        "duree_traitement_sec": 49517,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-04T23:17:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-06T20:58:37Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-01T14:56:26Z",
+    "date_maj_technique": "2025-08-15T12:54:34Z",
+    "trace_id": "d6902496-839a-4fad-84a0-f24afbcd9c98",
+    "correlation_id": "1e3e0fed-927a-4b79-b698-d9465af8e2ac"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-08-01T14:56:11Z",
+    "updated_at": "2025-08-11T22:24:11Z",
+    "events_count": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-222",
+    "contrat_ref": "CTR-746223",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "93bbc601f4dd45f48839bf865a74e104",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02467",
+    "fac_key": "FAC-2025-02467--cd2188670074",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-04T11:58:40Z",
+    "Montant_TTC": 18644.58,
+    "Montant_HT": 18644.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "609730152"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "852704484"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-04T12:46:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 556
+      }
+    ],
+    "date_derniere_decision": "2025-09-04T12:46:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-05T22:26:41Z",
+      "date_enregistrement": "2025-09-05T22:26:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-04T12:52:40Z",
+        "date_fin": "2025-09-04T17:47:04Z",
+        "duree_traitement_sec": 17664,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-04T17:47:04Z",
+        "date_fin": "2025-09-05T22:26:41Z",
+        "duree_traitement_sec": 103177,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-05T22:26:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-06T11:58:44Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-36802"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-04T11:58:58Z",
+    "date_maj_technique": "2025-09-09T19:04:13Z",
+    "trace_id": "491c6788-77d1-448b-ad50-ffff27b892f1",
+    "correlation_id": "119d8c9d-8159-4d16-8cb1-e38bd56b5b57"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-06T05:58:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-06T09:58:40Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02467",
+    "invoiceDate": "2025-09-04T11:58:40Z",
+    "issuerName": "Luna Services"
+  }
+}

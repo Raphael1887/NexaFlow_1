@@ -1,0 +1,165 @@
+{
+  "_id": "bcc2aa2b829f4b66b838209f0a849bb2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-05530",
+    "fac_key": "FAC-2026-05530--d4a526671e98",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-28T19:06:53Z",
+    "Montant_TTC": 11240.58,
+    "Montant_HT": 10218.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "768274266"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "679154272"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T19:35:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 103
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T19:35:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-04T02:08:57Z",
+      "date_enregistrement": "2026-03-04T02:09:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T19:47:53Z",
+        "date_fin": "2026-03-02T18:21:46Z",
+        "duree_traitement_sec": 167633,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-02T18:21:46Z",
+        "date_fin": "2026-03-03T04:36:36Z",
+        "duree_traitement_sec": 36890,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-03T04:36:36Z",
+        "date_fin": "2026-03-04T02:08:57Z",
+        "duree_traitement_sec": 77541,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-04T02:08:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-06T10:30:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 982.26,
+      "montant_ligne_ht": 2767.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 5.23,
+      "prix_unitaire_ht": 2212.13,
+      "montant_ligne_ht": 7451.33,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-28T19:07:00Z",
+    "date_maj_technique": "2026-03-15T23:11:10Z",
+    "trace_id": "0222fb81-a194-4c84-905a-0f18a8b5c15e",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T19:06:53Z",
+    "updated_at": "2026-03-10T04:59:53Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 14111,
+    "depassement_sla": false,
+    "score_confiance": 0.757,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-02T21:06:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-01T11:06:53Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-423",
+    "contrat_ref": "CTR-579375",
+    "commande_ref": "CMD-255486"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

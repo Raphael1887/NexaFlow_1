@@ -1,0 +1,125 @@
+{
+  "_id": "b1ed185e310c47a49cc37cb400077aed",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01768",
+    "fac_key": "FAC-2025-01768--b3f2c4bd5e59",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-30T02:12:58Z",
+    "Montant_TTC": 3835.93,
+    "Montant_HT": 3835.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "040005104"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "481716732"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T02:43:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 140
+      },
+      {
+        "date_retour": "2025-06-30T03:40:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 232
+      },
+      {
+        "date_retour": "2025-06-30T06:26:58Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 221
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T06:26:58Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.82,
+      "prix_unitaire_ht": 415.0,
+      "montant_ligne_ht": 1307.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 13.8,
+      "prix_unitaire_ht": 406.38,
+      "montant_ligne_ht": 1018.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 332.97,
+      "montant_ligne_ht": 1509.65,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-06-30T02:13:17Z",
+    "date_maj_technique": "2025-07-20T15:04:02Z",
+    "trace_id": "e19ed9b6-3923-47a5-8cd8-050c5efbbe63",
+    "correlation_id": "8f7c2f2f-3425-4124-a2a6-27c4ead57992"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-06-30T02:12:58Z",
+    "updated_at": "2025-07-01T07:12:58Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 614254,
+    "depassement_sla": true,
+    "score_confiance": 0.836,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-30T06:12:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-30T15:12:58Z"
+    }
+  ]
+}

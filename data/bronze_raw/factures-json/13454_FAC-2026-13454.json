@@ -1,0 +1,144 @@
+{
+  "_id": "e50dca1810d14ad48b2e930b07db706b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-13454",
+    "fac_key": "FAC-2026-13454--8d0108599438",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-03T07:56:34Z",
+    "Montant_TTC": 20863.31,
+    "Montant_HT": 20863.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "532110636"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "857823293"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-03T08:41:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 274
+      }
+    ],
+    "date_derniere_decision": "2026-02-03T08:41:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-06T03:42:08Z",
+      "date_enregistrement": "2026-02-06T03:42:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-03T08:48:34Z",
+        "date_fin": "2026-02-03T20:44:30Z",
+        "duree_traitement_sec": 42956,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-03T20:44:30Z",
+        "date_fin": "2026-02-04T07:44:27Z",
+        "duree_traitement_sec": 39597,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-04T07:44:27Z",
+        "date_fin": "2026-02-06T03:42:08Z",
+        "duree_traitement_sec": 158261,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-06T03:42:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-08T02:54:36Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 871.09,
+      "montant_ligne_ht": 4239.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 3.43,
+      "prix_unitaire_ht": 2611.97,
+      "montant_ligne_ht": 6630.39,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 11.24,
+      "prix_unitaire_ht": 3128.33,
+      "montant_ligne_ht": 9993.5,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-03T07:57:04Z",
+    "date_maj_technique": "2026-02-10T20:44:47Z",
+    "trace_id": "c1817385-9e15-4017-8550-cd6917e54e27",
+    "correlation_id": "bedd8481-68d9-49fa-9914-c574c132d4d1"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1269789,
+    "depassement_sla": false,
+    "score_confiance": 0.79,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

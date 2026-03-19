@@ -1,0 +1,153 @@
+{
+  "_id": "6db1a39ea0e947609aa7416787a5a0d3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06671",
+    "fac_key": "FAC-2025-06671--994873ae6261",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-12T12:39:16Z",
+    "Montant_TTC": 21852.16,
+    "Montant_HT": 20712.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "963783882"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "266211862"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T13:08:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 242
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T13:08:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-14T16:59:44Z",
+      "date_enregistrement": "2025-01-14T16:59:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T13:34:16Z",
+        "date_fin": "2025-01-13T15:44:28Z",
+        "duree_traitement_sec": 94212,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T15:44:28Z",
+        "date_fin": "2025-01-14T00:00:06Z",
+        "duree_traitement_sec": 29738,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-14T00:00:06Z",
+        "date_fin": "2025-01-14T16:59:44Z",
+        "duree_traitement_sec": 61178,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-14T16:59:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-16T10:28:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 5059.27,
+      "montant_ligne_ht": 20712.95,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-12T12:39:33Z",
+    "date_maj_technique": "2025-01-12T15:07:26Z",
+    "trace_id": "c41d0250-3ba9-45d3-a4ca-e6bbac2cc4ab",
+    "correlation_id": "fe6266df-cce0-4a90-950a-9e6f885ce388"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-14T16:39:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-14T23:39:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-13T14:39:16Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-508",
+    "contrat_ref": "CTR-610508",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

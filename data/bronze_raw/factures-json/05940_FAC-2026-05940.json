@@ -1,0 +1,159 @@
+{
+  "_id": "76eae198a78148219ccb95e786ac1ea7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-05940",
+    "fac_key": "FAC-2026-05940--03cd8065a986",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-21T05:02:20Z",
+    "Montant_TTC": 17148.7,
+    "Montant_HT": 16254.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "095275407"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "459650741"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-21T05:32:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 468
+      }
+    ],
+    "date_derniere_decision": "2026-01-21T05:32:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-24T02:18:24Z",
+      "date_enregistrement": "2026-01-24T02:18:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-21T05:51:20Z",
+        "date_fin": "2026-01-22T10:55:57Z",
+        "duree_traitement_sec": 104677,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-22T10:55:57Z",
+        "date_fin": "2026-01-22T17:46:48Z",
+        "duree_traitement_sec": 24651,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-22T17:46:48Z",
+        "date_fin": "2026-01-24T02:18:24Z",
+        "duree_traitement_sec": 117096,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-24T02:18:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-25T15:05:52Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.65,
+      "prix_unitaire_ht": 2965.66,
+      "montant_ligne_ht": 3200.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 13.23,
+      "prix_unitaire_ht": 2164.84,
+      "montant_ligne_ht": 5276.16,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 4.18,
+      "prix_unitaire_ht": 1295.27,
+      "montant_ligne_ht": 3574.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 2.27,
+      "prix_unitaire_ht": 2043.35,
+      "montant_ligne_ht": 4203.54,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-21T05:02:36Z",
+    "date_maj_technique": "2026-02-09T01:38:21Z",
+    "trace_id": "c3e48c59-8919-4061-b5e7-d5590d2d939a",
+    "correlation_id": "beb52dd0-5544-40bf-95d8-ce4a84a9a11e"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-21T05:02:20Z",
+    "updated_at": "2026-01-31T14:22:20Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 1091656,
+    "depassement_sla": true,
+    "score_confiance": 0.942,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

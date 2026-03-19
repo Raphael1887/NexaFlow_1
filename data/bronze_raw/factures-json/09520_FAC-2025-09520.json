@@ -1,0 +1,172 @@
+{
+  "_id": "62f93b15d04e4b6bac7c1b6989e66a08",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09520",
+    "fac_key": "FAC-2025-09520--cb47ce98f321",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-27T08:57:53Z",
+    "Montant_TTC": 25235.98,
+    "Montant_HT": 22941.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "536091261"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "520885579"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-27T09:18:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 424
+      }
+    ],
+    "date_derniere_decision": "2025-08-27T09:18:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-29T20:31:12Z",
+      "date_enregistrement": "2025-08-29T20:31:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-27T09:37:53Z",
+        "date_fin": "2025-08-29T09:17:18Z",
+        "duree_traitement_sec": 171565,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-29T09:17:18Z",
+        "date_fin": "2025-08-29T20:31:12Z",
+        "duree_traitement_sec": 40434,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-29T20:31:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-30T17:14:54Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.95,
+      "prix_unitaire_ht": 440.62,
+      "montant_ligne_ht": 1219.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.22,
+      "prix_unitaire_ht": 7551.13,
+      "montant_ligne_ht": 9604.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.8,
+      "prix_unitaire_ht": 917.06,
+      "montant_ligne_ht": 2035.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 10.23,
+      "prix_unitaire_ht": 1163.99,
+      "montant_ligne_ht": 3295.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 7.86,
+      "prix_unitaire_ht": 969.21,
+      "montant_ligne_ht": 3770.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 17.44,
+      "prix_unitaire_ht": 1048.29,
+      "montant_ligne_ht": 3016.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-27T08:58:03Z",
+    "date_maj_technique": "2025-09-13T10:46:09Z",
+    "trace_id": "4262fd9a-ed69-4509-a839-63412ff0c1a0",
+    "correlation_id": "e66a3eb6-15f3-4197-aaea-7a8efe167dca"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2390794,
+    "depassement_sla": false,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-474",
+    "contrat_ref": "CTR-934257",
+    "commande_ref": "CMD-833189"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

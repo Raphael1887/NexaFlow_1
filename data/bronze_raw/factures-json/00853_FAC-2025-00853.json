@@ -1,0 +1,153 @@
+{
+  "_id": "c7910ff847e840fe9cf3541ce06f745c",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-00853",
+    "fac_key": "FAC-2025-00853--8508756f994e",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-26T23:19:21Z",
+    "Montant_TTC": 4687.62,
+    "Montant_HT": 4443.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "992662434"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "148089658"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-26T23:59:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 165
+      }
+    ],
+    "date_derniere_decision": "2025-01-26T23:59:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-28T09:47:08Z",
+      "date_enregistrement": "2025-01-28T09:47:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-27T00:22:21Z",
+        "date_fin": "2025-01-27T05:59:31Z",
+        "duree_traitement_sec": 20230,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-27T05:59:31Z",
+        "date_fin": "2025-01-28T09:47:08Z",
+        "duree_traitement_sec": 100057,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-28T09:47:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-29T18:10:23Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-63659"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.26,
+      "prix_unitaire_ht": 264.38,
+      "montant_ligne_ht": 834.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.21,
+      "prix_unitaire_ht": 311.9,
+      "montant_ligne_ht": 1428.92,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 5.83,
+      "prix_unitaire_ht": 690.05,
+      "montant_ligne_ht": 2180.14,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-26T23:19:44Z",
+    "date_maj_technique": "2025-02-06T22:25:08Z",
+    "trace_id": "2a1f6524-e05c-4863-b57a-5aa7b742b0b6",
+    "correlation_id": "12ef9668-e3df-44f3-9c4d-25dbeb72d235"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-26T23:19:21Z",
+    "updated_at": "2025-02-01T09:15:21Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-29T06:19:21Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-00853",
+    "invoiceDate": "2025-01-26T23:19:21Z",
+    "issuerName": "Atlas Digital"
+  }
+}

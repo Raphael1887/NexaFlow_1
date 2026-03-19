@@ -1,0 +1,163 @@
+{
+  "_id": "7f6c52db28a54b7a96e58fed47cf8fd3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08363",
+    "fac_key": "FAC-2025-08363--133054dad47f",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-07T20:53:32Z",
+    "Montant_TTC": 3601.97,
+    "Montant_HT": 3601.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "876408980"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "952631720"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-07T21:45:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 228
+      },
+      {
+        "date_retour": "2025-06-07T23:54:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 709
+      }
+    ],
+    "date_derniere_decision": "2025-06-07T23:54:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-11T09:31:57Z",
+      "date_enregistrement": "2025-06-11T09:31:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-08T00:10:32Z",
+        "date_fin": "2025-06-09T05:24:09Z",
+        "duree_traitement_sec": 105217,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-09T05:24:09Z",
+        "date_fin": "2025-06-10T21:57:43Z",
+        "duree_traitement_sec": 146014,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-10T21:57:43Z",
+        "date_fin": "2025-06-11T09:31:57Z",
+        "duree_traitement_sec": 41654,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-11T09:31:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-13T06:37:03Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 238.42,
+      "montant_ligne_ht": 1140.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.55,
+      "prix_unitaire_ht": 223.48,
+      "montant_ligne_ht": 1050.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.74,
+      "prix_unitaire_ht": 142.09,
+      "montant_ligne_ht": 679.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.28,
+      "prix_unitaire_ht": 285.61,
+      "montant_ligne_ht": 420.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 17.35,
+      "prix_unitaire_ht": 65.29,
+      "montant_ligne_ht": 310.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-08T09:53:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-09T10:53:32Z"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "c5f5b202c1444897847f36ba31c0f031",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14648",
+    "fac_key": "FAC-2025-14648--73a360cd1c2f",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-11T22:29:30Z",
+    "Montant_TTC": 1654.68,
+    "Montant_HT": 1654.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "350731412"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "450769685"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-11T22:30:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 851
+      },
+      {
+        "date_retour": "2025-02-12T00:12:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 837
+      }
+    ],
+    "date_derniere_decision": "2025-02-12T00:12:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-14T21:55:58Z",
+      "date_enregistrement": "2025-02-14T21:56:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-12T00:16:30Z",
+        "date_fin": "2025-02-13T09:05:03Z",
+        "duree_traitement_sec": 118113,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-13T09:05:03Z",
+        "date_fin": "2025-02-14T12:02:51Z",
+        "duree_traitement_sec": 97068,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-14T12:02:51Z",
+        "date_fin": "2025-02-14T21:55:58Z",
+        "duree_traitement_sec": 35587,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-14T21:55:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-16T12:59:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.86,
+      "prix_unitaire_ht": 112.78,
+      "montant_ligne_ht": 449.27,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.92,
+      "prix_unitaire_ht": 460.58,
+      "montant_ligne_ht": 518.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.48,
+      "prix_unitaire_ht": 379.39,
+      "montant_ligne_ht": 686.93,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-11T22:29:33Z",
+    "date_maj_technique": "2025-02-20T05:28:03Z",
+    "trace_id": "7e1d85ec-656a-417d-ae7c-40a7dc7075db",
+    "correlation_id": "a3aaa959-f871-4a75-8ca9-b15072731fd3"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 91522,
+    "depassement_sla": false,
+    "score_confiance": 0.947,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

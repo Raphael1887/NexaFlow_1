@@ -1,0 +1,105 @@
+{
+  "_id": "df7ca9d4fe514fdf87152c6f93b77536",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06080",
+    "fac_key": "FAC-2025-06080--f4e554e57049",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-24T01:58:20Z",
+    "Montant_TTC": 17313.98,
+    "Montant_HT": 14428.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "404268029"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "482006934"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-24T02:48:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 317
+      },
+      {
+        "date_retour": "2025-04-24T03:04:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 385
+      },
+      {
+        "date_retour": "2025-04-24T04:24:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 151
+      }
+    ],
+    "date_derniere_decision": "2025-04-24T04:24:20Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.3,
+      "prix_unitaire_ht": 4278.09,
+      "montant_ligne_ht": 14428.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-24T01:58:46Z",
+    "date_maj_technique": "2025-05-04T12:23:57Z",
+    "trace_id": "ac804d23-eeab-4615-ba8c-3e5dc93fab6b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4221.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1982724,
+      "checksum": "034c03a9ade14c19bbeaa6a47e509b0e"
+    },
+    {
+      "nom_fichier": "piece_2_9653.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 228397,
+      "checksum": "41935ff4bd7b42d4a6873ba586600aaa"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

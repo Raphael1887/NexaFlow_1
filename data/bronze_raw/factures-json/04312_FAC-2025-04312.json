@@ -1,0 +1,121 @@
+{
+  "_id": "c2fc189cf9694872934ef7320bf682f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04312",
+    "fac_key": "FAC-2025-04312--baa92f6bf03f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-23T23:28:34Z",
+    "Montant_TTC": 21361.59,
+    "Montant_HT": 20247.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "945581775"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-24T00:20:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 731
+      }
+    ],
+    "date_derniere_decision": "2025-06-24T00:20:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-27T15:00:19Z",
+      "date_enregistrement": "2025-06-27T15:00:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-24T00:38:34Z",
+        "date_fin": "2025-06-25T14:19:22Z",
+        "duree_traitement_sec": 135648,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-25T14:19:22Z",
+        "date_fin": "2025-06-26T10:35:54Z",
+        "duree_traitement_sec": 72992,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-26T10:35:54Z",
+        "date_fin": "2025-06-27T15:00:19Z",
+        "duree_traitement_sec": 102265,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-27T15:00:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-28T18:20:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.55,
+      "prix_unitaire_ht": 16709.63,
+      "montant_ligne_ht": 20247.95,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-23T23:28:49Z",
+    "date_maj_technique": "2025-07-01T23:30:04Z",
+    "trace_id": "36ba889f-7b51-480d-854c-c4f9f99e5087",
+    "correlation_id": "3394d967-0c4f-4f4a-9687-7e77a521999f"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  }
+}

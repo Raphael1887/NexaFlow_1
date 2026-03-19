@@ -1,0 +1,169 @@
+{
+  "_id": "161fa298c3f3406d82355e45f08b971c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06511",
+    "fac_key": "FAC-2025-06511--3cc6426f22ed",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-14T06:04:25Z",
+    "Montant_TTC": 4191.37,
+    "Montant_HT": 4191.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "460552664"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-14T06:50:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 875
+      }
+    ],
+    "date_derniere_decision": "2025-06-14T06:50:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-17T14:02:21Z",
+      "date_enregistrement": "2025-06-17T14:02:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-14T07:18:25Z",
+        "date_fin": "2025-06-15T06:17:54Z",
+        "duree_traitement_sec": 82769,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-15T06:17:54Z",
+        "date_fin": "2025-06-16T17:16:17Z",
+        "duree_traitement_sec": 125903,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-16T17:16:17Z",
+        "date_fin": "2025-06-17T14:02:21Z",
+        "duree_traitement_sec": 74764,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-17T14:02:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-19T16:18:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.98,
+      "prix_unitaire_ht": 915.99,
+      "montant_ligne_ht": 1251.14,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.1,
+      "prix_unitaire_ht": 366.62,
+      "montant_ligne_ht": 1461.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.93,
+      "prix_unitaire_ht": 532.86,
+      "montant_ligne_ht": 1026.32,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.71,
+      "prix_unitaire_ht": 26.87,
+      "montant_ligne_ht": 102.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.67,
+      "prix_unitaire_ht": 7.97,
+      "montant_ligne_ht": 14.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 11.74,
+      "prix_unitaire_ht": 81.28,
+      "montant_ligne_ht": 335.74,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1383783,
+    "depassement_sla": false,
+    "score_confiance": 0.72,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-787",
+    "contrat_ref": "CTR-777738",
+    "commande_ref": "CMD-423745"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

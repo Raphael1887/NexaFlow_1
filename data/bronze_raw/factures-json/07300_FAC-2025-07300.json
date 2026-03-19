@@ -1,0 +1,145 @@
+{
+  "_id": "7d99163c675543cea098a59b31d553ad",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07300",
+    "fac_key": "FAC-2025-07300--871c8bae0800",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-07T18:21:36Z",
+    "Montant_TTC": 22935.25,
+    "Montant_HT": 21739.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "701362217"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "494464444"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-07T18:29:36Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 621
+      },
+      {
+        "date_retour": "2025-04-07T21:01:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 614
+      }
+    ],
+    "date_derniere_decision": "2025-04-07T21:01:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-09T19:24:06Z",
+      "date_enregistrement": "2025-04-09T19:24:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-07T21:13:36Z",
+        "date_fin": "2025-04-07T22:54:57Z",
+        "duree_traitement_sec": 6081,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-07T22:54:57Z",
+        "date_fin": "2025-04-09T17:40:35Z",
+        "duree_traitement_sec": 153938,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-09T17:40:35Z",
+        "date_fin": "2025-04-09T19:24:06Z",
+        "duree_traitement_sec": 6211,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-09T19:24:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-11T21:04:18Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 19.71,
+      "prix_unitaire_ht": 3683.45,
+      "montant_ligne_ht": 11366.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.6,
+      "prix_unitaire_ht": 4902.8,
+      "montant_ligne_ht": 10372.67,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-08T23:21:36Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-640",
+    "contrat_ref": "CTR-868905",
+    "commande_ref": "CMD-945334"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

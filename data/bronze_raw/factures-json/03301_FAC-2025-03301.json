@@ -1,0 +1,146 @@
+{
+  "_id": "8f152c6ba6264c669e2897e79ce78969",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03301",
+    "fac_key": "FAC-2025-03301--5f28070d73f1",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-22T22:40:22Z",
+    "Montant_TTC": 21250.28,
+    "Montant_HT": 17708.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "371873496"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "702908132"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-22T23:29:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 658
+      }
+    ],
+    "date_derniere_decision": "2025-12-22T23:29:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-24T17:17:46Z",
+      "date_enregistrement": "2025-12-24T17:17:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-22T23:49:22Z",
+        "date_fin": "2025-12-23T12:37:29Z",
+        "duree_traitement_sec": 46087,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-23T12:37:29Z",
+        "date_fin": "2025-12-24T07:39:29Z",
+        "duree_traitement_sec": 68520,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-24T07:39:29Z",
+        "date_fin": "2025-12-24T17:17:46Z",
+        "duree_traitement_sec": 34697,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-24T17:17:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-24T22:38:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.15,
+      "prix_unitaire_ht": 7163.27,
+      "montant_ligne_ht": 12102.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.37,
+      "prix_unitaire_ht": 291.69,
+      "montant_ligne_ht": 770.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.29,
+      "prix_unitaire_ht": 2334.35,
+      "montant_ligne_ht": 4834.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-22T22:40:49Z",
+    "date_maj_technique": "2025-12-30T17:01:00Z",
+    "trace_id": "f7897246-2e10-438c-a570-4f4df12ee32b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-12-22T22:40:22Z",
+    "updated_at": "2026-01-01T07:42:22Z",
+    "events_count": 5
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-03301"
+}

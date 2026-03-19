@@ -1,0 +1,176 @@
+{
+  "_id": "ba9c508f54ef42fd95267e43001ad2e0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11060",
+    "fac_key": "FAC-2025-11060--3a43bc4626d8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-11T14:39:51Z",
+    "Montant_TTC": 11935.1,
+    "Montant_HT": 9945.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "831185053"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "067891878"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-11T15:11:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 440
+      }
+    ],
+    "date_derniere_decision": "2025-10-11T15:11:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-14T04:47:57Z",
+      "date_enregistrement": "2025-10-14T04:48:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-11T15:23:51Z",
+        "date_fin": "2025-10-12T09:00:18Z",
+        "duree_traitement_sec": 63387,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-12T09:00:18Z",
+        "date_fin": "2025-10-14T04:47:57Z",
+        "duree_traitement_sec": 157659,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-14T04:47:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-14T13:05:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.37,
+      "prix_unitaire_ht": 575.33,
+      "montant_ligne_ht": 948.63,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.56,
+      "prix_unitaire_ht": 1595.19,
+      "montant_ligne_ht": 2782.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 5.07,
+      "prix_unitaire_ht": 541.83,
+      "montant_ligne_ht": 2114.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 11.43,
+      "prix_unitaire_ht": 855.44,
+      "montant_ligne_ht": 2155.52,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 9.24,
+      "prix_unitaire_ht": 27.62,
+      "montant_ligne_ht": 81.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 15.8,
+      "prix_unitaire_ht": 378.3,
+      "montant_ligne_ht": 1864.05,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-10-11T14:39:51Z",
+    "updated_at": "2025-10-20T00:26:51Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2127865,
+    "depassement_sla": true,
+    "score_confiance": 0.763,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-14T14:39:51Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-12T09:39:51Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-11T22:39:51Z"
+    }
+  ]
+}

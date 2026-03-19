@@ -1,0 +1,161 @@
+{
+  "_id": "0946e7ec2cda4aee9b3ab4213ca6f560",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17248",
+    "fac_key": "FAC-2025-17248--4b1ce86d52b7",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-28T19:11:18Z",
+    "Montant_TTC": 26768.23,
+    "Montant_HT": 24334.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "475304073"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "532700992"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-28T19:45:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 317
+      }
+    ],
+    "date_derniere_decision": "2025-08-28T19:45:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-30T17:30:01Z",
+      "date_enregistrement": "2025-08-30T17:30:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-28T19:56:18Z",
+        "date_fin": "2025-08-28T23:53:05Z",
+        "duree_traitement_sec": 14207,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-28T23:53:05Z",
+        "date_fin": "2025-08-30T07:33:01Z",
+        "duree_traitement_sec": 113996,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-30T07:33:01Z",
+        "date_fin": "2025-08-30T17:30:01Z",
+        "duree_traitement_sec": 35820,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-30T17:30:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-01T16:26:06Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 3871.02,
+      "montant_ligne_ht": 15892.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.11,
+      "prix_unitaire_ht": 2379.65,
+      "montant_ligne_ht": 2887.87,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.45,
+      "prix_unitaire_ht": 64.32,
+      "montant_ligne_ht": 139.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 14.7,
+      "prix_unitaire_ht": 721.35,
+      "montant_ligne_ht": 1627.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 5.65,
+      "prix_unitaire_ht": 1038.24,
+      "montant_ligne_ht": 3787.2,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-28T19:11:34Z",
+    "date_maj_technique": "2025-09-05T13:20:12Z",
+    "trace_id": "120de158-263c-40a3-bb99-366616b45319",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1974297,
+    "depassement_sla": true,
+    "score_confiance": 0.764,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "source": "PORTAIL"
+}

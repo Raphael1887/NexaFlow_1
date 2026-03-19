@@ -1,0 +1,160 @@
+{
+  "_id": "68643a0fe31b477f9dc860f089b9defc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19298",
+    "fac_key": "FAC-2025-19298--60c6cf77c1ef",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-30T03:08:17Z",
+    "Montant_TTC": 2814.37,
+    "Montant_HT": 2345.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "851426334"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "694625941"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-30T03:31:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 115
+      }
+    ],
+    "date_derniere_decision": "2025-10-30T03:31:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-01T08:09:18Z",
+      "date_enregistrement": "2025-11-01T08:09:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-30T03:37:17Z",
+        "date_fin": "2025-10-31T23:25:48Z",
+        "duree_traitement_sec": 157711,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-31T23:25:48Z",
+        "date_fin": "2025-11-01T08:09:18Z",
+        "duree_traitement_sec": 31410,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-01T08:09:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-02T00:00:36Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-79108"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.65,
+      "prix_unitaire_ht": 211.53,
+      "montant_ligne_ht": 650.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.78,
+      "prix_unitaire_ht": 232.33,
+      "montant_ligne_ht": 1091.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 3.8,
+      "prix_unitaire_ht": 393.1,
+      "montant_ligne_ht": 603.3,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-30T03:08:37Z",
+    "date_maj_technique": "2025-11-01T17:48:28Z",
+    "trace_id": "8ed22b99-10ce-4dc0-aa42-27ec344bf196",
+    "correlation_id": "2a59a1ed-9edd-4bba-a8dc-39cbb1d107f6"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-30T03:08:17Z",
+    "updated_at": "2025-11-07T10:21:17Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1707.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 395488,
+      "checksum": "e2ae413f7920467284d1c1982c89fc34"
+    },
+    {
+      "nom_fichier": "piece_2_8780.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 943416,
+      "checksum": "2d28f8bb56be43c88d351306d26aa4c0"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

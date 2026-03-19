@@ -1,0 +1,146 @@
+{
+  "_id": "3c9097e3c1f6445bbafc70a74d4a67a8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13666",
+    "fac_key": "FAC-2025-13666--b492d4609760",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-02T13:52:29Z",
+    "Montant_TTC": 16313.98,
+    "Montant_HT": 14830.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "641877710"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "374280905"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-02T14:02:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 609
+      },
+      {
+        "date_retour": "2025-04-02T16:42:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 590
+      },
+      {
+        "date_retour": "2025-04-02T18:11:29Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 789
+      }
+    ],
+    "date_derniere_decision": "2025-04-02T18:11:29Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.89,
+      "prix_unitaire_ht": 6.71,
+      "montant_ligne_ht": 11.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 15.4,
+      "prix_unitaire_ht": 1992.75,
+      "montant_ligne_ht": 9532.13,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 7.02,
+      "prix_unitaire_ht": 2036.28,
+      "montant_ligne_ht": 2689.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 1.14,
+      "prix_unitaire_ht": 214.78,
+      "montant_ligne_ht": 241.97,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 14.98,
+      "prix_unitaire_ht": 84.83,
+      "montant_ligne_ht": 325.48,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 4.01,
+      "prix_unitaire_ht": 492.18,
+      "montant_ligne_ht": 2029.6,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-02T13:52:29Z",
+    "updated_at": "2025-04-05T22:53:29Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1075365,
+    "depassement_sla": true,
+    "score_confiance": 0.652,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-444",
+    "contrat_ref": "CTR-901675",
+    "commande_ref": "CMD-332677"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

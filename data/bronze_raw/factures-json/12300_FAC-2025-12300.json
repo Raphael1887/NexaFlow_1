@@ -1,0 +1,92 @@
+{
+  "_id": "0484152c520b458a89561ef1200fae1c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12300",
+    "fac_key": "FAC-2025-12300--dba0d433cb31",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-03T00:16:18Z",
+    "Montant_TTC": 27000.14,
+    "Montant_HT": 22500.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "685306403"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "816227306"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T01:08:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 837
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T01:08:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-06T07:36:35Z",
+      "date_enregistrement": "2025-07-06T07:36:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T01:30:18Z",
+        "date_fin": "2025-07-04T10:04:31Z",
+        "duree_traitement_sec": 117253,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-04T10:04:31Z",
+        "date_fin": "2025-07-06T07:36:35Z",
+        "duree_traitement_sec": 163924,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-06T07:36:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-08T07:30:13Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-41789"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  }
+}

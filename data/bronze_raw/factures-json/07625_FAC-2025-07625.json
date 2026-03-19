@@ -1,0 +1,168 @@
+{
+  "_id": "38eca5b8115945699114b760b52f7a44",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07625",
+    "fac_key": "FAC-2025-07625--7922c4d3982a",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-21T22:07:08Z",
+    "Montant_TTC": 28183.4,
+    "Montant_HT": 23486.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "661436821"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "632442061"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-21T22:19:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 767
+      }
+    ],
+    "date_derniere_decision": "2025-06-21T22:19:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-23T12:56:19Z",
+      "date_enregistrement": "2025-06-23T12:56:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-21T22:33:08Z",
+        "date_fin": "2025-06-23T06:51:42Z",
+        "duree_traitement_sec": 116314,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-23T06:51:42Z",
+        "date_fin": "2025-06-23T12:56:19Z",
+        "duree_traitement_sec": 21877,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-23T12:56:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-24T07:55:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.89,
+      "prix_unitaire_ht": 3658.47,
+      "montant_ligne_ht": 13796.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.81,
+      "prix_unitaire_ht": 270.6,
+      "montant_ligne_ht": 1241.79,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.52,
+      "prix_unitaire_ht": 2703.53,
+      "montant_ligne_ht": 8447.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-21T22:07:21Z",
+    "date_maj_technique": "2025-07-10T02:16:39Z",
+    "trace_id": "5cdbc36e-f6e8-4919-8fd4-a1025e733738",
+    "correlation_id": "f71d622f-91bf-4ef4-93b7-ad126c6bf2aa"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-06-21T22:07:08Z",
+    "updated_at": "2025-06-27T03:13:08Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-22T05:07:08Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-22T21:07:08Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-22T13:07:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-07625"
+}

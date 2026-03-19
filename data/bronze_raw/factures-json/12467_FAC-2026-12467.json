@@ -1,0 +1,175 @@
+{
+  "_id": "5f08ff84b3ee4d0bb2589ba2ede3d722",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12467",
+    "fac_key": "FAC-2026-12467--00746045a9bc",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-27T19:22:53Z",
+    "Montant_TTC": 28742.54,
+    "Montant_HT": 23952.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "624766988"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "553397753"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-27T19:37:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 469
+      }
+    ],
+    "date_derniere_decision": "2026-02-27T19:37:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-01T06:19:26Z",
+      "date_enregistrement": "2026-03-01T06:19:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-27T20:00:53Z",
+        "date_fin": "2026-02-28T13:50:49Z",
+        "duree_traitement_sec": 64196,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-28T13:50:49Z",
+        "date_fin": "2026-03-01T06:19:26Z",
+        "duree_traitement_sec": 59317,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-01T06:19:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-03T00:15:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-04156"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.63,
+      "prix_unitaire_ht": 486.22,
+      "montant_ligne_ht": 1990.72,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.96,
+      "prix_unitaire_ht": 11723.42,
+      "montant_ligne_ht": 11767.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.91,
+      "prix_unitaire_ht": 168.22,
+      "montant_ligne_ht": 339.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 17.84,
+      "prix_unitaire_ht": 2778.72,
+      "montant_ligne_ht": 9854.27,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-27T19:22:59Z",
+    "date_maj_technique": "2026-03-17T00:53:53Z",
+    "trace_id": "d219fbd6-328a-4ec1-b5bc-12275fa0ebce",
+    "correlation_id": "62e78dc0-67fd-45df-ae06-1135139f0939"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-02-27T19:22:53Z",
+    "updated_at": "2026-03-01T22:41:53Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1826712,
+    "depassement_sla": false,
+    "score_confiance": 0.835,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-02T10:22:53Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-27T23:22:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

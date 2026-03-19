@@ -1,0 +1,121 @@
+{
+  "_id": "857eba3e66db41e1ba52ef983e3a9b8d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05385",
+    "fac_key": "FAC-2025-05385--aff9f9162766",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-10T21:50:03Z",
+    "Montant_TTC": 4974.13,
+    "Montant_HT": 4145.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "070849101"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "070536198"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-10T22:01:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 219
+      }
+    ],
+    "date_derniere_decision": "2025-02-10T22:01:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-14T03:18:27Z",
+      "date_enregistrement": "2025-02-14T03:18:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-10T22:11:03Z",
+        "date_fin": "2025-02-11T06:39:33Z",
+        "duree_traitement_sec": 30510,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-11T06:39:33Z",
+        "date_fin": "2025-02-12T04:58:18Z",
+        "duree_traitement_sec": 80325,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-12T04:58:18Z",
+        "date_fin": "2025-02-14T03:18:27Z",
+        "duree_traitement_sec": 166809,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-14T03:18:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-14T22:47:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.05,
+      "prix_unitaire_ht": 3298.83,
+      "montant_ligne_ht": 4145.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-10T21:50:31Z",
+    "date_maj_technique": "2025-03-01T18:00:14Z",
+    "trace_id": "1e8a961e-4967-47ea-a211-8d101e30b308",
+    "correlation_id": "240d3463-f4a5-4889-8843-33b9e1e1654b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  }
+}

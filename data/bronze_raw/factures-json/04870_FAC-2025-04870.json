@@ -1,0 +1,138 @@
+{
+  "_id": "1f45c915661a42119dd06d2f3ac56bab",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04870",
+    "fac_key": "FAC-2025-04870--8e289cc6ded9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-09T13:46:06Z",
+    "Montant_TTC": 14511.8,
+    "Montant_HT": 12093.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "244334126"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "489115637"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T14:24:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 429
+      }
+    ],
+    "date_derniere_decision": "2025-01-09T14:24:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-11T17:10:09Z",
+      "date_enregistrement": "2025-01-11T17:10:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-09T14:30:06Z",
+        "date_fin": "2025-01-09T20:21:29Z",
+        "duree_traitement_sec": 21083,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-09T20:21:29Z",
+        "date_fin": "2025-01-11T17:10:09Z",
+        "duree_traitement_sec": 161320,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-11T17:10:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-13T20:56:54Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-54841"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.87,
+      "prix_unitaire_ht": 2196.36,
+      "montant_ligne_ht": 3549.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.93,
+      "prix_unitaire_ht": 110.99,
+      "montant_ligne_ht": 551.02,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.81,
+      "prix_unitaire_ht": 945.17,
+      "montant_ligne_ht": 4315.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 13.02,
+      "prix_unitaire_ht": 2063.3,
+      "montant_ligne_ht": 3676.94,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-376",
+    "contrat_ref": "CTR-636196",
+    "commande_ref": "CMD-892561"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

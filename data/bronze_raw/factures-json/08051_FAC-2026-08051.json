@@ -1,0 +1,130 @@
+{
+  "_id": "51de760f2fd64fcc8a725bcafdc6a39f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-08051",
+    "fac_key": "FAC-2026-08051--c253db65d81a",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-01T09:53:51Z",
+    "Montant_TTC": 11092.04,
+    "Montant_HT": 10083.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "408301249"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "057399758"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-01T10:25:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 165
+      }
+    ],
+    "date_derniere_decision": "2026-03-01T10:25:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-06T12:15:06Z",
+      "date_enregistrement": "2026-03-06T12:15:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-01T10:49:51Z",
+        "date_fin": "2026-03-03T03:21:29Z",
+        "duree_traitement_sec": 145898,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-03T03:21:29Z",
+        "date_fin": "2026-03-05T00:39:19Z",
+        "duree_traitement_sec": 163070,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-05T00:39:19Z",
+        "date_fin": "2026-03-06T12:15:06Z",
+        "duree_traitement_sec": 128147,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-06T12:15:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-07T21:59:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.82,
+      "prix_unitaire_ht": 3682.34,
+      "montant_ligne_ht": 10083.67,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-01T09:54:02Z",
+    "date_maj_technique": "2026-03-03T10:15:07Z",
+    "trace_id": "a845592a-cb76-4c1e-8cea-5e21203129ff",
+    "correlation_id": "c4127a4a-31ea-4a30-8e29-ba190779646a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1536513,
+    "depassement_sla": true,
+    "score_confiance": 0.89,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "source": "API",
+  "fac_id": "FAC-2026-08051"
+}

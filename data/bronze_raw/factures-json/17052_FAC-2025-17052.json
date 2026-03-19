@@ -1,0 +1,150 @@
+{
+  "_id": "15dcdc1f21354326bf6fe5720534e66d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17052",
+    "fac_key": "FAC-2025-17052--9be15fc55b3d",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-20T23:12:44Z",
+    "Montant_TTC": 8050.08,
+    "Montant_HT": 8050.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "279954996"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "908887022"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-21T00:10:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 819
+      }
+    ],
+    "date_derniere_decision": "2025-06-21T00:10:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-21T11:58:20Z",
+      "date_enregistrement": "2025-06-21T11:58:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-21T00:18:44Z",
+        "date_fin": "2025-06-21T04:08:32Z",
+        "duree_traitement_sec": 13788,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-21T04:08:32Z",
+        "date_fin": "2025-06-21T11:58:20Z",
+        "duree_traitement_sec": 28188,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-21T11:58:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-22T16:08:47Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-58269"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.05,
+      "prix_unitaire_ht": 1319.82,
+      "montant_ligne_ht": 2650.44,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.03,
+      "prix_unitaire_ht": 1716.79,
+      "montant_ligne_ht": 5399.64,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-20T23:13:09Z",
+    "date_maj_technique": "2025-06-28T02:52:19Z",
+    "trace_id": "686b73ec-e55d-4595-8ab5-a284b6e30232",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-20T23:12:44Z",
+    "updated_at": "2025-06-30T08:57:44Z",
+    "events_count": 11
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-635",
+    "contrat_ref": "CTR-528345",
+    "commande_ref": "CMD-912259"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

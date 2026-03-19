@@ -1,0 +1,144 @@
+{
+  "_id": "bfb21dc576444892ba39737bf47c1436",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08365",
+    "fac_key": "FAC-2025-08365--653a28533ac2",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-22T12:01:23Z",
+    "Montant_TTC": 11524.44,
+    "Montant_HT": 11524.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "738346841"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "486213476"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-22T12:23:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 278
+      }
+    ],
+    "date_derniere_decision": "2025-01-22T12:23:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-24T19:40:47Z",
+      "date_enregistrement": "2025-01-24T19:40:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-22T12:25:23Z",
+        "date_fin": "2025-01-24T00:22:31Z",
+        "duree_traitement_sec": 129428,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-24T00:22:31Z",
+        "date_fin": "2025-01-24T06:51:09Z",
+        "duree_traitement_sec": 23318,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-24T06:51:09Z",
+        "date_fin": "2025-01-24T19:40:47Z",
+        "duree_traitement_sec": 46178,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-24T19:40:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-25T19:27:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-22T12:01:23Z",
+    "updated_at": "2025-01-25T19:12:23Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2139.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 843637,
+      "checksum": "b922fcce5bcf42aca2973d0c24a15de8"
+    },
+    {
+      "nom_fichier": "piece_2_8210.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3982054,
+      "checksum": "e9c25ced800f4a2db95ee4348fcf7a8e"
+    },
+    {
+      "nom_fichier": "piece_3_6862.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3437416,
+      "checksum": "a2d78506e58341e9aa0ed044295334e4"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1354309,
+    "depassement_sla": false,
+    "score_confiance": 0.512,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

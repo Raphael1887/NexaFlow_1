@@ -1,0 +1,130 @@
+{
+  "_id": "d825dc6290a343c3a0a55fbaf16f959e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-18153",
+    "fac_key": "FAC-2025-18153--feb9131e1fa1",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-02T13:11:18Z",
+    "Montant_TTC": 4839.15,
+    "Montant_HT": 4839.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "195602947"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "617394349"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-02T13:28:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 733
+      }
+    ],
+    "date_derniere_decision": "2025-12-02T13:28:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-05T16:30:19Z",
+      "date_enregistrement": "2025-12-05T16:30:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-02T13:43:18Z",
+        "date_fin": "2025-12-03T22:16:49Z",
+        "duree_traitement_sec": 117211,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-03T22:16:49Z",
+        "date_fin": "2025-12-05T16:30:19Z",
+        "duree_traitement_sec": 152010,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-05T16:30:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-07T20:07:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-63671"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-02T13:11:32Z",
+    "date_maj_technique": "2025-12-12T20:24:48Z",
+    "trace_id": "23f91f57-b5b4-4fc5-8aeb-a8d342c9881b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2412961,
+    "depassement_sla": true,
+    "score_confiance": 0.952,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-03T00:11:18Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-18153"
+}

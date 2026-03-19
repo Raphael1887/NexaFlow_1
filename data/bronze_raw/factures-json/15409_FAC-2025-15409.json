@@ -1,0 +1,118 @@
+{
+  "_id": "323efea280cc45e6b596f46774ceeeb6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15409",
+    "fac_key": "FAC-2025-15409--9e52b82508f0",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-01T13:11:47Z",
+    "Montant_TTC": 15929.76,
+    "Montant_HT": 14481.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "284366732"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "431101005"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T13:29:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 310
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T13:29:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-04T09:49:09Z",
+      "date_enregistrement": "2025-02-04T09:49:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T13:45:47Z",
+        "date_fin": "2025-02-01T22:48:05Z",
+        "duree_traitement_sec": 32538,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-01T22:48:05Z",
+        "date_fin": "2025-02-02T15:30:54Z",
+        "duree_traitement_sec": 60169,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-02T15:30:54Z",
+        "date_fin": "2025-02-04T09:49:09Z",
+        "duree_traitement_sec": 152295,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-04T09:49:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-04T23:50:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.63,
+      "prix_unitaire_ht": 3449.38,
+      "montant_ligne_ht": 14481.6,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-03T10:11:47Z"
+    }
+  ]
+}

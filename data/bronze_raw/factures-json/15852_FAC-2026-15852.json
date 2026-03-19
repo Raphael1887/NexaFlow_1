@@ -1,0 +1,153 @@
+{
+  "_id": "f3742e630181429c97cfd034ea1a9d66",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-15852",
+    "fac_key": "FAC-2026-15852--9caed7544b8e",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-26T20:34:52Z",
+    "Montant_TTC": 15120.2,
+    "Montant_HT": 12600.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "659993620"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "016074406"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-26T20:52:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 853
+      }
+    ],
+    "date_derniere_decision": "2026-02-26T20:52:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-01T19:05:24Z",
+      "date_enregistrement": "2026-03-01T19:05:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-26T20:57:52Z",
+        "date_fin": "2026-02-28T09:47:53Z",
+        "duree_traitement_sec": 132601,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-28T09:47:53Z",
+        "date_fin": "2026-03-01T19:05:24Z",
+        "duree_traitement_sec": 119851,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-01T19:05:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-03T09:01:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-14158"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.89,
+      "prix_unitaire_ht": 4659.83,
+      "montant_ligne_ht": 5302.86,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.11,
+      "prix_unitaire_ht": 96.3,
+      "montant_ligne_ht": 227.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.61,
+      "prix_unitaire_ht": 845.53,
+      "montant_ligne_ht": 3805.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.07,
+      "prix_unitaire_ht": 618.59,
+      "montant_ligne_ht": 1825.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 15.27,
+      "prix_unitaire_ht": 346.85,
+      "montant_ligne_ht": 1437.91,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-26T20:35:19Z",
+    "date_maj_technique": "2026-02-28T08:55:44Z",
+    "trace_id": "b94bf851-0ee8-496e-bfd1-d10fce6f3a79",
+    "correlation_id": "4b28770c-b0ba-41c0-8092-e416fcad37c1"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1176949,
+    "depassement_sla": false,
+    "score_confiance": 0.888,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "source": "GED"
+}

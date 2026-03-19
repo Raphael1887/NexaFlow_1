@@ -1,0 +1,138 @@
+{
+  "_id": "a4d58cd1fedd4a918683ec478f970d84",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-14562",
+    "fac_key": "FAC-2026-14562--8a3ccda59609",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-22T11:01:07Z",
+    "Montant_TTC": 2224.91,
+    "Montant_HT": 2224.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "374822650"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "660925981"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-22T11:23:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 298
+      }
+    ],
+    "date_derniere_decision": "2026-01-22T11:23:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-24T08:38:18Z",
+      "date_enregistrement": "2026-01-24T08:38:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-22T11:47:07Z",
+        "date_fin": "2026-01-23T09:37:01Z",
+        "duree_traitement_sec": 78594,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-23T09:37:01Z",
+        "date_fin": "2026-01-24T08:38:18Z",
+        "duree_traitement_sec": 82877,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-24T08:38:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-26T04:01:41Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-03515"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-22T11:01:07Z",
+    "updated_at": "2026-01-23T17:06:07Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-25T03:01:07Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-25T00:01:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-23T01:01:07Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-14562",
+    "invoiceDate": "2026-01-22T11:01:07Z",
+    "issuerName": "Gamma Digital"
+  }
+}

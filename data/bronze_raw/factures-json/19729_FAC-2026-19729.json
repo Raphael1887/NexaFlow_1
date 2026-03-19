@@ -1,0 +1,165 @@
+{
+  "_id": "891122b9f1fc4a8abf691c02394666c6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-19729",
+    "fac_key": "FAC-2026-19729--199120ff5f22",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-06T02:11:34Z",
+    "Montant_TTC": 9495.21,
+    "Montant_HT": 9495.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "869195939"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "390091108"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-06T03:07:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 668
+      }
+    ],
+    "date_derniere_decision": "2026-01-06T03:07:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-08T11:01:14Z",
+      "date_enregistrement": "2026-01-08T11:01:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-06T03:34:34Z",
+        "date_fin": "2026-01-06T07:43:18Z",
+        "duree_traitement_sec": 14924,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-06T07:43:18Z",
+        "date_fin": "2026-01-07T05:45:00Z",
+        "duree_traitement_sec": 79302,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-07T05:45:00Z",
+        "date_fin": "2026-01-08T11:01:14Z",
+        "duree_traitement_sec": 105374,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-08T11:01:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-10T15:51:02Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 2189.73,
+      "montant_ligne_ht": 4214.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 5.66,
+      "prix_unitaire_ht": 1329.55,
+      "montant_ligne_ht": 5280.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-06T02:11:42Z",
+    "date_maj_technique": "2026-01-14T01:38:06Z",
+    "trace_id": "204ad997-0f3e-41ad-a02c-6870a0aa70a9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-06T02:11:34Z",
+    "updated_at": "2026-01-08T09:20:34Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 53627,
+    "depassement_sla": false,
+    "score_confiance": 0.805,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-535",
+    "contrat_ref": "CTR-627399",
+    "commande_ref": "CMD-697650"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

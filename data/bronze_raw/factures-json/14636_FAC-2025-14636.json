@@ -1,0 +1,147 @@
+{
+  "_id": "6104a080b0234d0e860528f4112ad82a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14636",
+    "fac_key": "FAC-2025-14636--0add9dd06bc8",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-07T05:33:25Z",
+    "Montant_TTC": 24869.27,
+    "Montant_HT": 23572.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "139265009"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-07T06:23:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 467
+      }
+    ],
+    "date_derniere_decision": "2025-11-07T06:23:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-08T19:59:24Z",
+      "date_enregistrement": "2025-11-08T19:59:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-07T06:30:25Z",
+        "date_fin": "2025-11-07T10:37:22Z",
+        "duree_traitement_sec": 14817,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-07T10:37:22Z",
+        "date_fin": "2025-11-08T19:59:24Z",
+        "duree_traitement_sec": 120122,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-08T19:59:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-09T07:10:30Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 9.87,
+      "prix_unitaire_ht": 2547.38,
+      "montant_ligne_ht": 9488.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.63,
+      "prix_unitaire_ht": 4632.09,
+      "montant_ligne_ht": 6963.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.25,
+      "prix_unitaire_ht": 1472.92,
+      "montant_ligne_ht": 7120.96,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-07T05:33:42Z",
+    "date_maj_technique": "2025-11-12T04:41:04Z",
+    "trace_id": "2f78931d-be20-4dd3-ab9a-ae2c679a1eef",
+    "correlation_id": "4f06f6df-7445-4860-8a21-6a0623997659"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-07T07:33:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "_id": "657a593c8b464c5bb1feea68cd39cee4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13159",
+    "fac_key": "FAC-2025-13159--5766baa46aef",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-30T10:50:47Z",
+    "Montant_TTC": 26808.45,
+    "Montant_HT": 24371.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "521043390"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "078871482"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-30T11:24:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 828
+      }
+    ],
+    "date_derniere_decision": "2025-01-30T11:24:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-31T00:43:47Z",
+      "date_enregistrement": "2025-01-31T00:43:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-30T11:53:47Z",
+        "date_fin": "2025-01-30T21:39:15Z",
+        "duree_traitement_sec": 35128,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T21:39:15Z",
+        "date_fin": "2025-01-31T00:43:47Z",
+        "duree_traitement_sec": 11072,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-31T00:43:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-01T01:36:00Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.84,
+      "prix_unitaire_ht": 1208.37,
+      "montant_ligne_ht": 4029.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.51,
+      "prix_unitaire_ht": 4332.21,
+      "montant_ligne_ht": 20341.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-30T10:51:17Z",
+    "date_maj_technique": "2025-02-16T04:05:04Z",
+    "trace_id": "426575eb-05eb-4010-9082-2ab2d95dfdcb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1891960,
+    "depassement_sla": false,
+    "score_confiance": 0.524,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-01T20:50:47Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-960",
+    "contrat_ref": "CTR-494015",
+    "commande_ref": "CMD-864285"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

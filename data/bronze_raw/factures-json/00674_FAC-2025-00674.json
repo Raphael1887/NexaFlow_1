@@ -1,0 +1,189 @@
+{
+  "_id": "c2dcdbef1be24266ab9eb3e7f65739ba",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00674",
+    "fac_key": "FAC-2025-00674--4e83b7c2a048",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-09T00:39:48Z",
+    "Montant_TTC": 5817.37,
+    "Montant_HT": 4847.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "888674205"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "462216346"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-09T01:05:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 888
+      }
+    ],
+    "date_derniere_decision": "2025-02-09T01:05:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-11T06:02:12Z",
+      "date_enregistrement": "2025-02-11T06:02:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-09T01:08:48Z",
+        "date_fin": "2025-02-09T10:49:18Z",
+        "duree_traitement_sec": 34830,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-09T10:49:18Z",
+        "date_fin": "2025-02-09T16:03:45Z",
+        "duree_traitement_sec": 18867,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-09T16:03:45Z",
+        "date_fin": "2025-02-11T06:02:12Z",
+        "duree_traitement_sec": 136707,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-11T06:02:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-14T00:19:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 18.49,
+      "prix_unitaire_ht": 532.37,
+      "montant_ligne_ht": 1072.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.01,
+      "prix_unitaire_ht": 533.36,
+      "montant_ligne_ht": 2215.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 15.56,
+      "prix_unitaire_ht": 225.88,
+      "montant_ligne_ht": 542.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 12.67,
+      "prix_unitaire_ht": 356.78,
+      "montant_ligne_ht": 1017.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-09T00:40:00Z",
+    "date_maj_technique": "2025-02-18T03:29:51Z",
+    "trace_id": "250df7c4-b891-445f-b42e-10c12e7eeec0",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-09T00:39:48Z",
+    "updated_at": "2025-02-14T02:36:48Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 754630,
+    "depassement_sla": true,
+    "score_confiance": 0.899,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-09T08:39:48Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-935",
+    "contrat_ref": "CTR-995123",
+    "commande_ref": "CMD-568345"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

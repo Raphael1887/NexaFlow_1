@@ -1,0 +1,188 @@
+{
+  "_id": "a43356d358a14b20a1af2ef915dcf763",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-15420",
+    "fac_key": "FAC-2025-15420--142bb7bf97db",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-20T00:06:47Z",
+    "Montant_TTC": 11835.11,
+    "Montant_HT": 11835.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "008694288"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "996942186"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-20T00:19:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 473
+      }
+    ],
+    "date_derniere_decision": "2025-11-20T00:19:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-22T18:54:24Z",
+      "date_enregistrement": "2025-11-22T18:54:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-20T00:43:47Z",
+        "date_fin": "2025-11-20T01:17:35Z",
+        "duree_traitement_sec": 2028,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-20T01:17:35Z",
+        "date_fin": "2025-11-21T15:07:13Z",
+        "duree_traitement_sec": 136178,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-21T15:07:13Z",
+        "date_fin": "2025-11-22T18:54:24Z",
+        "duree_traitement_sec": 100031,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-22T18:54:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-24T03:28:30Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.57,
+      "prix_unitaire_ht": 2251.77,
+      "montant_ligne_ht": 4626.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.42,
+      "prix_unitaire_ht": 960.22,
+      "montant_ligne_ht": 2470.05,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.42,
+      "prix_unitaire_ht": 930.08,
+      "montant_ligne_ht": 2964.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 1.37,
+      "prix_unitaire_ht": 788.18,
+      "montant_ligne_ht": 1774.12,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-20T00:06:48Z",
+    "date_maj_technique": "2025-11-25T13:01:43Z",
+    "trace_id": "519a0d34-d45a-435a-a2cb-201ffae6d82e",
+    "correlation_id": "c440dbea-d8c8-499f-bf40-4be1de8aa840"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-22T04:06:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-20T12:06:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-21T23:06:47Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-15420",
+  "fac_key": "FAC-2025-15420--142bb7bf97db",
+  "fac_type": "O2C",
+  "fac_emet": "ISIE",
+  "fac_nom": "Facture prestations de conseil",
+  "fac_assu": false,
+  "fac_sdate": "2025-11-20T00:06:47Z",
+  "montant_ttc": 11835.11,
+  "montant_ht": 11835.11,
+  "emetteur_nom": "Delta Retail",
+  "emetteur_siren": "008694288",
+  "recepteur_nom": "Gamma Holding",
+  "recepteur_siren": "996942186"
+}

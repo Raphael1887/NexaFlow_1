@@ -1,0 +1,182 @@
+{
+  "_id": "b53b2cc8ab56447ba7465758690b989a",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-11382",
+    "fac_key": "FAC-2025-11382--b7fe2762ed2e",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-11T03:55:57Z",
+    "Montant_TTC": 5312.95,
+    "Montant_HT": 4829.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "503865060"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "311916547"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-11T04:51:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 765
+      },
+      {
+        "date_retour": "2025-10-11T06:28:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 864
+      }
+    ],
+    "date_derniere_decision": "2025-10-11T06:28:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-14T14:46:36Z",
+      "date_enregistrement": "2025-10-14T14:46:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-11T06:30:57Z",
+        "date_fin": "2025-10-13T02:46:13Z",
+        "duree_traitement_sec": 159316,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-13T02:46:13Z",
+        "date_fin": "2025-10-13T07:20:43Z",
+        "duree_traitement_sec": 16470,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-13T07:20:43Z",
+        "date_fin": "2025-10-14T14:46:36Z",
+        "duree_traitement_sec": 113153,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-14T14:46:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-14T21:01:13Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.84,
+      "prix_unitaire_ht": 1034.71,
+      "montant_ligne_ht": 2058.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.86,
+      "prix_unitaire_ht": 430.72,
+      "montant_ligne_ht": 1847.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 5.85,
+      "prix_unitaire_ht": 298.13,
+      "montant_ligne_ht": 923.46,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-11T03:56:24Z",
+    "date_maj_technique": "2025-10-26T13:50:45Z",
+    "trace_id": "a0a4bc5f-3e70-4107-8bca-2084b164ee38",
+    "correlation_id": "91a60257-a006-47b2-8110-87e2b00dc571"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-11T03:55:57Z",
+    "updated_at": "2025-10-21T09:15:57Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-11T16:55:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-11382",
+  "fac_key": "FAC-2025-11382--b7fe2762ed2e",
+  "fac_type": "P2P",
+  "fac_emet": "ISIE",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": true,
+  "fac_sdate": "2025-10-11T03:55:57Z",
+  "montant_ttc": 5312.95,
+  "montant_ht": 4829.95,
+  "emetteur_nom": "Nova Services",
+  "emetteur_siren": "503865060",
+  "recepteur_nom": "Alpha Santé",
+  "recepteur_siren": "311916547"
+}

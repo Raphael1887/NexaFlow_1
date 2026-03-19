@@ -1,0 +1,177 @@
+{
+  "_id": "00ec7b918f7544b6aba80ea8e5d7829d",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06591",
+    "fac_key": "FAC-2025-06591--e2132e4d87fb",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-19T02:00:10Z",
+    "Montant_TTC": 29957.03,
+    "Montant_HT": 24964.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "165294608"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "665366582"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-19T02:04:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 124
+      }
+    ],
+    "date_derniere_decision": "2025-05-19T02:04:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-22T03:37:23Z",
+      "date_enregistrement": "2025-05-22T03:37:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-19T02:13:10Z",
+        "date_fin": "2025-05-19T15:28:19Z",
+        "duree_traitement_sec": 47709,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-19T15:28:19Z",
+        "date_fin": "2025-05-20T20:58:48Z",
+        "duree_traitement_sec": 106229,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-20T20:58:48Z",
+        "date_fin": "2025-05-22T03:37:23Z",
+        "duree_traitement_sec": 110315,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-22T03:37:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-22T19:42:05Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.7,
+      "prix_unitaire_ht": 984.43,
+      "montant_ligne_ht": 1938.1,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.52,
+      "prix_unitaire_ht": 565.31,
+      "montant_ligne_ht": 1041.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 14.78,
+      "prix_unitaire_ht": 7680.83,
+      "montant_ligne_ht": 11471.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 15.03,
+      "prix_unitaire_ht": 515.77,
+      "montant_ligne_ht": 2415.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 8.72,
+      "prix_unitaire_ht": 1031.14,
+      "montant_ligne_ht": 3436.7,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 9.9,
+      "prix_unitaire_ht": 2173.75,
+      "montant_ligne_ht": 4660.54,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-05-19T02:00:25Z",
+    "date_maj_technique": "2025-05-26T10:23:12Z",
+    "trace_id": "244e20ce-e5d8-4fae-a1f6-60cce732afae",
+    "correlation_id": "bf1b66f3-739c-4c47-a5d7-012c9ae2f499"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 680952,
+    "depassement_sla": true,
+    "score_confiance": 0.923,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06591",
+    "invoiceDate": "2025-05-19T02:00:10Z",
+    "issuerName": "Sigma Énergie"
+  }
+}

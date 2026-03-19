@@ -1,0 +1,168 @@
+{
+  "_id": "ea6543e4afc945ed9e696780d21ee2d1",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14379",
+    "fac_key": "FAC-2025-14379--95821f0cdbd8",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-02T15:24:30Z",
+    "Montant_TTC": 11895.43,
+    "Montant_HT": 11275.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "577721168"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "120378220"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-02T15:36:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 344
+      }
+    ],
+    "date_derniere_decision": "2025-06-02T15:36:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-04T14:36:48Z",
+      "date_enregistrement": "2025-06-04T14:36:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-02T15:46:30Z",
+        "date_fin": "2025-06-03T22:08:33Z",
+        "duree_traitement_sec": 109323,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-03T22:08:33Z",
+        "date_fin": "2025-06-04T12:29:45Z",
+        "duree_traitement_sec": 51672,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-04T12:29:45Z",
+        "date_fin": "2025-06-04T14:36:48Z",
+        "duree_traitement_sec": 7623,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-04T14:36:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-06T13:53:42Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.05,
+      "prix_unitaire_ht": 1575.42,
+      "montant_ligne_ht": 6249.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.88,
+      "prix_unitaire_ht": 1038.48,
+      "montant_ligne_ht": 5026.15,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-02T15:24:30Z",
+    "updated_at": "2025-06-08T20:38:30Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2712.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 842463,
+      "checksum": "177386a305da44e49921770d60fe5eab"
+    },
+    {
+      "nom_fichier": "piece_2_2415.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1282247,
+      "checksum": "96b90b419a834d1685493ccaf84b8406"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 814298,
+    "depassement_sla": true,
+    "score_confiance": 0.935,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-897",
+    "contrat_ref": "CTR-880605",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

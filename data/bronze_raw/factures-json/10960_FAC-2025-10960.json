@@ -1,0 +1,176 @@
+{
+  "_id": "0a261f21b4f0460dbab6a1f5068eabc8",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-10960",
+    "fac_key": "FAC-2025-10960--4e9e6c97f1aa",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-21T06:04:28Z",
+    "Montant_TTC": 2859.27,
+    "Montant_HT": 2599.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "882337052"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "821987438"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-21T06:24:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 218
+      },
+      {
+        "date_retour": "2025-06-21T06:37:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 795
+      },
+      {
+        "date_retour": "2025-06-21T08:54:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 71
+      }
+    ],
+    "date_derniere_decision": "2025-06-21T08:54:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-24T20:48:37Z",
+      "date_enregistrement": "2025-06-24T20:48:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-21T08:56:28Z",
+        "date_fin": "2025-06-23T01:10:34Z",
+        "duree_traitement_sec": 144846,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-23T01:10:34Z",
+        "date_fin": "2025-06-24T11:27:25Z",
+        "duree_traitement_sec": 123411,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-24T11:27:25Z",
+        "date_fin": "2025-06-24T20:48:37Z",
+        "duree_traitement_sec": 33672,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-24T20:48:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-25T22:34:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 1.25,
+      "prix_unitaire_ht": 341.01,
+      "montant_ligne_ht": 1531.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.46,
+      "prix_unitaire_ht": 74.05,
+      "montant_ligne_ht": 324.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.96,
+      "prix_unitaire_ht": 432.39,
+      "montant_ligne_ht": 743.35,
+      "taux_tva": 0.1
+    }
+  ],
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5849.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 454512,
+      "checksum": "bf9c4051931c4e81a720fc23d7560221"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1928418,
+    "depassement_sla": true,
+    "score_confiance": 0.915,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-23T02:04:28Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-23T21:04:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-22T20:04:28Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-10960",
+    "invoiceDate": "2025-06-21T06:04:28Z",
+    "issuerName": "Beta Digital"
+  }
+}

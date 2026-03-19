@@ -1,0 +1,188 @@
+{
+  "_id": "cfd2690277f74eb29c3aed0a411d99cb",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-19573",
+    "fac_key": "FAC-2025-19573--529dd83e3ba4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-25T17:06:45Z",
+    "Montant_TTC": 7644.86,
+    "Montant_HT": 6949.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "607074864"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "225273219"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T17:18:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 536
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T17:18:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-28T10:07:10Z",
+      "date_enregistrement": "2025-03-28T10:07:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T17:26:45Z",
+        "date_fin": "2025-03-27T13:35:17Z",
+        "duree_traitement_sec": 158912,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-27T13:35:17Z",
+        "date_fin": "2025-03-27T15:35:01Z",
+        "duree_traitement_sec": 7184,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-27T15:35:01Z",
+        "date_fin": "2025-03-28T10:07:10Z",
+        "duree_traitement_sec": 66729,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-28T10:07:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-28T13:01:55Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 578.57,
+      "montant_ligne_ht": 1303.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.84,
+      "prix_unitaire_ht": 856.1,
+      "montant_ligne_ht": 1805.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.77,
+      "prix_unitaire_ht": 661.83,
+      "montant_ligne_ht": 2581.32,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 2.04,
+      "prix_unitaire_ht": 307.73,
+      "montant_ligne_ht": 1259.18,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-03-25T17:07:09Z",
+    "date_maj_technique": "2025-04-01T11:55:46Z",
+    "trace_id": "6f89ae0f-2ef6-4be9-847e-e206b620a2e6",
+    "correlation_id": "13c4c486-d755-4b70-9ff5-5886e0af0cea"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-26T16:06:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-28T09:06:45Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-27T14:06:45Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-19573",
+  "fac_key": "FAC-2025-19573--529dd83e3ba4",
+  "fac_type": "O2C",
+  "fac_emet": "SAT1",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": false,
+  "fac_sdate": "2025-03-25T17:06:45Z",
+  "montant_ttc": 7644.86,
+  "montant_ht": 6949.87,
+  "emetteur_nom": "Beta Retail",
+  "emetteur_siren": "607074864",
+  "recepteur_nom": "Gamma Groupe",
+  "recepteur_siren": "225273219"
+}

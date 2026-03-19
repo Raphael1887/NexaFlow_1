@@ -1,0 +1,175 @@
+{
+  "_id": "a31870e1b513408e863701e79d8555ec",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06320",
+    "fac_key": "FAC-2025-06320--4a055190d0aa",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-20T03:00:34Z",
+    "Montant_TTC": 23662.69,
+    "Montant_HT": 19718.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "713482334"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "541571269"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T03:28:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 653
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T03:28:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-21T02:48:50Z",
+      "date_enregistrement": "2025-09-21T02:48:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-20T03:41:34Z",
+        "date_fin": "2025-09-21T02:33:25Z",
+        "duree_traitement_sec": 82311,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-21T02:33:25Z",
+        "date_fin": "2025-09-21T02:48:50Z",
+        "duree_traitement_sec": 925,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-21T02:48:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-22T08:19:44Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-46076"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.11,
+      "prix_unitaire_ht": 10681.07,
+      "montant_ligne_ht": 11755.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 16.04,
+      "prix_unitaire_ht": 1722.16,
+      "montant_ligne_ht": 2037.86,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.23,
+      "prix_unitaire_ht": 2157.62,
+      "montant_ligne_ht": 5925.38,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-20T03:00:43Z",
+    "date_maj_technique": "2025-10-11T03:00:14Z",
+    "trace_id": "fe3c4037-3fa8-4034-ae7b-3679429d4690",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-09-20T03:00:34Z",
+    "updated_at": "2025-09-23T05:48:34Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 2375634,
+    "depassement_sla": false,
+    "score_confiance": 0.901,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-22T11:00:34Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-21T02:00:34Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-22T03:00:34Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-981",
+    "contrat_ref": "CTR-951695",
+    "commande_ref": "CMD-849373"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

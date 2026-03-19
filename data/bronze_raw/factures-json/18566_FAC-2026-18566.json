@@ -1,0 +1,168 @@
+{
+  "_id": "82b35a750f1c4983a1ce25f08314dbf2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18566",
+    "fac_key": "FAC-2026-18566--9574abc4f258",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-17T23:19:25Z",
+    "Montant_TTC": 3207.57,
+    "Montant_HT": 2915.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "159419334"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "121389367"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-18T00:12:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 559
+      }
+    ],
+    "date_derniere_decision": "2026-01-18T00:12:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-18T06:55:00Z",
+      "date_enregistrement": "2026-01-18T06:55:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-18T00:24:25Z",
+        "date_fin": "2026-01-18T02:42:42Z",
+        "duree_traitement_sec": 8297,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-18T02:42:42Z",
+        "date_fin": "2026-01-18T06:55:00Z",
+        "duree_traitement_sec": 15138,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-18T06:55:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-19T21:25:10Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 17.75,
+      "prix_unitaire_ht": 223.08,
+      "montant_ligne_ht": 694.0,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.06,
+      "prix_unitaire_ht": 427.01,
+      "montant_ligne_ht": 871.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 3.69,
+      "prix_unitaire_ht": 176.96,
+      "montant_ligne_ht": 519.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 157.55,
+      "montant_ligne_ht": 561.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 15.44,
+      "prix_unitaire_ht": 39.8,
+      "montant_ligne_ht": 56.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 7.35,
+      "prix_unitaire_ht": 122.95,
+      "montant_ligne_ht": 212.75,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-17T23:19:40Z",
+    "date_maj_technique": "2026-01-25T20:51:20Z",
+    "trace_id": "d29465e8-3e96-47b5-bd77-31a88062eef6",
+    "correlation_id": "3ac679f7-6800-470d-b9aa-b78a138c6d4c"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-17T23:19:25Z",
+    "updated_at": "2026-01-26T23:37:25Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2103540,
+    "depassement_sla": true,
+    "score_confiance": 0.862,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "source": "PORTAIL"
+}

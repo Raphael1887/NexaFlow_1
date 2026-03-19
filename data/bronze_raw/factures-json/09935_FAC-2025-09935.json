@@ -1,0 +1,161 @@
+{
+  "_id": "dbb4e98e8707465fa777d77a4bb0b793",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09935",
+    "fac_key": "FAC-2025-09935--dffa67c64ba4",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-02T01:30:00Z",
+    "Montant_TTC": 22179.86,
+    "Montant_HT": 21023.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "903170205"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "112154000"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T02:03:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 561
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T02:03:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-04T09:56:30Z",
+      "date_enregistrement": "2025-03-04T09:56:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-02T02:16:00Z",
+        "date_fin": "2025-03-03T12:49:38Z",
+        "duree_traitement_sec": 124418,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-03T12:49:38Z",
+        "date_fin": "2025-03-03T17:36:52Z",
+        "duree_traitement_sec": 17234,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-03T17:36:52Z",
+        "date_fin": "2025-03-04T09:56:30Z",
+        "duree_traitement_sec": 58778,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-04T09:56:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-06T06:22:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.1,
+      "prix_unitaire_ht": 4362.57,
+      "montant_ligne_ht": 14689.85,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.08,
+      "prix_unitaire_ht": 1324.57,
+      "montant_ligne_ht": 3935.11,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.85,
+      "prix_unitaire_ht": 1270.2,
+      "montant_ligne_ht": 2398.6,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-02T01:30:02Z",
+    "date_maj_technique": "2025-03-15T02:58:43Z",
+    "trace_id": "7727b5a4-8a7d-4960-a411-8a972b9e3ed6",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-02T05:30:00Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-04T04:30:00Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-02T13:30:00Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-653",
+    "contrat_ref": "CTR-284346",
+    "commande_ref": "CMD-548811"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

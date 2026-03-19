@@ -1,0 +1,142 @@
+{
+  "_id": "cda5fc14520440f9958862a338505059",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06950",
+    "fac_key": "FAC-2025-06950--8ba7c44071d6",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-17T08:33:05Z",
+    "Montant_TTC": 3796.48,
+    "Montant_HT": 3796.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "111157632"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "995792710"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-17T09:23:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 467
+      }
+    ],
+    "date_derniere_decision": "2025-04-17T09:23:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-20T08:44:38Z",
+      "date_enregistrement": "2025-04-20T08:44:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-17T09:36:05Z",
+        "date_fin": "2025-04-17T22:25:38Z",
+        "duree_traitement_sec": 46173,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-17T22:25:38Z",
+        "date_fin": "2025-04-18T11:34:12Z",
+        "duree_traitement_sec": 47314,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-18T11:34:12Z",
+        "date_fin": "2025-04-20T08:44:38Z",
+        "duree_traitement_sec": 162626,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-20T08:44:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-22T09:01:57Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2419364,
+    "depassement_sla": true,
+    "score_confiance": 0.925,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-19T20:33:05Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-18T17:33:05Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-18T20:33:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "source": "PORTAIL"
+}

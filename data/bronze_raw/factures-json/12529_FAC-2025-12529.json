@@ -1,0 +1,127 @@
+{
+  "_id": "85065c5dab814725b107d7d1d5ab40d3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12529",
+    "fac_key": "FAC-2025-12529--cbad703aacbb",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-20T08:29:12Z",
+    "Montant_TTC": 14623.75,
+    "Montant_HT": 14623.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "501272719"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "842154126"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-20T08:40:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 549
+      }
+    ],
+    "date_derniere_decision": "2025-02-20T08:40:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-22T11:16:18Z",
+      "date_enregistrement": "2025-02-22T11:16:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-20T08:44:12Z",
+        "date_fin": "2025-02-20T13:05:17Z",
+        "duree_traitement_sec": 15665,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-20T13:05:17Z",
+        "date_fin": "2025-02-22T11:16:18Z",
+        "duree_traitement_sec": 166261,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-22T11:16:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-23T19:17:59Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-38818"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-20T08:29:12Z",
+    "updated_at": "2025-02-24T18:21:12Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6225.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2089510,
+      "checksum": "f0b960b39e194aef94fc86fe59089259"
+    },
+    {
+      "nom_fichier": "piece_2_9997.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3740910,
+      "checksum": "141bbd74d8cf4c5383ab495516aaae0a"
+    },
+    {
+      "nom_fichier": "piece_3_6214.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2962064,
+      "checksum": "c1c96857bcfc4e36ad7de037c4203738"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-22T19:29:12Z"
+    }
+  ]
+}

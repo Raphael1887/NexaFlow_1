@@ -1,0 +1,145 @@
+{
+  "_id": "c1de7f4f60e44a65ac0a6be80d21dd87",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04131",
+    "fac_key": "FAC-2025-04131--23e158b28e7a",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-14T17:39:07Z",
+    "Montant_TTC": 28586.34,
+    "Montant_HT": 23821.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "623681184"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "462480795"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T17:48:07Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 851
+      },
+      {
+        "date_retour": "2025-05-14T18:40:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 169
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T18:40:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-17T13:54:58Z",
+      "date_enregistrement": "2025-05-17T13:54:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T18:50:07Z",
+        "date_fin": "2025-05-15T10:56:20Z",
+        "duree_traitement_sec": 57973,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-15T10:56:20Z",
+        "date_fin": "2025-05-17T06:53:34Z",
+        "duree_traitement_sec": 158234,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-17T06:53:34Z",
+        "date_fin": "2025-05-17T13:54:58Z",
+        "duree_traitement_sec": 25284,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-17T13:54:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-18T15:08:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.13,
+      "prix_unitaire_ht": 6638.3,
+      "montant_ligne_ht": 23821.95,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-14T17:39:19Z",
+    "date_maj_technique": "2025-06-02T13:12:25Z",
+    "trace_id": "e234e364-58f6-41f6-b364-51f3606f51df",
+    "correlation_id": "546c5b7e-1093-4991-b860-b430a6b0738e"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-05-14T17:39:07Z",
+    "updated_at": "2025-05-15T22:55:07Z",
+    "events_count": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

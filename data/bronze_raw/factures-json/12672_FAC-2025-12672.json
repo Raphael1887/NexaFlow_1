@@ -1,0 +1,166 @@
+{
+  "_id": "8ff7ad2ce3ad453782f14e53318e3979",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12672",
+    "fac_key": "FAC-2025-12672--09f336fd44ec",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-03T04:56:08Z",
+    "Montant_TTC": 1312.22,
+    "Montant_HT": 1312.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "678108727"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "556951911"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-03T05:42:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 46
+      }
+    ],
+    "date_derniere_decision": "2025-05-03T05:42:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-06T18:12:07Z",
+      "date_enregistrement": "2025-05-06T18:12:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-03T05:49:08Z",
+        "date_fin": "2025-05-03T08:17:22Z",
+        "duree_traitement_sec": 8894,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-03T08:17:22Z",
+        "date_fin": "2025-05-05T00:10:56Z",
+        "duree_traitement_sec": 143614,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-05T00:10:56Z",
+        "date_fin": "2025-05-06T18:12:07Z",
+        "duree_traitement_sec": 151271,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-06T18:12:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-07T01:17:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 1.04,
+      "prix_unitaire_ht": 18.93,
+      "montant_ligne_ht": 20.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 6.1,
+      "prix_unitaire_ht": 162.81,
+      "montant_ligne_ht": 444.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.8,
+      "prix_unitaire_ht": 449.88,
+      "montant_ligne_ht": 847.24,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-05T19:56:08Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-05T11:56:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-888",
+    "contrat_ref": "CTR-228343",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

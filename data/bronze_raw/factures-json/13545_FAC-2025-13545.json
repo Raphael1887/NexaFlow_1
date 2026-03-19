@@ -1,0 +1,78 @@
+{
+  "_id": "4291a8e2278f40279a1fb0517239ac4a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13545",
+    "fac_key": "FAC-2025-13545--d30aa0e45484",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-14T03:19:15Z",
+    "Montant_TTC": 2753.12,
+    "Montant_HT": 2753.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "304286642"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": "088419076"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-14T04:01:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 507
+      },
+      {
+        "date_retour": "2025-03-14T05:46:15Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 660
+      }
+    ],
+    "date_derniere_decision": "2025-03-14T05:46:15Z"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-14T03:19:26Z",
+    "date_maj_technique": "2025-03-31T15:39:04Z",
+    "trace_id": "8d0625e3-5b87-4bac-8598-1701948be8a5",
+    "correlation_id": "e1c3153b-fa5c-43e0-b7e0-68de9c697c37"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-14T03:19:15Z",
+    "updated_at": "2025-03-19T10:10:15Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 534244,
+    "depassement_sla": false,
+    "score_confiance": 0.696,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

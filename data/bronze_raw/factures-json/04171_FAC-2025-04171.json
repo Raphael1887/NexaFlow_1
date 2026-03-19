@@ -1,0 +1,160 @@
+{
+  "_id": "72560c8aa3d9469ba2a957e55a80a76f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04171",
+    "fac_key": "FAC-2025-04171--f447074b2041",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-15T18:58:50Z",
+    "Montant_TTC": 28916.21,
+    "Montant_HT": 24096.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "690856076"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "430114025"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-15T19:42:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 746
+      }
+    ],
+    "date_derniere_decision": "2025-01-15T19:42:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T18:45:52Z",
+      "date_enregistrement": "2025-01-18T18:45:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-15T20:05:50Z",
+        "date_fin": "2025-01-16T17:03:26Z",
+        "duree_traitement_sec": 75456,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-16T17:03:26Z",
+        "date_fin": "2025-01-17T18:27:00Z",
+        "duree_traitement_sec": 91414,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-17T18:27:00Z",
+        "date_fin": "2025-01-18T18:45:52Z",
+        "duree_traitement_sec": 87532,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T18:45:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-19T13:33:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.35,
+      "prix_unitaire_ht": 8680.5,
+      "montant_ligne_ht": 24096.84,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-15T18:58:55Z",
+    "date_maj_technique": "2025-01-29T16:43:36Z",
+    "trace_id": "912032d2-4fa6-4aa4-9c0a-20c57eb93a0b",
+    "correlation_id": "1275a902-5b38-4892-9862-d26bb3925b80"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-15T18:58:50Z",
+    "updated_at": "2025-01-19T02:31:50Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1947831,
+    "depassement_sla": true,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-17T19:58:50Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-17T15:58:50Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "PORTAIL"
+}

@@ -1,0 +1,154 @@
+{
+  "_id": "fd9e7241fd904a878346a9923f63a162",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02249",
+    "fac_key": "FAC-2025-02249--9ea55e8c502e",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-22T19:16:42Z",
+    "Montant_TTC": 19804.8,
+    "Montant_HT": 18004.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "139984777"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "455278536"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-22T19:53:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 212
+      }
+    ],
+    "date_derniere_decision": "2025-04-22T19:53:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-25T15:36:29Z",
+      "date_enregistrement": "2025-04-25T15:36:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-22T20:01:42Z",
+        "date_fin": "2025-04-24T17:40:54Z",
+        "duree_traitement_sec": 164352,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-24T17:40:54Z",
+        "date_fin": "2025-04-25T15:36:29Z",
+        "duree_traitement_sec": 78935,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-25T15:36:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-04-25T23:55:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-99436"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.47,
+      "prix_unitaire_ht": 6870.94,
+      "montant_ligne_ht": 18004.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-04-22T19:16:47Z",
+    "date_maj_technique": "2025-05-12T15:23:55Z",
+    "trace_id": "0f9a8cf1-f9e8-4619-b10c-1a09ff006183",
+    "correlation_id": "806b9148-6aaf-42a7-8cd1-84738d1a6000"
+  },
+  "kpi": {
+    "delai_total_sec": 2314616,
+    "depassement_sla": false,
+    "score_confiance": 0.648,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-23T20:16:42Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-25T07:16:42Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-22T22:16:42Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-237",
+    "contrat_ref": "CTR-430095",
+    "commande_ref": "CMD-441362"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

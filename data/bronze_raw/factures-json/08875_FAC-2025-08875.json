@@ -1,0 +1,142 @@
+{
+  "_id": "1c6c6283fca640779fb532f7c95410ab",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08875",
+    "fac_key": "FAC-2025-08875--63a7b31a5647",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-18T23:14:58Z",
+    "Montant_TTC": 1192.36,
+    "Montant_HT": 1130.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "174186551"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-18T23:59:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 691
+      }
+    ],
+    "date_derniere_decision": "2025-08-18T23:59:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-21T17:33:08Z",
+      "date_enregistrement": "2025-08-21T17:33:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-19T00:06:58Z",
+        "date_fin": "2025-08-20T20:44:38Z",
+        "duree_traitement_sec": 160660,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-20T20:44:38Z",
+        "date_fin": "2025-08-21T13:32:34Z",
+        "duree_traitement_sec": 60476,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-21T13:32:34Z",
+        "date_fin": "2025-08-21T17:33:08Z",
+        "duree_traitement_sec": 14434,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-21T17:33:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-23T08:16:20Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.15,
+      "prix_unitaire_ht": 537.64,
+      "montant_ligne_ht": 743.72,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 160.76,
+      "montant_ligne_ht": 386.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-18T23:14:58Z",
+    "updated_at": "2025-08-26T23:25:58Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 382852,
+    "depassement_sla": true,
+    "score_confiance": 0.667,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

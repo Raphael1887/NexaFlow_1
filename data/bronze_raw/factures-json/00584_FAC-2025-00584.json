@@ -1,0 +1,160 @@
+{
+  "_id": "26e160bf1f6f45b88a6ad0400432b114",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00584",
+    "fac_key": "FAC-2025-00584--00bf40240c16",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-25T15:56:53Z",
+    "Montant_TTC": 13734.61,
+    "Montant_HT": 13734.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "286307078"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "012448056"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-25T16:05:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 117
+      }
+    ],
+    "date_derniere_decision": "2025-05-25T16:05:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-28T12:38:56Z",
+      "date_enregistrement": "2025-05-28T12:39:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-25T16:28:53Z",
+        "date_fin": "2025-05-27T11:11:57Z",
+        "duree_traitement_sec": 153784,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-27T11:11:57Z",
+        "date_fin": "2025-05-28T07:33:57Z",
+        "duree_traitement_sec": 73320,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-28T07:33:57Z",
+        "date_fin": "2025-05-28T12:38:56Z",
+        "duree_traitement_sec": 18299,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-28T12:38:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-28T23:52:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-25T15:57:15Z",
+    "date_maj_technique": "2025-06-08T02:28:34Z",
+    "trace_id": "2a0f6d4b-059a-414c-a30e-bf2ad0d80d7e",
+    "correlation_id": "2bceed76-6d91-4f7c-9b81-c90bd9cedef8"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 122624,
+    "depassement_sla": false,
+    "score_confiance": 0.685,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-25T20:56:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-27T23:56:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-27T02:56:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-372",
+    "contrat_ref": "CTR-854321",
+    "commande_ref": "CMD-580066"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

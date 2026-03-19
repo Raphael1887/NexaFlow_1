@@ -1,0 +1,102 @@
+{
+  "_id": "ba6dc770c41e4de190376cdc990dfe75",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06280",
+    "fac_key": "FAC-2025-06280--9f8b3858baa4",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-19T19:52:43Z",
+    "Montant_TTC": 8223.76,
+    "Montant_HT": 7795.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "162837003"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "752610063"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-19T19:57:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 667
+      }
+    ],
+    "date_derniere_decision": "2025-08-19T19:57:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-22T03:52:08Z",
+      "date_enregistrement": "2025-08-22T03:52:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-19T20:00:43Z",
+        "date_fin": "2025-08-20T05:39:06Z",
+        "duree_traitement_sec": 34703,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-20T05:39:06Z",
+        "date_fin": "2025-08-22T03:52:08Z",
+        "duree_traitement_sec": 166382,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-22T03:52:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-23T20:32:56Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 8.13,
+      "prix_unitaire_ht": 2662.05,
+      "montant_ligne_ht": 7795.03,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  }
+}

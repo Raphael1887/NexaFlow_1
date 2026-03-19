@@ -1,0 +1,168 @@
+{
+  "_id": "5c273321d93a4861b467f9b3ba846f6d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14660",
+    "fac_key": "FAC-2025-14660--e38763680b79",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-08T22:46:47Z",
+    "Montant_TTC": 20930.74,
+    "Montant_HT": 17442.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "012680061"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "041744171"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-08T23:03:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 138
+      }
+    ],
+    "date_derniere_decision": "2025-05-08T23:03:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-11T03:28:18Z",
+      "date_enregistrement": "2025-05-11T03:28:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-08T23:21:47Z",
+        "date_fin": "2025-05-10T02:10:56Z",
+        "duree_traitement_sec": 96549,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-10T02:10:56Z",
+        "date_fin": "2025-05-11T03:28:18Z",
+        "duree_traitement_sec": 91042,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-11T03:28:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-13T03:57:35Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.85,
+      "prix_unitaire_ht": 5223.25,
+      "montant_ligne_ht": 9047.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.34,
+      "prix_unitaire_ht": 553.69,
+      "montant_ligne_ht": 1908.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.08,
+      "prix_unitaire_ht": 1983.48,
+      "montant_ligne_ht": 6485.87,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-08T22:47:17Z",
+    "date_maj_technique": "2025-05-21T01:44:44Z",
+    "trace_id": "3b3dca81-84c6-4ab1-8d70-f92db8fa9195",
+    "correlation_id": "79409d78-cdae-4659-ad04-6de304931a4e"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-08T22:46:47Z",
+    "updated_at": "2025-05-19T07:00:47Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1578.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2630452,
+      "checksum": "b48dec0c982246d08296018a1b759cea"
+    },
+    {
+      "nom_fichier": "piece_2_1953.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3125300,
+      "checksum": "72518005b39642a392a78d3863c548fe"
+    },
+    {
+      "nom_fichier": "piece_3_5311.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3338094,
+      "checksum": "b588165004cf4798a2c1ac83d6a74282"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-267",
+    "contrat_ref": "CTR-467397",
+    "commande_ref": "CMD-280935"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

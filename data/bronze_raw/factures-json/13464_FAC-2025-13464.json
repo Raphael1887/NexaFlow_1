@@ -1,0 +1,119 @@
+{
+  "_id": "8752354155ca4940923c93f01a9759b7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13464",
+    "fac_key": "FAC-2025-13464--8fe8aa315b7a",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-06T20:54:07Z",
+    "Montant_TTC": 1552.06,
+    "Montant_HT": 1552.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "769680102"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "337042323"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-06T21:52:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 702
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T21:52:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-10T06:04:46Z",
+      "date_enregistrement": "2025-08-10T06:04:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-06T21:54:07Z",
+        "date_fin": "2025-08-08T07:16:17Z",
+        "duree_traitement_sec": 120130,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-08T07:16:17Z",
+        "date_fin": "2025-08-10T06:04:46Z",
+        "duree_traitement_sec": 168509,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-10T06:04:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-12T12:02:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-99310"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.15,
+      "prix_unitaire_ht": 524.87,
+      "montant_ligne_ht": 1552.06,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1469884,
+    "depassement_sla": false,
+    "score_confiance": 0.512,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

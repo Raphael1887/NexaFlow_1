@@ -1,0 +1,165 @@
+{
+  "_id": "4505f65368fe4b26a85a6f17b5511556",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12947",
+    "fac_key": "FAC-2025-12947--b7c8348d7a76",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-11T19:47:05Z",
+    "Montant_TTC": 19777.42,
+    "Montant_HT": 18746.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "033939470"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "620934688"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T20:01:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 17
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T20:01:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-15T10:50:10Z",
+      "date_enregistrement": "2025-03-15T10:50:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T20:02:05Z",
+        "date_fin": "2025-03-13T18:23:07Z",
+        "duree_traitement_sec": 166862,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-13T18:23:07Z",
+        "date_fin": "2025-03-14T09:52:17Z",
+        "duree_traitement_sec": 55750,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-14T09:52:17Z",
+        "date_fin": "2025-03-15T10:50:10Z",
+        "duree_traitement_sec": 89873,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-15T10:50:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-16T21:12:32Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.11,
+      "prix_unitaire_ht": 248.6,
+      "montant_ligne_ht": 473.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.49,
+      "prix_unitaire_ht": 4278.92,
+      "montant_ligne_ht": 18273.29,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-11T19:47:19Z",
+    "date_maj_technique": "2025-03-29T17:54:45Z",
+    "trace_id": "f11feef0-52b6-40fb-85b1-b9ec86e85c4a",
+    "correlation_id": "06d36775-446d-4fdf-8fbe-e8d86684ea47"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-11T19:47:05Z",
+    "updated_at": "2025-03-21T02:28:05Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5265.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2022487,
+      "checksum": "84e334824c7947b1a54a2a1a624cb77c"
+    },
+    {
+      "nom_fichier": "piece_2_2554.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2679053,
+      "checksum": "177acc3915154f0f952b9c74f8ac0fcc"
+    },
+    {
+      "nom_fichier": "piece_3_1633.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3976011,
+      "checksum": "c51d8f7dc408447295742fa0951c139c"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-12T05:47:05Z"
+    }
+  ],
+  "source": "GED"
+}

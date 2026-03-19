@@ -1,0 +1,109 @@
+{
+  "_id": "f24b4a9575fc453aa8c3f590cc51ae8e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09101",
+    "fac_key": "FAC-2025-09101--32bdd3c4c337",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-11T23:29:04Z",
+    "Montant_TTC": 9228.37,
+    "Montant_HT": 8389.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "145087895"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "035711975"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-11T23:38:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 405
+      }
+    ],
+    "date_derniere_decision": "2025-01-11T23:38:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-13T14:04:58Z",
+      "date_enregistrement": "2025-01-13T14:04:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-11T23:48:04Z",
+        "date_fin": "2025-01-13T02:04:04Z",
+        "duree_traitement_sec": 94560,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T02:04:04Z",
+        "date_fin": "2025-01-13T14:04:58Z",
+        "duree_traitement_sec": 43254,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-13T14:04:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-16T06:21:07Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-35487"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.59,
+      "prix_unitaire_ht": 2139.3,
+      "montant_ligne_ht": 8389.43,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-01-11T23:29:04Z",
+    "updated_at": "2025-01-20T09:18:04Z",
+    "events_count": 5
+  }
+}

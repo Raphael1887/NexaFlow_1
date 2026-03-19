@@ -1,0 +1,155 @@
+{
+  "_id": "a90bdb2ceeb74114a53cfd1305612a7e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04578",
+    "fac_key": "FAC-2026-04578--aa21f79d7479",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-28T07:16:13Z",
+    "Montant_TTC": 18779.29,
+    "Montant_HT": 15649.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "875999394"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "230208105"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-28T08:09:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 733
+      },
+      {
+        "date_retour": "2026-01-28T10:23:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 39
+      },
+      {
+        "date_retour": "2026-01-28T11:15:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 165
+      }
+    ],
+    "date_derniere_decision": "2026-01-28T11:15:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-01T03:36:27Z",
+      "date_enregistrement": "2026-02-01T03:36:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-28T11:25:13Z",
+        "date_fin": "2026-01-29T19:45:15Z",
+        "duree_traitement_sec": 116402,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-29T19:45:15Z",
+        "date_fin": "2026-01-30T11:16:16Z",
+        "duree_traitement_sec": 55861,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-30T11:16:16Z",
+        "date_fin": "2026-02-01T03:36:27Z",
+        "duree_traitement_sec": 145211,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-01T03:36:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-01T15:58:32Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.89,
+      "prix_unitaire_ht": 5114.47,
+      "montant_ligne_ht": 15649.41,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-01-28T07:16:13Z",
+    "updated_at": "2026-01-28T11:08:13Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-29T17:16:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-30T05:16:13Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-30T01:16:13Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE"
+}

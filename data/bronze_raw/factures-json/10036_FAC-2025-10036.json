@@ -1,0 +1,119 @@
+{
+  "_id": "0070041f068446608440ce66bfd0d9f7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10036",
+    "fac_key": "FAC-2025-10036--e3cc15052f8d",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-15T08:43:56Z",
+    "Montant_TTC": 14942.08,
+    "Montant_HT": 14163.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "777946036"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "304943026"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.36,
+      "prix_unitaire_ht": 2677.67,
+      "montant_ligne_ht": 8702.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.77,
+      "prix_unitaire_ht": 286.04,
+      "montant_ligne_ht": 1388.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 15.0,
+      "prix_unitaire_ht": 959.35,
+      "montant_ligne_ht": 4072.71,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-15T08:43:56Z",
+    "date_maj_technique": "2025-01-30T12:42:54Z",
+    "trace_id": "12b03467-0984-411e-9969-479957fa7b5f",
+    "correlation_id": "6ce14454-bc21-42de-b237-ce29aa018468"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-01-15T08:43:56Z",
+    "updated_at": "2025-01-19T12:50:56Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1169703,
+    "depassement_sla": false,
+    "score_confiance": 0.583,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-16T05:43:56Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-16T19:43:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-16T23:43:56Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

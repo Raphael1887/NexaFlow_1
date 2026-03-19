@@ -1,0 +1,157 @@
+{
+  "_id": "dcdcddbedfba4432858ab754fcee28e6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07754",
+    "fac_key": "FAC-2025-07754--f70a12028f80",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-15T19:18:37Z",
+    "Montant_TTC": 19214.86,
+    "Montant_HT": 16012.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "942078593"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "816224092"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-15T19:57:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 272
+      }
+    ],
+    "date_derniere_decision": "2025-03-15T19:57:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-20T01:43:08Z",
+      "date_enregistrement": "2025-03-20T01:43:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-15T20:09:37Z",
+        "date_fin": "2025-03-17T13:56:13Z",
+        "duree_traitement_sec": 150396,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-17T13:56:13Z",
+        "date_fin": "2025-03-18T20:32:34Z",
+        "duree_traitement_sec": 110181,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-18T20:32:34Z",
+        "date_fin": "2025-03-20T01:43:08Z",
+        "duree_traitement_sec": 105034,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-20T01:43:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-21T23:38:44Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 9.7,
+      "prix_unitaire_ht": 75.28,
+      "montant_ligne_ht": 339.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.42,
+      "prix_unitaire_ht": 11629.86,
+      "montant_ligne_ht": 15672.85,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5172.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2932443,
+      "checksum": "e68cb926ef97497598e5ba43a3591d21"
+    },
+    {
+      "nom_fichier": "piece_2_2440.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 431814,
+      "checksum": "37635a19a4c74578a39befa091d61ce0"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-16T09:18:37Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-18T11:18:37Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "SFTP"
+}

@@ -1,0 +1,189 @@
+{
+  "_id": "e6ac9b24c4f944c0b8485a18ac2f612c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12842",
+    "fac_key": "FAC-2025-12842--c853c0877007",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-30T14:50:23Z",
+    "Montant_TTC": 18262.69,
+    "Montant_HT": 17310.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "244673783"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "791186052"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T15:38:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 437
+      }
+    ],
+    "date_derniere_decision": "2025-03-30T15:38:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-02T09:51:07Z",
+      "date_enregistrement": "2025-04-02T09:51:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-30T15:51:23Z",
+        "date_fin": "2025-04-01T00:11:08Z",
+        "duree_traitement_sec": 116385,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-01T00:11:08Z",
+        "date_fin": "2025-04-01T08:33:07Z",
+        "duree_traitement_sec": 30119,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-01T08:33:07Z",
+        "date_fin": "2025-04-02T09:51:07Z",
+        "duree_traitement_sec": 91080,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-02T09:51:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-05T04:23:55Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.93,
+      "prix_unitaire_ht": 348.9,
+      "montant_ligne_ht": 672.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.01,
+      "prix_unitaire_ht": 5986.17,
+      "montant_ligne_ht": 10476.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.43,
+      "prix_unitaire_ht": 889.07,
+      "montant_ligne_ht": 1129.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 6.97,
+      "prix_unitaire_ht": 888.1,
+      "montant_ligne_ht": 2948.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 12.94,
+      "prix_unitaire_ht": 496.18,
+      "montant_ligne_ht": 2083.64,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-30T14:50:36Z",
+    "date_maj_technique": "2025-04-18T08:48:46Z",
+    "trace_id": "f1e1daa8-2e83-4127-8d5d-d42f72d3b3dd",
+    "correlation_id": "60cebe75-7ea4-4810-bd48-b1d5851ff635"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-30T14:50:23Z",
+    "updated_at": "2025-04-07T16:54:23Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 470009,
+    "depassement_sla": true,
+    "score_confiance": 0.728,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-784",
+    "contrat_ref": "CTR-613272",
+    "commande_ref": "CMD-953386"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

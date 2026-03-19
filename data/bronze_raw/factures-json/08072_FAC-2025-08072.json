@@ -1,0 +1,129 @@
+{
+  "_id": "41200d5c65a544f58456bc4304f36fe0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08072",
+    "fac_key": "FAC-2025-08072--9a5beb3b36e5",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-26T21:05:39Z",
+    "Montant_TTC": 11056.04,
+    "Montant_HT": 11056.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "469822170"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "722844678"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T22:04:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 311
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T22:04:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-30T05:41:49Z",
+      "date_enregistrement": "2025-12-30T05:41:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-26T22:24:39Z",
+        "date_fin": "2025-12-27T19:49:25Z",
+        "duree_traitement_sec": 77086,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-27T19:49:25Z",
+        "date_fin": "2025-12-29T12:47:32Z",
+        "duree_traitement_sec": 147487,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-29T12:47:32Z",
+        "date_fin": "2025-12-30T05:41:49Z",
+        "duree_traitement_sec": 60857,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-30T05:41:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-31T00:48:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 3.48,
+      "prix_unitaire_ht": 3064.73,
+      "montant_ligne_ht": 3722.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.9,
+      "prix_unitaire_ht": 2340.11,
+      "montant_ligne_ht": 7333.07,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-26T21:05:46Z",
+    "date_maj_technique": "2026-01-15T21:00:52Z",
+    "trace_id": "dbae1ab5-c679-4239-82a2-b7b6c41228f7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  }
+}

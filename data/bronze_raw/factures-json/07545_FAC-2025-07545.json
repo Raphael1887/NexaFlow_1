@@ -1,0 +1,130 @@
+{
+  "_id": "20cafbe07b76461abc1d0fe9e13ec5a2",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-07545",
+    "fac_key": "FAC-2025-07545--3c2c2450e545",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-17T17:18:29Z",
+    "Montant_TTC": 17939.25,
+    "Montant_HT": 17004.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "943895691"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "553144344"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-17T18:14:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 714
+      }
+    ],
+    "date_derniere_decision": "2025-12-17T18:14:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-19T06:49:34Z",
+      "date_enregistrement": "2025-12-19T06:49:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-17T18:22:29Z",
+        "date_fin": "2025-12-18T08:44:48Z",
+        "duree_traitement_sec": 51739,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-18T08:44:48Z",
+        "date_fin": "2025-12-19T06:49:34Z",
+        "duree_traitement_sec": 79486,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-19T06:49:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-21T19:05:52Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-35845"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-17T17:18:33Z",
+    "date_maj_technique": "2026-01-03T01:56:37Z",
+    "trace_id": "2e004afe-13fa-47fc-938b-53d7cff960af",
+    "correlation_id": "4954ad31-7d4e-4a48-841e-070a5d6fe72d"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-17T17:18:29Z",
+    "updated_at": "2025-12-27T00:48:29Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1989095,
+    "depassement_sla": true,
+    "score_confiance": 0.601,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-07545",
+    "invoiceDate": "2025-12-17T17:18:29Z",
+    "issuerName": "Alpha Consulting"
+  }
+}

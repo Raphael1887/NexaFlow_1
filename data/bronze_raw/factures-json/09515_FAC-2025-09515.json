@@ -1,0 +1,142 @@
+{
+  "_id": "df21000123204f2295ead332deef4a12",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09515",
+    "fac_key": "FAC-2025-09515--60b9aa03f231",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-30T23:06:42Z",
+    "Montant_TTC": 19675.03,
+    "Montant_HT": 18649.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "173443530"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "605006285"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-31T00:00:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 622
+      }
+    ],
+    "date_derniere_decision": "2025-01-31T00:00:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T19:13:40Z",
+      "date_enregistrement": "2025-02-02T19:13:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-31T00:24:42Z",
+        "date_fin": "2025-01-31T14:51:19Z",
+        "duree_traitement_sec": 51997,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-31T14:51:19Z",
+        "date_fin": "2025-01-31T22:51:39Z",
+        "duree_traitement_sec": 28820,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-31T22:51:39Z",
+        "date_fin": "2025-02-02T19:13:40Z",
+        "duree_traitement_sec": 159721,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T19:13:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-05T04:11:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-30T23:06:42Z",
+    "updated_at": "2025-02-02T03:53:42Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9401.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 465127,
+      "checksum": "87ae092b35ae47bd990c99cc38abf003"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-31T07:06:42Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-31T02:06:42Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09515",
+    "invoiceDate": "2025-01-30T23:06:42Z",
+    "issuerName": "Hexa Retail"
+  }
+}

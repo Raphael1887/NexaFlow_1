@@ -1,0 +1,138 @@
+{
+  "_id": "b2acba1942bd415ca1261ff1f3fdcd0b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03964",
+    "fac_key": "FAC-2025-03964--a7427268cff3",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-10T10:43:14Z",
+    "Montant_TTC": 4149.03,
+    "Montant_HT": 4149.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "648030806"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "511985331"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T11:06:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 825
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T11:06:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-12T05:17:31Z",
+      "date_enregistrement": "2025-10-12T05:17:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-10T11:21:14Z",
+        "date_fin": "2025-10-11T13:41:04Z",
+        "duree_traitement_sec": 94790,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T13:41:04Z",
+        "date_fin": "2025-10-12T00:18:03Z",
+        "duree_traitement_sec": 38219,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-12T00:18:03Z",
+        "date_fin": "2025-10-12T05:17:31Z",
+        "duree_traitement_sec": 17968,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-12T05:17:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-14T03:51:46Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.45,
+      "prix_unitaire_ht": 941.13,
+      "montant_ligne_ht": 2549.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.19,
+      "prix_unitaire_ht": 122.29,
+      "montant_ligne_ht": 568.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 14.35,
+      "prix_unitaire_ht": 384.55,
+      "montant_ligne_ht": 1030.17,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-298",
+    "contrat_ref": "CTR-947578",
+    "commande_ref": "CMD-217574"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

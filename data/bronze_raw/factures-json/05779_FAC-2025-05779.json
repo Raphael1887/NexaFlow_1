@@ -1,0 +1,132 @@
+{
+  "_id": "d1e011372f05449aa0340ed4f4b00d57",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05779",
+    "fac_key": "FAC-2025-05779--45fe42c0bffb",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-03T05:30:06Z",
+    "Montant_TTC": 21171.39,
+    "Montant_HT": 19246.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "936822401"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "849633450"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T06:22:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 368
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T06:22:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-06T13:24:28Z",
+      "date_enregistrement": "2025-09-06T13:24:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-03T06:23:06Z",
+        "date_fin": "2025-09-03T16:38:43Z",
+        "duree_traitement_sec": 36937,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-03T16:38:43Z",
+        "date_fin": "2025-09-05T10:35:56Z",
+        "duree_traitement_sec": 151033,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-05T10:35:56Z",
+        "date_fin": "2025-09-06T13:24:28Z",
+        "duree_traitement_sec": 96512,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-06T13:24:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-07T19:59:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 12.74,
+      "prix_unitaire_ht": 80.56,
+      "montant_ligne_ht": 217.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 8.91,
+      "prix_unitaire_ht": 4797.86,
+      "montant_ligne_ht": 19028.76,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-03T05:30:06Z",
+    "updated_at": "2025-09-10T06:11:06Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1036462,
+    "depassement_sla": true,
+    "score_confiance": 0.797,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

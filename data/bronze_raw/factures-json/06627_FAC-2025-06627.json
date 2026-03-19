@@ -1,0 +1,145 @@
+{
+  "_id": "c4b63f7c5b6c441e810779f84d5abc06",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06627",
+    "fac_key": "FAC-2025-06627--9f81c775ad54",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-28T03:03:28Z",
+    "Montant_TTC": 8953.65,
+    "Montant_HT": 8486.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "573200626"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "494861293"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-28T03:35:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 195
+      }
+    ],
+    "date_derniere_decision": "2025-12-28T03:35:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-30T15:39:37Z",
+      "date_enregistrement": "2025-12-30T15:39:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-28T04:05:28Z",
+        "date_fin": "2025-12-28T15:45:48Z",
+        "duree_traitement_sec": 42020,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T15:45:48Z",
+        "date_fin": "2025-12-30T15:39:37Z",
+        "duree_traitement_sec": 172429,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-30T15:39:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-01T04:46:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-21804"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.01,
+      "prix_unitaire_ht": 3715.25,
+      "montant_ligne_ht": 5426.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 16.64,
+      "prix_unitaire_ht": 758.66,
+      "montant_ligne_ht": 3060.11,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-28T03:03:41Z",
+    "date_maj_technique": "2026-01-03T18:42:38Z",
+    "trace_id": "8a9af243-73bc-4593-b3c3-96f3bdb18c4d",
+    "correlation_id": "5fd2ac97-6303-4d4d-84f0-65b39afdfafd"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-12-28T03:03:28Z",
+    "updated_at": "2026-01-05T03:08:28Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1622569,
+    "depassement_sla": true,
+    "score_confiance": 0.649,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

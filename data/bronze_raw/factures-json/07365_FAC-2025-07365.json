@@ -1,0 +1,172 @@
+{
+  "_id": "6a75629bf8ff4ac2905df3f2e25cf572",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07365",
+    "fac_key": "FAC-2025-07365--dd2d510357de",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-03T10:44:18Z",
+    "Montant_TTC": 3522.99,
+    "Montant_HT": 3202.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "013882652"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "280204989"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T11:06:18Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 820
+      },
+      {
+        "date_retour": "2025-09-03T12:41:18Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 225
+      },
+      {
+        "date_retour": "2025-09-03T13:54:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 404
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T13:54:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-06T15:17:56Z",
+      "date_enregistrement": "2025-09-06T15:17:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-03T14:15:18Z",
+        "date_fin": "2025-09-04T22:29:54Z",
+        "duree_traitement_sec": 116076,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-04T22:29:54Z",
+        "date_fin": "2025-09-06T13:29:34Z",
+        "duree_traitement_sec": 140380,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-06T13:29:34Z",
+        "date_fin": "2025-09-06T15:17:56Z",
+        "duree_traitement_sec": 6502,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-06T15:17:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-07T16:23:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.43,
+      "prix_unitaire_ht": 363.69,
+      "montant_ligne_ht": 1678.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.41,
+      "prix_unitaire_ht": 121.61,
+      "montant_ligne_ht": 474.34,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.21,
+      "prix_unitaire_ht": 267.74,
+      "montant_ligne_ht": 1049.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-03T10:44:31Z",
+    "date_maj_technique": "2025-09-12T04:16:48Z",
+    "trace_id": "acf44502-74d8-4bad-836d-8abfed152993",
+    "correlation_id": "6bbdac92-2f8e-45fa-9ed0-84a025bd2894"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-03T10:44:18Z",
+    "updated_at": "2025-09-05T11:25:18Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-04T07:44:18Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-05T22:44:18Z"
+    }
+  ]
+}

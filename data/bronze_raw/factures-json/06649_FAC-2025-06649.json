@@ -1,0 +1,138 @@
+{
+  "_id": "95acdced82274ed6be41538691c9f15b",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06649",
+    "fac_key": "FAC-2025-06649--d32a406fef14",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-18T01:29:23Z",
+    "Montant_TTC": 12989.53,
+    "Montant_HT": 12989.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "455990635"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "406286532"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-18T01:35:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 793
+      },
+      {
+        "date_retour": "2025-09-18T03:32:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 128
+      },
+      {
+        "date_retour": "2025-09-18T05:13:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 100
+      }
+    ],
+    "date_derniere_decision": "2025-09-18T05:13:23Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.54,
+      "prix_unitaire_ht": 585.75,
+      "montant_ligne_ht": 2609.1,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.79,
+      "prix_unitaire_ht": 150.22,
+      "montant_ligne_ht": 633.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.04,
+      "prix_unitaire_ht": 3497.59,
+      "montant_ligne_ht": 6118.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 1.79,
+      "prix_unitaire_ht": 919.95,
+      "montant_ligne_ht": 3628.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-18T01:29:39Z",
+    "date_maj_technique": "2025-10-07T02:23:43Z",
+    "trace_id": "d470a8a3-fa4f-4185-b4b1-7c346de6d83e",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-18T01:29:23Z",
+    "updated_at": "2025-09-23T06:43:23Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 199696,
+    "depassement_sla": false,
+    "score_confiance": 0.958,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-20T18:29:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06649",
+    "invoiceDate": "2025-09-18T01:29:23Z",
+    "issuerName": "Alpha Énergie"
+  }
+}

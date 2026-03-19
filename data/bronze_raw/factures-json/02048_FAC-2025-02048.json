@@ -1,0 +1,122 @@
+{
+  "_id": "00a2d5b6475345ae974e5726bdbca978",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02048",
+    "fac_key": "FAC-2025-02048--3cd4039fd7cb",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-25T14:16:01Z",
+    "Montant_TTC": 4810.46,
+    "Montant_HT": 4008.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "332616702"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "105130217"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-25T14:38:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 111
+      }
+    ],
+    "date_derniere_decision": "2025-05-25T14:38:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-30T19:12:56Z",
+      "date_enregistrement": "2025-05-30T19:12:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-25T15:07:01Z",
+        "date_fin": "2025-05-27T13:05:08Z",
+        "duree_traitement_sec": 165487,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-27T13:05:08Z",
+        "date_fin": "2025-05-28T23:02:40Z",
+        "duree_traitement_sec": 122252,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-28T23:02:40Z",
+        "date_fin": "2025-05-30T19:12:56Z",
+        "duree_traitement_sec": 159016,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-30T19:12:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-31T03:30:25Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.34,
+      "prix_unitaire_ht": 2646.12,
+      "montant_ligne_ht": 4008.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-25T14:16:04Z",
+    "date_maj_technique": "2025-06-13T07:43:34Z",
+    "trace_id": "4ea4844d-a497-486e-8714-6b9a90de50e6",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "source": "EMAIL"
+}

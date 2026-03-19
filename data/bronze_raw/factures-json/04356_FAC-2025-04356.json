@@ -1,0 +1,168 @@
+{
+  "_id": "eace21d7d4a44836b653f1ab0100c324",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04356",
+    "fac_key": "FAC-2025-04356--4eed83a905f5",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-05T09:02:01Z",
+    "Montant_TTC": 8118.63,
+    "Montant_HT": 7695.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "431183096"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-05T09:50:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 886
+      }
+    ],
+    "date_derniere_decision": "2025-08-05T09:50:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-06T23:51:23Z",
+      "date_enregistrement": "2025-08-06T23:51:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-05T10:11:01Z",
+        "date_fin": "2025-08-06T10:03:04Z",
+        "duree_traitement_sec": 85923,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-06T10:03:04Z",
+        "date_fin": "2025-08-06T23:51:23Z",
+        "duree_traitement_sec": 49699,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-06T23:51:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-08T12:14:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.73,
+      "prix_unitaire_ht": 574.51,
+      "montant_ligne_ht": 2535.64,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 16.5,
+      "prix_unitaire_ht": 2020.1,
+      "montant_ligne_ht": 5159.74,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-08-05T09:02:05Z",
+    "date_maj_technique": "2025-08-09T19:59:20Z",
+    "trace_id": "70094fca-b22e-4cc6-a7e3-d3450bd903f9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9046.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3120170,
+      "checksum": "1853b23c48f74271ada5108c7b72182b"
+    },
+    {
+      "nom_fichier": "piece_2_9005.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3575994,
+      "checksum": "bcd2917856074792abfabd7890e158ca"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1139451,
+    "depassement_sla": false,
+    "score_confiance": 0.525,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-147",
+    "contrat_ref": "CTR-908580",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "_id": "a94761f10a304c299d90764a6b703c3f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05887",
+    "fac_key": "FAC-2025-05887--99cb23322c1c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-06T07:24:47Z",
+    "Montant_TTC": 28298.17,
+    "Montant_HT": 23581.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "918454624"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "736416885"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-06T08:07:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 430
+      },
+      {
+        "date_retour": "2025-02-06T10:54:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 754
+      },
+      {
+        "date_retour": "2025-02-06T13:11:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 891
+      }
+    ],
+    "date_derniere_decision": "2025-02-06T13:11:47Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 1.39,
+      "prix_unitaire_ht": 3493.46,
+      "montant_ligne_ht": 14739.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 1.8,
+      "prix_unitaire_ht": 1439.51,
+      "montant_ligne_ht": 3357.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.08,
+      "prix_unitaire_ht": 1202.17,
+      "montant_ligne_ht": 5484.77,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-06T07:25:04Z",
+    "date_maj_technique": "2025-02-08T01:21:46Z",
+    "trace_id": "90f4ad8c-2a90-404d-a6bd-a732ae86432a",
+    "correlation_id": "d3441efb-eb4e-48f9-b316-91ecab865cf4"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-06T07:24:47Z",
+    "updated_at": "2025-02-11T09:51:47Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6050.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 888256,
+      "checksum": "0fbef10a5b524597b6a25e4e221434e2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 717419,
+    "depassement_sla": true,
+    "score_confiance": 0.766,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-08T00:24:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-07T11:24:47Z"
+    }
+  ]
+}

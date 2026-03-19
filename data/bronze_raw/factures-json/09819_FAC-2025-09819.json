@@ -1,0 +1,131 @@
+{
+  "_id": "457b025606884334b96f54fb577d65fc",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09819",
+    "fac_key": "FAC-2025-09819--b91c577cc36e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-30T12:02:30Z",
+    "Montant_TTC": 11951.84,
+    "Montant_HT": 11951.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "961585412"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-30T12:29:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 123
+      }
+    ],
+    "date_derniere_decision": "2025-01-30T12:29:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-01T10:02:01Z",
+      "date_enregistrement": "2025-02-01T10:02:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-30T12:41:30Z",
+        "date_fin": "2025-01-31T14:28:19Z",
+        "duree_traitement_sec": 92809,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-31T14:28:19Z",
+        "date_fin": "2025-02-01T10:02:01Z",
+        "duree_traitement_sec": 70422,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-01T10:02:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-04T02:35:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-30T12:02:44Z",
+    "date_maj_technique": "2025-02-05T08:36:58Z",
+    "trace_id": "eafc04d3-44ec-492c-ae9f-65f707def797",
+    "correlation_id": "2d1cd7c1-8803-45d6-ae49-b196b562b00d"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-30T12:02:30Z",
+    "updated_at": "2025-02-04T16:03:30Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 394156,
+    "depassement_sla": true,
+    "score_confiance": 0.657,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-01T08:02:30Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-02T04:02:30Z"
+    }
+  ]
+}

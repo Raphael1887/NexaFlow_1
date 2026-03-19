@@ -1,0 +1,128 @@
+{
+  "_id": "5d9472714b87445e91915bb23c21b191",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00159",
+    "fac_key": "FAC-2025-00159--9ec40cca6d52",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-16T06:38:55Z",
+    "Montant_TTC": 10498.3,
+    "Montant_HT": 9951.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "892988085"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "825212932"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-16T07:33:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 60
+      },
+      {
+        "date_retour": "2025-09-16T09:16:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 544
+      },
+      {
+        "date_retour": "2025-09-16T11:04:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 339
+      }
+    ],
+    "date_derniere_decision": "2025-09-16T11:04:55Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.46,
+      "prix_unitaire_ht": 2709.61,
+      "montant_ligne_ht": 9951.0,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-16T06:39:10Z",
+    "date_maj_technique": "2025-09-21T15:28:35Z",
+    "trace_id": "457b236b-d012-4289-936a-cfca3615c626",
+    "correlation_id": "cdfcbdfc-e103-4e17-8c49-9188b78ebec5"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-16T06:38:55Z",
+    "updated_at": "2025-09-22T08:44:55Z",
+    "events_count": 12
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-18T00:38:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-19T01:38:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-872",
+    "contrat_ref": "CTR-854981",
+    "commande_ref": "CMD-385320"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

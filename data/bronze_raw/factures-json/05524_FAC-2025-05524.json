@@ -1,0 +1,150 @@
+{
+  "_id": "ec5c7a8455da43ca93720b11b8e50125",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05524",
+    "fac_key": "FAC-2025-05524--4cd23e0091d3",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-16T05:52:03Z",
+    "Montant_TTC": 18351.54,
+    "Montant_HT": 15292.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "216458065"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-16T06:13:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 867
+      }
+    ],
+    "date_derniere_decision": "2025-02-16T06:13:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-20T08:53:17Z",
+      "date_enregistrement": "2025-02-20T08:53:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-16T06:19:03Z",
+        "date_fin": "2025-02-18T04:27:39Z",
+        "duree_traitement_sec": 166116,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T04:27:39Z",
+        "date_fin": "2025-02-20T02:41:37Z",
+        "duree_traitement_sec": 166438,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-20T02:41:37Z",
+        "date_fin": "2025-02-20T08:53:17Z",
+        "duree_traitement_sec": 22300,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-20T08:53:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-22T09:39:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.52,
+      "prix_unitaire_ht": 975.16,
+      "montant_ligne_ht": 3720.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.28,
+      "prix_unitaire_ht": 2528.93,
+      "montant_ligne_ht": 7037.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 1.25,
+      "prix_unitaire_ht": 742.81,
+      "montant_ligne_ht": 2103.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 14.45,
+      "prix_unitaire_ht": 692.68,
+      "montant_ligne_ht": 2431.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8567.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 442819,
+      "checksum": "b3a70a85a702430091498815af18580e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1664523,
+    "depassement_sla": false,
+    "score_confiance": 0.781,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "source": "EDI"
+}

@@ -1,0 +1,108 @@
+{
+  "_id": "0795bd60c7074bbfbaddd388ce8677de",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03180",
+    "fac_key": "FAC-2025-03180--c4c70493409c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-11T12:36:35Z",
+    "Montant_TTC": 2892.76,
+    "Montant_HT": 2410.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "381719510"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "383472485"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-11T12:50:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 744
+      },
+      {
+        "date_retour": "2025-05-11T13:50:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 221
+      },
+      {
+        "date_retour": "2025-05-11T14:11:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 849
+      }
+    ],
+    "date_derniere_decision": "2025-05-11T14:11:35Z"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-11T12:36:35Z",
+    "updated_at": "2025-05-13T16:41:35Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8267.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2226659,
+      "checksum": "528bef9a61e44b319372eee49acdd095"
+    },
+    {
+      "nom_fichier": "piece_2_2097.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2419511,
+      "checksum": "9947524790d2448cbccc22000c80e882"
+    },
+    {
+      "nom_fichier": "piece_3_8409.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2204889,
+      "checksum": "672d442225ca4696b0a7d68e5dd61641"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1593311,
+    "depassement_sla": true,
+    "score_confiance": 0.931,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-14T02:36:35Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "source": "API",
+  "fac_id": "FAC-2025-03180"
+}

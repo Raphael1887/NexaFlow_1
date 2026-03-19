@@ -1,0 +1,117 @@
+{
+  "_id": "8c980e93dbcc433e8f49060ff4cab5eb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14184",
+    "fac_key": "FAC-2025-14184--ddf6e436226d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-12T10:08:33Z",
+    "Montant_TTC": 3883.35,
+    "Montant_HT": 3530.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Industrie",
+      "siren": "190589892"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-12T11:08:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 231
+      }
+    ],
+    "date_derniere_decision": "2025-03-12T11:08:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-13T23:58:06Z",
+      "date_enregistrement": "2025-03-13T23:58:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-12T11:12:33Z",
+        "date_fin": "2025-03-12T12:23:40Z",
+        "duree_traitement_sec": 4267,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-12T12:23:40Z",
+        "date_fin": "2025-03-13T07:58:48Z",
+        "duree_traitement_sec": 70508,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T07:58:48Z",
+        "date_fin": "2025-03-13T23:58:06Z",
+        "duree_traitement_sec": 57558,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-13T23:58:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-15T19:25:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.22,
+      "prix_unitaire_ht": 1116.69,
+      "montant_ligne_ht": 3530.32,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-12T10:08:33Z",
+    "updated_at": "2025-03-20T16:05:33Z",
+    "events_count": 9
+  }
+}

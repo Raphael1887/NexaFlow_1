@@ -1,0 +1,150 @@
+{
+  "_id": "dfddc87dd5434aeebbe471f86141f39b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19710",
+    "fac_key": "FAC-2025-19710--c52d7065f14a",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-14T14:40:36Z",
+    "Montant_TTC": 25020.46,
+    "Montant_HT": 23716.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "915597347"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "537874982"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T14:45:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 181
+      }
+    ],
+    "date_derniere_decision": "2025-12-14T14:45:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-16T23:28:29Z",
+      "date_enregistrement": "2025-12-16T23:28:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-14T14:57:36Z",
+        "date_fin": "2025-12-16T03:03:31Z",
+        "duree_traitement_sec": 129955,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-16T03:03:31Z",
+        "date_fin": "2025-12-16T09:13:39Z",
+        "duree_traitement_sec": 22208,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-16T09:13:39Z",
+        "date_fin": "2025-12-16T23:28:29Z",
+        "duree_traitement_sec": 51290,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-16T23:28:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-17T05:27:30Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 2288.68,
+      "montant_ligne_ht": 7405.06,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.26,
+      "prix_unitaire_ht": 3277.39,
+      "montant_ligne_ht": 5804.29,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 3.81,
+      "prix_unitaire_ht": 3387.63,
+      "montant_ligne_ht": 10506.73,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-12-14T14:40:36Z",
+    "updated_at": "2025-12-16T22:32:36Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 869720,
+    "depassement_sla": false,
+    "score_confiance": 0.968,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

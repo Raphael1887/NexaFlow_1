@@ -1,0 +1,152 @@
+{
+  "_id": "fe037233ad7f453db3af02bdd1f6a42e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08867",
+    "fac_key": "FAC-2025-08867--57dec05fbbf5",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-12T13:11:47Z",
+    "Montant_TTC": 15671.12,
+    "Montant_HT": 14246.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "766456575"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-12T13:17:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 585
+      }
+    ],
+    "date_derniere_decision": "2025-05-12T13:17:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-15T20:52:03Z",
+      "date_enregistrement": "2025-05-15T20:52:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-12T13:29:47Z",
+        "date_fin": "2025-05-12T21:08:17Z",
+        "duree_traitement_sec": 27510,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-12T21:08:17Z",
+        "date_fin": "2025-05-13T22:53:10Z",
+        "duree_traitement_sec": 92693,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-13T22:53:10Z",
+        "date_fin": "2025-05-15T20:52:03Z",
+        "duree_traitement_sec": 165533,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-15T20:52:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-17T18:01:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 1.75,
+      "prix_unitaire_ht": 326.75,
+      "montant_ligne_ht": 1420.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.16,
+      "prix_unitaire_ht": 2491.57,
+      "montant_ligne_ht": 3036.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.6,
+      "prix_unitaire_ht": 736.92,
+      "montant_ligne_ht": 1844.54,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 17.87,
+      "prix_unitaire_ht": 5759.19,
+      "montant_ligne_ht": 7944.96,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-05-12T13:11:47Z",
+    "updated_at": "2025-05-12T20:36:47Z",
+    "events_count": 7
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

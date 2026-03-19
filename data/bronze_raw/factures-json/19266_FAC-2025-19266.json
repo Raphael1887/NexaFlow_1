@@ -1,0 +1,119 @@
+{
+  "_id": "d62087d764474cfcbd08e054500500c1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19266",
+    "fac_key": "FAC-2025-19266--ec9ebded6da7",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-15T15:27:17Z",
+    "Montant_TTC": 13891.91,
+    "Montant_HT": 11576.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "709335779"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-15T16:09:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 614
+      },
+      {
+        "date_retour": "2025-07-15T17:46:17Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 841
+      },
+      {
+        "date_retour": "2025-07-15T20:20:17Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 382
+      }
+    ],
+    "date_derniere_decision": "2025-07-15T20:20:17Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.79,
+      "prix_unitaire_ht": 1761.42,
+      "montant_ligne_ht": 7258.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.99,
+      "prix_unitaire_ht": 594.39,
+      "montant_ligne_ht": 2179.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.69,
+      "prix_unitaire_ht": 7.15,
+      "montant_ligne_ht": 9.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 5.26,
+      "prix_unitaire_ht": 457.39,
+      "montant_ligne_ht": 2129.55,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1821553,
+    "depassement_sla": true,
+    "score_confiance": 0.977,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-16T13:27:17Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-15T17:27:17Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

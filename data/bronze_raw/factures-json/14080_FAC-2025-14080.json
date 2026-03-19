@@ -1,0 +1,168 @@
+{
+  "_id": "dfd90f5490d642a899a405e129261aaa",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14080",
+    "fac_key": "FAC-2025-14080--9d4f93f7a4bc",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-14T01:32:09Z",
+    "Montant_TTC": 13895.0,
+    "Montant_HT": 12631.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "503950596"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "235081630"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-14T02:28:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 89
+      }
+    ],
+    "date_derniere_decision": "2025-01-14T02:28:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T08:40:20Z",
+      "date_enregistrement": "2025-01-18T08:40:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-14T02:37:09Z",
+        "date_fin": "2025-01-15T05:14:03Z",
+        "duree_traitement_sec": 95814,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-15T05:14:03Z",
+        "date_fin": "2025-01-17T02:56:38Z",
+        "duree_traitement_sec": 164555,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-17T02:56:38Z",
+        "date_fin": "2025-01-18T08:40:20Z",
+        "duree_traitement_sec": 107022,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T08:40:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-19T16:01:36Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.66,
+      "prix_unitaire_ht": 2911.84,
+      "montant_ligne_ht": 8211.37,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.07,
+      "prix_unitaire_ht": 944.48,
+      "montant_ligne_ht": 4420.45,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-01-14T01:32:09Z",
+    "updated_at": "2025-01-17T07:12:09Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 182803,
+    "depassement_sla": true,
+    "score_confiance": 0.6,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-14T04:32:09Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-15T06:32:09Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-16T01:32:09Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-708",
+    "contrat_ref": "CTR-604614",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "c56aacd4c88d4276aa7cbc99ba1f40bd",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13374",
+    "fac_key": "FAC-2025-13374--2209d21a51b2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-30T05:11:43Z",
+    "Montant_TTC": 5810.18,
+    "Montant_HT": 5810.18
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "238576939"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "625623582"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T06:11:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 709
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T06:11:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-04T14:43:48Z",
+      "date_enregistrement": "2025-07-04T14:43:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-30T06:35:43Z",
+        "date_fin": "2025-06-30T22:12:09Z",
+        "duree_traitement_sec": 56186,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-30T22:12:09Z",
+        "date_fin": "2025-07-02T15:13:47Z",
+        "duree_traitement_sec": 147698,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-02T15:13:47Z",
+        "date_fin": "2025-07-04T14:43:48Z",
+        "duree_traitement_sec": 171001,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-04T14:43:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-06T11:22:35Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.21,
+      "prix_unitaire_ht": 165.89,
+      "montant_ligne_ht": 603.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.88,
+      "prix_unitaire_ht": 1941.83,
+      "montant_ligne_ht": 5206.22,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4829.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 660095,
+      "checksum": "d4f5e39d8ffd4264b2a8146457323d1d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 178254,
+    "depassement_sla": true,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-01T09:11:43Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-13374"
+}

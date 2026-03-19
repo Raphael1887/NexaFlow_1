@@ -1,0 +1,182 @@
+{
+  "_id": "35ddc2c565ea426d9b18f7c0ee1220e0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02382",
+    "fac_key": "FAC-2025-02382--0e1dc0413e78",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-24T16:17:08Z",
+    "Montant_TTC": 8879.04,
+    "Montant_HT": 8071.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "952311911"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "714873102"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-24T17:15:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 375
+      }
+    ],
+    "date_derniere_decision": "2025-06-24T17:15:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-27T00:04:36Z",
+      "date_enregistrement": "2025-06-27T00:04:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-24T17:27:08Z",
+        "date_fin": "2025-06-25T00:32:58Z",
+        "duree_traitement_sec": 25550,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-25T00:32:58Z",
+        "date_fin": "2025-06-26T03:43:36Z",
+        "duree_traitement_sec": 97838,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-26T03:43:36Z",
+        "date_fin": "2025-06-27T00:04:36Z",
+        "duree_traitement_sec": 73260,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-27T00:04:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-28T06:38:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.24,
+      "prix_unitaire_ht": 762.41,
+      "montant_ligne_ht": 1395.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 4.56,
+      "prix_unitaire_ht": 849.69,
+      "montant_ligne_ht": 3627.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 447.32,
+      "montant_ligne_ht": 1313.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 17.15,
+      "prix_unitaire_ht": 347.41,
+      "montant_ligne_ht": 1735.77,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-24T16:17:32Z",
+    "date_maj_technique": "2025-07-08T08:57:23Z",
+    "trace_id": "fe860f50-9a2a-4c29-acf5-302fb9c3f37d",
+    "correlation_id": "631b7e02-8ed5-4b75-a604-451247d5b741"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 767887,
+    "depassement_sla": true,
+    "score_confiance": 0.577,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-25T21:17:08Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-370",
+    "contrat_ref": "CTR-459747",
+    "commande_ref": "CMD-159747"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

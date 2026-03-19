@@ -1,0 +1,174 @@
+{
+  "_id": "ea83bb52a1124250b32c50118ca6face",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13888",
+    "fac_key": "FAC-2025-13888--a633357c31a0",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-25T15:00:07Z",
+    "Montant_TTC": 12729.77,
+    "Montant_HT": 11572.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "877672234"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "665380851"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-25T15:18:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 214
+      }
+    ],
+    "date_derniere_decision": "2025-06-25T15:18:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-28T18:31:48Z",
+      "date_enregistrement": "2025-06-28T18:31:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-25T15:39:07Z",
+        "date_fin": "2025-06-26T22:23:55Z",
+        "duree_traitement_sec": 110688,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-26T22:23:55Z",
+        "date_fin": "2025-06-28T18:31:48Z",
+        "duree_traitement_sec": 158873,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-28T18:31:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-30T13:46:00Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.11,
+      "prix_unitaire_ht": 770.3,
+      "montant_ligne_ht": 2267.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.47,
+      "prix_unitaire_ht": 536.3,
+      "montant_ligne_ht": 1630.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.14,
+      "prix_unitaire_ht": 396.33,
+      "montant_ligne_ht": 686.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 8.88,
+      "prix_unitaire_ht": 1791.84,
+      "montant_ligne_ht": 4413.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 1.1,
+      "prix_unitaire_ht": 1715.81,
+      "montant_ligne_ht": 2574.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-25T15:00:29Z",
+    "date_maj_technique": "2025-07-14T19:59:01Z",
+    "trace_id": "0e18c3db-6128-43d0-b734-dc08641e2ff9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-25T15:00:07Z",
+    "updated_at": "2025-07-05T20:18:07Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 760458,
+    "depassement_sla": false,
+    "score_confiance": 0.695,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

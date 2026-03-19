@@ -1,0 +1,168 @@
+{
+  "_id": "a100878d00b1414296eb0eede18fed28",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07262",
+    "fac_key": "FAC-2025-07262--16bc3390e078",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-23T09:47:09Z",
+    "Montant_TTC": 20476.78,
+    "Montant_HT": 20476.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "201970829"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T10:40:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 295
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T10:40:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-27T01:13:04Z",
+      "date_enregistrement": "2025-10-27T01:13:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T10:45:09Z",
+        "date_fin": "2025-10-24T12:04:53Z",
+        "duree_traitement_sec": 91184,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-24T12:04:53Z",
+        "date_fin": "2025-10-26T07:18:02Z",
+        "duree_traitement_sec": 155589,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-26T07:18:02Z",
+        "date_fin": "2025-10-27T01:13:04Z",
+        "duree_traitement_sec": 64502,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-27T01:13:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-27T20:41:36Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.09,
+      "prix_unitaire_ht": 565.21,
+      "montant_ligne_ht": 738.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.4,
+      "prix_unitaire_ht": 11407.43,
+      "montant_ligne_ht": 19738.36,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-23T09:47:36Z",
+    "date_maj_technique": "2025-10-24T12:43:32Z",
+    "trace_id": "50d1b329-7a5a-4709-8708-e8a224241b41",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1203513,
+    "depassement_sla": false,
+    "score_confiance": 0.725,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-26T03:47:09Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-24T04:47:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-23T15:47:09Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-335",
+    "contrat_ref": "CTR-629466",
+    "commande_ref": "CMD-380468"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "e1978b0cbef8434b8f66d3966927d3f6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09680",
+    "fac_key": "FAC-2025-09680--f1d48fb1553e",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-13T20:07:05Z",
+    "Montant_TTC": 12780.92,
+    "Montant_HT": 12780.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "957318867"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "449014646"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-13T20:41:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 766
+      }
+    ],
+    "date_derniere_decision": "2025-06-13T20:41:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-16T09:50:57Z",
+      "date_enregistrement": "2025-06-16T09:50:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-13T21:00:05Z",
+        "date_fin": "2025-06-15T07:34:07Z",
+        "duree_traitement_sec": 124442,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-15T07:34:07Z",
+        "date_fin": "2025-06-15T19:52:25Z",
+        "duree_traitement_sec": 44298,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-15T19:52:25Z",
+        "date_fin": "2025-06-16T09:50:57Z",
+        "duree_traitement_sec": 50312,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-16T09:50:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-18T22:00:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.99,
+      "prix_unitaire_ht": 235.91,
+      "montant_ligne_ht": 645.6,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.76,
+      "prix_unitaire_ht": 2500.65,
+      "montant_ligne_ht": 6213.41,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.26,
+      "prix_unitaire_ht": 4.51,
+      "montant_ligne_ht": 15.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.97,
+      "prix_unitaire_ht": 365.49,
+      "montant_ligne_ht": 1735.84,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 15.43,
+      "prix_unitaire_ht": 906.21,
+      "montant_ligne_ht": 4170.83,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-13T20:07:15Z",
+    "date_maj_technique": "2025-06-18T03:14:22Z",
+    "trace_id": "e042a5c8-5a65-401d-85db-13bba55ed6f2",
+    "correlation_id": "3f991364-bf8f-410e-a181-ca56cd903c85"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-13T20:07:05Z",
+    "updated_at": "2025-06-18T21:19:05Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 493645,
+    "depassement_sla": false,
+    "score_confiance": 0.947,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

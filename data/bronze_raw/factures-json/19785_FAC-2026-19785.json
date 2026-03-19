@@ -1,0 +1,181 @@
+{
+  "_id": "8496d338bcc64893be576ff04e00dd73",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-19785",
+    "fac_key": "FAC-2026-19785--97345eb094b1",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T05:55:41Z",
+    "Montant_TTC": 218.39,
+    "Montant_HT": 198.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "829571319"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "367398185"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T06:03:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 49
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T06:03:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-01T21:09:35Z",
+      "date_enregistrement": "2026-03-01T21:09:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T06:10:41Z",
+        "date_fin": "2026-02-28T22:28:13Z",
+        "duree_traitement_sec": 58652,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-28T22:28:13Z",
+        "date_fin": "2026-02-28T22:55:56Z",
+        "duree_traitement_sec": 1663,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-28T22:55:56Z",
+        "date_fin": "2026-03-01T21:09:35Z",
+        "duree_traitement_sec": 80019,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-01T21:09:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-02T12:50:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.17,
+      "prix_unitaire_ht": 21.31,
+      "montant_ligne_ht": 87.5,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.89,
+      "prix_unitaire_ht": 23.76,
+      "montant_ligne_ht": 49.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 17.54,
+      "prix_unitaire_ht": 17.68,
+      "montant_ligne_ht": 61.42,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T05:55:41Z",
+    "updated_at": "2026-03-07T12:56:41Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7622.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3849353,
+      "checksum": "9b697088480540f89434282f856b9711"
+    },
+    {
+      "nom_fichier": "piece_2_6206.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 946382,
+      "checksum": "e2a78bc19b834101badb44b3690babe7"
+    },
+    {
+      "nom_fichier": "piece_3_2598.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1042180,
+      "checksum": "faa2747a5e9f405fab8c8a063fd7caf1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 937135,
+    "depassement_sla": false,
+    "score_confiance": 0.998,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-02T12:55:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-02T08:55:41Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-01T12:55:41Z"
+    }
+  ],
+  "source": "EMAIL"
+}

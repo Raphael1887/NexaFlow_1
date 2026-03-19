@@ -1,0 +1,185 @@
+{
+  "_id": "384bc98747514a9d950f30d67a2670cd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18356",
+    "fac_key": "FAC-2025-18356--de61200e3dfa",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-11T04:45:11Z",
+    "Montant_TTC": 2159.62,
+    "Montant_HT": 2047.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "490550113"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "877211008"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T05:14:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 757
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T05:14:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-15T01:08:18Z",
+      "date_enregistrement": "2025-07-15T01:08:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T05:41:11Z",
+        "date_fin": "2025-07-12T11:20:57Z",
+        "duree_traitement_sec": 106786,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-12T11:20:57Z",
+        "date_fin": "2025-07-14T00:42:07Z",
+        "duree_traitement_sec": 134470,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T00:42:07Z",
+        "date_fin": "2025-07-15T01:08:18Z",
+        "duree_traitement_sec": 87971,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-15T01:08:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-17T13:07:13Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.97,
+      "prix_unitaire_ht": 968.75,
+      "montant_ligne_ht": 1382.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 35.2,
+      "montant_ligne_ht": 114.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.63,
+      "prix_unitaire_ht": 135.09,
+      "montant_ligne_ht": 281.64,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.23,
+      "prix_unitaire_ht": 61.53,
+      "montant_ligne_ht": 146.22,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 15.69,
+      "prix_unitaire_ht": 6.74,
+      "montant_ligne_ht": 21.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 3.72,
+      "prix_unitaire_ht": 30.74,
+      "montant_ligne_ht": 101.54,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-11T04:45:35Z",
+    "date_maj_technique": "2025-07-14T14:47:02Z",
+    "trace_id": "d6b95b55-ed0a-46b7-b751-5ecafb2b157a",
+    "correlation_id": "4a8c8aaa-9ce3-44ba-8639-f43a8cf8671a"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-11T04:45:11Z",
+    "updated_at": "2025-07-12T11:44:11Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1419567,
+    "depassement_sla": false,
+    "score_confiance": 0.695,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

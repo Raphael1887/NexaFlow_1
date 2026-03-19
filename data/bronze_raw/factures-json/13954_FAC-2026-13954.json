@@ -1,0 +1,142 @@
+{
+  "_id": "3d4d5e69fead42b5974d7dbe80deb09f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13954",
+    "fac_key": "FAC-2026-13954--e5293ed8f144",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-20T02:46:48Z",
+    "Montant_TTC": 23589.6,
+    "Montant_HT": 22359.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "530725809"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "975840886"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T03:43:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 756
+      }
+    ],
+    "date_derniere_decision": "2026-01-20T03:43:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-21T12:21:49Z",
+      "date_enregistrement": "2026-01-21T12:21:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-20T03:54:48Z",
+        "date_fin": "2026-01-21T01:57:17Z",
+        "duree_traitement_sec": 79349,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-21T01:57:17Z",
+        "date_fin": "2026-01-21T12:21:49Z",
+        "duree_traitement_sec": 37472,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-21T12:21:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-23T18:58:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.5,
+      "prix_unitaire_ht": 5120.52,
+      "montant_ligne_ht": 22359.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-20T02:47:02Z",
+    "date_maj_technique": "2026-01-21T01:56:38Z",
+    "trace_id": "729bc2c7-676f-49a7-8cc6-0e8f0262f703",
+    "correlation_id": "6de0823d-7bfd-4991-bf83-ed85308e9bd1"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2256153,
+    "depassement_sla": true,
+    "score_confiance": 0.934,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-166",
+    "contrat_ref": "CTR-475809",
+    "commande_ref": "CMD-798318"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

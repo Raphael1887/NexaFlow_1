@@ -1,0 +1,163 @@
+{
+  "_id": "ac89c8675b9d4f19b0b61e56481c1c17",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11185",
+    "fac_key": "FAC-2025-11185--afc3ca1271f2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-30T09:53:23Z",
+    "Montant_TTC": 2054.84,
+    "Montant_HT": 2054.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "083876125"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-30T10:23:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 362
+      }
+    ],
+    "date_derniere_decision": "2025-04-30T10:23:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-04T00:44:03Z",
+      "date_enregistrement": "2025-05-04T00:44:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-30T10:47:23Z",
+        "date_fin": "2025-05-01T17:47:05Z",
+        "duree_traitement_sec": 111582,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-01T17:47:05Z",
+        "date_fin": "2025-05-02T04:22:45Z",
+        "duree_traitement_sec": 38140,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-02T04:22:45Z",
+        "date_fin": "2025-05-04T00:44:03Z",
+        "duree_traitement_sec": 159678,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-04T00:44:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-05T15:01:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.55,
+      "prix_unitaire_ht": 402.91,
+      "montant_ligne_ht": 1194.15,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.04,
+      "prix_unitaire_ht": 98.76,
+      "montant_ligne_ht": 322.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.84,
+      "prix_unitaire_ht": 128.43,
+      "montant_ligne_ht": 537.96,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-30T09:53:40Z",
+    "date_maj_technique": "2025-05-20T04:43:45Z",
+    "trace_id": "45843a6a-4f8c-4b8e-b4c6-1f91bbe04651",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-30T09:53:23Z",
+    "updated_at": "2025-05-07T17:14:23Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2264699,
+    "depassement_sla": false,
+    "score_confiance": 0.837,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-135",
+    "contrat_ref": "CTR-130214",
+    "commande_ref": "CMD-535161"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

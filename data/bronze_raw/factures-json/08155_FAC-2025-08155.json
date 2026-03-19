@@ -1,0 +1,152 @@
+{
+  "_id": "77c48bb9bd444f1bac916cb5195bea3f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08155",
+    "fac_key": "FAC-2025-08155--5a9db74fd798",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-09T12:45:50Z",
+    "Montant_TTC": 17999.07,
+    "Montant_HT": 16362.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "367933773"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "605572139"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-09T13:14:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 433
+      }
+    ],
+    "date_derniere_decision": "2025-07-09T13:14:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-13T08:04:30Z",
+      "date_enregistrement": "2025-07-13T08:04:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-09T13:15:50Z",
+        "date_fin": "2025-07-11T13:08:17Z",
+        "duree_traitement_sec": 172347,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T13:08:17Z",
+        "date_fin": "2025-07-13T08:04:30Z",
+        "duree_traitement_sec": 154573,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-13T08:04:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-14T10:35:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-83978"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.66,
+      "prix_unitaire_ht": 3146.15,
+      "montant_ligne_ht": 4389.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.92,
+      "prix_unitaire_ht": 996.73,
+      "montant_ligne_ht": 4400.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 839.62,
+      "montant_ligne_ht": 3709.16,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.05,
+      "prix_unitaire_ht": 707.76,
+      "montant_ligne_ht": 962.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 12.33,
+      "prix_unitaire_ht": 967.36,
+      "montant_ligne_ht": 2900.18,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-09T12:45:51Z",
+    "date_maj_technique": "2025-07-12T03:47:14Z",
+    "trace_id": "6a456195-20e8-4903-8f0e-829548aa7a39",
+    "correlation_id": "48398cee-4ac1-4417-9637-47179297bd66"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 584544,
+    "depassement_sla": false,
+    "score_confiance": 0.875,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

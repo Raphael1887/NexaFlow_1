@@ -1,0 +1,173 @@
+{
+  "_id": "5215f8445b844b958225603b8d5e1a2f",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09205",
+    "fac_key": "FAC-2025-09205--8c88cf0c5c66",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-18T03:52:11Z",
+    "Montant_TTC": 20773.48,
+    "Montant_HT": 18884.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "663741066"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "673301010"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-18T03:53:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 207
+      }
+    ],
+    "date_derniere_decision": "2025-08-18T03:53:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-20T22:38:04Z",
+      "date_enregistrement": "2025-08-20T22:38:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-18T04:22:11Z",
+        "date_fin": "2025-08-19T13:41:35Z",
+        "duree_traitement_sec": 119964,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-19T13:41:35Z",
+        "date_fin": "2025-08-20T22:38:04Z",
+        "duree_traitement_sec": 118589,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-20T22:38:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-22T16:17:09Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.03,
+      "prix_unitaire_ht": 5962.99,
+      "montant_ligne_ht": 7182.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 2.33,
+      "prix_unitaire_ht": 265.53,
+      "montant_ligne_ht": 929.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 12.33,
+      "prix_unitaire_ht": 695.17,
+      "montant_ligne_ht": 2048.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 19.32,
+      "prix_unitaire_ht": 4297.79,
+      "montant_ligne_ht": 4614.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 10.53,
+      "prix_unitaire_ht": 920.17,
+      "montant_ligne_ht": 1483.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 19.97,
+      "prix_unitaire_ht": 861.54,
+      "montant_ligne_ht": 2626.95,
+      "taux_tva": 0.1
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-18T03:52:11Z",
+    "updated_at": "2025-08-21T05:05:11Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2012404,
+    "depassement_sla": true,
+    "score_confiance": 0.543,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-19T01:52:11Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T08:52:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

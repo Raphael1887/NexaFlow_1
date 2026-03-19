@@ -1,0 +1,174 @@
+{
+  "_id": "6a0c6a62bbd44e7a84b13ea8c31cb8b3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02912",
+    "fac_key": "FAC-2025-02912--5684223ac540",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-11T01:14:16Z",
+    "Montant_TTC": 26271.98,
+    "Montant_HT": 23883.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "089232299"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "227234036"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T01:54:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 691
+      },
+      {
+        "date_retour": "2025-07-11T02:49:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 845
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T02:49:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-12T10:50:17Z",
+      "date_enregistrement": "2025-07-12T10:50:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T02:52:16Z",
+        "date_fin": "2025-07-11T22:04:20Z",
+        "duree_traitement_sec": 69124,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T22:04:20Z",
+        "date_fin": "2025-07-12T10:50:17Z",
+        "duree_traitement_sec": 45957,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-12T10:50:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-13T20:10:00Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.81,
+      "prix_unitaire_ht": 3921.08,
+      "montant_ligne_ht": 14380.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 12.67,
+      "prix_unitaire_ht": 208.69,
+      "montant_ligne_ht": 270.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.16,
+      "prix_unitaire_ht": 620.67,
+      "montant_ligne_ht": 1571.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 11.46,
+      "prix_unitaire_ht": 630.24,
+      "montant_ligne_ht": 1445.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 14.43,
+      "prix_unitaire_ht": 1356.68,
+      "montant_ligne_ht": 2685.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 8.31,
+      "prix_unitaire_ht": 1043.95,
+      "montant_ligne_ht": 3530.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-11T01:14:27Z",
+    "date_maj_technique": "2025-07-31T04:13:33Z",
+    "trace_id": "41bef471-6cd3-4774-a46f-2047c93e32f7",
+    "correlation_id": "208591c2-377d-4386-9bb1-51ecd3c3d0f3"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-07-11T01:14:16Z",
+    "updated_at": "2025-07-15T08:10:16Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 580607,
+    "depassement_sla": false,
+    "score_confiance": 0.652,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

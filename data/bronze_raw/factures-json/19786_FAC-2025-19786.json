@@ -1,0 +1,167 @@
+{
+  "_id": "016d88fd0b634a349cc52a847d2bbadc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19786",
+    "fac_key": "FAC-2025-19786--792f6260e3dc",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-27T21:09:12Z",
+    "Montant_TTC": 21971.68,
+    "Montant_HT": 21971.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "684297415"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "561196219"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-27T21:32:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 893
+      }
+    ],
+    "date_derniere_decision": "2025-12-27T21:32:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-01T09:21:42Z",
+      "date_enregistrement": "2026-01-01T09:21:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-27T21:36:12Z",
+        "date_fin": "2025-12-29T00:48:24Z",
+        "duree_traitement_sec": 97932,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-29T00:48:24Z",
+        "date_fin": "2025-12-30T11:40:14Z",
+        "duree_traitement_sec": 125510,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-30T11:40:14Z",
+        "date_fin": "2026-01-01T09:21:42Z",
+        "duree_traitement_sec": 164488,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-01T09:21:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T12:16:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 3710.6,
+      "montant_ligne_ht": 9730.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.72,
+      "prix_unitaire_ht": 3147.51,
+      "montant_ligne_ht": 12241.25,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-12-27T21:09:12Z",
+    "updated_at": "2025-12-31T03:25:12Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1687.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 493971,
+      "checksum": "0a5b7a93b35c4e3ea2a79be038572ea3"
+    },
+    {
+      "nom_fichier": "piece_2_7365.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2091811,
+      "checksum": "3ab43ca04a2f4d658b482834a583aabb"
+    },
+    {
+      "nom_fichier": "piece_3_4326.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3994615,
+      "checksum": "40724756966d4f8bb96e9151b5f9d856"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-338",
+    "contrat_ref": "CTR-906235",
+    "commande_ref": "CMD-934158"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

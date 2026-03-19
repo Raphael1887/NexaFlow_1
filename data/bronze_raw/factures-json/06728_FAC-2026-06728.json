@@ -1,0 +1,148 @@
+{
+  "_id": "67061d734b6547198d8e98a2c4eb5d3a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-06728",
+    "fac_key": "FAC-2026-06728--05c053ecee3d",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-07T22:55:27Z",
+    "Montant_TTC": 16720.91,
+    "Montant_HT": 13934.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "808028574"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "844352398"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-07T23:52:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 308
+      }
+    ],
+    "date_derniere_decision": "2026-03-07T23:52:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-12T03:28:32Z",
+      "date_enregistrement": "2026-03-12T03:28:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-08T00:18:27Z",
+        "date_fin": "2026-03-08T19:18:25Z",
+        "duree_traitement_sec": 68398,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-08T19:18:25Z",
+        "date_fin": "2026-03-10T14:30:53Z",
+        "duree_traitement_sec": 155548,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-10T14:30:53Z",
+        "date_fin": "2026-03-12T03:28:32Z",
+        "duree_traitement_sec": 133059,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-12T03:28:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-13T22:25:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.55,
+      "prix_unitaire_ht": 1376.72,
+      "montant_ligne_ht": 5503.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.25,
+      "prix_unitaire_ht": 1832.93,
+      "montant_ligne_ht": 8430.63,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-07T22:55:36Z",
+    "date_maj_technique": "2026-03-19T20:41:05Z",
+    "trace_id": "26a6b68a-93dc-48c5-91a3-b8b0cfd3f48f",
+    "correlation_id": "7c3eb55f-82f2-4049-b36a-a7646125ce52"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-07T22:55:27Z",
+    "updated_at": "2026-03-16T00:33:27Z",
+    "events_count": 12
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-924",
+    "contrat_ref": "CTR-219633",
+    "commande_ref": "CMD-620520"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "_id": "229095825ae94368b2ac3faa3977cbce",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15370",
+    "fac_key": "FAC-2025-15370--ea3636f36ea7",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-05T20:45:15Z",
+    "Montant_TTC": 10545.08,
+    "Montant_HT": 9995.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "955700030"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "263842125"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-05T20:55:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 138
+      }
+    ],
+    "date_derniere_decision": "2025-09-05T20:55:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-09T11:35:39Z",
+      "date_enregistrement": "2025-09-09T11:35:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-05T21:06:15Z",
+        "date_fin": "2025-09-07T16:32:42Z",
+        "duree_traitement_sec": 156387,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-07T16:32:42Z",
+        "date_fin": "2025-09-09T11:35:39Z",
+        "duree_traitement_sec": 154977,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-09T11:35:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-11T20:03:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.75,
+      "prix_unitaire_ht": 2363.07,
+      "montant_ligne_ht": 3873.88,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 5.2,
+      "prix_unitaire_ht": 1089.14,
+      "montant_ligne_ht": 1817.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 5.74,
+      "prix_unitaire_ht": 356.54,
+      "montant_ligne_ht": 1681.86,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.42,
+      "prix_unitaire_ht": 573.52,
+      "montant_ligne_ht": 2622.17,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-05T20:45:24Z",
+    "date_maj_technique": "2025-09-13T23:10:38Z",
+    "trace_id": "af8bfa40-0275-4899-bd8a-c77863fbea91",
+    "correlation_id": "5a8d8c51-2c10-4eba-aab5-25bc254ccdca"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  }
+}

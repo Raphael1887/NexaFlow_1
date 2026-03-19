@@ -1,0 +1,179 @@
+{
+  "_id": "d0e78913e63943f7856998645611f21a",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-14227",
+    "fac_key": "FAC-2025-14227--e052a3d46105",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-29T18:03:42Z",
+    "Montant_TTC": 13347.91,
+    "Montant_HT": 12652.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "641460911"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "378911856"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-29T18:45:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 286
+      }
+    ],
+    "date_derniere_decision": "2025-12-29T18:45:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-02T10:57:43Z",
+      "date_enregistrement": "2026-01-02T10:57:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-29T18:46:42Z",
+        "date_fin": "2025-12-31T08:51:47Z",
+        "duree_traitement_sec": 137105,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-31T08:51:47Z",
+        "date_fin": "2026-01-01T18:01:02Z",
+        "duree_traitement_sec": 119355,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-01T18:01:02Z",
+        "date_fin": "2026-01-02T10:57:43Z",
+        "duree_traitement_sec": 61001,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-02T10:57:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-04T11:13:52Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.16,
+      "prix_unitaire_ht": 1540.67,
+      "montant_ligne_ht": 3623.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.08,
+      "prix_unitaire_ht": 8051.27,
+      "montant_ligne_ht": 9028.78,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-29T18:04:03Z",
+    "date_maj_technique": "2026-01-03T09:38:29Z",
+    "trace_id": "42753b2f-5a2d-4c1c-8122-31f0ed8ba6b2",
+    "correlation_id": "1b13dae0-c573-400c-bcce-72bd139a9212"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2695.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1329381,
+      "checksum": "d8880019e0074612afced815ea096c8c"
+    },
+    {
+      "nom_fichier": "piece_2_7864.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1683370,
+      "checksum": "0f08b0d9ed7540e19e59cf86f5ff6537"
+    },
+    {
+      "nom_fichier": "piece_3_7792.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3044263,
+      "checksum": "0e27be4be02c45b299859d116f2d2045"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 647723,
+    "depassement_sla": true,
+    "score_confiance": 0.715,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_id": "FAC-2025-14227",
+  "fac_key": "FAC-2025-14227--e052a3d46105",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": true,
+  "fac_sdate": "2025-12-29T18:03:42Z",
+  "montant_ttc": 13347.91,
+  "montant_ht": 12652.05,
+  "emetteur_nom": "Beta Santé",
+  "emetteur_siren": "641460911",
+  "recepteur_nom": "Gamma Services",
+  "recepteur_siren": "378911856"
+}

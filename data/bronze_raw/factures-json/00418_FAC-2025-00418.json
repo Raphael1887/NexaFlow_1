@@ -1,0 +1,117 @@
+{
+  "_id": "ac27e08888a445d68053802c1e9535a8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00418",
+    "fac_key": "FAC-2025-00418--76b123f669ed",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-02T02:17:09Z",
+    "Montant_TTC": 14768.68,
+    "Montant_HT": 13998.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "663420834"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "266474264"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-02T02:47:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 673
+      }
+    ],
+    "date_derniere_decision": "2025-12-02T02:47:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-04T08:24:19Z",
+      "date_enregistrement": "2025-12-04T08:24:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-02T02:53:09Z",
+        "date_fin": "2025-12-03T14:56:25Z",
+        "duree_traitement_sec": 129796,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-03T14:56:25Z",
+        "date_fin": "2025-12-04T08:24:19Z",
+        "duree_traitement_sec": 62874,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-04T08:24:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-07T07:18:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-02T02:17:18Z",
+    "date_maj_technique": "2025-12-10T16:16:03Z",
+    "trace_id": "c56bd4de-d694-49ce-80f2-4caf11afd375",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-02T04:17:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-04T04:17:09Z"
+    }
+  ]
+}

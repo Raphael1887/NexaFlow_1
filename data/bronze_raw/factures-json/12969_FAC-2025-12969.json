@@ -1,0 +1,117 @@
+{
+  "_id": "57587890fafd4f54b1cf493799be9029",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12969",
+    "fac_key": "FAC-2025-12969--544015a46bb9",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-09T02:33:52Z",
+    "Montant_TTC": 19184.55,
+    "Montant_HT": 17440.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "220896958"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "937777028"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T02:53:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 153
+      }
+    ],
+    "date_derniere_decision": "2025-01-09T02:53:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-12T01:21:40Z",
+      "date_enregistrement": "2025-01-12T01:21:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-09T03:06:52Z",
+        "date_fin": "2025-01-10T16:03:10Z",
+        "duree_traitement_sec": 132978,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-10T16:03:10Z",
+        "date_fin": "2025-01-11T13:29:07Z",
+        "duree_traitement_sec": 77157,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-11T13:29:07Z",
+        "date_fin": "2025-01-12T01:21:40Z",
+        "duree_traitement_sec": 42753,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-12T01:21:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-14T12:41:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.29,
+      "prix_unitaire_ht": 5847.55,
+      "montant_ligne_ht": 17440.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-09T02:33:52Z",
+    "updated_at": "2025-01-11T02:50:52Z",
+    "events_count": 12
+  }
+}

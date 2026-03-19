@@ -1,0 +1,172 @@
+{
+  "_id": "d29a11edfd3b4f9aa958854d37c9df1b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07855",
+    "fac_key": "FAC-2025-07855--25f6d62e003b",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-16T22:49:59Z",
+    "Montant_TTC": 1595.71,
+    "Montant_HT": 1512.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "551305937"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "583751418"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-16T22:53:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 120
+      }
+    ],
+    "date_derniere_decision": "2025-08-16T22:53:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-21T10:45:15Z",
+      "date_enregistrement": "2025-08-21T10:45:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-16T22:58:59Z",
+        "date_fin": "2025-08-18T21:08:15Z",
+        "duree_traitement_sec": 166156,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-18T21:08:15Z",
+        "date_fin": "2025-08-19T15:05:43Z",
+        "duree_traitement_sec": 64648,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-19T15:05:43Z",
+        "date_fin": "2025-08-21T10:45:15Z",
+        "duree_traitement_sec": 157172,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-21T10:45:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-23T07:09:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.99,
+      "prix_unitaire_ht": 25.74,
+      "montant_ligne_ht": 104.97,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.73,
+      "prix_unitaire_ht": 1177.61,
+      "montant_ligne_ht": 1407.55,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-16T22:50:04Z",
+    "date_maj_technique": "2025-09-04T21:52:00Z",
+    "trace_id": "d4f3821d-0e13-4ba0-9070-60593a715efd",
+    "correlation_id": "9e887791-fb33-4c41-994a-49d1ef918f56"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5911.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3572693,
+      "checksum": "894d7a5c676049c596c03223e038e430"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2128746,
+    "depassement_sla": true,
+    "score_confiance": 0.877,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-17T13:49:59Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-18T16:49:59Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

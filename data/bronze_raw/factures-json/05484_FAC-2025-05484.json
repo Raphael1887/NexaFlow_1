@@ -1,0 +1,163 @@
+{
+  "_id": "c137aa4d5e5241df92e42800c92fc9af",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05484",
+    "fac_key": "FAC-2025-05484--7daf154aea44",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-24T09:45:53Z",
+    "Montant_TTC": 27418.25,
+    "Montant_HT": 24925.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "360195393"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "179629748"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T10:12:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 472
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T10:12:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-27T03:15:34Z",
+      "date_enregistrement": "2025-03-27T03:15:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-24T10:24:53Z",
+        "date_fin": "2025-03-25T07:10:03Z",
+        "duree_traitement_sec": 74710,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T07:10:03Z",
+        "date_fin": "2025-03-27T03:15:34Z",
+        "duree_traitement_sec": 158731,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-27T03:15:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-28T13:48:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-97395"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.95,
+      "prix_unitaire_ht": 1552.57,
+      "montant_ligne_ht": 4135.16,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.93,
+      "prix_unitaire_ht": 5756.19,
+      "montant_ligne_ht": 11409.55,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.48,
+      "prix_unitaire_ht": 1403.65,
+      "montant_ligne_ht": 4697.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 1.97,
+      "prix_unitaire_ht": 1658.61,
+      "montant_ligne_ht": 4683.01,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-24T09:46:03Z",
+    "date_maj_technique": "2025-03-26T03:51:52Z",
+    "trace_id": "d072e2bd-9b1b-49f0-96ec-c4b572cec76d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-651",
+    "contrat_ref": "CTR-788531",
+    "commande_ref": "CMD-645316"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

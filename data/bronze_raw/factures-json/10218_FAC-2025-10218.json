@@ -1,0 +1,124 @@
+{
+  "_id": "dc0b8ebd26ad468d97d76afcaef22ff7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10218",
+    "fac_key": "FAC-2025-10218--3f475c549743",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-16T17:55:40Z",
+    "Montant_TTC": 24298.43,
+    "Montant_HT": 24298.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "419067057"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "856409154"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-16T18:46:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 376
+      }
+    ],
+    "date_derniere_decision": "2025-02-16T18:46:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-19T22:56:23Z",
+      "date_enregistrement": "2025-02-19T22:56:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-16T18:51:40Z",
+        "date_fin": "2025-02-18T03:53:53Z",
+        "duree_traitement_sec": 118933,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T03:53:53Z",
+        "date_fin": "2025-02-19T22:56:23Z",
+        "duree_traitement_sec": 154950,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-19T22:56:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-20T22:07:45Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-16T17:55:43Z",
+    "date_maj_technique": "2025-02-27T17:58:25Z",
+    "trace_id": "1b0ffbc5-a061-4976-a014-ecde815c257a",
+    "correlation_id": "336a2412-1be3-4054-b69c-ed3c92999d51"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-02-16T17:55:40Z",
+    "updated_at": "2025-02-18T02:02:40Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-19T02:55:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-18T18:55:40Z"
+    }
+  ]
+}

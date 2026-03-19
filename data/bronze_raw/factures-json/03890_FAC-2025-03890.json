@@ -1,0 +1,132 @@
+{
+  "_id": "e477312bd03c439bacf19ba3db0850d1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03890",
+    "fac_key": "FAC-2025-03890--55809a01c880",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-07T02:23:24Z",
+    "Montant_TTC": 927.6,
+    "Montant_HT": 773.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "499350702"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "981508802"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-07T02:28:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 752
+      }
+    ],
+    "date_derniere_decision": "2025-06-07T02:28:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-09T11:58:51Z",
+      "date_enregistrement": "2025-06-09T11:58:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-07T02:29:24Z",
+        "date_fin": "2025-06-08T13:36:54Z",
+        "duree_traitement_sec": 126450,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-08T13:36:54Z",
+        "date_fin": "2025-06-09T11:58:51Z",
+        "duree_traitement_sec": 80517,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-09T11:58:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-06-10T20:44:01Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-37461"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.26,
+      "prix_unitaire_ht": 116.65,
+      "montant_ligne_ht": 472.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.61,
+      "prix_unitaire_ht": 152.4,
+      "montant_ligne_ht": 300.51,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-06-07T02:23:24Z",
+    "updated_at": "2025-06-07T04:14:24Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3028.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2762935,
+      "checksum": "e9e20fed817e497eaa3a567f2e85ddf7"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 866267,
+    "depassement_sla": true,
+    "score_confiance": 0.578,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

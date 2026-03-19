@@ -1,0 +1,168 @@
+{
+  "_id": "e5864c04b55642f381f4189ff61fead7",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13334",
+    "fac_key": "FAC-2025-13334--358be6ab1687",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-11T12:38:55Z",
+    "Montant_TTC": 15527.05,
+    "Montant_HT": 14717.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "796374437"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "869591617"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-11T12:49:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 670
+      }
+    ],
+    "date_derniere_decision": "2025-03-11T12:49:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-14T08:48:45Z",
+      "date_enregistrement": "2025-03-14T08:48:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-11T13:12:55Z",
+        "date_fin": "2025-03-11T23:49:46Z",
+        "duree_traitement_sec": 38211,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-11T23:49:46Z",
+        "date_fin": "2025-03-13T13:56:34Z",
+        "duree_traitement_sec": 137208,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T13:56:34Z",
+        "date_fin": "2025-03-14T08:48:45Z",
+        "duree_traitement_sec": 67931,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-14T08:48:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-16T06:12:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.45,
+      "prix_unitaire_ht": 2341.55,
+      "montant_ligne_ht": 7270.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 668.08,
+      "montant_ligne_ht": 3094.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.45,
+      "prix_unitaire_ht": 359.56,
+      "montant_ligne_ht": 580.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.0,
+      "prix_unitaire_ht": 1713.91,
+      "montant_ligne_ht": 3772.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-11T12:39:02Z",
+    "date_maj_technique": "2025-03-28T11:59:02Z",
+    "trace_id": "da143667-36c2-4414-a799-d4ffbe602370",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1048595,
+    "depassement_sla": false,
+    "score_confiance": 0.632,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-186",
+    "contrat_ref": "CTR-786836",
+    "commande_ref": "CMD-446715"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

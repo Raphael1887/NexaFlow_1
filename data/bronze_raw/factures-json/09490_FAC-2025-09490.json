@@ -1,0 +1,171 @@
+{
+  "_id": "0173fe20f4094387b05a52ec5ea92aac",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09490",
+    "fac_key": "FAC-2025-09490--38ddd289f298",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-05T13:05:41Z",
+    "Montant_TTC": 16173.85,
+    "Montant_HT": 16173.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "653216543"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "375089805"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-05T13:50:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 891
+      }
+    ],
+    "date_derniere_decision": "2025-02-05T13:50:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-08T15:09:15Z",
+      "date_enregistrement": "2025-02-08T15:09:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-05T14:18:41Z",
+        "date_fin": "2025-02-06T19:33:50Z",
+        "duree_traitement_sec": 105309,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-06T19:33:50Z",
+        "date_fin": "2025-02-08T00:38:13Z",
+        "duree_traitement_sec": 104663,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-08T00:38:13Z",
+        "date_fin": "2025-02-08T15:09:15Z",
+        "duree_traitement_sec": 52262,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-08T15:09:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-09T04:29:02Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.14,
+      "prix_unitaire_ht": 2331.05,
+      "montant_ligne_ht": 9895.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.74,
+      "prix_unitaire_ht": 844.19,
+      "montant_ligne_ht": 4130.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.06,
+      "prix_unitaire_ht": 543.56,
+      "montant_ligne_ht": 2147.86,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-05T13:05:48Z",
+    "date_maj_technique": "2025-02-22T11:01:40Z",
+    "trace_id": "11033340-699d-4723-886a-a30a52dcc22a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1927692,
+    "depassement_sla": true,
+    "score_confiance": 0.592,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-07T09:05:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09490",
+    "invoiceDate": "2025-02-05T13:05:41Z",
+    "issuerName": "Alpha Groupe"
+  }
+}

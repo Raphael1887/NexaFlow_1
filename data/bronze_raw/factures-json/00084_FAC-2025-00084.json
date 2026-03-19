@@ -1,0 +1,157 @@
+{
+  "_id": "7d61b1fd944748ae88a8db311a7bc220",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00084",
+    "fac_key": "FAC-2025-00084--bc9d5c44ca12",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-06T21:00:08Z",
+    "Montant_TTC": 14988.13,
+    "Montant_HT": 12490.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "835723246"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-06T21:55:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 432
+      }
+    ],
+    "date_derniere_decision": "2025-04-06T21:55:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-09T11:14:53Z",
+      "date_enregistrement": "2025-04-09T11:14:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-06T22:04:08Z",
+        "date_fin": "2025-04-08T17:51:57Z",
+        "duree_traitement_sec": 157669,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-08T17:51:57Z",
+        "date_fin": "2025-04-09T11:14:53Z",
+        "duree_traitement_sec": 62576,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-09T11:14:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-10T17:14:22Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.03,
+      "prix_unitaire_ht": 8080.43,
+      "montant_ligne_ht": 12490.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-06T21:00:33Z",
+    "date_maj_technique": "2025-04-06T23:00:59Z",
+    "trace_id": "f9cff373-2c7f-40ee-80c6-5625eeeccbad",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3302.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 479478,
+      "checksum": "81a494d3e47644c38ddc08d5979a374d"
+    },
+    {
+      "nom_fichier": "piece_2_9196.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2199248,
+      "checksum": "69453d86746d4de999f232829d08f178"
+    },
+    {
+      "nom_fichier": "piece_3_9605.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2092266,
+      "checksum": "f3ba33c6c49e49f6a8667233dcd7ff92"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T04:00:08Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-518",
+    "contrat_ref": "CTR-366659",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

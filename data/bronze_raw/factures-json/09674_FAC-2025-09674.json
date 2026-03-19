@@ -1,0 +1,132 @@
+{
+  "_id": "ce45834cc5b547d183163b1efedfc428",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09674",
+    "fac_key": "FAC-2025-09674--b05ae1a7100d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-27T09:24:08Z",
+    "Montant_TTC": 4277.12,
+    "Montant_HT": 3888.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "129630027"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "564697394"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-27T10:12:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 726
+      }
+    ],
+    "date_derniere_decision": "2025-05-27T10:12:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-30T01:55:42Z",
+      "date_enregistrement": "2025-05-30T01:55:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-27T10:31:08Z",
+        "date_fin": "2025-05-28T10:37:26Z",
+        "duree_traitement_sec": 86778,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-28T10:37:26Z",
+        "date_fin": "2025-05-30T01:55:42Z",
+        "duree_traitement_sec": 141496,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-30T01:55:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-31T01:10:44Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.32,
+      "prix_unitaire_ht": 506.76,
+      "montant_ligne_ht": 1788.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.95,
+      "prix_unitaire_ht": 624.21,
+      "montant_ligne_ht": 2099.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-236",
+    "contrat_ref": "CTR-805544",
+    "commande_ref": "CMD-232954"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "00a96939472b423baa639a19c75df699",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01349",
+    "fac_key": "FAC-2025-01349--b5b1a926423c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-01T14:27:54Z",
+    "Montant_TTC": 12327.54,
+    "Montant_HT": 12327.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "815260644"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "891079446"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-01T15:12:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 93
+      },
+      {
+        "date_retour": "2025-03-01T16:30:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 488
+      },
+      {
+        "date_retour": "2025-03-01T18:49:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 315
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T18:49:54Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.73,
+      "prix_unitaire_ht": 11866.63,
+      "montant_ligne_ht": 12327.54,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-03-01T14:27:54Z",
+    "updated_at": "2025-03-05T23:13:54Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3194.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2078882,
+      "checksum": "0c281c5fc43e43348b8f786a71cad5e4"
+    },
+    {
+      "nom_fichier": "piece_2_1571.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1631755,
+      "checksum": "dfeecb1451e64234ae712ab06ff146f2"
+    },
+    {
+      "nom_fichier": "piece_3_6804.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 100116,
+      "checksum": "debee016b1ce413180a5d099dea18575"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-04T10:27:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-03T17:27:54Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-906",
+    "contrat_ref": "CTR-973501",
+    "commande_ref": "CMD-666055"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

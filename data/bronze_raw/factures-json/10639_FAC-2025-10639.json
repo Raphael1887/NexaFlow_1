@@ -1,0 +1,155 @@
+{
+  "_id": "9f2f667e39804b2ab6d01910f61af7be",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10639",
+    "fac_key": "FAC-2025-10639--cfa0aa6d0e74",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-04T10:10:03Z",
+    "Montant_TTC": 7673.01,
+    "Montant_HT": 7273.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "896629215"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "743287628"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-04T10:30:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 130
+      }
+    ],
+    "date_derniere_decision": "2025-01-04T10:30:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T03:56:57Z",
+      "date_enregistrement": "2025-01-08T03:57:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-04T10:41:03Z",
+        "date_fin": "2025-01-06T04:44:37Z",
+        "duree_traitement_sec": 151414,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-06T04:44:37Z",
+        "date_fin": "2025-01-07T09:06:53Z",
+        "duree_traitement_sec": 102136,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-07T09:06:53Z",
+        "date_fin": "2025-01-08T03:56:57Z",
+        "duree_traitement_sec": 67804,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T03:56:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-10T18:43:46Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.94,
+      "prix_unitaire_ht": 1318.87,
+      "montant_ligne_ht": 4430.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.38,
+      "prix_unitaire_ht": 1441.13,
+      "montant_ligne_ht": 1935.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.28,
+      "prix_unitaire_ht": 340.81,
+      "montant_ligne_ht": 906.72,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-04T10:10:10Z",
+    "date_maj_technique": "2025-01-20T00:23:35Z",
+    "trace_id": "b7bd7cf5-aa80-4c6f-918e-e7350c9233f6",
+    "correlation_id": null
+  },
+  "kpi": {
+    "delai_total_sec": 1514119,
+    "depassement_sla": true,
+    "score_confiance": 0.801,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-07T03:10:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "81700efe19454dde8df0a0065453ee6e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14945",
+    "fac_key": "FAC-2025-14945--ef2be9878034",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-09T17:06:50Z",
+    "Montant_TTC": 18665.83,
+    "Montant_HT": 15554.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "903372722"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "387909139"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T17:51:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 507
+      }
+    ],
+    "date_derniere_decision": "2025-01-09T17:51:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-13T15:33:40Z",
+      "date_enregistrement": "2025-01-13T15:33:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-09T18:01:50Z",
+        "date_fin": "2025-01-11T05:28:22Z",
+        "duree_traitement_sec": 127592,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-11T05:28:22Z",
+        "date_fin": "2025-01-12T08:24:27Z",
+        "duree_traitement_sec": 96965,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-12T08:24:27Z",
+        "date_fin": "2025-01-13T15:33:40Z",
+        "duree_traitement_sec": 112153,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-13T15:33:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-15T09:56:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.47,
+      "prix_unitaire_ht": 684.95,
+      "montant_ligne_ht": 2681.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.63,
+      "prix_unitaire_ht": 12403.16,
+      "montant_ligne_ht": 12872.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-09T17:07:11Z",
+    "date_maj_technique": "2025-01-19T07:12:55Z",
+    "trace_id": "ef5e8a13-3a12-4b0a-947b-28d6cf3d728a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-09T17:06:50Z",
+    "updated_at": "2025-01-15T21:40:50Z",
+    "events_count": 7
+  }
+}

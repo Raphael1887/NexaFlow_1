@@ -1,0 +1,127 @@
+{
+  "_id": "65947898ee684576b510f062bfdf3d16",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-10954",
+    "fac_key": "FAC-2025-10954--050d60129f83",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-15T17:54:07Z",
+    "Montant_TTC": 23256.5,
+    "Montant_HT": 19380.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "299846998"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "635422929"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-15T18:17:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 853
+      }
+    ],
+    "date_derniere_decision": "2025-10-15T18:17:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-17T16:59:05Z",
+      "date_enregistrement": "2025-10-17T16:59:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-15T18:44:07Z",
+        "date_fin": "2025-10-17T08:55:23Z",
+        "duree_traitement_sec": 137476,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-17T08:55:23Z",
+        "date_fin": "2025-10-17T11:47:39Z",
+        "duree_traitement_sec": 10336,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-17T11:47:39Z",
+        "date_fin": "2025-10-17T16:59:05Z",
+        "duree_traitement_sec": 18686,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-17T16:59:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-19T03:52:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 765726,
+    "depassement_sla": true,
+    "score_confiance": 0.926,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-17T10:54:07Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-754",
+    "contrat_ref": "CTR-693835",
+    "commande_ref": "CMD-793158"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

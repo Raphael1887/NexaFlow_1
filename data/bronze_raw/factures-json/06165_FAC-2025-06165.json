@@ -1,0 +1,172 @@
+{
+  "_id": "c9ce7eb00b7a4557afff8dcd68699a82",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06165",
+    "fac_key": "FAC-2025-06165--62ce3b9d77dc",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-15T09:20:03Z",
+    "Montant_TTC": 10147.62,
+    "Montant_HT": 9618.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "483492650"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-15T09:46:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 264
+      },
+      {
+        "date_retour": "2025-07-15T10:06:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 293
+      }
+    ],
+    "date_derniere_decision": "2025-07-15T10:06:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-15T21:39:40Z",
+      "date_enregistrement": "2025-07-15T21:39:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-15T10:18:03Z",
+        "date_fin": "2025-07-15T17:54:06Z",
+        "duree_traitement_sec": 27363,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-15T17:54:06Z",
+        "date_fin": "2025-07-15T21:39:40Z",
+        "duree_traitement_sec": 13534,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-15T21:39:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-17T10:00:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 9.05,
+      "prix_unitaire_ht": 372.01,
+      "montant_ligne_ht": 1094.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.07,
+      "prix_unitaire_ht": 189.17,
+      "montant_ligne_ht": 916.52,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 881.79,
+      "montant_ligne_ht": 2337.37,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 9.12,
+      "prix_unitaire_ht": 5222.74,
+      "montant_ligne_ht": 5270.59,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-15T09:20:13Z",
+    "date_maj_technique": "2025-07-27T05:14:03Z",
+    "trace_id": "db663e04-7daf-4c17-9821-9873a6f9937a",
+    "correlation_id": "0ac83212-8a71-45eb-afd5-839b83b0c849"
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-07-15T09:20:03Z",
+    "updated_at": "2025-07-19T13:40:03Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 929905,
+    "depassement_sla": true,
+    "score_confiance": 0.949,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-17T08:20:03Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-18T03:20:03Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-17T10:20:03Z"
+    }
+  ],
+  "source": "PORTAIL",
+  "fac_id": "FAC-2025-06165"
+}

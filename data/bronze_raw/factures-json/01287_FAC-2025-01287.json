@@ -1,0 +1,192 @@
+{
+  "_id": "689d36872f8942db9b4e66416e779ed9",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01287",
+    "fac_key": "FAC-2025-01287--e1c37d5f6a16",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-10T16:45:34Z",
+    "Montant_TTC": 2048.69,
+    "Montant_HT": 1707.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "270087803"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "971628347"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-10T16:46:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 880
+      }
+    ],
+    "date_derniere_decision": "2025-04-10T16:46:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-13T13:01:07Z",
+      "date_enregistrement": "2025-04-13T13:01:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-10T17:00:34Z",
+        "date_fin": "2025-04-12T05:13:17Z",
+        "duree_traitement_sec": 130363,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-12T05:13:17Z",
+        "date_fin": "2025-04-12T06:20:13Z",
+        "duree_traitement_sec": 4016,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-12T06:20:13Z",
+        "date_fin": "2025-04-13T13:01:07Z",
+        "duree_traitement_sec": 110454,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-13T13:01:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-14T23:44:21Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.72,
+      "prix_unitaire_ht": 201.55,
+      "montant_ligne_ht": 872.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.59,
+      "prix_unitaire_ht": 96.21,
+      "montant_ligne_ht": 367.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 3.19,
+      "prix_unitaire_ht": 75.42,
+      "montant_ligne_ht": 266.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 17.59,
+      "prix_unitaire_ht": 39.53,
+      "montant_ligne_ht": 46.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 2.75,
+      "prix_unitaire_ht": 30.89,
+      "montant_ligne_ht": 153.81,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-10T16:45:54Z",
+    "date_maj_technique": "2025-04-24T16:25:10Z",
+    "trace_id": "cf7d608c-c913-4dec-88b9-55c7cdd118dc",
+    "correlation_id": "1ea739a5-942e-4a4a-b98f-38f0020ae2c5"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-04-10T16:45:34Z",
+    "updated_at": "2025-04-19T20:15:34Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-12T08:45:34Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-11T01:45:34Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-13T02:45:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-01287"
+}

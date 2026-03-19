@@ -1,0 +1,163 @@
+{
+  "_id": "895802b3a76348af9fd11f915fdd90eb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03598",
+    "fac_key": "FAC-2025-03598--6afe65ee2be2",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-26T12:47:50Z",
+    "Montant_TTC": 10062.93,
+    "Montant_HT": 9538.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "063266105"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "249218857"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-26T13:29:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 443
+      }
+    ],
+    "date_derniere_decision": "2025-03-26T13:29:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-29T00:51:55Z",
+      "date_enregistrement": "2025-03-29T00:51:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-26T13:32:50Z",
+        "date_fin": "2025-03-27T22:41:24Z",
+        "duree_traitement_sec": 119314,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-27T22:41:24Z",
+        "date_fin": "2025-03-28T21:06:09Z",
+        "duree_traitement_sec": 80685,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-28T21:06:09Z",
+        "date_fin": "2025-03-29T00:51:55Z",
+        "duree_traitement_sec": 13546,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-29T00:51:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-30T21:53:24Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.66,
+      "prix_unitaire_ht": 3986.01,
+      "montant_ligne_ht": 9538.32,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-26T12:48:06Z",
+    "date_maj_technique": "2025-04-05T01:32:37Z",
+    "trace_id": "00664389-f267-4001-af4b-e18c483bd026",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3551.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1486964,
+      "checksum": "147e79405cee4e6dbf154df7e2605259"
+    },
+    {
+      "nom_fichier": "piece_2_6898.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1458501,
+      "checksum": "879f030d2b8e4ecbaea91becbde9a4fa"
+    },
+    {
+      "nom_fichier": "piece_3_7444.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1550998,
+      "checksum": "51a5ce80de224db8b23391a0e862b681"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-761",
+    "contrat_ref": "CTR-902511",
+    "commande_ref": "CMD-377566"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

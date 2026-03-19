@@ -1,0 +1,125 @@
+{
+  "_id": "6d4b9f02ad604bd6a22a684f3b35b4d4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18943",
+    "fac_key": "FAC-2025-18943--804a94b12e01",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-09T05:39:05Z",
+    "Montant_TTC": 3518.91,
+    "Montant_HT": 3335.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "498238782"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-09T06:31:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 205
+      }
+    ],
+    "date_derniere_decision": "2025-04-09T06:31:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-12T00:54:29Z",
+      "date_enregistrement": "2025-04-12T00:54:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-09T06:35:05Z",
+        "date_fin": "2025-04-10T10:19:24Z",
+        "duree_traitement_sec": 99859,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-10T10:19:24Z",
+        "date_fin": "2025-04-11T01:30:57Z",
+        "duree_traitement_sec": 54693,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-11T01:30:57Z",
+        "date_fin": "2025-04-12T00:54:29Z",
+        "duree_traitement_sec": 84212,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-12T00:54:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-12T16:07:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.24,
+      "prix_unitaire_ht": 603.4,
+      "montant_ligne_ht": 1753.77,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.63,
+      "prix_unitaire_ht": 436.75,
+      "montant_ligne_ht": 1581.69,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2508797,
+    "depassement_sla": false,
+    "score_confiance": 0.798,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

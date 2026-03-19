@@ -1,0 +1,167 @@
+{
+  "_id": "44fbb58e75ab41b1b85ff17e6085fcc2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-16352",
+    "fac_key": "FAC-2026-16352--f7632212ff36",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-06T17:23:28Z",
+    "Montant_TTC": 7327.39,
+    "Montant_HT": 7327.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "904697574"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "361562593"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-06T17:45:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 40
+      }
+    ],
+    "date_derniere_decision": "2026-01-06T17:45:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-07T17:17:15Z",
+      "date_enregistrement": "2026-01-07T17:17:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-06T18:05:28Z",
+        "date_fin": "2026-01-06T23:33:48Z",
+        "duree_traitement_sec": 19700,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-06T23:33:48Z",
+        "date_fin": "2026-01-07T07:17:58Z",
+        "duree_traitement_sec": 27850,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-07T07:17:58Z",
+        "date_fin": "2026-01-07T17:17:15Z",
+        "duree_traitement_sec": 35957,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-07T17:17:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-09T06:00:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 11.91,
+      "prix_unitaire_ht": 46.31,
+      "montant_ligne_ht": 198.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 12.85,
+      "prix_unitaire_ht": 523.63,
+      "montant_ligne_ht": 2571.2,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.07,
+      "prix_unitaire_ht": 191.75,
+      "montant_ligne_ht": 502.89,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 2.57,
+      "prix_unitaire_ht": 862.62,
+      "montant_ligne_ht": 4054.72,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-01-06T17:23:28Z",
+    "updated_at": "2026-01-11T18:24:28Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3674.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2246398,
+      "checksum": "98d7da17ab68458a83a01fe527244b31"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-08T15:23:28Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-07T07:23:28Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

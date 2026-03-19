@@ -1,0 +1,103 @@
+{
+  "_id": "3f35eabc806b4a17a3f4587397dc80c9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04671",
+    "fac_key": "FAC-2025-04671--1988416f9ab2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-26T00:01:45Z",
+    "Montant_TTC": 15247.08,
+    "Montant_HT": 14452.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "134134128"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "410398407"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-26T00:51:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 80
+      },
+      {
+        "date_retour": "2025-12-26T01:59:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 782
+      },
+      {
+        "date_retour": "2025-12-26T02:20:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 892
+      }
+    ],
+    "date_derniere_decision": "2025-12-26T02:20:45Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.88,
+      "prix_unitaire_ht": 1811.76,
+      "montant_ligne_ht": 3695.86,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.38,
+      "prix_unitaire_ht": 8017.52,
+      "montant_ligne_ht": 10756.35,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-26T00:01:50Z",
+    "date_maj_technique": "2025-12-29T11:02:19Z",
+    "trace_id": "6a305384-e9a7-4aae-b0e7-6a94382e03a0",
+    "correlation_id": "bbc241d9-2d40-427c-9256-5c2116d64fa4"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-26T00:01:45Z",
+    "updated_at": "2025-12-26T03:35:45Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1081054,
+    "depassement_sla": true,
+    "score_confiance": 0.771,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

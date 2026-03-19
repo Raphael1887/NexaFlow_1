@@ -1,0 +1,143 @@
+{
+  "_id": "3826f9e57dd54a96840db513a114e211",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10956",
+    "fac_key": "FAC-2026-10956--718fb1148105",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-18T13:54:22Z",
+    "Montant_TTC": 18298.32,
+    "Montant_HT": 16634.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "651625338"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "012178043"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-18T14:28:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 331
+      }
+    ],
+    "date_derniere_decision": "2026-02-18T14:28:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-21T00:44:18Z",
+      "date_enregistrement": "2026-02-21T00:44:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-18T14:53:22Z",
+        "date_fin": "2026-02-20T12:13:43Z",
+        "duree_traitement_sec": 163221,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-20T12:13:43Z",
+        "date_fin": "2026-02-21T00:44:18Z",
+        "duree_traitement_sec": 45035,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-21T00:44:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-22T08:36:48Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-30914"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.48,
+      "prix_unitaire_ht": 2295.81,
+      "montant_ligne_ht": 10773.57,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 3.53,
+      "prix_unitaire_ht": 968.9,
+      "montant_ligne_ht": 3549.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 11.26,
+      "prix_unitaire_ht": 930.67,
+      "montant_ligne_ht": 2311.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-18T13:54:50Z",
+    "date_maj_technique": "2026-03-03T13:14:59Z",
+    "trace_id": "dada3879-e75b-43f9-a1c4-71a9f5ad5455",
+    "correlation_id": "5012c7a1-1fce-4d3e-90c7-529ceba1a655"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-18T13:54:22Z",
+    "updated_at": "2026-02-26T16:48:22Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 606268,
+    "depassement_sla": true,
+    "score_confiance": 0.584,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

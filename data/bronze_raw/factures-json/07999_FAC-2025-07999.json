@@ -1,0 +1,124 @@
+{
+  "_id": "8c337e966a1d4198a602bce3f1c95892",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07999",
+    "fac_key": "FAC-2025-07999--e12ac963c81f",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-14T17:19:09Z",
+    "Montant_TTC": 10527.01,
+    "Montant_HT": 9570.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "986615512"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "251295680"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-14T18:02:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 617
+      }
+    ],
+    "date_derniere_decision": "2025-09-14T18:02:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-17T08:55:37Z",
+      "date_enregistrement": "2025-09-17T08:55:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-14T18:17:09Z",
+        "date_fin": "2025-09-15T19:55:20Z",
+        "duree_traitement_sec": 92291,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-15T19:55:20Z",
+        "date_fin": "2025-09-16T04:49:24Z",
+        "duree_traitement_sec": 32044,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-16T04:49:24Z",
+        "date_fin": "2025-09-17T08:55:37Z",
+        "duree_traitement_sec": 101173,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-17T08:55:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-19T06:31:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.53,
+      "prix_unitaire_ht": 9501.01,
+      "montant_ligne_ht": 9570.01,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-16T22:19:09Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-15T07:19:09Z"
+    }
+  ]
+}

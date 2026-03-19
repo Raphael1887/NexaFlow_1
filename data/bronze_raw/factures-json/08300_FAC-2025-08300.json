@@ -1,0 +1,110 @@
+{
+  "_id": "4d89688ba01945cfad120688cf95f1d5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08300",
+    "fac_key": "FAC-2025-08300--a495344efb54",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-05T22:13:42Z",
+    "Montant_TTC": 10891.45,
+    "Montant_HT": 9076.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "284947260"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "222390362"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-05T22:50:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 864
+      },
+      {
+        "date_retour": "2025-02-06T00:16:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 573
+      },
+      {
+        "date_retour": "2025-02-06T02:28:42Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 757
+      }
+    ],
+    "date_derniere_decision": "2025-02-06T02:28:42Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 17.31,
+      "prix_unitaire_ht": 646.22,
+      "montant_ligne_ht": 3144.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.56,
+      "prix_unitaire_ht": 364.39,
+      "montant_ligne_ht": 784.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.76,
+      "prix_unitaire_ht": 1524.63,
+      "montant_ligne_ht": 3319.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 5.1,
+      "prix_unitaire_ht": 350.62,
+      "montant_ligne_ht": 602.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 3.86,
+      "prix_unitaire_ht": 289.93,
+      "montant_ligne_ht": 1225.02,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-07T06:13:42Z"
+    }
+  ]
+}

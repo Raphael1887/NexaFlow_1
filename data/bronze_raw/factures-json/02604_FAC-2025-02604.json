@@ -1,0 +1,129 @@
+{
+  "_id": "256a0398197d413283c919e310976c5b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02604",
+    "fac_key": "FAC-2025-02604--de7c0105d193",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-19T13:24:19Z",
+    "Montant_TTC": 24633.39,
+    "Montant_HT": 24633.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "330526904"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "118061932"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-19T13:47:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 434
+      }
+    ],
+    "date_derniere_decision": "2025-03-19T13:47:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T09:21:44Z",
+      "date_enregistrement": "2025-03-23T09:21:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-19T14:09:19Z",
+        "date_fin": "2025-03-20T16:20:48Z",
+        "duree_traitement_sec": 94289,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-20T16:20:48Z",
+        "date_fin": "2025-03-22T07:49:52Z",
+        "duree_traitement_sec": 142144,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-22T07:49:52Z",
+        "date_fin": "2025-03-23T09:21:44Z",
+        "duree_traitement_sec": 91912,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T09:21:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-24T20:17:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.15,
+      "prix_unitaire_ht": 7006.63,
+      "montant_ligne_ht": 24633.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-03-19T13:24:19Z",
+    "updated_at": "2025-03-19T23:05:19Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1803016,
+    "depassement_sla": true,
+    "score_confiance": 0.854,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "source": "API"
+}

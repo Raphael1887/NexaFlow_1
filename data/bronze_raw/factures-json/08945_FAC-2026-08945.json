@@ -1,0 +1,139 @@
+{
+  "_id": "f38622e4cdda423ebb2961c10ead4f99",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08945",
+    "fac_key": "FAC-2026-08945--58e23796e046",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-20T16:04:02Z",
+    "Montant_TTC": 23192.18,
+    "Montant_HT": 21983.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "112390652"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "757038093"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T16:59:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 515
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T16:59:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-24T01:21:04Z",
+      "date_enregistrement": "2026-02-24T01:21:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T17:29:02Z",
+        "date_fin": "2026-02-22T03:34:10Z",
+        "duree_traitement_sec": 122708,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-22T03:34:10Z",
+        "date_fin": "2026-02-24T01:21:04Z",
+        "duree_traitement_sec": 164814,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-24T01:21:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-25T01:23:00Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-80265"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.03,
+      "prix_unitaire_ht": 5514.27,
+      "montant_ligne_ht": 7765.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.94,
+      "prix_unitaire_ht": 101.81,
+      "montant_ligne_ht": 119.44,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.61,
+      "prix_unitaire_ht": 4195.21,
+      "montant_ligne_ht": 14098.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-20T16:04:26Z",
+    "date_maj_technique": "2026-03-01T17:46:15Z",
+    "trace_id": "5f6ff763-af6f-4abd-8123-ad5e35e8349d",
+    "correlation_id": "fe3354b8-2f21-4ad8-b7a9-b4cb17afef17"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

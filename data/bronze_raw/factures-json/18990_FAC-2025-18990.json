@@ -1,0 +1,133 @@
+{
+  "_id": "7e97c75b30fb4cce875506ce7fdbecdf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18990",
+    "fac_key": "FAC-2025-18990--dc6f57c92896",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-28T15:31:42Z",
+    "Montant_TTC": 12294.59,
+    "Montant_HT": 12294.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "576219839"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-28T16:27:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 134
+      }
+    ],
+    "date_derniere_decision": "2025-04-28T16:27:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-30T03:34:54Z",
+      "date_enregistrement": "2025-04-30T03:34:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-28T16:43:42Z",
+        "date_fin": "2025-04-29T04:32:34Z",
+        "duree_traitement_sec": 42532,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-29T04:32:34Z",
+        "date_fin": "2025-04-29T04:41:38Z",
+        "duree_traitement_sec": 544,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-29T04:41:38Z",
+        "date_fin": "2025-04-30T03:34:54Z",
+        "duree_traitement_sec": 82396,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-30T03:34:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-01T03:32:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.61,
+      "prix_unitaire_ht": 516.33,
+      "montant_ligne_ht": 1200.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.71,
+      "prix_unitaire_ht": 1964.91,
+      "montant_ligne_ht": 7537.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.17,
+      "prix_unitaire_ht": 1404.35,
+      "montant_ligne_ht": 3556.22,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-04-28T15:31:42Z",
+    "updated_at": "2025-04-30T20:00:42Z",
+    "events_count": 13
+  }
+}

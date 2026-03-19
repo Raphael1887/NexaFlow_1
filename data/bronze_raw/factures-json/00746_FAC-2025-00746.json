@@ -1,0 +1,177 @@
+{
+  "_id": "e928823f1b504ea1a009a4b9f5fbb870",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00746",
+    "fac_key": "FAC-2025-00746--166ceaf9df48",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-03T21:01:32Z",
+    "Montant_TTC": 11299.12,
+    "Montant_HT": 11299.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "800414326"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "104232008"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-03T21:26:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 188
+      }
+    ],
+    "date_derniere_decision": "2025-04-03T21:26:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-06T23:20:57Z",
+      "date_enregistrement": "2025-04-06T23:21:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-03T21:34:32Z",
+        "date_fin": "2025-04-04T16:29:28Z",
+        "duree_traitement_sec": 68096,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-04T16:29:28Z",
+        "date_fin": "2025-04-06T06:39:19Z",
+        "duree_traitement_sec": 137391,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-06T06:39:19Z",
+        "date_fin": "2025-04-06T23:20:57Z",
+        "duree_traitement_sec": 60098,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-06T23:20:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-08T04:19:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.02,
+      "prix_unitaire_ht": 453.85,
+      "montant_ligne_ht": 1739.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.77,
+      "prix_unitaire_ht": 1311.59,
+      "montant_ligne_ht": 1678.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 2418.88,
+      "montant_ligne_ht": 5126.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.2,
+      "prix_unitaire_ht": 828.43,
+      "montant_ligne_ht": 2754.36,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-04-03T21:01:32Z",
+    "updated_at": "2025-04-04T02:41:32Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-05T08:01:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-05T16:01:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-923",
+    "contrat_ref": "CTR-927727",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

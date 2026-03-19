@@ -1,0 +1,132 @@
+{
+  "_id": "4643435671d04b88821bd32799511bf1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-16288",
+    "fac_key": "FAC-2025-16288--a39c798a58b6",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-09T15:18:26Z",
+    "Montant_TTC": 18105.38,
+    "Montant_HT": 15087.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "763282646"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-09T15:21:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 558
+      }
+    ],
+    "date_derniere_decision": "2025-09-09T15:21:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-10T22:21:19Z",
+      "date_enregistrement": "2025-09-10T22:21:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-09T15:26:26Z",
+        "date_fin": "2025-09-10T19:27:49Z",
+        "duree_traitement_sec": 100883,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-10T19:27:49Z",
+        "date_fin": "2025-09-10T22:21:19Z",
+        "duree_traitement_sec": 10410,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-10T22:21:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-13T00:09:18Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-33290"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.38,
+      "prix_unitaire_ht": 3204.71,
+      "montant_ligne_ht": 15087.82,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2128847,
+    "depassement_sla": false,
+    "score_confiance": 0.878,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-09T20:18:26Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-10T00:18:26Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-16288",
+    "invoiceDate": "2025-09-09T15:18:26Z",
+    "issuerName": "Hexa Logistics"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_id": "8cc74676a6724d668d07d4fac991c015",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13651",
+    "fac_key": "FAC-2025-13651--e04e3a11460d",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-29T20:00:00Z",
+    "Montant_TTC": 2613.98,
+    "Montant_HT": 2178.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "601167133"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "434400263"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-29T20:09:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 781
+      }
+    ],
+    "date_derniere_decision": "2025-01-29T20:09:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-01T06:39:21Z",
+      "date_enregistrement": "2025-02-01T06:39:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-29T20:28:00Z",
+        "date_fin": "2025-01-30T00:39:03Z",
+        "duree_traitement_sec": 15063,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T00:39:03Z",
+        "date_fin": "2025-01-30T07:29:02Z",
+        "duree_traitement_sec": 24599,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-30T07:29:02Z",
+        "date_fin": "2025-02-01T06:39:21Z",
+        "duree_traitement_sec": 169819,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-01T06:39:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-03T15:55:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.69,
+      "prix_unitaire_ht": 856.83,
+      "montant_ligne_ht": 1188.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.5,
+      "prix_unitaire_ht": 65.05,
+      "montant_ligne_ht": 159.44,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 7.93,
+      "prix_unitaire_ht": 98.35,
+      "montant_ligne_ht": 155.28,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.9,
+      "prix_unitaire_ht": 120.38,
+      "montant_ligne_ht": 390.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 19.34,
+      "prix_unitaire_ht": 62.06,
+      "montant_ligne_ht": 284.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-29T20:00:00Z",
+    "date_maj_technique": "2025-02-04T06:44:17Z",
+    "trace_id": "89eb982d-6ea6-4b58-a9da-ee34cfe8cbb2",
+    "correlation_id": "cfbc0374-17cf-4992-9576-a0555ebde4b1"
+  },
+  "kpi": {
+    "delai_total_sec": 2500676,
+    "depassement_sla": false,
+    "score_confiance": 0.906,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-30T04:00:00Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-31T17:00:00Z"
+    }
+  ]
+}

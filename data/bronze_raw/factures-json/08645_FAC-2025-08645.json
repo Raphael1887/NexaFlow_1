@@ -1,0 +1,140 @@
+{
+  "_id": "7faea919c1644596b20165c1d1ee5827",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08645",
+    "fac_key": "FAC-2025-08645--4ebee038eec6",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-14T08:50:27Z",
+    "Montant_TTC": 4931.96,
+    "Montant_HT": 4483.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "294753525"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-14T09:24:27Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 351
+      },
+      {
+        "date_retour": "2025-09-14T10:45:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 751
+      },
+      {
+        "date_retour": "2025-09-14T11:01:27Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 751
+      }
+    ],
+    "date_derniere_decision": "2025-09-14T11:01:27Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 762.08,
+      "montant_ligne_ht": 2555.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.32,
+      "prix_unitaire_ht": 167.03,
+      "montant_ligne_ht": 513.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 9.47,
+      "prix_unitaire_ht": 80.27,
+      "montant_ligne_ht": 267.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 19.37,
+      "prix_unitaire_ht": 39.04,
+      "montant_ligne_ht": 80.46,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 11.06,
+      "prix_unitaire_ht": 306.77,
+      "montant_ligne_ht": 1066.3,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-14T08:50:27Z",
+    "updated_at": "2025-09-21T10:40:27Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 378979,
+    "depassement_sla": false,
+    "score_confiance": 0.919,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-16T16:50:27Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-16T05:50:27Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

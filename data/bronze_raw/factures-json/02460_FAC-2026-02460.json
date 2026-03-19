@@ -1,0 +1,130 @@
+{
+  "_id": "8b19a85a22f146fea843e9be3d93e09b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02460",
+    "fac_key": "FAC-2026-02460--fc8afff80720",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-10T23:34:30Z",
+    "Montant_TTC": 11591.15,
+    "Montant_HT": 10986.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "921839798"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "344765517"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-11T00:01:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 841
+      }
+    ],
+    "date_derniere_decision": "2026-02-11T00:01:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-14T01:33:04Z",
+      "date_enregistrement": "2026-02-14T01:33:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-11T00:05:30Z",
+        "date_fin": "2026-02-11T11:29:26Z",
+        "duree_traitement_sec": 41036,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-11T11:29:26Z",
+        "date_fin": "2026-02-12T19:03:23Z",
+        "duree_traitement_sec": 113637,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-12T19:03:23Z",
+        "date_fin": "2026-02-14T01:33:04Z",
+        "duree_traitement_sec": 109781,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-14T01:33:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-15T13:20:44Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-10T23:34:35Z",
+    "date_maj_technique": "2026-03-01T11:03:26Z",
+    "trace_id": "1f7cbae8-4c93-4ac7-ae55-0ad5dae3abaa",
+    "correlation_id": "9a78af1d-d0ba-4172-90cd-71a87286df7b"
+  },
+  "kpi": {
+    "delai_total_sec": 2137910,
+    "depassement_sla": true,
+    "score_confiance": 0.519,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-12T15:34:30Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-13T13:34:30Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-12T04:34:30Z"
+    }
+  ]
+}

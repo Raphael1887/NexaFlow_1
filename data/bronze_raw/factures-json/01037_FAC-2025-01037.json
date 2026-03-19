@@ -1,0 +1,159 @@
+{
+  "_id": "1ceee6bc1872441b9ceac539d42f43c3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01037",
+    "fac_key": "FAC-2025-01037--7de0575f7f0c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-10T05:04:51Z",
+    "Montant_TTC": 18996.22,
+    "Montant_HT": 17269.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "061403519"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "097465248"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T06:02:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 682
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T06:02:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-13T23:34:33Z",
+      "date_enregistrement": "2025-10-13T23:34:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-10T06:03:51Z",
+        "date_fin": "2025-10-11T11:15:27Z",
+        "duree_traitement_sec": 105096,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T11:15:27Z",
+        "date_fin": "2025-10-12T04:15:59Z",
+        "duree_traitement_sec": 61232,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-12T04:15:59Z",
+        "date_fin": "2025-10-13T23:34:33Z",
+        "duree_traitement_sec": 155914,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-13T23:34:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-15T22:05:30Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.18,
+      "prix_unitaire_ht": 4311.94,
+      "montant_ligne_ht": 11560.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.9,
+      "prix_unitaire_ht": 865.88,
+      "montant_ligne_ht": 3585.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.45,
+      "prix_unitaire_ht": 225.66,
+      "montant_ligne_ht": 1044.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 3.93,
+      "prix_unitaire_ht": 23.0,
+      "montant_ligne_ht": 107.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 10.77,
+      "prix_unitaire_ht": 447.14,
+      "montant_ligne_ht": 971.21,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1157586,
+    "depassement_sla": true,
+    "score_confiance": 0.688,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

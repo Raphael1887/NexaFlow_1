@@ -1,0 +1,130 @@
+{
+  "_id": "e0e45fad228f4f8dac2997a43f8d4b36",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-00522",
+    "fac_key": "FAC-2026-00522--7e42a9b5e4e8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-12T08:52:14Z",
+    "Montant_TTC": 277.49,
+    "Montant_HT": 263.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "931625055"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "992448372"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-12T09:22:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 790
+      }
+    ],
+    "date_derniere_decision": "2026-01-12T09:22:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-15T13:34:36Z",
+      "date_enregistrement": "2026-01-15T13:34:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-12T09:39:14Z",
+        "date_fin": "2026-01-14T00:00:32Z",
+        "duree_traitement_sec": 138078,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-14T00:00:32Z",
+        "date_fin": "2026-01-14T05:47:49Z",
+        "duree_traitement_sec": 20837,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-14T05:47:49Z",
+        "date_fin": "2026-01-15T13:34:36Z",
+        "duree_traitement_sec": 114407,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-15T13:34:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-17T19:37:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.21,
+      "prix_unitaire_ht": 58.61,
+      "montant_ligne_ht": 263.02,
+      "taux_tva": 0.055
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 766111,
+    "depassement_sla": false,
+    "score_confiance": 0.55,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-13T21:52:14Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-12T10:52:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-13T02:52:14Z"
+    }
+  ],
+  "source": "SFTP"
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "cfa154bd76684eeaa0f165498bd133e3",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02637",
+    "fac_key": "FAC-2025-02637--84171176e090",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-05T16:20:13Z",
+    "Montant_TTC": 19306.45,
+    "Montant_HT": 16088.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "181790382"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T16:32:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 161
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T16:32:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-07T06:20:25Z",
+      "date_enregistrement": "2025-04-07T06:20:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T16:42:13Z",
+        "date_fin": "2025-04-06T23:22:07Z",
+        "duree_traitement_sec": 110394,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-06T23:22:07Z",
+        "date_fin": "2025-04-07T06:20:25Z",
+        "duree_traitement_sec": 25098,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-07T06:20:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-08T19:37:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.5,
+      "prix_unitaire_ht": 11829.22,
+      "montant_ligne_ht": 16088.71,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-05T16:20:22Z",
+    "date_maj_technique": "2025-04-21T17:45:31Z",
+    "trace_id": "0fb2450d-22de-4545-bbff-6c57e4f4f434",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-08T15:20:13Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-05T21:20:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-06T02:20:13Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02637",
+    "invoiceDate": "2025-04-05T16:20:13Z",
+    "issuerName": "Nova Retail"
+  }
+}

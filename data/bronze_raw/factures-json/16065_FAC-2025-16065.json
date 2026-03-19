@@ -1,0 +1,158 @@
+{
+  "_id": "34840b86a6cd43788c39cd27a96bc9c1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-16065",
+    "fac_key": "FAC-2025-16065--5eb683e884f9",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-16T11:28:54Z",
+    "Montant_TTC": 23954.35,
+    "Montant_HT": 21776.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "441736409"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "158334083"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-16T12:01:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 719
+      }
+    ],
+    "date_derniere_decision": "2025-09-16T12:01:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-17T13:19:38Z",
+      "date_enregistrement": "2025-09-17T13:19:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-16T12:22:54Z",
+        "date_fin": "2025-09-16T16:49:05Z",
+        "duree_traitement_sec": 15971,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-16T16:49:05Z",
+        "date_fin": "2025-09-17T13:19:38Z",
+        "duree_traitement_sec": 73833,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-17T13:19:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-19T04:38:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-39883"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.22,
+      "prix_unitaire_ht": 9.51,
+      "montant_ligne_ht": 45.96,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.74,
+      "prix_unitaire_ht": 53.24,
+      "montant_ligne_ht": 83.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.89,
+      "prix_unitaire_ht": 2814.91,
+      "montant_ligne_ht": 7988.16,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 3.62,
+      "prix_unitaire_ht": 4563.86,
+      "montant_ligne_ht": 8562.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 16.09,
+      "prix_unitaire_ht": 2193.05,
+      "montant_ligne_ht": 5097.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-16T11:28:54Z",
+    "updated_at": "2025-09-25T20:09:54Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-17T09:28:54Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-16065",
+    "invoiceDate": "2025-09-16T11:28:54Z",
+    "issuerName": "Alpha Énergie"
+  }
+}

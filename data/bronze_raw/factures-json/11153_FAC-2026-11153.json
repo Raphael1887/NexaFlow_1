@@ -1,0 +1,168 @@
+{
+  "_id": "841dd46c7d4742ffa39027fbe7d4265e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-11153",
+    "fac_key": "FAC-2026-11153--6e15c85533d9",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-15T03:39:12Z",
+    "Montant_TTC": 20484.92,
+    "Montant_HT": 20484.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "800297259"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "382209442"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-15T03:56:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 729
+      }
+    ],
+    "date_derniere_decision": "2026-02-15T03:56:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-17T14:08:41Z",
+      "date_enregistrement": "2026-02-17T14:08:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-15T03:57:12Z",
+        "date_fin": "2026-02-16T12:23:43Z",
+        "duree_traitement_sec": 116791,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-16T12:23:43Z",
+        "date_fin": "2026-02-17T05:20:33Z",
+        "duree_traitement_sec": 61010,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-17T05:20:33Z",
+        "date_fin": "2026-02-17T14:08:41Z",
+        "duree_traitement_sec": 31688,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-17T14:08:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-18T14:08:19Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.42,
+      "prix_unitaire_ht": 3208.04,
+      "montant_ligne_ht": 9979.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 1152.4,
+      "montant_ligne_ht": 1771.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.88,
+      "prix_unitaire_ht": 2844.43,
+      "montant_ligne_ht": 8733.45,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-15T03:39:15Z",
+    "date_maj_technique": "2026-03-04T04:35:52Z",
+    "trace_id": "4f5d2933-da22-44f1-862a-f542cb15a1c8",
+    "correlation_id": "1465a5c9-f00b-45a8-891b-76a365164181"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-15T03:39:12Z",
+    "updated_at": "2026-02-18T09:32:12Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-17T07:39:12Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-17T10:39:12Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-16T21:39:12Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-971",
+    "contrat_ref": "CTR-140327",
+    "commande_ref": "CMD-938784"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

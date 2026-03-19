@@ -1,0 +1,129 @@
+{
+  "_id": "78cccbf0d7dc4f7da0cdc60460fa2086",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-18479",
+    "fac_key": "FAC-2026-18479--249663b17203",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-20T15:14:45Z",
+    "Montant_TTC": 23139.46,
+    "Montant_HT": 21933.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "145334135"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "137134571"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T15:55:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 755
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T15:55:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-22T14:28:50Z",
+      "date_enregistrement": "2026-02-22T14:28:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-20T16:22:45Z",
+        "date_fin": "2026-02-22T09:33:02Z",
+        "duree_traitement_sec": 148217,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-22T09:33:02Z",
+        "date_fin": "2026-02-22T14:28:50Z",
+        "duree_traitement_sec": 17748,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-22T14:28:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-23T18:36:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-20T15:15:07Z",
+    "date_maj_technique": "2026-03-12T00:56:05Z",
+    "trace_id": "cd75fb9d-656a-44fc-8d4a-5770cc47c68b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6573.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1182865,
+      "checksum": "3ed7b692366b440fafdc29725a999bad"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-22T04:14:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-21T23:14:45Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

@@ -1,0 +1,136 @@
+{
+  "_id": "60a352665c774b2a91afa09f3b168b58",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-00111",
+    "fac_key": "FAC-2026-00111--97085e363dc3",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-14T11:26:35Z",
+    "Montant_TTC": 3263.82,
+    "Montant_HT": 3093.67
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "184582603"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T12:09:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 556
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T12:09:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-18T00:51:10Z",
+      "date_enregistrement": "2026-02-18T00:51:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T12:20:35Z",
+        "date_fin": "2026-02-16T02:25:08Z",
+        "duree_traitement_sec": 137073,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-16T02:25:08Z",
+        "date_fin": "2026-02-17T17:37:36Z",
+        "duree_traitement_sec": 141148,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-17T17:37:36Z",
+        "date_fin": "2026-02-18T00:51:10Z",
+        "duree_traitement_sec": 26014,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-18T00:51:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-18T11:02:39Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.02,
+      "prix_unitaire_ht": 88.34,
+      "montant_ligne_ht": 282.62,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.17,
+      "prix_unitaire_ht": 198.69,
+      "montant_ligne_ht": 516.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.95,
+      "prix_unitaire_ht": 619.09,
+      "montant_ligne_ht": 2294.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

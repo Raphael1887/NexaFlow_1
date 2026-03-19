@@ -1,0 +1,181 @@
+{
+  "_id": "516be98c1d7b45f9bf03a046e2c05751",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-16996",
+    "fac_key": "FAC-2025-16996--cf8753b8759a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-14T06:28:24Z",
+    "Montant_TTC": 9475.55,
+    "Montant_HT": 7896.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "529327361"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T07:06:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 592
+      }
+    ],
+    "date_derniere_decision": "2025-12-14T07:06:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-16T12:54:41Z",
+      "date_enregistrement": "2025-12-16T12:54:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-14T07:29:24Z",
+        "date_fin": "2025-12-15T19:08:00Z",
+        "duree_traitement_sec": 128316,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T19:08:00Z",
+        "date_fin": "2025-12-16T12:54:41Z",
+        "duree_traitement_sec": 64001,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-16T12:54:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-17T04:13:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.36,
+      "prix_unitaire_ht": 305.26,
+      "montant_ligne_ht": 747.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.57,
+      "prix_unitaire_ht": 682.95,
+      "montant_ligne_ht": 2044.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.48,
+      "prix_unitaire_ht": 914.81,
+      "montant_ligne_ht": 2082.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 5.28,
+      "prix_unitaire_ht": 359.7,
+      "montant_ligne_ht": 1510.72,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 1.7,
+      "prix_unitaire_ht": 1139.42,
+      "montant_ligne_ht": 1511.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-14T06:28:33Z",
+    "date_maj_technique": "2025-12-28T05:36:32Z",
+    "trace_id": "bc7bbc45-0a10-4cd8-a8e2-1c13450f998b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4669.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3738265,
+      "checksum": "bb5a1e2527a345dfad588753c94872b9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 608419,
+    "depassement_sla": true,
+    "score_confiance": 0.835,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-17T00:28:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-14T07:28:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-14T18:28:24Z"
+    }
+  ],
+  "source": "API"
+}

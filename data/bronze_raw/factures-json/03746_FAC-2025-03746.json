@@ -1,0 +1,107 @@
+{
+  "_id": "340ad0c6f9e74428b83c43ca800cb0e3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03746",
+    "fac_key": "FAC-2025-03746--6b97ffd31844",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-12T16:19:16Z",
+    "Montant_TTC": 15125.57,
+    "Montant_HT": 12604.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "547335052"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-12T16:25:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 459
+      },
+      {
+        "date_retour": "2025-09-12T18:12:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 118
+      },
+      {
+        "date_retour": "2025-09-12T20:19:16Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 553
+      }
+    ],
+    "date_derniere_decision": "2025-09-12T20:19:16Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.15,
+      "prix_unitaire_ht": 2705.64,
+      "montant_ligne_ht": 12604.64,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-09-12T16:19:16Z",
+    "updated_at": "2025-09-15T23:38:16Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1550.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3586039,
+      "checksum": "737c9aa4753b46a5a0da759ad3ae8d50"
+    },
+    {
+      "nom_fichier": "piece_2_7788.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2768550,
+      "checksum": "59f680a26db14298a9a8c4a0a1969a7f"
+    },
+    {
+      "nom_fichier": "piece_3_2445.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2502439,
+      "checksum": "5c7084d2a3c443f9b1d7498adb0ed241"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

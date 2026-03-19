@@ -1,0 +1,164 @@
+{
+  "_id": "2379747ca24f4c69b9e692ac9b1a87fb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12074",
+    "fac_key": "FAC-2025-12074--04eb8cb463ae",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-23T10:46:12Z",
+    "Montant_TTC": 1869.59,
+    "Montant_HT": 1869.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "793027922"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "528155443"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T11:09:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 199
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T11:09:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-26T08:48:15Z",
+      "date_enregistrement": "2025-02-26T08:48:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T11:30:12Z",
+        "date_fin": "2025-02-25T03:39:45Z",
+        "duree_traitement_sec": 144573,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-25T03:39:45Z",
+        "date_fin": "2025-02-26T08:48:15Z",
+        "duree_traitement_sec": 104910,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-26T08:48:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-27T16:12:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.11,
+      "prix_unitaire_ht": 52.64,
+      "montant_ligne_ht": 98.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 8.02,
+      "prix_unitaire_ht": 1166.37,
+      "montant_ligne_ht": 1771.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-23T10:46:12Z",
+    "date_maj_technique": "2025-02-28T04:43:45Z",
+    "trace_id": "493a7927-4c8f-4553-a0c9-24a7ec595441",
+    "correlation_id": "c5e81da4-fe4c-4d75-a68b-b525911409d8"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-23T10:46:12Z",
+    "updated_at": "2025-02-28T17:17:12Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8645.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 520000,
+      "checksum": "187b2ba4aa22465ebffdea6ed586b49a"
+    },
+    {
+      "nom_fichier": "piece_2_6212.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3234584,
+      "checksum": "4b7095a322e54c8eafaee2ab5394ffec"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-792",
+    "contrat_ref": "CTR-815163",
+    "commande_ref": "CMD-779816"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

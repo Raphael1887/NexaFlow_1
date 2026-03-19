@@ -1,0 +1,135 @@
+{
+  "_id": "b9be834f3efe4a8f86122a129f994842",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09391",
+    "fac_key": "FAC-2025-09391--1e1af5955e7a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-26T21:25:43Z",
+    "Montant_TTC": 24548.64,
+    "Montant_HT": 24548.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "247815006"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "690599933"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-26T21:29:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 501
+      }
+    ],
+    "date_derniere_decision": "2025-04-26T21:29:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-30T14:26:46Z",
+      "date_enregistrement": "2025-04-30T14:26:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-26T21:41:43Z",
+        "date_fin": "2025-04-27T07:50:25Z",
+        "duree_traitement_sec": 36522,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-27T07:50:25Z",
+        "date_fin": "2025-04-28T17:00:09Z",
+        "duree_traitement_sec": 119384,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-28T17:00:09Z",
+        "date_fin": "2025-04-30T14:26:46Z",
+        "duree_traitement_sec": 163597,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-30T14:26:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-02T03:29:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.16,
+      "prix_unitaire_ht": 7843.9,
+      "montant_ligne_ht": 24548.64,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-26T21:25:43Z",
+    "updated_at": "2025-05-01T21:31:43Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1897145,
+    "depassement_sla": false,
+    "score_confiance": 0.546,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

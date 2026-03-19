@@ -1,0 +1,150 @@
+{
+  "_id": "068d103ebc314451a4fa515ae717fafc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07198",
+    "fac_key": "FAC-2025-07198--0c64e6512365",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-14T01:36:21Z",
+    "Montant_TTC": 14095.0,
+    "Montant_HT": 12813.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "025059501"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "371835646"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-14T02:14:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 149
+      }
+    ],
+    "date_derniere_decision": "2025-01-14T02:14:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T11:46:45Z",
+      "date_enregistrement": "2025-01-18T11:46:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-14T02:34:21Z",
+        "date_fin": "2025-01-15T23:10:17Z",
+        "duree_traitement_sec": 160556,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-15T23:10:17Z",
+        "date_fin": "2025-01-17T00:51:08Z",
+        "duree_traitement_sec": 92451,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-17T00:51:08Z",
+        "date_fin": "2025-01-18T11:46:45Z",
+        "duree_traitement_sec": 125737,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T11:46:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-20T23:41:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.3,
+      "prix_unitaire_ht": 7723.28,
+      "montant_ligne_ht": 12813.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-14T01:36:32Z",
+    "date_maj_technique": "2025-01-21T20:17:18Z",
+    "trace_id": "5381ae6c-62be-4be1-8841-6e2241b6efa1",
+    "correlation_id": "46f2d22c-65bc-4177-98b6-a6356e9bab1d"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-14T01:36:21Z",
+    "updated_at": "2025-01-19T10:23:21Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-14T17:36:21Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-16T11:36:21Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-178",
+    "contrat_ref": "CTR-455837",
+    "commande_ref": "CMD-481498"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

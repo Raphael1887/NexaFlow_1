@@ -1,0 +1,151 @@
+{
+  "_id": "22c72fb462984dcc85d985787d034a48",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03697",
+    "fac_key": "FAC-2025-03697--803215a7c45b",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-11T22:36:47Z",
+    "Montant_TTC": 26315.06,
+    "Montant_HT": 21929.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "903101343"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "456566516"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T23:35:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 207
+      },
+      {
+        "date_retour": "2025-11-12T02:11:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 27
+      }
+    ],
+    "date_derniere_decision": "2025-11-12T02:11:47Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.69,
+      "prix_unitaire_ht": 4112.08,
+      "montant_ligne_ht": 15181.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.16,
+      "prix_unitaire_ht": 1009.04,
+      "montant_ligne_ht": 3789.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.01,
+      "prix_unitaire_ht": 324.44,
+      "montant_ligne_ht": 653.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.13,
+      "prix_unitaire_ht": 217.15,
+      "montant_ligne_ht": 744.74,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 107.65,
+      "montant_ligne_ht": 491.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 9.17,
+      "prix_unitaire_ht": 639.16,
+      "montant_ligne_ht": 1068.37,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-11T22:36:55Z",
+    "date_maj_technique": "2025-11-24T05:52:13Z",
+    "trace_id": "f1a32831-cde5-4602-bbda-d3793851eddb",
+    "correlation_id": "c5120b75-7265-45b0-8a8e-b56c272005cd"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 781440,
+    "depassement_sla": false,
+    "score_confiance": 0.882,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-13T19:36:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-14T01:36:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-14T09:36:47Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "_id": "953cfa1ea74b4daf97328ec0fc461642",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09744",
+    "fac_key": "FAC-2025-09744--d27567cad912",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-23T10:26:19Z",
+    "Montant_TTC": 12154.35,
+    "Montant_HT": 11520.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "925290949"
+    },
+    "recepteur": {
+      "nom": "Nova Industrie",
+      "siren": "619994061"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T10:58:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 829
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T10:58:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-25T09:33:58Z",
+      "date_enregistrement": "2025-08-25T09:34:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-23T11:01:19Z",
+        "date_fin": "2025-08-25T07:16:31Z",
+        "duree_traitement_sec": 159312,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-25T07:16:31Z",
+        "date_fin": "2025-08-25T09:33:58Z",
+        "duree_traitement_sec": 8247,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-25T09:33:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-27T20:44:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.77,
+      "prix_unitaire_ht": 3320.09,
+      "montant_ligne_ht": 4366.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.17,
+      "prix_unitaire_ht": 253.71,
+      "montant_ligne_ht": 1089.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.32,
+      "prix_unitaire_ht": 1403.09,
+      "montant_ligne_ht": 6063.99,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-23T10:26:44Z",
+    "date_maj_technique": "2025-09-07T21:58:02Z",
+    "trace_id": "f5793445-5032-43c3-8d4f-ae3e08914af0",
+    "correlation_id": "ed8c8ca9-83f2-4391-88f5-e819a3386efb"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-23T10:26:19Z",
+    "updated_at": "2025-08-28T14:50:19Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1705539,
+    "depassement_sla": true,
+    "score_confiance": 1.0,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "b33da5a9aa624dad9a2ee16d8f0cbda2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13804",
+    "fac_key": "FAC-2025-13804--f2c73c070d78",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-04T21:08:43Z",
+    "Montant_TTC": 10870.01,
+    "Montant_HT": 9881.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "394747959"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "838041634"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-04T22:02:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 484
+      }
+    ],
+    "date_derniere_decision": "2025-09-04T22:02:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-08T15:02:37Z",
+      "date_enregistrement": "2025-09-08T15:02:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-04T22:21:43Z",
+        "date_fin": "2025-09-06T11:53:38Z",
+        "duree_traitement_sec": 135115,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-06T11:53:38Z",
+        "date_fin": "2025-09-06T22:06:10Z",
+        "duree_traitement_sec": 36752,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-06T22:06:10Z",
+        "date_fin": "2025-09-08T15:02:37Z",
+        "duree_traitement_sec": 147387,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-08T15:02:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-09T12:06:26Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.88,
+      "prix_unitaire_ht": 2390.83,
+      "montant_ligne_ht": 3512.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.23,
+      "prix_unitaire_ht": 1623.47,
+      "montant_ligne_ht": 3526.18,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 14.43,
+      "prix_unitaire_ht": 593.62,
+      "montant_ligne_ht": 1921.78,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.01,
+      "prix_unitaire_ht": 45.51,
+      "montant_ligne_ht": 136.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 17.15,
+      "prix_unitaire_ht": 180.75,
+      "montant_ligne_ht": 784.97,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-04T21:08:54Z",
+    "date_maj_technique": "2025-09-20T23:21:56Z",
+    "trace_id": "24d92051-fdd5-49cb-9984-5034e3a40e55",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

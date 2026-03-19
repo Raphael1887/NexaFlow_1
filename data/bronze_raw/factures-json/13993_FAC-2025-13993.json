@@ -1,0 +1,164 @@
+{
+  "_id": "4bda1509fcdf435c81117aa03a565df0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13993",
+    "fac_key": "FAC-2025-13993--e81f94a1df4a",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-17T22:38:28Z",
+    "Montant_TTC": 12675.12,
+    "Montant_HT": 10562.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "816563605"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "650631901"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-17T23:02:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 616
+      }
+    ],
+    "date_derniere_decision": "2025-01-17T23:02:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T23:16:32Z",
+      "date_enregistrement": "2025-01-18T23:16:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-17T23:29:28Z",
+        "date_fin": "2025-01-18T07:36:03Z",
+        "duree_traitement_sec": 29195,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-18T07:36:03Z",
+        "date_fin": "2025-01-18T14:50:57Z",
+        "duree_traitement_sec": 26094,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-18T14:50:57Z",
+        "date_fin": "2025-01-18T23:16:32Z",
+        "duree_traitement_sec": 30335,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T23:16:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-20T01:56:25Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.1,
+      "prix_unitaire_ht": 484.53,
+      "montant_ligne_ht": 1271.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.88,
+      "prix_unitaire_ht": 1186.59,
+      "montant_ligne_ht": 1294.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 12.58,
+      "prix_unitaire_ht": 2519.82,
+      "montant_ligne_ht": 7996.23,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-17T22:38:36Z",
+    "date_maj_technique": "2025-02-04T02:12:23Z",
+    "trace_id": "cd2dd99a-2b37-4fb9-b404-cd9382f3fd8b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-01-17T22:38:28Z",
+    "updated_at": "2025-01-20T05:54:28Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-20T15:38:28Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-18T02:38:28Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-20T20:38:28Z"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "_id": "653e2c421cfd47f2a5b06006d96b1abd",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-08358",
+    "fac_key": "FAC-2026-08358--0291aa10212a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-11T00:32:13Z",
+    "Montant_TTC": 14072.18,
+    "Montant_HT": 11726.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "484768027"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "925385430"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-11T00:48:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 343
+      },
+      {
+        "date_retour": "2026-02-11T01:11:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 553
+      },
+      {
+        "date_retour": "2026-02-11T01:30:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 534
+      }
+    ],
+    "date_derniere_decision": "2026-02-11T01:30:13Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 1002.58,
+      "montant_ligne_ht": 4676.51,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.44,
+      "prix_unitaire_ht": 33.18,
+      "montant_ligne_ht": 72.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.97,
+      "prix_unitaire_ht": 960.7,
+      "montant_ligne_ht": 4114.79,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 7.66,
+      "prix_unitaire_ht": 1036.47,
+      "montant_ligne_ht": 2863.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-11T00:32:13Z",
+    "updated_at": "2026-02-17T07:27:13Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4872.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 304598,
+      "checksum": "c87f2e4223224cb88d304bd75b0689ae"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1003010,
+    "depassement_sla": false,
+    "score_confiance": 0.82,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "API",
+  "fac_id": "FAC-2026-08358"
+}

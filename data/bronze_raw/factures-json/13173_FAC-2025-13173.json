@@ -1,0 +1,159 @@
+{
+  "_id": "d3c833e51fd54942ad828cb8138782ba",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13173",
+    "fac_key": "FAC-2025-13173--8ee7e3ac56d4",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-16T08:59:24Z",
+    "Montant_TTC": 25674.61,
+    "Montant_HT": 21395.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "899112730"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "200008773"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-16T09:02:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 232
+      }
+    ],
+    "date_derniere_decision": "2025-10-16T09:02:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-18T04:42:02Z",
+      "date_enregistrement": "2025-10-18T04:42:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-16T09:04:24Z",
+        "date_fin": "2025-10-16T15:41:39Z",
+        "duree_traitement_sec": 23835,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-16T15:41:39Z",
+        "date_fin": "2025-10-16T22:32:58Z",
+        "duree_traitement_sec": 24679,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T22:32:58Z",
+        "date_fin": "2025-10-18T04:42:02Z",
+        "duree_traitement_sec": 108544,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-18T04:42:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-19T11:40:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.33,
+      "prix_unitaire_ht": 2023.85,
+      "montant_ligne_ht": 7743.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.2,
+      "prix_unitaire_ht": 236.4,
+      "montant_ligne_ht": 316.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 17.32,
+      "prix_unitaire_ht": 10838.83,
+      "montant_ligne_ht": 13334.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-16T08:59:25Z",
+    "date_maj_technique": "2025-10-17T01:13:43Z",
+    "trace_id": "e2ef71bf-a4f7-431a-b32e-e60735ea7a4a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-16T08:59:24Z",
+    "updated_at": "2025-10-18T10:35:24Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 83022,
+    "depassement_sla": false,
+    "score_confiance": 0.718,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-17T09:59:24Z"
+    }
+  ]
+}

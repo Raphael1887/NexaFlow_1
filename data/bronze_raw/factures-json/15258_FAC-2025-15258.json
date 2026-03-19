@@ -1,0 +1,118 @@
+{
+  "_id": "7fc8408dd58b4a72ae6995bd45ae9068",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15258",
+    "fac_key": "FAC-2025-15258--52587985d482",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-12T06:07:44Z",
+    "Montant_TTC": 13511.14,
+    "Montant_HT": 13511.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "028052105"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "785473743"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-12T06:11:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 230
+      }
+    ],
+    "date_derniere_decision": "2025-12-12T06:11:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-14T19:15:42Z",
+      "date_enregistrement": "2025-12-14T19:15:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-12T06:21:44Z",
+        "date_fin": "2025-12-13T01:20:38Z",
+        "duree_traitement_sec": 68334,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-13T01:20:38Z",
+        "date_fin": "2025-12-14T19:15:42Z",
+        "duree_traitement_sec": 150904,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-14T19:15:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-15T20:33:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-07143"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.02,
+      "prix_unitaire_ht": 1243.51,
+      "montant_ligne_ht": 5522.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.76,
+      "prix_unitaire_ht": 3743.77,
+      "montant_ligne_ht": 7988.46,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-13T11:07:44Z"
+    }
+  ]
+}

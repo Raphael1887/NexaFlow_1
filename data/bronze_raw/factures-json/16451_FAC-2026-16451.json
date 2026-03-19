@@ -1,0 +1,192 @@
+{
+  "_id": "124e10035ef74fe5be5af71fb53c0f69",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-16451",
+    "fac_key": "FAC-2026-16451--625f608f703a",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-10T04:59:44Z",
+    "Montant_TTC": 17226.31,
+    "Montant_HT": 16328.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "020058670"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "128135857"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-10T05:16:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 481
+      }
+    ],
+    "date_derniere_decision": "2026-01-10T05:16:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-11T11:35:15Z",
+      "date_enregistrement": "2026-01-11T11:35:18Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-10T05:38:44Z",
+        "date_fin": "2026-01-10T07:48:33Z",
+        "duree_traitement_sec": 7789,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-10T07:48:33Z",
+        "date_fin": "2026-01-10T17:37:49Z",
+        "duree_traitement_sec": 35356,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-10T17:37:49Z",
+        "date_fin": "2026-01-11T11:35:15Z",
+        "duree_traitement_sec": 64646,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-11T11:35:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-13T19:16:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.93,
+      "prix_unitaire_ht": 569.74,
+      "montant_ligne_ht": 1441.96,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 8.81,
+      "prix_unitaire_ht": 1818.56,
+      "montant_ligne_ht": 7464.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.17,
+      "prix_unitaire_ht": 2930.65,
+      "montant_ligne_ht": 7421.67,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-10T04:59:56Z",
+    "date_maj_technique": "2026-01-23T04:14:28Z",
+    "trace_id": "45bdfbeb-b707-4cd1-8dfd-12c42fab022c",
+    "correlation_id": "b57d364e-fd65-4293-adb1-49e8ffcea37d"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2026-01-10T04:59:44Z",
+    "updated_at": "2026-01-11T14:14:44Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1490719,
+    "depassement_sla": false,
+    "score_confiance": 0.942,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-11T11:59:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-11T15:59:44Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "fac_id": "FAC-2026-16451",
+  "fac_key": "FAC-2026-16451--625f608f703a",
+  "fac_type": "O2C",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": true,
+  "fac_sdate": "2026-01-10T04:59:44Z",
+  "montant_ttc": 17226.31,
+  "montant_ht": 16328.26,
+  "emetteur_nom": "Hexa Digital",
+  "emetteur_siren": "020058670",
+  "recepteur_nom": "Delta Consulting",
+  "recepteur_siren": "128135857"
+}

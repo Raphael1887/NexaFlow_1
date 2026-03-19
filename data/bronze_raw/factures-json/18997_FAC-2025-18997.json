@@ -1,0 +1,167 @@
+{
+  "_id": "4b5b4307220b4692a6eb37b48dea1344",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18997",
+    "fac_key": "FAC-2025-18997--74039850b69b",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-14T18:15:53Z",
+    "Montant_TTC": 21871.94,
+    "Montant_HT": 21871.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "360189957"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "403061151"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-14T19:01:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 188
+      }
+    ],
+    "date_derniere_decision": "2025-01-14T19:01:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-17T11:24:51Z",
+      "date_enregistrement": "2025-01-17T11:24:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-14T19:11:53Z",
+        "date_fin": "2025-01-16T15:45:37Z",
+        "duree_traitement_sec": 160424,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-16T15:45:37Z",
+        "date_fin": "2025-01-16T22:38:00Z",
+        "duree_traitement_sec": 24743,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-16T22:38:00Z",
+        "date_fin": "2025-01-17T11:24:51Z",
+        "duree_traitement_sec": 46011,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-17T11:24:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-19T11:41:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.29,
+      "prix_unitaire_ht": 645.83,
+      "montant_ligne_ht": 2356.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 1344.99,
+      "montant_ligne_ht": 4195.81,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.7,
+      "prix_unitaire_ht": 5592.45,
+      "montant_ligne_ht": 15320.0,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-14T18:15:53Z",
+    "updated_at": "2025-01-16T21:07:53Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3996.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1620400,
+      "checksum": "025d3c1bb03348b782ce2633933e7317"
+    },
+    {
+      "nom_fichier": "piece_2_1936.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2767374,
+      "checksum": "fe76ef01ade84a1e95f83b27d38af13f"
+    },
+    {
+      "nom_fichier": "piece_3_3126.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2949935,
+      "checksum": "f1f808f0b00a424ab7b2eb1f25c7df7f"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-15T12:15:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-17T11:15:53Z"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "7267dc69321c4da294d41fc943aa517d",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-10685",
+    "fac_key": "FAC-2025-10685--d68d7fe82aa0",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-22T23:43:11Z",
+    "Montant_TTC": 6223.61,
+    "Montant_HT": 5186.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "718250144"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "608308896"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-23T00:27:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 855
+      }
+    ],
+    "date_derniere_decision": "2025-04-23T00:27:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-25T11:40:40Z",
+      "date_enregistrement": "2025-04-25T11:40:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-23T00:44:11Z",
+        "date_fin": "2025-04-24T20:04:14Z",
+        "duree_traitement_sec": 156003,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-24T20:04:14Z",
+        "date_fin": "2025-04-25T11:40:40Z",
+        "duree_traitement_sec": 56186,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-25T11:40:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-27T18:00:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.18,
+      "prix_unitaire_ht": 1259.81,
+      "montant_ligne_ht": 2154.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 2.21,
+      "prix_unitaire_ht": 461.29,
+      "montant_ligne_ht": 1964.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.92,
+      "prix_unitaire_ht": 74.71,
+      "montant_ligne_ht": 341.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 1.73,
+      "prix_unitaire_ht": 177.33,
+      "montant_ligne_ht": 726.17,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-22T23:43:41Z",
+    "date_maj_technique": "2025-05-12T01:36:02Z",
+    "trace_id": "99f5738b-3d75-4fb7-9b75-1b740e7f92df",
+    "correlation_id": "1468de75-e42a-4ba1-a556-88f9f838f5cc"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 885731,
+    "depassement_sla": false,
+    "score_confiance": 0.605,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-23T20:43:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-24T22:43:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "fac_id": "FAC-2025-10685",
+  "fac_key": "FAC-2025-10685--d68d7fe82aa0",
+  "fac_type": "P2P",
+  "fac_emet": "MEWS",
+  "fac_nom": "Avoir correctif",
+  "fac_assu": true,
+  "fac_sdate": "2025-04-22T23:43:11Z",
+  "montant_ttc": 6223.61,
+  "montant_ht": 5186.34,
+  "emetteur_nom": "Nova Holding",
+  "emetteur_siren": "718250144",
+  "recepteur_nom": "Nova Holding",
+  "recepteur_siren": "608308896"
+}

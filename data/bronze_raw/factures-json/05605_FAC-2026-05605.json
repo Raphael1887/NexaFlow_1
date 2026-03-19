@@ -1,0 +1,165 @@
+{
+  "_id": "be2fc46208da4bcd993b51fed541eb67",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-05605",
+    "fac_key": "FAC-2026-05605--37a7fae9e6df",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-09T05:25:31Z",
+    "Montant_TTC": 7158.47,
+    "Montant_HT": 7158.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "789661148"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "483043613"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-09T06:10:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 491
+      }
+    ],
+    "date_derniere_decision": "2026-01-09T06:10:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-11T07:25:32Z",
+      "date_enregistrement": "2026-01-11T07:25:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-09T06:22:31Z",
+        "date_fin": "2026-01-10T06:43:34Z",
+        "duree_traitement_sec": 87663,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-10T06:43:34Z",
+        "date_fin": "2026-01-11T05:23:18Z",
+        "duree_traitement_sec": 81584,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-11T05:23:18Z",
+        "date_fin": "2026-01-11T07:25:32Z",
+        "duree_traitement_sec": 7334,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-11T07:25:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-13T07:54:25Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.19,
+      "prix_unitaire_ht": 1397.48,
+      "montant_ligne_ht": 4682.85,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.35,
+      "prix_unitaire_ht": 529.83,
+      "montant_ligne_ht": 2475.62,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-09T05:25:32Z",
+    "date_maj_technique": "2026-01-10T21:56:48Z",
+    "trace_id": "2563695b-3025-4583-be1b-c8279c36fe53",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-01-09T05:25:31Z",
+    "updated_at": "2026-01-14T06:04:31Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2252115,
+    "depassement_sla": true,
+    "score_confiance": 0.731,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-259",
+    "contrat_ref": "CTR-996892",
+    "commande_ref": "CMD-246413"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

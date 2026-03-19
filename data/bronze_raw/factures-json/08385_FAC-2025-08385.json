@@ -1,0 +1,185 @@
+{
+  "_id": "c1455734363f4dc0a6ef8295a5b06cb4",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-08385",
+    "fac_key": "FAC-2025-08385--7e525521af95",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-27T15:07:36Z",
+    "Montant_TTC": 1305.23,
+    "Montant_HT": 1186.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "973313038"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-27T15:35:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 733
+      }
+    ],
+    "date_derniere_decision": "2025-12-27T15:35:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-30T10:05:37Z",
+      "date_enregistrement": "2025-12-30T10:05:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-27T15:39:36Z",
+        "date_fin": "2025-12-29T01:49:48Z",
+        "duree_traitement_sec": 123012,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-29T01:49:48Z",
+        "date_fin": "2025-12-29T03:51:17Z",
+        "duree_traitement_sec": 7289,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-29T03:51:17Z",
+        "date_fin": "2025-12-30T10:05:37Z",
+        "duree_traitement_sec": 108860,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-30T10:05:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-31T23:07:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.75,
+      "prix_unitaire_ht": 103.5,
+      "montant_ligne_ht": 410.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.84,
+      "prix_unitaire_ht": 63.48,
+      "montant_ligne_ht": 227.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.75,
+      "prix_unitaire_ht": 35.52,
+      "montant_ligne_ht": 114.78,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 8.39,
+      "prix_unitaire_ht": 41.22,
+      "montant_ligne_ht": 174.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 7.6,
+      "prix_unitaire_ht": 101.32,
+      "montant_ligne_ht": 260.06,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-12-27T15:07:36Z",
+    "updated_at": "2026-01-02T22:56:36Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2327.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2277336,
+      "checksum": "cf16f101495e41428edbc9056cdf2fca"
+    },
+    {
+      "nom_fichier": "piece_2_5543.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2459078,
+      "checksum": "674bfee71c0e4078a6ad0f8fa1fdaf25"
+    },
+    {
+      "nom_fichier": "piece_3_3503.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2808325,
+      "checksum": "300d2d0c3b7b472b8f90f756a4eaa8e5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1465550,
+    "depassement_sla": false,
+    "score_confiance": 0.849,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-08385",
+    "invoiceDate": "2025-12-27T15:07:36Z",
+    "issuerName": "Atlas Holding"
+  }
+}

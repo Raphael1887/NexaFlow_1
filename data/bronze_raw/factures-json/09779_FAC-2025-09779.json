@@ -1,0 +1,117 @@
+{
+  "_id": "16eff99f9cc44596ab223da80491513b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09779",
+    "fac_key": "FAC-2025-09779--f47da1976995",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-07T06:05:12Z",
+    "Montant_TTC": 9305.64,
+    "Montant_HT": 8820.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "522022996"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "209558771"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-07T07:03:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 896
+      }
+    ],
+    "date_derniere_decision": "2025-08-07T07:03:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-09T21:10:06Z",
+      "date_enregistrement": "2025-08-09T21:10:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-07T07:31:12Z",
+        "date_fin": "2025-08-08T05:11:23Z",
+        "duree_traitement_sec": 78011,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-08T05:11:23Z",
+        "date_fin": "2025-08-08T20:34:54Z",
+        "duree_traitement_sec": 55411,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-08T20:34:54Z",
+        "date_fin": "2025-08-09T21:10:06Z",
+        "duree_traitement_sec": 88512,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-09T21:10:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-11T16:26:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.2,
+      "prix_unitaire_ht": 2640.02,
+      "montant_ligne_ht": 8820.51,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 617642,
+    "depassement_sla": true,
+    "score_confiance": 0.622,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

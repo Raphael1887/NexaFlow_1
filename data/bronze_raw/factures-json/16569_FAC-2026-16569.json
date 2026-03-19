@@ -1,0 +1,181 @@
+{
+  "_id": "a726ca7b12bc41b3866172d38572abab",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-16569",
+    "fac_key": "FAC-2026-16569--592e4aef5c22",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T03:35:22Z",
+    "Montant_TTC": 13518.44,
+    "Montant_HT": 12813.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "432417047"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "913375746"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T03:47:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 496
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T03:47:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-08T07:43:22Z",
+      "date_enregistrement": "2026-03-08T07:43:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T04:02:22Z",
+        "date_fin": "2026-03-07T09:34:15Z",
+        "duree_traitement_sec": 106313,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-07T09:34:15Z",
+        "date_fin": "2026-03-08T07:29:40Z",
+        "duree_traitement_sec": 78925,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-08T07:29:40Z",
+        "date_fin": "2026-03-08T07:43:22Z",
+        "duree_traitement_sec": 822,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-08T07:43:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-08T21:27:07Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 8.01,
+      "prix_unitaire_ht": 3020.78,
+      "montant_ligne_ht": 3271.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.71,
+      "prix_unitaire_ht": 1086.13,
+      "montant_ligne_ht": 3002.84,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 10.12,
+      "prix_unitaire_ht": 330.51,
+      "montant_ligne_ht": 956.06,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 15.26,
+      "prix_unitaire_ht": 4900.73,
+      "montant_ligne_ht": 5583.06,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-03-06T03:35:22Z",
+    "updated_at": "2026-03-10T06:54:22Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1673728,
+    "depassement_sla": true,
+    "score_confiance": 0.701,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-06T22:35:22Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-07T14:35:22Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-07T04:35:22Z"
+    }
+  ],
+  "fac_id": "FAC-2026-16569",
+  "fac_key": "FAC-2026-16569--592e4aef5c22",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": false,
+  "fac_sdate": "2026-03-06T03:35:22Z",
+  "montant_ttc": 13518.44,
+  "montant_ht": 12813.69,
+  "emetteur_nom": "Atlas Services",
+  "emetteur_siren": "432417047",
+  "recepteur_nom": "Luna Services",
+  "recepteur_siren": "913375746"
+}

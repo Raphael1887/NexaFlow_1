@@ -1,0 +1,162 @@
+{
+  "_id": "edd504b9b8fc4bcb9e228a37e4db820e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07854",
+    "fac_key": "FAC-2025-07854--a94404fec58d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-06T09:13:54Z",
+    "Montant_TTC": 10783.05,
+    "Montant_HT": 10220.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "177818756"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "049637872"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-06T09:31:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 15
+      },
+      {
+        "date_retour": "2025-07-06T10:22:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 289
+      }
+    ],
+    "date_derniere_decision": "2025-07-06T10:22:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-08T13:06:40Z",
+      "date_enregistrement": "2025-07-08T13:06:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-06T10:42:54Z",
+        "date_fin": "2025-07-07T08:19:12Z",
+        "duree_traitement_sec": 77778,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-07T08:19:12Z",
+        "date_fin": "2025-07-08T13:06:40Z",
+        "duree_traitement_sec": 103648,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-08T13:06:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-10T03:30:14Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.76,
+      "prix_unitaire_ht": 585.84,
+      "montant_ligne_ht": 2055.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 358.25,
+      "montant_ligne_ht": 1331.06,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.25,
+      "prix_unitaire_ht": 379.06,
+      "montant_ligne_ht": 737.43,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 3.91,
+      "prix_unitaire_ht": 1362.59,
+      "montant_ligne_ht": 6096.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-06T09:13:54Z",
+    "updated_at": "2025-07-14T10:32:54Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-08T14:13:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-07T11:13:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-07T06:13:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

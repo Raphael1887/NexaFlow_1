@@ -1,0 +1,144 @@
+{
+  "_id": "ea0b35011c9f4075b718d0d3affafe92",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06198",
+    "fac_key": "FAC-2025-06198--74d0d99c35d5",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-26T00:39:25Z",
+    "Montant_TTC": 6493.87,
+    "Montant_HT": 5903.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "393456323"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-26T01:24:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 635
+      }
+    ],
+    "date_derniere_decision": "2025-05-26T01:24:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-30T20:29:28Z",
+      "date_enregistrement": "2025-05-30T20:29:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-26T01:45:25Z",
+        "date_fin": "2025-05-27T16:46:34Z",
+        "duree_traitement_sec": 140469,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-27T16:46:34Z",
+        "date_fin": "2025-05-28T23:33:27Z",
+        "duree_traitement_sec": 110813,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-28T23:33:27Z",
+        "date_fin": "2025-05-30T20:29:28Z",
+        "duree_traitement_sec": 161761,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-30T20:29:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-02T10:22:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.42,
+      "prix_unitaire_ht": 463.69,
+      "montant_ligne_ht": 2076.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.85,
+      "prix_unitaire_ht": 904.18,
+      "montant_ligne_ht": 3827.43,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-26T00:39:31Z",
+    "date_maj_technique": "2025-06-03T18:18:40Z",
+    "trace_id": "887eaf8d-6200-4da1-860d-706967bee806",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-27T02:39:25Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-28T03:39:25Z"
+    }
+  ],
+  "source": "SFTP"
+}

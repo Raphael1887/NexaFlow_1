@@ -1,0 +1,142 @@
+{
+  "_id": "bbde06f480a544d9820c67f074a5bb89",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05594",
+    "fac_key": "FAC-2025-05594--9dcaa96d3631",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-29T11:35:22Z",
+    "Montant_TTC": 10516.88,
+    "Montant_HT": 8764.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "861903012"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "092459975"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-29T12:12:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 600
+      }
+    ],
+    "date_derniere_decision": "2025-01-29T12:12:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-01T17:56:00Z",
+      "date_enregistrement": "2025-02-01T17:56:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-29T12:30:22Z",
+        "date_fin": "2025-01-30T20:43:32Z",
+        "duree_traitement_sec": 115990,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T20:43:32Z",
+        "date_fin": "2025-02-01T13:10:03Z",
+        "duree_traitement_sec": 145591,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-01T13:10:03Z",
+        "date_fin": "2025-02-01T17:56:00Z",
+        "duree_traitement_sec": 17157,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-01T17:56:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-03T20:55:43Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.02,
+      "prix_unitaire_ht": 2881.27,
+      "montant_ligne_ht": 8764.07,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2021.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1023506,
+      "checksum": "18eb74f41f7d44bb8d50dcf23b241d5d"
+    },
+    {
+      "nom_fichier": "piece_2_2845.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2216199,
+      "checksum": "bf53ccc72180402ea3b4d347909031a8"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-01T06:35:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

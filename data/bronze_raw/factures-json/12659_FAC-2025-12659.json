@@ -1,0 +1,184 @@
+{
+  "_id": "a475a524b9584aef80b5eea25999b325",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-12659",
+    "fac_key": "FAC-2025-12659--edfa0eaaa39f",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T01:36:54Z",
+    "Montant_TTC": 25512.48,
+    "Montant_HT": 21260.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "514519137"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "689465863"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T02:27:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 513
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T02:27:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-05T15:23:43Z",
+      "date_enregistrement": "2025-02-05T15:23:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T02:39:54Z",
+        "date_fin": "2025-02-04T22:29:20Z",
+        "duree_traitement_sec": 71366,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-04T22:29:20Z",
+        "date_fin": "2025-02-05T15:23:43Z",
+        "duree_traitement_sec": 60863,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-05T15:23:43Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-07T08:16:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.24,
+      "prix_unitaire_ht": 3855.53,
+      "montant_ligne_ht": 11437.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.12,
+      "prix_unitaire_ht": 4133.04,
+      "montant_ligne_ht": 5898.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.63,
+      "prix_unitaire_ht": 2161.6,
+      "montant_ligne_ht": 2741.58,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 5.06,
+      "prix_unitaire_ht": 223.89,
+      "montant_ligne_ht": 740.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 1.3,
+      "prix_unitaire_ht": 6.12,
+      "montant_ligne_ht": 28.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 9.04,
+      "prix_unitaire_ht": 128.56,
+      "montant_ligne_ht": 413.03,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-04T01:37:03Z",
+    "date_maj_technique": "2025-02-17T22:14:22Z",
+    "trace_id": "f54a4788-f98d-4cc8-81b1-c6f8bc46666d",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-04T01:36:54Z",
+    "updated_at": "2025-02-12T08:44:54Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1986299,
+    "depassement_sla": true,
+    "score_confiance": 0.774,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "fac_id": "FAC-2025-12659",
+  "fac_key": "FAC-2025-12659--edfa0eaaa39f",
+  "fac_type": "P2P",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": false,
+  "fac_sdate": "2025-02-04T01:36:54Z",
+  "montant_ttc": 25512.48,
+  "montant_ht": 21260.4,
+  "emetteur_nom": "Alpha Santé",
+  "emetteur_siren": "514519137",
+  "recepteur_nom": "Atlas Énergie",
+  "recepteur_siren": "689465863"
+}

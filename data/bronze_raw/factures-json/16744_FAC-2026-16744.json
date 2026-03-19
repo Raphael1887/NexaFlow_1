@@ -1,0 +1,113 @@
+{
+  "_id": "01ea0d3fe113403cac67cf2688565635",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-16744",
+    "fac_key": "FAC-2026-16744--8c02e1d2ab4e",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-16T05:30:56Z",
+    "Montant_TTC": 12312.12,
+    "Montant_HT": 10260.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "932692188"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-16T05:54:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 737
+      },
+      {
+        "date_retour": "2026-01-16T06:43:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 808
+      },
+      {
+        "date_retour": "2026-01-16T07:51:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 207
+      }
+    ],
+    "date_derniere_decision": "2026-01-16T07:51:56Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 1.25,
+      "prix_unitaire_ht": 1464.11,
+      "montant_ligne_ht": 5643.45,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.53,
+      "prix_unitaire_ht": 928.58,
+      "montant_ligne_ht": 2958.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 19.05,
+      "prix_unitaire_ht": 153.78,
+      "montant_ligne_ht": 445.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.79,
+      "prix_unitaire_ht": 567.92,
+      "montant_ligne_ht": 1212.33,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-16T05:30:56Z",
+    "updated_at": "2026-01-18T05:40:56Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-17T01:30:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-18T14:30:56Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-17T12:30:56Z"
+    }
+  ]
+}

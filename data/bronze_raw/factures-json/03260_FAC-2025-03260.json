@@ -1,0 +1,102 @@
+{
+  "_id": "68a38700128e458894040c7fa5f26bdd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03260",
+    "fac_key": "FAC-2025-03260--04b7e179d2a9",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-12T10:10:31Z",
+    "Montant_TTC": 24693.78,
+    "Montant_HT": 22448.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "953234787"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "045940570"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-12T10:59:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 71
+      },
+      {
+        "date_retour": "2025-07-12T11:11:31Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 166
+      },
+      {
+        "date_retour": "2025-07-12T12:37:31Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 401
+      }
+    ],
+    "date_derniere_decision": "2025-07-12T12:37:31Z"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-12T10:10:58Z",
+    "date_maj_technique": "2025-07-28T20:54:21Z",
+    "trace_id": "a021b204-e5d6-4138-8e50-42f8247ae192",
+    "correlation_id": "70f82d14-b15f-4969-9ed0-ac87c7a135b3"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 11480,
+    "depassement_sla": false,
+    "score_confiance": 0.792,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-14T02:10:31Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-12T21:10:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

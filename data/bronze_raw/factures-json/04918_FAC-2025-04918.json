@@ -1,0 +1,114 @@
+{
+  "_id": "11c7aee472ce494ab837c1bac68d9234",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04918",
+    "fac_key": "FAC-2025-04918--745640289be5",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-08T15:43:25Z",
+    "Montant_TTC": 15975.98,
+    "Montant_HT": 14523.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "581075481"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "728190983"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.8,
+      "prix_unitaire_ht": 1720.6,
+      "montant_ligne_ht": 7880.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 737.79,
+      "montant_ligne_ht": 2843.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.13,
+      "prix_unitaire_ht": 1882.31,
+      "montant_ligne_ht": 3799.73,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-08T15:43:33Z",
+    "date_maj_technique": "2025-01-21T18:20:17Z",
+    "trace_id": "968de802-754d-441f-b7d8-c40862597ac1",
+    "correlation_id": "f69cce9e-0f31-428b-b83f-66c84b8b89ef"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-08T15:43:25Z",
+    "updated_at": "2025-01-10T20:25:25Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-09T04:43:25Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-09T18:43:25Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-09T21:43:25Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-04918"
+}

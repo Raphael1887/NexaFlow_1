@@ -1,0 +1,163 @@
+{
+  "_id": "2b920e514ba34d7bad53d3186be3437a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08947",
+    "fac_key": "FAC-2025-08947--584076703393",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-01T14:36:06Z",
+    "Montant_TTC": 23735.08,
+    "Montant_HT": 21577.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "532866917"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "857460433"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-01T15:32:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 415
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T15:32:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-03T09:01:49Z",
+      "date_enregistrement": "2025-03-03T09:01:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-01T15:40:06Z",
+        "date_fin": "2025-03-02T00:05:58Z",
+        "duree_traitement_sec": 30352,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-02T00:05:58Z",
+        "date_fin": "2025-03-03T09:01:49Z",
+        "duree_traitement_sec": 118551,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-03T09:01:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-04T04:04:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 19.58,
+      "prix_unitaire_ht": 6101.07,
+      "montant_ligne_ht": 21577.35,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-01T14:36:25Z",
+    "date_maj_technique": "2025-03-11T18:06:25Z",
+    "trace_id": "03077e8d-170c-4779-8949-bb4efe964bd1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-01T14:36:06Z",
+    "updated_at": "2025-03-06T22:02:06Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5020.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 214184,
+      "checksum": "ba92dd2a9d6447598268cd2d37270bf2"
+    },
+    {
+      "nom_fichier": "piece_2_9016.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2438855,
+      "checksum": "cf1dcf0937b64225835ca42adf3d1678"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1380529,
+    "depassement_sla": true,
+    "score_confiance": 0.513,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-121",
+    "contrat_ref": "CTR-286463",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

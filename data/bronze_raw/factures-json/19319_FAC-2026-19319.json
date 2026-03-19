@@ -1,0 +1,168 @@
+{
+  "_id": "e5a90d9a59674bc19d4fc6111aa117e4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-19319",
+    "fac_key": "FAC-2026-19319--3f62adbb2df5",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-01T13:33:52Z",
+    "Montant_TTC": 8334.06,
+    "Montant_HT": 8334.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "449550522"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-01T13:36:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 136
+      }
+    ],
+    "date_derniere_decision": "2026-03-01T13:36:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-03T16:59:19Z",
+      "date_enregistrement": "2026-03-03T16:59:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-01T14:03:52Z",
+        "date_fin": "2026-03-02T03:50:29Z",
+        "duree_traitement_sec": 49597,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-02T03:50:29Z",
+        "date_fin": "2026-03-02T20:19:43Z",
+        "duree_traitement_sec": 59354,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-02T20:19:43Z",
+        "date_fin": "2026-03-03T16:59:19Z",
+        "duree_traitement_sec": 74376,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-03T16:59:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-04T03:10:51Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.02,
+      "prix_unitaire_ht": 1706.53,
+      "montant_ligne_ht": 8334.06,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-03-01T13:34:18Z",
+    "date_maj_technique": "2026-03-09T18:53:22Z",
+    "trace_id": "68593744-2e48-4696-a974-2b921f2c0273",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-01T13:33:52Z",
+    "updated_at": "2026-03-09T18:45:52Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3529.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2265110,
+      "checksum": "d14146cdb7d844de84c7b2db69f30efc"
+    },
+    {
+      "nom_fichier": "piece_2_8576.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3163363,
+      "checksum": "adb9e0fe6a4448e4b8ec744be35aff01"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-04T06:33:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-02T18:33:52Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-543",
+    "contrat_ref": "CTR-117265",
+    "commande_ref": "CMD-706724"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

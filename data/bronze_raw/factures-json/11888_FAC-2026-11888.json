@@ -1,0 +1,172 @@
+{
+  "_id": "2ca39846c6db4cbc8d9a031f28aee411",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-11888",
+    "fac_key": "FAC-2026-11888--27f946701a5c",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T17:08:41Z",
+    "Montant_TTC": 23430.74,
+    "Montant_HT": 19525.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "607091147"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "863594840"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T17:16:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 346
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T17:16:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-02T07:45:09Z",
+      "date_enregistrement": "2026-03-02T07:45:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T17:36:41Z",
+        "date_fin": "2026-03-01T09:57:24Z",
+        "duree_traitement_sec": 58843,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-01T09:57:24Z",
+        "date_fin": "2026-03-02T07:33:08Z",
+        "duree_traitement_sec": 77744,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-02T07:33:08Z",
+        "date_fin": "2026-03-02T07:45:09Z",
+        "duree_traitement_sec": 721,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-02T07:45:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-02T10:13:51Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.79,
+      "prix_unitaire_ht": 333.5,
+      "montant_ligne_ht": 1330.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.11,
+      "prix_unitaire_ht": 3612.89,
+      "montant_ligne_ht": 6481.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 17.28,
+      "prix_unitaire_ht": 2842.65,
+      "montant_ligne_ht": 11713.96,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-28T17:08:55Z",
+    "date_maj_technique": "2026-03-20T09:27:01Z",
+    "trace_id": "9bd8692e-65e6-4fca-8076-3f2fef414cfd",
+    "correlation_id": "1d3abb0c-6f0c-4dc5-a528-0eaacf1f4def"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T17:08:41Z",
+    "updated_at": "2026-03-05T01:03:41Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-01T18:08:41Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-02T03:08:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-746",
+    "contrat_ref": "CTR-268047",
+    "commande_ref": "CMD-252886"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

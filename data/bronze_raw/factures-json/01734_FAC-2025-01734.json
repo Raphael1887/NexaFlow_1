@@ -1,0 +1,137 @@
+{
+  "_id": "ea651c776315455b9cc35e417ca398a7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01734",
+    "fac_key": "FAC-2025-01734--ee2679aac3b0",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-22T05:05:13Z",
+    "Montant_TTC": 12572.68,
+    "Montant_HT": 12572.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "093545418"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "339574721"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-22T06:05:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 481
+      }
+    ],
+    "date_derniere_decision": "2025-10-22T06:05:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-25T02:41:49Z",
+      "date_enregistrement": "2025-10-25T02:41:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-22T06:32:13Z",
+        "date_fin": "2025-10-23T11:33:39Z",
+        "duree_traitement_sec": 104486,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-23T11:33:39Z",
+        "date_fin": "2025-10-25T02:41:49Z",
+        "duree_traitement_sec": 140890,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-25T02:41:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-27T02:58:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.13,
+      "prix_unitaire_ht": 490.02,
+      "montant_ligne_ht": 662.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.09,
+      "prix_unitaire_ht": 6165.33,
+      "montant_ligne_ht": 11910.64,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1618329,
+    "depassement_sla": true,
+    "score_confiance": 0.61,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-23T06:05:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-22T14:05:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-24T02:05:13Z"
+    }
+  ]
+}

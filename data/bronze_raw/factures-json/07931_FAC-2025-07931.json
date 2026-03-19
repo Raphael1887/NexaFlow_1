@@ -1,0 +1,176 @@
+{
+  "_id": "e8af0253267f4c2dacb3aad826c12f5f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07931",
+    "fac_key": "FAC-2025-07931--7c96eea58031",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-09T15:15:36Z",
+    "Montant_TTC": 5378.59,
+    "Montant_HT": 5378.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "454504785"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "589742088"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T15:40:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 900
+      }
+    ],
+    "date_derniere_decision": "2025-01-09T15:40:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-11T10:06:57Z",
+      "date_enregistrement": "2025-01-11T10:07:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-09T15:48:36Z",
+        "date_fin": "2025-01-10T03:33:11Z",
+        "duree_traitement_sec": 42275,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-10T03:33:11Z",
+        "date_fin": "2025-01-11T05:21:54Z",
+        "duree_traitement_sec": 92923,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-11T05:21:54Z",
+        "date_fin": "2025-01-11T10:06:57Z",
+        "duree_traitement_sec": 17103,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-11T10:06:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-13T01:54:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.01,
+      "prix_unitaire_ht": 819.05,
+      "montant_ligne_ht": 2866.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.42,
+      "prix_unitaire_ht": 321.93,
+      "montant_ligne_ht": 754.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 9.27,
+      "prix_unitaire_ht": 382.98,
+      "montant_ligne_ht": 781.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 12.24,
+      "prix_unitaire_ht": 337.13,
+      "montant_ligne_ht": 976.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-09T15:15:57Z",
+    "date_maj_technique": "2025-01-11T23:42:27Z",
+    "trace_id": "165afe58-29bc-40af-be25-e998dc7d26e6",
+    "correlation_id": "a91ea1fb-8000-4221-af4a-e423b6f6e8b6"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-09T15:15:36Z",
+    "updated_at": "2025-01-18T18:11:36Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-09T18:15:36Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-10T07:15:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

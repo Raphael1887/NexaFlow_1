@@ -1,0 +1,136 @@
+{
+  "_id": "3fb92840b6b749549c633ea0d1dafb96",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05081",
+    "fac_key": "FAC-2025-05081--9ebf7bb4ae9e",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-22T22:12:40Z",
+    "Montant_TTC": 19900.51,
+    "Montant_HT": 16583.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "432942441"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "579977907"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-22T22:46:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      }
+    ],
+    "date_derniere_decision": "2025-05-22T22:46:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-25T03:04:39Z",
+      "date_enregistrement": "2025-05-25T03:04:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-22T23:00:40Z",
+        "date_fin": "2025-05-23T23:29:35Z",
+        "duree_traitement_sec": 88135,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-23T23:29:35Z",
+        "date_fin": "2025-05-24T15:19:08Z",
+        "duree_traitement_sec": 56973,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-24T15:19:08Z",
+        "date_fin": "2025-05-25T03:04:39Z",
+        "duree_traitement_sec": 42331,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-25T03:04:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-25T16:10:28Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 8.34,
+      "prix_unitaire_ht": 659.31,
+      "montant_ligne_ht": 2648.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.99,
+      "prix_unitaire_ht": 13184.62,
+      "montant_ligne_ht": 13935.19,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-22T22:12:41Z",
+    "date_maj_technique": "2025-05-22T22:37:47Z",
+    "trace_id": "b2cb1649-8414-4d03-9b12-b5742a90cee4",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1110656,
+    "depassement_sla": false,
+    "score_confiance": 0.662,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

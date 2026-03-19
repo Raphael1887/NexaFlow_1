@@ -1,0 +1,102 @@
+{
+  "_id": "259413aa6bfe477b8a1400dda296a0ef",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11885",
+    "fac_key": "FAC-2026-11885--1efd9054cb83",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-23T20:21:37Z",
+    "Montant_TTC": 7910.33,
+    "Montant_HT": 7191.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "862102416"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-23T21:19:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 300
+      }
+    ],
+    "date_derniere_decision": "2026-01-23T21:19:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-26T08:54:19Z",
+      "date_enregistrement": "2026-01-26T08:54:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-23T21:46:37Z",
+        "date_fin": "2026-01-24T21:42:23Z",
+        "duree_traitement_sec": 86146,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-24T21:42:23Z",
+        "date_fin": "2026-01-26T08:54:19Z",
+        "duree_traitement_sec": 126716,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-26T08:54:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-28T18:23:24Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.28,
+      "prix_unitaire_ht": 2808.72,
+      "montant_ligne_ht": 7191.21,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  }
+}

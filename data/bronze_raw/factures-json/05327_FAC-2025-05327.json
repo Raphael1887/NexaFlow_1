@@ -1,0 +1,187 @@
+{
+  "_id": "0398b1b8da134b3dbbc4474d17cf1657",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-05327",
+    "fac_key": "FAC-2025-05327--348d152e5fac",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-01T07:02:23Z",
+    "Montant_TTC": 20854.55,
+    "Montant_HT": 19767.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "405552344"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "713224352"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-01T07:13:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 773
+      },
+      {
+        "date_retour": "2025-03-01T10:01:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 461
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T10:01:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-04T14:04:17Z",
+      "date_enregistrement": "2025-03-04T14:04:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-01T10:30:23Z",
+        "date_fin": "2025-03-03T03:16:41Z",
+        "duree_traitement_sec": 146778,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-03T03:16:41Z",
+        "date_fin": "2025-03-04T14:04:17Z",
+        "duree_traitement_sec": 125256,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-04T14:04:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-07T02:49:18Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-93628"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.05,
+      "prix_unitaire_ht": 507.41,
+      "montant_ligne_ht": 1617.84,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.06,
+      "prix_unitaire_ht": 1071.12,
+      "montant_ligne_ht": 4994.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.13,
+      "prix_unitaire_ht": 1427.12,
+      "montant_ligne_ht": 3828.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 3.17,
+      "prix_unitaire_ht": 1984.06,
+      "montant_ligne_ht": 9326.01,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4318.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1672222,
+      "checksum": "9eb76d0b6c194f1d8679a6e368300ab4"
+    },
+    {
+      "nom_fichier": "piece_2_8934.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 565549,
+      "checksum": "f0ade30514164f76a5cd54cef76e1d72"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2183706,
+    "depassement_sla": true,
+    "score_confiance": 0.926,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-02T08:02:23Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-03T23:02:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-03T07:02:23Z"
+    }
+  ],
+  "fac_id": "FAC-2025-05327",
+  "fac_key": "FAC-2025-05327--348d152e5fac",
+  "fac_type": "P2P",
+  "fac_emet": "OCTAVE",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": false,
+  "fac_sdate": "2025-03-01T07:02:23Z",
+  "montant_ttc": 20854.55,
+  "montant_ht": 19767.35,
+  "emetteur_nom": "Sigma Santé",
+  "emetteur_siren": "405552344",
+  "recepteur_nom": "Sigma Retail",
+  "recepteur_siren": "713224352"
+}

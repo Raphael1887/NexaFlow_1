@@ -1,0 +1,162 @@
+{
+  "_id": "8010d26de2e846d494d57dccb01ee21a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09848",
+    "fac_key": "FAC-2025-09848--32c447f0b527",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-06T12:36:46Z",
+    "Montant_TTC": 13937.51,
+    "Montant_HT": 11614.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "108579064"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-06T13:03:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 142
+      }
+    ],
+    "date_derniere_decision": "2025-04-06T13:03:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-09T23:05:48Z",
+      "date_enregistrement": "2025-04-09T23:05:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-06T13:30:46Z",
+        "date_fin": "2025-04-08T08:33:17Z",
+        "duree_traitement_sec": 154951,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-08T08:33:17Z",
+        "date_fin": "2025-04-08T17:49:26Z",
+        "duree_traitement_sec": 33369,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-08T17:49:26Z",
+        "date_fin": "2025-04-09T23:05:48Z",
+        "duree_traitement_sec": 105382,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-09T23:05:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-11T18:29:51Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.76,
+      "prix_unitaire_ht": 416.99,
+      "montant_ligne_ht": 1221.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.78,
+      "prix_unitaire_ht": 2102.66,
+      "montant_ligne_ht": 10392.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-06T12:37:14Z",
+    "date_maj_technique": "2025-04-24T10:22:38Z",
+    "trace_id": "172f98e8-0b27-4cf2-bc11-676885125c1d",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1205.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1580835,
+      "checksum": "b1b07fd9ce6846008c8f3a323fabcf17"
+    },
+    {
+      "nom_fichier": "piece_2_6226.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3782174,
+      "checksum": "e72e94d7b9d14efcb19bc7ba69140c06"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 405197,
+    "depassement_sla": false,
+    "score_confiance": 0.595,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T11:36:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-07T04:36:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-08T23:36:46Z"
+    }
+  ]
+}

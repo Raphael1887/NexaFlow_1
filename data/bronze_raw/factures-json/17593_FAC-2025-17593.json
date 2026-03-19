@@ -1,0 +1,162 @@
+{
+  "_id": "d2dbb2e685ba497e8e55641aae80e7cf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17593",
+    "fac_key": "FAC-2025-17593--6dfd8c97d3aa",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-18T03:18:04Z",
+    "Montant_TTC": 14831.81,
+    "Montant_HT": 14058.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "395528829"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "662740130"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-18T03:41:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 899
+      }
+    ],
+    "date_derniere_decision": "2025-09-18T03:41:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-21T07:23:09Z",
+      "date_enregistrement": "2025-09-21T07:23:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-18T03:50:04Z",
+        "date_fin": "2025-09-20T00:46:44Z",
+        "duree_traitement_sec": 161800,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-20T00:46:44Z",
+        "date_fin": "2025-09-21T07:23:09Z",
+        "duree_traitement_sec": 110185,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-21T07:23:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-23T23:13:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.26,
+      "prix_unitaire_ht": 239.62,
+      "montant_ligne_ht": 859.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.14,
+      "prix_unitaire_ht": 1750.82,
+      "montant_ligne_ht": 7077.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 12.53,
+      "prix_unitaire_ht": 1867.32,
+      "montant_ligne_ht": 6121.58,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-09-18T03:18:04Z",
+    "updated_at": "2025-09-19T06:14:04Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 2190765,
+    "depassement_sla": true,
+    "score_confiance": 0.738,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-20T11:18:04Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-498",
+    "contrat_ref": "CTR-974901",
+    "commande_ref": "CMD-955196"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

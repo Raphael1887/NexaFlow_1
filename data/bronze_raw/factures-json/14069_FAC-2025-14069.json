@@ -1,0 +1,151 @@
+{
+  "_id": "96ba709962c44e58939fdd2580c4f83c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14069",
+    "fac_key": "FAC-2025-14069--f35927c2dab3",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-01T13:13:47Z",
+    "Montant_TTC": 5708.41,
+    "Montant_HT": 5189.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "205541664"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "329607472"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T13:20:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 861
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T13:20:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-03T10:53:47Z",
+      "date_enregistrement": "2025-06-03T10:53:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T13:26:47Z",
+        "date_fin": "2025-06-01T22:55:07Z",
+        "duree_traitement_sec": 34100,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T22:55:07Z",
+        "date_fin": "2025-06-03T10:53:47Z",
+        "duree_traitement_sec": 129520,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-03T10:53:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-05T18:22:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.56,
+      "prix_unitaire_ht": 152.72,
+      "montant_ligne_ht": 384.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.05,
+      "prix_unitaire_ht": 295.81,
+      "montant_ligne_ht": 360.48,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.78,
+      "prix_unitaire_ht": 906.43,
+      "montant_ligne_ht": 2402.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 16.17,
+      "prix_unitaire_ht": 509.69,
+      "montant_ligne_ht": 2042.35,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-01T13:13:59Z",
+    "date_maj_technique": "2025-06-19T08:39:17Z",
+    "trace_id": "95f8eb4b-e0ad-4e3f-bf16-e9ce3265751f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE"
+}

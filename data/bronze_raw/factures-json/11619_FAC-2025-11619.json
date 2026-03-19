@@ -1,0 +1,151 @@
+{
+  "_id": "7d06ff9c859f416cafce0fe3f8ef00f8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11619",
+    "fac_key": "FAC-2025-11619--188ff449263c",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-07T17:13:24Z",
+    "Montant_TTC": 25701.37,
+    "Montant_HT": 24361.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "035732398"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "526941204"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-07T17:44:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 194
+      },
+      {
+        "date_retour": "2025-06-07T20:31:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 444
+      },
+      {
+        "date_retour": "2025-06-07T20:45:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 836
+      }
+    ],
+    "date_derniere_decision": "2025-06-07T20:45:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-12T05:39:00Z",
+      "date_enregistrement": "2025-06-12T05:39:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-07T20:46:24Z",
+        "date_fin": "2025-06-09T09:14:39Z",
+        "duree_traitement_sec": 131295,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-09T09:14:39Z",
+        "date_fin": "2025-06-11T07:39:46Z",
+        "duree_traitement_sec": 167107,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-11T07:39:46Z",
+        "date_fin": "2025-06-12T05:39:00Z",
+        "duree_traitement_sec": 79154,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-12T05:39:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-14T06:42:12Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.62,
+      "prix_unitaire_ht": 1400.11,
+      "montant_ligne_ht": 5112.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 18.96,
+      "prix_unitaire_ht": 7286.96,
+      "montant_ligne_ht": 19248.62,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-07T17:13:40Z",
+    "date_maj_technique": "2025-06-23T12:48:25Z",
+    "trace_id": "6980d9f3-8870-443e-bf17-a074e4274a12",
+    "correlation_id": "d2a6f5b5-0e3f-45f4-a9e7-79f2d4f35510"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8226.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3984330,
+      "checksum": "e8e46fb3f300452ca123cce36e467b82"
+    }
+  ]
+}

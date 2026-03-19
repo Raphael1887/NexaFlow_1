@@ -1,0 +1,161 @@
+{
+  "_id": "e9f7ccf4ce5144ff9eff37cb61b14c8e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-16145",
+    "fac_key": "FAC-2026-16145--feac7952d26f",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-21T02:55:21Z",
+    "Montant_TTC": 26017.12,
+    "Montant_HT": 21680.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "008807939"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-21T03:46:21Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 484
+      },
+      {
+        "date_retour": "2026-02-21T04:56:21Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 384
+      },
+      {
+        "date_retour": "2026-02-21T06:55:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 469
+      }
+    ],
+    "date_derniere_decision": "2026-02-21T06:55:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-25T23:08:51Z",
+      "date_enregistrement": "2026-02-25T23:08:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-21T07:02:21Z",
+        "date_fin": "2026-02-22T18:10:43Z",
+        "duree_traitement_sec": 126502,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-22T18:10:43Z",
+        "date_fin": "2026-02-24T06:10:36Z",
+        "duree_traitement_sec": 129593,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-24T06:10:36Z",
+        "date_fin": "2026-02-25T23:08:51Z",
+        "duree_traitement_sec": 147495,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-25T23:08:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-27T03:59:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 8.92,
+      "prix_unitaire_ht": 1638.39,
+      "montant_ligne_ht": 4270.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 9.64,
+      "prix_unitaire_ht": 4422.36,
+      "montant_ligne_ht": 17410.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4540.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3770133,
+      "checksum": "14ebb9ae7f3943098c068bed5a8e3042"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-22T09:55:21Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-23T16:55:21Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-23T15:55:21Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-16145",
+    "invoiceDate": "2026-02-21T02:55:21Z",
+    "issuerName": "Omega Consulting"
+  }
+}

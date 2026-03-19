@@ -1,0 +1,151 @@
+{
+  "_id": "c4f949f09c9d4403aae381a71f0ba313",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08851",
+    "fac_key": "FAC-2026-08851--d5c1fb515839",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-29T08:39:02Z",
+    "Montant_TTC": 22486.22,
+    "Montant_HT": 21313.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "929815871"
+    },
+    "recepteur": {
+      "nom": "Sigma Digital",
+      "siren": "345606727"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-29T09:24:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 458
+      }
+    ],
+    "date_derniere_decision": "2026-01-29T09:24:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-01T19:12:45Z",
+      "date_enregistrement": "2026-02-01T19:12:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-29T09:41:02Z",
+        "date_fin": "2026-01-31T07:12:02Z",
+        "duree_traitement_sec": 163860,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-31T07:12:02Z",
+        "date_fin": "2026-01-31T20:53:32Z",
+        "duree_traitement_sec": 49290,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-31T20:53:32Z",
+        "date_fin": "2026-02-01T19:12:45Z",
+        "duree_traitement_sec": 80353,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-01T19:12:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-03T07:29:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 9.88,
+      "prix_unitaire_ht": 7161.15,
+      "montant_ligne_ht": 13993.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.42,
+      "prix_unitaire_ht": 1470.48,
+      "montant_ligne_ht": 7320.41,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-29T08:39:21Z",
+    "date_maj_technique": "2026-02-13T05:22:18Z",
+    "trace_id": "d9d31cc5-9002-4814-94bc-9383b2e291f4",
+    "correlation_id": "d6030e17-5a2f-4849-90d6-27be016e929b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-29T08:39:02Z",
+    "updated_at": "2026-02-06T15:37:02Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1290024,
+    "depassement_sla": false,
+    "score_confiance": 0.544,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-30T07:39:02Z"
+    }
+  ]
+}

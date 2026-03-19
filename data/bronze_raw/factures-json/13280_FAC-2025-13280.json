@@ -1,0 +1,132 @@
+{
+  "_id": "cd6082424c804c2cb22d682e15eb5645",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13280",
+    "fac_key": "FAC-2025-13280--ee956a1901da",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-26T17:10:04Z",
+    "Montant_TTC": 21516.68,
+    "Montant_HT": 20394.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "434096065"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "051538316"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-26T17:25:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 102
+      }
+    ],
+    "date_derniere_decision": "2025-06-26T17:25:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-06-28T00:29:30Z",
+      "date_enregistrement": "2025-06-28T00:29:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-26T17:46:04Z",
+        "date_fin": "2025-06-27T02:35:46Z",
+        "duree_traitement_sec": 31782,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-27T02:35:46Z",
+        "date_fin": "2025-06-28T00:29:30Z",
+        "duree_traitement_sec": 78824,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-06-28T00:29:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-06-29T04:42:44Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-25777"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-26T17:10:21Z",
+    "date_maj_technique": "2025-07-08T14:40:11Z",
+    "trace_id": "2338dd21-f0b9-4913-9c0c-acc1147b135b",
+    "correlation_id": "9f7f9b92-e8b2-4580-aa1a-bd7e39b8f232"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-06-26T17:10:04Z",
+    "updated_at": "2025-06-27T23:02:04Z",
+    "events_count": 11
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-371",
+    "contrat_ref": "CTR-364894",
+    "commande_ref": "CMD-183281"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

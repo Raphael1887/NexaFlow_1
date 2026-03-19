@@ -1,0 +1,170 @@
+{
+  "_id": "49d2e224665043b38ecaffa3eb22f29c",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12005",
+    "fac_key": "FAC-2025-12005--af712faef62b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-28T19:58:13Z",
+    "Montant_TTC": 5920.44,
+    "Montant_HT": 4933.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "632946843"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "025145903"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-28T20:32:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 413
+      },
+      {
+        "date_retour": "2025-05-28T23:13:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 722
+      }
+    ],
+    "date_derniere_decision": "2025-05-28T23:13:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-30T20:27:06Z",
+      "date_enregistrement": "2025-05-30T20:27:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-28T23:37:13Z",
+        "date_fin": "2025-05-29T01:29:32Z",
+        "duree_traitement_sec": 6739,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-29T01:29:32Z",
+        "date_fin": "2025-05-30T20:27:06Z",
+        "duree_traitement_sec": 154654,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-30T20:27:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-02T02:25:47Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.2,
+      "prix_unitaire_ht": 897.66,
+      "montant_ligne_ht": 2490.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 11.91,
+      "prix_unitaire_ht": 103.33,
+      "montant_ligne_ht": 293.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.62,
+      "prix_unitaire_ht": 473.08,
+      "montant_ligne_ht": 1337.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.88,
+      "prix_unitaire_ht": 231.84,
+      "montant_ligne_ht": 812.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-28T19:58:14Z",
+    "date_maj_technique": "2025-06-09T09:46:23Z",
+    "trace_id": "6c62214e-332c-42f3-9079-38659849ec22",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-05-28T19:58:13Z",
+    "updated_at": "2025-06-01T00:53:13Z",
+    "events_count": 9
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12005",
+    "invoiceDate": "2025-05-28T19:58:13Z",
+    "issuerName": "Alpha Retail"
+  }
+}

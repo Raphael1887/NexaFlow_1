@@ -1,0 +1,147 @@
+{
+  "_id": "4bcd4ca7b5cd48b99cf448769b5941b8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-07653",
+    "fac_key": "FAC-2026-07653--5ee927ff575c",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-30T13:36:40Z",
+    "Montant_TTC": 21136.89,
+    "Montant_HT": 21136.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "654759080"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "319604425"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-30T13:57:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 93
+      }
+    ],
+    "date_derniere_decision": "2026-01-30T13:57:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-03T01:29:02Z",
+      "date_enregistrement": "2026-02-03T01:29:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-30T14:08:40Z",
+        "date_fin": "2026-01-31T05:15:39Z",
+        "duree_traitement_sec": 54419,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-31T05:15:39Z",
+        "date_fin": "2026-02-01T08:48:25Z",
+        "duree_traitement_sec": 99166,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-01T08:48:25Z",
+        "date_fin": "2026-02-03T01:29:02Z",
+        "duree_traitement_sec": 146437,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-03T01:29:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-05T02:00:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.92,
+      "prix_unitaire_ht": 4271.49,
+      "montant_ligne_ht": 14689.26,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.31,
+      "prix_unitaire_ht": 2992.77,
+      "montant_ligne_ht": 6447.63,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-30T13:36:41Z",
+    "date_maj_technique": "2026-02-07T08:11:33Z",
+    "trace_id": "e5d19814-cd33-4f56-903a-af0929c0a621",
+    "correlation_id": "c0536053-454b-4106-a9ff-22f218ca39e2"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-02T12:36:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-31T23:36:40Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-758",
+    "contrat_ref": "CTR-423763",
+    "commande_ref": "CMD-242915"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

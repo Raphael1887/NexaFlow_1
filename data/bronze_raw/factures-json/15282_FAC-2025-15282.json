@@ -1,0 +1,108 @@
+{
+  "_id": "e4e939e59c8e463281413cecc92255f9",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15282",
+    "fac_key": "FAC-2025-15282--3fd18776e25e",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T22:14:48Z",
+    "Montant_TTC": 27968.22,
+    "Montant_HT": 23306.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "147506470"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "771743231"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T22:34:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 622
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T22:34:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-07T13:14:25Z",
+      "date_enregistrement": "2025-02-07T13:14:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T22:49:48Z",
+        "date_fin": "2025-02-06T04:22:32Z",
+        "duree_traitement_sec": 106364,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-06T04:22:32Z",
+        "date_fin": "2025-02-07T11:19:45Z",
+        "duree_traitement_sec": 111433,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-07T11:19:45Z",
+        "date_fin": "2025-02-07T13:14:25Z",
+        "duree_traitement_sec": 6880,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-07T13:14:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-07T21:32:57Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2133627,
+    "depassement_sla": false,
+    "score_confiance": 0.771,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "source": "SFTP"
+}

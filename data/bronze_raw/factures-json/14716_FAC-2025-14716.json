@@ -1,0 +1,118 @@
+{
+  "_id": "984979392a724317ad29697bb0746bdd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14716",
+    "fac_key": "FAC-2025-14716--4396d11853ba",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-27T06:28:53Z",
+    "Montant_TTC": 29590.98,
+    "Montant_HT": 24659.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "426563655"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "179319561"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-27T07:05:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 248
+      }
+    ],
+    "date_derniere_decision": "2025-10-27T07:05:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T19:09:06Z",
+      "date_enregistrement": "2025-10-30T19:09:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-27T07:19:53Z",
+        "date_fin": "2025-10-28T22:57:02Z",
+        "duree_traitement_sec": 142629,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T22:57:02Z",
+        "date_fin": "2025-10-30T06:10:14Z",
+        "duree_traitement_sec": 112392,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-30T06:10:14Z",
+        "date_fin": "2025-10-30T19:09:06Z",
+        "duree_traitement_sec": 46732,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T19:09:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-31T01:36:21Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.47,
+      "prix_unitaire_ht": 7759.23,
+      "montant_ligne_ht": 24659.15,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-29T22:28:53Z"
+    }
+  ]
+}

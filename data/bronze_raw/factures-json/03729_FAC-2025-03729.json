@@ -1,0 +1,189 @@
+{
+  "_id": "fb8b12bb1b554638ac56669b0151a6e1",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-03729",
+    "fac_key": "FAC-2025-03729--acae6f945c22",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-06T03:27:13Z",
+    "Montant_TTC": 12025.87,
+    "Montant_HT": 10932.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "838157598"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "827449683"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-06T04:23:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 227
+      }
+    ],
+    "date_derniere_decision": "2025-05-06T04:23:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-07T19:41:14Z",
+      "date_enregistrement": "2025-05-07T19:41:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-06T04:36:13Z",
+        "date_fin": "2025-05-07T19:05:48Z",
+        "duree_traitement_sec": 138575,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-07T19:05:48Z",
+        "date_fin": "2025-05-07T19:41:14Z",
+        "duree_traitement_sec": 2126,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-07T19:41:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-08T16:41:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.01,
+      "prix_unitaire_ht": 524.63,
+      "montant_ligne_ht": 1179.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.99,
+      "prix_unitaire_ht": 148.81,
+      "montant_ligne_ht": 471.23,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.62,
+      "prix_unitaire_ht": 2821.04,
+      "montant_ligne_ht": 4417.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.03,
+      "prix_unitaire_ht": 209.86,
+      "montant_ligne_ht": 1020.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 10.65,
+      "prix_unitaire_ht": 879.98,
+      "montant_ligne_ht": 3843.73,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-06T03:27:15Z",
+    "date_maj_technique": "2025-05-23T02:24:08Z",
+    "trace_id": "67edab09-b709-4368-a3a6-06383db9d3eb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1683736,
+    "depassement_sla": true,
+    "score_confiance": 0.775,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-08T21:27:13Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-06T14:27:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-06T04:27:13Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "fac_id": "FAC-2025-03729",
+  "fac_key": "FAC-2025-03729--acae6f945c22",
+  "fac_type": "O2C",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture logistique régionale",
+  "fac_assu": false,
+  "fac_sdate": "2025-05-06T03:27:13Z",
+  "montant_ttc": 12025.87,
+  "montant_ht": 10932.61,
+  "emetteur_nom": "Luna Groupe",
+  "emetteur_siren": "838157598",
+  "recepteur_nom": "Beta Industrie",
+  "recepteur_siren": "827449683"
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "fb6470b80d754c91ad110cfb9f85899b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08413",
+    "fac_key": "FAC-2025-08413--c127ff6f366f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-20T17:24:39Z",
+    "Montant_TTC": 125.94,
+    "Montant_HT": 104.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "836850199"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "666754084"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-20T18:12:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 613
+      }
+    ],
+    "date_derniere_decision": "2025-07-20T18:12:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-22T15:54:11Z",
+      "date_enregistrement": "2025-07-22T15:54:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-20T18:30:39Z",
+        "date_fin": "2025-07-21T08:15:14Z",
+        "duree_traitement_sec": 49475,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-21T08:15:14Z",
+        "date_fin": "2025-07-22T15:54:11Z",
+        "duree_traitement_sec": 113937,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-22T15:54:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-24T17:22:18Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-43239"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.32,
+      "prix_unitaire_ht": 39.77,
+      "montant_ligne_ht": 104.95,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-20T17:24:53Z",
+    "date_maj_technique": "2025-07-21T17:08:55Z",
+    "trace_id": "972b5eb0-edf3-490e-9257-937e67a7c45a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1972266,
+    "depassement_sla": false,
+    "score_confiance": 0.848,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-23T01:24:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-20T19:24:39Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-23T09:24:39Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-176",
+    "contrat_ref": "CTR-754976",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

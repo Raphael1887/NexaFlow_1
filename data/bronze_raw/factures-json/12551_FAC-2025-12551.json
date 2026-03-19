@@ -1,0 +1,166 @@
+{
+  "_id": "931d1e916e254f46a8287ad9465340d3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12551",
+    "fac_key": "FAC-2025-12551--3fcda94fabd6",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-28T18:16:58Z",
+    "Montant_TTC": 4364.76,
+    "Montant_HT": 3637.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "414810578"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "748362435"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-28T19:15:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 626
+      }
+    ],
+    "date_derniere_decision": "2025-09-28T19:15:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-01T22:31:33Z",
+      "date_enregistrement": "2025-10-01T22:31:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-28T19:28:58Z",
+        "date_fin": "2025-09-28T22:28:52Z",
+        "duree_traitement_sec": 10794,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-28T22:28:52Z",
+        "date_fin": "2025-09-30T16:45:30Z",
+        "duree_traitement_sec": 152198,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-30T16:45:30Z",
+        "date_fin": "2025-10-01T22:31:33Z",
+        "duree_traitement_sec": 107163,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-01T22:31:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-04T10:10:25Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.46,
+      "prix_unitaire_ht": 500.87,
+      "montant_ligne_ht": 1988.28,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.51,
+      "prix_unitaire_ht": 25.79,
+      "montant_ligne_ht": 99.61,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.64,
+      "prix_unitaire_ht": 12.22,
+      "montant_ligne_ht": 45.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.38,
+      "prix_unitaire_ht": 732.01,
+      "montant_ligne_ht": 1503.98,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-28T18:17:21Z",
+    "date_maj_technique": "2025-10-08T06:24:03Z",
+    "trace_id": "2af5d091-2a41-4b12-9d03-915483014740",
+    "correlation_id": "e22c0064-4ad7-4cd2-a81d-12ecfaf05f1a"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1206029,
+    "depassement_sla": true,
+    "score_confiance": 0.757,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-29T21:16:58Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-29T19:16:58Z"
+    }
+  ]
+}

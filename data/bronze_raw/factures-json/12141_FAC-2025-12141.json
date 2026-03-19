@@ -1,0 +1,161 @@
+{
+  "_id": "fcda88ce629c44b8a2a874e89764a2a9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12141",
+    "fac_key": "FAC-2025-12141--2a7bc7bc4cec",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-10T19:34:48Z",
+    "Montant_TTC": 4973.44,
+    "Montant_HT": 4714.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "603964676"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "493435961"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-10T20:22:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 152
+      },
+      {
+        "date_retour": "2025-12-10T22:32:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 479
+      }
+    ],
+    "date_derniere_decision": "2025-12-10T22:32:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-12T20:34:15Z",
+      "date_enregistrement": "2025-12-12T20:34:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-10T22:45:48Z",
+        "date_fin": "2025-12-11T13:35:46Z",
+        "duree_traitement_sec": 53398,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-11T13:35:46Z",
+        "date_fin": "2025-12-12T20:34:15Z",
+        "duree_traitement_sec": 111509,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-12T20:34:15Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-14T11:28:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.28,
+      "prix_unitaire_ht": 1102.81,
+      "montant_ligne_ht": 4714.16,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-10T19:35:11Z",
+    "date_maj_technique": "2025-12-22T09:53:21Z",
+    "trace_id": "a97570c2-fd3f-4f5c-9db0-57fa3d84e08a",
+    "correlation_id": null
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4267.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3841382,
+      "checksum": "9d0a3f9b9e6949a0ba6e25f06dfc1c7f"
+    },
+    {
+      "nom_fichier": "piece_2_9897.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1576282,
+      "checksum": "8cfde829f36f4001a512b60dcb382307"
+    },
+    {
+      "nom_fichier": "piece_3_6014.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 973283,
+      "checksum": "5a37329d857c4d938c90c1d5763082fb"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1275017,
+    "depassement_sla": true,
+    "score_confiance": 0.782,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-199",
+    "contrat_ref": "CTR-275135",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

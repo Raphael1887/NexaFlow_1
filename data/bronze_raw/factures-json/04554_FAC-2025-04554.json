@@ -1,0 +1,130 @@
+{
+  "_id": "7bc8f89c2fcd48739e879a0b6a7dffe2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04554",
+    "fac_key": "FAC-2025-04554--c5c0b263caeb",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-18T07:29:47Z",
+    "Montant_TTC": 22762.45,
+    "Montant_HT": 20693.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "080047565"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T07:40:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 478
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T07:40:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-19T06:06:54Z",
+      "date_enregistrement": "2025-10-19T06:06:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-18T08:00:47Z",
+        "date_fin": "2025-10-18T17:55:02Z",
+        "duree_traitement_sec": 35655,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-18T17:55:02Z",
+        "date_fin": "2025-10-19T06:06:54Z",
+        "duree_traitement_sec": 43912,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-19T06:06:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-10-21T00:18:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-06036"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.51,
+      "prix_unitaire_ht": 6532.51,
+      "montant_ligne_ht": 12234.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 2.62,
+      "prix_unitaire_ht": 2915.97,
+      "montant_ligne_ht": 8458.85,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-20T07:29:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-20T13:29:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-19T22:29:47Z"
+    }
+  ]
+}

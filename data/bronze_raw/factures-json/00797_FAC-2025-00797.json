@@ -1,0 +1,159 @@
+{
+  "_id": "bc5ccfc60ccf45658fe71ba7693b1488",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00797",
+    "fac_key": "FAC-2025-00797--8adf6e99ded7",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-28T15:34:01Z",
+    "Montant_TTC": 2644.36,
+    "Montant_HT": 2506.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "367908213"
+    },
+    "recepteur": {
+      "nom": "Nova Retail",
+      "siren": "211118909"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-28T15:38:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2025-06-28T15:38:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-02T19:58:29Z",
+      "date_enregistrement": "2025-07-02T19:58:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-28T15:46:01Z",
+        "date_fin": "2025-06-29T06:49:42Z",
+        "duree_traitement_sec": 54221,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-29T06:49:42Z",
+        "date_fin": "2025-07-01T06:21:52Z",
+        "duree_traitement_sec": 171130,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-01T06:21:52Z",
+        "date_fin": "2025-07-02T19:58:29Z",
+        "duree_traitement_sec": 135397,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-02T19:58:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-05T00:37:48Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.91,
+      "prix_unitaire_ht": 325.88,
+      "montant_ligne_ht": 1154.7,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.49,
+      "prix_unitaire_ht": 127.79,
+      "montant_ligne_ht": 518.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 16.34,
+      "prix_unitaire_ht": 116.42,
+      "montant_ligne_ht": 538.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 4.41,
+      "prix_unitaire_ht": 92.95,
+      "montant_ligne_ht": 294.59,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-29T14:34:01Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-30T01:34:01Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

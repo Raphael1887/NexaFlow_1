@@ -1,0 +1,160 @@
+{
+  "_id": "d77706c308034a61975f54d2f491cf3c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04789",
+    "fac_key": "FAC-2025-04789--1e75ecc600d0",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-08T09:40:42Z",
+    "Montant_TTC": 26598.17,
+    "Montant_HT": 24180.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "113587074"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "225956102"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-08T09:57:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 869
+      }
+    ],
+    "date_derniere_decision": "2025-09-08T09:57:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-10T08:35:30Z",
+      "date_enregistrement": "2025-09-10T08:35:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-08T10:23:42Z",
+        "date_fin": "2025-09-09T10:41:04Z",
+        "duree_traitement_sec": 87442,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-09T10:41:04Z",
+        "date_fin": "2025-09-10T08:35:30Z",
+        "duree_traitement_sec": 78866,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-10T08:35:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-09-11T14:03:16Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-27989"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.99,
+      "prix_unitaire_ht": 362.7,
+      "montant_ligne_ht": 1397.87,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 15.47,
+      "prix_unitaire_ht": 831.86,
+      "montant_ligne_ht": 2659.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.94,
+      "prix_unitaire_ht": 4933.87,
+      "montant_ligne_ht": 13513.51,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 3.06,
+      "prix_unitaire_ht": 180.12,
+      "montant_ligne_ht": 615.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 8.55,
+      "prix_unitaire_ht": 339.94,
+      "montant_ligne_ht": 1187.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 11.62,
+      "prix_unitaire_ht": 1963.06,
+      "montant_ligne_ht": 4807.05,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-08T09:40:50Z",
+    "date_maj_technique": "2025-09-15T20:41:44Z",
+    "trace_id": "7d0df9ff-e27c-4a72-a468-deb5fd8e6081",
+    "correlation_id": "73f3bb1c-ab83-43df-b3a5-426ca8556020"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-08T09:40:42Z",
+    "updated_at": "2025-09-13T10:27:42Z",
+    "events_count": 12
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-08T17:40:42Z"
+    }
+  ]
+}

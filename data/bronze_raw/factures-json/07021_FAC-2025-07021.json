@@ -1,0 +1,154 @@
+{
+  "_id": "81a4ca25ae20497cacdf9dbc15aeff8e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07021",
+    "fac_key": "FAC-2025-07021--a7efecc3a904",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-30T01:28:13Z",
+    "Montant_TTC": 22498.7,
+    "Montant_HT": 22498.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "615398495"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "016332548"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-30T01:58:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 380
+      }
+    ],
+    "date_derniere_decision": "2025-04-30T01:58:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-30T12:51:34Z",
+      "date_enregistrement": "2025-04-30T12:51:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-30T02:01:13Z",
+        "date_fin": "2025-04-30T08:00:38Z",
+        "duree_traitement_sec": 21565,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-30T08:00:38Z",
+        "date_fin": "2025-04-30T09:03:48Z",
+        "duree_traitement_sec": 3790,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-30T09:03:48Z",
+        "date_fin": "2025-04-30T12:51:34Z",
+        "duree_traitement_sec": 13666,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-30T12:51:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-01T14:55:44Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 10.5,
+      "prix_unitaire_ht": 2435.87,
+      "montant_ligne_ht": 11204.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.03,
+      "prix_unitaire_ht": 6501.1,
+      "montant_ligne_ht": 6990.72,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.62,
+      "prix_unitaire_ht": 1860.88,
+      "montant_ligne_ht": 4303.91,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-30T01:28:29Z",
+    "date_maj_technique": "2025-05-17T06:34:14Z",
+    "trace_id": "966e8392-abed-40d4-b985-961f67dacd6c",
+    "correlation_id": "b98c81f4-1353-479a-8576-53ff6b364e9b"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-04-30T01:28:13Z",
+    "updated_at": "2025-05-06T08:54:13Z",
+    "events_count": 10
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

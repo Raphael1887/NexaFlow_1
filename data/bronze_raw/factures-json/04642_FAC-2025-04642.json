@@ -1,0 +1,201 @@
+{
+  "_id": "e73bf01883de42d28818385eab9c39b3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04642",
+    "fac_key": "FAC-2025-04642--afb2a567b927",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-15T13:21:35Z",
+    "Montant_TTC": 21473.49,
+    "Montant_HT": 20354.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "811601846"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "428911092"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-15T14:00:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 291
+      },
+      {
+        "date_retour": "2025-11-15T15:29:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 15
+      },
+      {
+        "date_retour": "2025-11-15T16:27:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 518
+      }
+    ],
+    "date_derniere_decision": "2025-11-15T16:27:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-15T22:38:17Z",
+      "date_enregistrement": "2025-11-15T22:38:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-15T16:30:35Z",
+        "date_fin": "2025-11-15T22:01:28Z",
+        "duree_traitement_sec": 19853,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-15T22:01:28Z",
+        "date_fin": "2025-11-15T22:38:17Z",
+        "duree_traitement_sec": 2209,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-15T22:38:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-16T09:31:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-40248"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.66,
+      "prix_unitaire_ht": 548.75,
+      "montant_ligne_ht": 1731.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 10.81,
+      "prix_unitaire_ht": 1619.38,
+      "montant_ligne_ht": 6846.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 11.59,
+      "prix_unitaire_ht": 860.31,
+      "montant_ligne_ht": 3107.42,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 8.28,
+      "prix_unitaire_ht": 3001.69,
+      "montant_ligne_ht": 8669.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-15T13:21:46Z",
+    "date_maj_technique": "2025-11-30T18:52:44Z",
+    "trace_id": "f664b15e-501d-4c73-bda5-424900bcf87a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1812.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3430040,
+      "checksum": "ef91a097a38c4ff68f18a303c63c6c23"
+    },
+    {
+      "nom_fichier": "piece_2_6043.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1074839,
+      "checksum": "12a3c8dfffa64b4782950ef244e60955"
+    },
+    {
+      "nom_fichier": "piece_3_4041.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 444228,
+      "checksum": "90f5c16195e64884b342924a68a0d99e"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-15T14:21:35Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-343",
+    "contrat_ref": "CTR-878367",
+    "commande_ref": "CMD-721560"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

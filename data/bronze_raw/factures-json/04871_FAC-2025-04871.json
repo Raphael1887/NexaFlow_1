@@ -1,0 +1,153 @@
+{
+  "_id": "80f69dca09444083bbfcc327231e5f56",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-04871",
+    "fac_key": "FAC-2025-04871--99e9d0f3ec4b",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-29T04:22:18Z",
+    "Montant_TTC": 11985.6,
+    "Montant_HT": 11360.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "427978210"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "133961551"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-29T05:20:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 183
+      }
+    ],
+    "date_derniere_decision": "2025-11-29T05:20:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-03T02:02:47Z",
+      "date_enregistrement": "2025-12-03T02:02:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-29T05:49:18Z",
+        "date_fin": "2025-11-29T13:49:55Z",
+        "duree_traitement_sec": 28837,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-29T13:49:55Z",
+        "date_fin": "2025-12-01T05:36:24Z",
+        "duree_traitement_sec": 143189,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-01T05:36:24Z",
+        "date_fin": "2025-12-03T02:02:47Z",
+        "duree_traitement_sec": 159983,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-03T02:02:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-03T18:15:25Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.03,
+      "prix_unitaire_ht": 1561.62,
+      "montant_ligne_ht": 7018.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.71,
+      "prix_unitaire_ht": 330.55,
+      "montant_ligne_ht": 357.22,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.57,
+      "prix_unitaire_ht": 964.88,
+      "montant_ligne_ht": 3985.36,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-29T04:22:42Z",
+    "date_maj_technique": "2025-12-13T20:29:16Z",
+    "trace_id": "496b51ab-37b3-4b27-9047-eba3532c0d70",
+    "correlation_id": "f018df30-2708-458d-97a8-7cbca8a7553a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1524968,
+    "depassement_sla": true,
+    "score_confiance": 0.898,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-04871",
+    "invoiceDate": "2025-11-29T04:22:18Z",
+    "issuerName": "Sigma Holding"
+  }
+}

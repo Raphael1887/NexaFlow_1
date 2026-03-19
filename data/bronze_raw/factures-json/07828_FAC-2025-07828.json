@@ -1,0 +1,162 @@
+{
+  "_id": "94b0977070b14ed0a03da9a82e520aed",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07828",
+    "fac_key": "FAC-2025-07828--1d4effed62e9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-17T19:04:39Z",
+    "Montant_TTC": 20979.84,
+    "Montant_HT": 19072.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "887774217"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "831581548"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-17T19:40:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 509
+      }
+    ],
+    "date_derniere_decision": "2025-10-17T19:40:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-23T13:07:31Z",
+      "date_enregistrement": "2025-10-23T13:07:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-17T19:55:39Z",
+        "date_fin": "2025-10-19T17:59:40Z",
+        "duree_traitement_sec": 165841,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T17:59:40Z",
+        "date_fin": "2025-10-21T14:44:23Z",
+        "duree_traitement_sec": 161083,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-21T14:44:23Z",
+        "date_fin": "2025-10-23T13:07:31Z",
+        "duree_traitement_sec": 166988,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-23T13:07:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T17:14:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 17.02,
+      "prix_unitaire_ht": 7443.28,
+      "montant_ligne_ht": 19072.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-17T19:04:49Z",
+    "date_maj_technique": "2025-11-04T04:30:05Z",
+    "trace_id": "1b3bd7b0-cdd2-4883-a29c-ceb3e48af7c1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2797.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3788898,
+      "checksum": "396b2b233821437d951b609806f09983"
+    },
+    {
+      "nom_fichier": "piece_2_5927.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2240917,
+      "checksum": "02242dc6d81144c0a5774e3900fd1eca"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 280423,
+    "depassement_sla": false,
+    "score_confiance": 0.682,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-18T21:04:39Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-19T20:04:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-19T02:04:39Z"
+    }
+  ]
+}

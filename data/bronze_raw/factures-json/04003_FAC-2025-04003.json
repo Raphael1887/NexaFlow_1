@@ -1,0 +1,128 @@
+{
+  "_id": "0bab5d2d7449473d839523070eaad0a4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04003",
+    "fac_key": "FAC-2025-04003--7df2cf1ded7c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-08T19:05:04Z",
+    "Montant_TTC": 1313.22,
+    "Montant_HT": 1313.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "179222975"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "705051931"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T19:11:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 616
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T19:11:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-10T15:02:19Z",
+      "date_enregistrement": "2025-10-10T15:02:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T19:40:04Z",
+        "date_fin": "2025-10-09T19:51:55Z",
+        "duree_traitement_sec": 87111,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-09T19:51:55Z",
+        "date_fin": "2025-10-10T15:02:19Z",
+        "duree_traitement_sec": 69024,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-10T15:02:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-12T06:54:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 16.15,
+      "prix_unitaire_ht": 59.83,
+      "montant_ligne_ht": 215.23,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.17,
+      "prix_unitaire_ht": 226.53,
+      "montant_ligne_ht": 1097.99,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-08T19:05:20Z",
+    "date_maj_technique": "2025-10-10T08:58:56Z",
+    "trace_id": "d70fa6dc-22d0-46b0-8446-82764e55ace1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-08T19:05:04Z",
+    "updated_at": "2025-10-08T22:33:04Z",
+    "events_count": 14
+  }
+}

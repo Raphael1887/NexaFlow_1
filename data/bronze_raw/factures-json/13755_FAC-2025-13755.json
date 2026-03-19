@@ -1,0 +1,151 @@
+{
+  "_id": "aeb58f1b8bbd4cdc8bd5c621d7a338a7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13755",
+    "fac_key": "FAC-2025-13755--e948fd8f031c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-24T11:33:09Z",
+    "Montant_TTC": 16119.93,
+    "Montant_HT": 14654.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "616985612"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "342543199"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-24T11:56:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 763
+      }
+    ],
+    "date_derniere_decision": "2025-08-24T11:56:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-25T19:04:40Z",
+      "date_enregistrement": "2025-08-25T19:04:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-24T12:15:09Z",
+        "date_fin": "2025-08-25T11:07:42Z",
+        "duree_traitement_sec": 82353,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-25T11:07:42Z",
+        "date_fin": "2025-08-25T19:04:40Z",
+        "duree_traitement_sec": 28618,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-25T19:04:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-26T18:45:06Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-91328"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.08,
+      "prix_unitaire_ht": 315.52,
+      "montant_ligne_ht": 1203.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.85,
+      "prix_unitaire_ht": 262.84,
+      "montant_ligne_ht": 1175.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 2.57,
+      "prix_unitaire_ht": 4063.62,
+      "montant_ligne_ht": 12275.26,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-24T11:33:37Z",
+    "date_maj_technique": "2025-08-25T22:52:14Z",
+    "trace_id": "7e21db37-1403-4995-9fa1-141c49c6e116",
+    "correlation_id": "9e02fc93-467f-4d91-a663-d922b47969ae"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-08-24T11:33:09Z",
+    "updated_at": "2025-08-28T19:05:09Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 674158,
+    "depassement_sla": true,
+    "score_confiance": 0.93,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-26T04:33:09Z"
+    }
+  ]
+}

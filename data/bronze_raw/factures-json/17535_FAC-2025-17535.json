@@ -1,0 +1,179 @@
+{
+  "_id": "186c358c219f4258a19d6969f6107da8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17535",
+    "fac_key": "FAC-2025-17535--60501df0f065",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-08T16:24:18Z",
+    "Montant_TTC": 21616.5,
+    "Montant_HT": 20489.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Retail",
+      "siren": "949269666"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "974911981"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T16:30:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 890
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T16:30:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-11T17:18:29Z",
+      "date_enregistrement": "2025-02-11T17:18:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T16:54:18Z",
+        "date_fin": "2025-02-09T09:02:54Z",
+        "duree_traitement_sec": 58116,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-09T09:02:54Z",
+        "date_fin": "2025-02-09T18:32:19Z",
+        "duree_traitement_sec": 34165,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-09T18:32:19Z",
+        "date_fin": "2025-02-11T17:18:29Z",
+        "duree_traitement_sec": 168370,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-11T17:18:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-13T13:13:45Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.17,
+      "prix_unitaire_ht": 157.88,
+      "montant_ligne_ht": 339.42,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.65,
+      "prix_unitaire_ht": 987.75,
+      "montant_ligne_ht": 2162.85,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.08,
+      "prix_unitaire_ht": 1200.97,
+      "montant_ligne_ht": 3140.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.64,
+      "prix_unitaire_ht": 308.68,
+      "montant_ligne_ht": 1058.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 15.22,
+      "prix_unitaire_ht": 9948.23,
+      "montant_ligne_ht": 13788.47,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1455209,
+    "depassement_sla": true,
+    "score_confiance": 0.749,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-11T04:24:18Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-10T00:24:18Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-10T01:24:18Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

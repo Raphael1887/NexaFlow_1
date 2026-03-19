@@ -1,0 +1,135 @@
+{
+  "_id": "4cb5ad9142bf48829bc361df124fb348",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11396",
+    "fac_key": "FAC-2025-11396--f36f2145101d",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-24T06:36:32Z",
+    "Montant_TTC": 7118.69,
+    "Montant_HT": 5932.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "830306924"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "520486200"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-24T06:39:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 425
+      }
+    ],
+    "date_derniere_decision": "2025-12-24T06:39:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-27T11:27:24Z",
+      "date_enregistrement": "2025-12-27T11:27:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-24T06:40:32Z",
+        "date_fin": "2025-12-26T02:31:34Z",
+        "duree_traitement_sec": 157862,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-26T02:31:34Z",
+        "date_fin": "2025-12-27T11:27:24Z",
+        "duree_traitement_sec": 118550,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-27T11:27:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-12-27T23:15:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-95629"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.36,
+      "prix_unitaire_ht": 5715.31,
+      "montant_ligne_ht": 5932.24,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-24T06:36:48Z",
+    "date_maj_technique": "2026-01-11T07:54:41Z",
+    "trace_id": "9179ab7c-3dee-427d-9961-ff12616e598e",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-24T06:36:32Z",
+    "updated_at": "2025-12-29T09:39:32Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1104707,
+    "depassement_sla": false,
+    "score_confiance": 0.965,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-25T04:36:32Z"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "_id": "6d17f9c206684314a390940049910142",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10762",
+    "fac_key": "FAC-2025-10762--4c753ba9178b",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-08T10:52:47Z",
+    "Montant_TTC": 23228.45,
+    "Montant_HT": 19357.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "774926233"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "513998468"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-08T11:22:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 745
+      }
+    ],
+    "date_derniere_decision": "2025-05-08T11:22:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-09T22:04:28Z",
+      "date_enregistrement": "2025-05-09T22:04:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-08T11:29:47Z",
+        "date_fin": "2025-05-09T14:04:51Z",
+        "duree_traitement_sec": 95704,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-09T14:04:51Z",
+        "date_fin": "2025-05-09T22:04:28Z",
+        "duree_traitement_sec": 28777,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-09T22:04:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-10T08:51:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.27,
+      "prix_unitaire_ht": 690.9,
+      "montant_ligne_ht": 3331.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.62,
+      "prix_unitaire_ht": 4806.99,
+      "montant_ligne_ht": 16025.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-08T10:52:47Z",
+    "updated_at": "2025-05-10T20:48:47Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2683.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 625088,
+      "checksum": "75aa717f6f6946f18e105f49b437daf2"
+    },
+    {
+      "nom_fichier": "piece_2_6773.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3179954,
+      "checksum": "23053f9150934a9387e3e75e8ea9cf3a"
+    },
+    {
+      "nom_fichier": "piece_3_4032.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 840376,
+      "checksum": "03a0aa018fcd4c65a3c11eff87b81df1"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-10T22:52:47Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-11T10:52:47Z"
+    }
+  ],
+  "source": "EMAIL"
+}

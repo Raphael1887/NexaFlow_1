@@ -1,0 +1,183 @@
+{
+  "_id": "b2d3bbd4b08146a19e53dee9780fa319",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-07256",
+    "fac_key": "FAC-2025-07256--db6579f44a04",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-23T13:02:12Z",
+    "Montant_TTC": 1636.94,
+    "Montant_HT": 1636.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "692587387"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "287405245"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-23T13:47:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 25
+      }
+    ],
+    "date_derniere_decision": "2025-03-23T13:47:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-25T05:47:46Z",
+      "date_enregistrement": "2025-03-25T05:47:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-23T14:03:12Z",
+        "date_fin": "2025-03-23T18:18:15Z",
+        "duree_traitement_sec": 15303,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-23T18:18:15Z",
+        "date_fin": "2025-03-25T05:11:01Z",
+        "duree_traitement_sec": 125566,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-25T05:11:01Z",
+        "date_fin": "2025-03-25T05:47:46Z",
+        "duree_traitement_sec": 2205,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-25T05:47:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-27T23:09:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.24,
+      "prix_unitaire_ht": 87.4,
+      "montant_ligne_ht": 179.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.03,
+      "prix_unitaire_ht": 189.58,
+      "montant_ligne_ht": 604.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 13.89,
+      "prix_unitaire_ht": 93.29,
+      "montant_ligne_ht": 308.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 219.64,
+      "montant_ligne_ht": 545.02,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-23T13:02:15Z",
+    "date_maj_technique": "2025-04-11T19:17:38Z",
+    "trace_id": "3c88c592-f5d2-4f2b-b451-321429c5cbb3",
+    "correlation_id": "4cd4e59c-fe1a-49cc-b4a9-c7a7bbc551ef"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-23T13:02:12Z",
+    "updated_at": "2025-03-28T18:43:12Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-26T10:02:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-25T07:02:12Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "fac_id": "FAC-2025-07256",
+  "fac_key": "FAC-2025-07256--db6579f44a04",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture prestations de conseil",
+  "fac_assu": false,
+  "fac_sdate": "2025-03-23T13:02:12Z",
+  "montant_ttc": 1636.94,
+  "montant_ht": 1636.94,
+  "emetteur_nom": "Delta Industrie",
+  "emetteur_siren": "692587387",
+  "recepteur_nom": "Luna Énergie",
+  "recepteur_siren": "287405245"
+}

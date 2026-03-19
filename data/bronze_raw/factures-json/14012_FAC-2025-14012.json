@@ -1,0 +1,170 @@
+{
+  "_id": "bccae9bb9c384e69b9666173b4b21ba0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14012",
+    "fac_key": "FAC-2025-14012--927cef7042ac",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-08T06:55:47Z",
+    "Montant_TTC": 19279.31,
+    "Montant_HT": 16066.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "910948176"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-08T07:07:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 313
+      }
+    ],
+    "date_derniere_decision": "2025-08-08T07:07:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-10T18:12:52Z",
+      "date_enregistrement": "2025-08-10T18:12:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-08T07:28:47Z",
+        "date_fin": "2025-08-09T08:14:44Z",
+        "duree_traitement_sec": 89157,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-09T08:14:44Z",
+        "date_fin": "2025-08-10T18:12:52Z",
+        "duree_traitement_sec": 122288,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-10T18:12:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-11T18:02:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.48,
+      "prix_unitaire_ht": 3672.13,
+      "montant_ligne_ht": 9897.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.68,
+      "prix_unitaire_ht": 395.91,
+      "montant_ligne_ht": 429.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.34,
+      "prix_unitaire_ht": 34.82,
+      "montant_ligne_ht": 165.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 17.07,
+      "prix_unitaire_ht": 666.67,
+      "montant_ligne_ht": 1761.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 19.86,
+      "prix_unitaire_ht": 827.11,
+      "montant_ligne_ht": 3812.61,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-08T06:56:00Z",
+    "date_maj_technique": "2025-08-28T02:54:04Z",
+    "trace_id": "b47d669f-3c5a-41d6-94a9-7b3e782a02a7",
+    "correlation_id": "7a585a71-77ce-4906-b023-119632e13b77"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 531395,
+    "depassement_sla": true,
+    "score_confiance": 0.84,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-09T05:55:47Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

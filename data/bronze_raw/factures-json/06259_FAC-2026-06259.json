@@ -1,0 +1,141 @@
+{
+  "_id": "5a9fcca69b9947358af65d9385cdfb6c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-06259",
+    "fac_key": "FAC-2026-06259--f4860f909e3b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-15T00:36:12Z",
+    "Montant_TTC": 26561.0,
+    "Montant_HT": 24146.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Digital",
+      "siren": "511210783"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "453594979"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-15T01:11:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 850
+      }
+    ],
+    "date_derniere_decision": "2026-01-15T01:11:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-18T09:38:07Z",
+      "date_enregistrement": "2026-01-18T09:38:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-15T01:35:12Z",
+        "date_fin": "2026-01-16T19:36:23Z",
+        "duree_traitement_sec": 151271,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-16T19:36:23Z",
+        "date_fin": "2026-01-18T09:13:13Z",
+        "duree_traitement_sec": 135410,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-18T09:13:13Z",
+        "date_fin": "2026-01-18T09:38:07Z",
+        "duree_traitement_sec": 1494,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-18T09:38:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-19T13:42:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.07,
+      "prix_unitaire_ht": 14580.95,
+      "montant_ligne_ht": 24146.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-15T00:36:27Z",
+    "date_maj_technique": "2026-01-20T13:09:05Z",
+    "trace_id": "aecd0e44-2b0e-4469-b723-4d7dcfb4c112",
+    "correlation_id": "29a8050a-5e22-4daf-b5f8-c1b21d818859"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-17T22:36:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-17T08:36:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-15T15:36:12Z"
+    }
+  ]
+}

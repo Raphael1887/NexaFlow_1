@@ -1,0 +1,170 @@
+{
+  "_id": "6cc5f47609154c0281257232b9f2a8d5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19739",
+    "fac_key": "FAC-2025-19739--d77c29805952",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-22T10:25:02Z",
+    "Montant_TTC": 15746.19,
+    "Montant_HT": 15746.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "335177137"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "620445216"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-22T11:15:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2025-10-22T11:15:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-25T15:13:24Z",
+      "date_enregistrement": "2025-10-25T15:13:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-22T11:39:02Z",
+        "date_fin": "2025-10-22T22:57:46Z",
+        "duree_traitement_sec": 40724,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-22T22:57:46Z",
+        "date_fin": "2025-10-24T02:43:50Z",
+        "duree_traitement_sec": 99964,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-24T02:43:50Z",
+        "date_fin": "2025-10-25T15:13:24Z",
+        "duree_traitement_sec": 131374,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-25T15:13:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-27T14:13:18Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.7,
+      "prix_unitaire_ht": 1567.38,
+      "montant_ligne_ht": 7216.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.32,
+      "prix_unitaire_ht": 630.87,
+      "montant_ligne_ht": 2926.11,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.59,
+      "prix_unitaire_ht": 1275.33,
+      "montant_ligne_ht": 2617.86,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.58,
+      "prix_unitaire_ht": 293.9,
+      "montant_ligne_ht": 1003.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 18.32,
+      "prix_unitaire_ht": 562.69,
+      "montant_ligne_ht": 1981.72,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-22T10:25:22Z",
+    "date_maj_technique": "2025-11-09T08:59:58Z",
+    "trace_id": "d96ace2f-678b-41b2-a9cd-a2d6ac378c8a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 460027,
+    "depassement_sla": true,
+    "score_confiance": 0.578,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

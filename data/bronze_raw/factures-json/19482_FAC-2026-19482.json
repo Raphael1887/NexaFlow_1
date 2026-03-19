@@ -1,0 +1,144 @@
+{
+  "_id": "1b6794d13aa142b89d122f9547a6efbd",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-19482",
+    "fac_key": "FAC-2026-19482--93e954f612f1",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-25T22:57:30Z",
+    "Montant_TTC": 1980.15,
+    "Montant_HT": 1876.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "190293235"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-25T23:16:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 541
+      }
+    ],
+    "date_derniere_decision": "2026-02-25T23:16:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-02T07:15:07Z",
+      "date_enregistrement": "2026-03-02T07:15:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-25T23:21:30Z",
+        "date_fin": "2026-02-27T22:40:34Z",
+        "duree_traitement_sec": 170344,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-27T22:40:34Z",
+        "date_fin": "2026-02-28T10:32:24Z",
+        "duree_traitement_sec": 42710,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-28T10:32:24Z",
+        "date_fin": "2026-03-02T07:15:07Z",
+        "duree_traitement_sec": 160963,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-02T07:15:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-04T15:16:43Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-25T22:57:53Z",
+    "date_maj_technique": "2026-02-27T03:32:24Z",
+    "trace_id": "dc35e5f4-b48d-448c-9f4c-434a74c2ac21",
+    "correlation_id": "7958d901-85df-4cd9-8822-cfac432ddb95"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-02-25T22:57:30Z",
+    "updated_at": "2026-03-02T04:12:30Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-26T23:57:30Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-26T07:57:30Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-742",
+    "contrat_ref": "CTR-779996",
+    "commande_ref": "CMD-810206"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

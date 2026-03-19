@@ -1,0 +1,168 @@
+{
+  "_id": "d2c8cf66b08b4bc4bea864e466ffe957",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02862",
+    "fac_key": "FAC-2025-02862--4de004e65c82",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-21T12:50:24Z",
+    "Montant_TTC": 10975.98,
+    "Montant_HT": 10975.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Consulting",
+      "siren": "020213976"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "417471500"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-21T13:08:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 799
+      }
+    ],
+    "date_derniere_decision": "2025-03-21T13:08:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-26T01:04:28Z",
+      "date_enregistrement": "2025-03-26T01:04:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-21T13:14:24Z",
+        "date_fin": "2025-03-23T07:56:33Z",
+        "duree_traitement_sec": 153729,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-23T07:56:33Z",
+        "date_fin": "2025-03-24T07:03:42Z",
+        "duree_traitement_sec": 83229,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-24T07:03:42Z",
+        "date_fin": "2025-03-26T01:04:28Z",
+        "duree_traitement_sec": 151246,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-26T01:04:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-27T13:31:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.61,
+      "prix_unitaire_ht": 2556.6,
+      "montant_ligne_ht": 10975.98,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-21T12:50:46Z",
+    "date_maj_technique": "2025-04-03T08:46:49Z",
+    "trace_id": "9ee87902-9cf0-4a2b-98de-d1c9fe1818fd",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-03-21T12:50:24Z",
+    "updated_at": "2025-03-30T18:44:24Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1051.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3496897,
+      "checksum": "47ce1db2403247a896659348c3dcf7c3"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-22T13:50:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-22T13:50:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-21T15:50:24Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-549",
+    "contrat_ref": "CTR-808516",
+    "commande_ref": "CMD-874662"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

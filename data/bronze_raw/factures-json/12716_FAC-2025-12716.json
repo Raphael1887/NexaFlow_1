@@ -1,0 +1,164 @@
+{
+  "_id": "b2bfd983ac474148b617194b05b6ba3f",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12716",
+    "fac_key": "FAC-2025-12716--b1e9f859eb04",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-02T09:19:05Z",
+    "Montant_TTC": 20160.51,
+    "Montant_HT": 20160.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "113676563"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-02T10:10:05Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 628
+      },
+      {
+        "date_retour": "2025-04-02T10:28:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 585
+      }
+    ],
+    "date_derniere_decision": "2025-04-02T10:28:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-06T04:55:13Z",
+      "date_enregistrement": "2025-04-06T04:55:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-02T10:43:05Z",
+        "date_fin": "2025-04-02T11:20:31Z",
+        "duree_traitement_sec": 2246,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-02T11:20:31Z",
+        "date_fin": "2025-04-04T08:40:37Z",
+        "duree_traitement_sec": 163206,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-04T08:40:37Z",
+        "date_fin": "2025-04-06T04:55:13Z",
+        "duree_traitement_sec": 159276,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-06T04:55:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-07T20:19:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-04-02T09:19:05Z",
+    "updated_at": "2025-04-07T15:09:05Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1702904,
+    "depassement_sla": false,
+    "score_confiance": 0.665,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-02T22:19:05Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-04T20:19:05Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-04T01:19:05Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12716",
+    "invoiceDate": "2025-04-02T09:19:05Z",
+    "issuerName": "Delta Retail"
+  }
+}

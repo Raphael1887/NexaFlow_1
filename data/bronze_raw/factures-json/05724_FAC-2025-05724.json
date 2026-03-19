@@ -1,0 +1,161 @@
+{
+  "_id": "54546b29cd59456c813baa2c23651da8",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05724",
+    "fac_key": "FAC-2025-05724--64c49e9f4b8f",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-28T20:02:27Z",
+    "Montant_TTC": 12308.0,
+    "Montant_HT": 11666.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "356278365"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "781828777"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-28T20:23:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 791
+      }
+    ],
+    "date_derniere_decision": "2025-03-28T20:23:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-31T03:49:52Z",
+      "date_enregistrement": "2025-03-31T03:49:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-28T20:44:27Z",
+        "date_fin": "2025-03-29T22:40:06Z",
+        "duree_traitement_sec": 93339,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-29T22:40:06Z",
+        "date_fin": "2025-03-31T03:49:52Z",
+        "duree_traitement_sec": 104986,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-31T03:49:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-01T18:50:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.38,
+      "prix_unitaire_ht": 3928.08,
+      "montant_ligne_ht": 6117.19,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 13.41,
+      "prix_unitaire_ht": 1672.47,
+      "montant_ligne_ht": 3449.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 1.7,
+      "prix_unitaire_ht": 683.65,
+      "montant_ligne_ht": 2099.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-28T20:02:33Z",
+    "date_maj_technique": "2025-04-14T02:03:18Z",
+    "trace_id": "6f2d9334-0dbb-4489-a4df-dc137ab9d363",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-28T20:02:27Z",
+    "updated_at": "2025-04-02T20:35:27Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-29T14:02:27Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-30T03:02:27Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-29T17:02:27Z"
+    }
+  ],
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "source": "API"
+}

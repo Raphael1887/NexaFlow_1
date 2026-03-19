@@ -1,0 +1,116 @@
+{
+  "_id": "a047a89a7e8d4bd0aa43f94db21411d5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15647",
+    "fac_key": "FAC-2025-15647--4c4bb42717d8",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-05T05:28:43Z",
+    "Montant_TTC": 9959.54,
+    "Montant_HT": 9054.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "092430902"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "360275439"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-05T05:46:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 391
+      },
+      {
+        "date_retour": "2025-10-05T06:47:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 365
+      },
+      {
+        "date_retour": "2025-10-05T07:42:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 385
+      }
+    ],
+    "date_derniere_decision": "2025-10-05T07:42:43Z"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-05T05:28:43Z",
+    "updated_at": "2025-10-13T12:59:43Z",
+    "events_count": 11
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9619.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1625218,
+      "checksum": "cd5436d23a3b474bb1d509dd02cf10ec"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2442817,
+    "depassement_sla": true,
+    "score_confiance": 0.658,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-06T18:28:43Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-06T14:28:43Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-07T09:28:43Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-894",
+    "contrat_ref": "CTR-249566",
+    "commande_ref": "CMD-739826"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

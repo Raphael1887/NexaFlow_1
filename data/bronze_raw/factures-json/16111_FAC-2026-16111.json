@@ -1,0 +1,161 @@
+{
+  "_id": "1941de5a32ef44e2986bcc3edf46a0bf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-16111",
+    "fac_key": "FAC-2026-16111--3acdd93cf3b7",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-25T05:58:16Z",
+    "Montant_TTC": 4006.64,
+    "Montant_HT": 3797.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "076211739"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-25T06:34:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 379
+      }
+    ],
+    "date_derniere_decision": "2026-01-25T06:34:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-30T01:32:28Z",
+      "date_enregistrement": "2026-01-30T01:32:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-25T07:01:16Z",
+        "date_fin": "2026-01-26T22:52:26Z",
+        "duree_traitement_sec": 143470,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T22:52:26Z",
+        "date_fin": "2026-01-28T10:56:07Z",
+        "duree_traitement_sec": 129821,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-28T10:56:07Z",
+        "date_fin": "2026-01-30T01:32:28Z",
+        "duree_traitement_sec": 138981,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-30T01:32:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-31T03:16:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.05,
+      "prix_unitaire_ht": 570.78,
+      "montant_ligne_ht": 1631.37,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.15,
+      "prix_unitaire_ht": 712.25,
+      "montant_ligne_ht": 2166.39,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-25T05:58:32Z",
+    "date_maj_technique": "2026-02-06T04:02:28Z",
+    "trace_id": "8a74799e-bd90-45d3-94fb-953c6682f212",
+    "correlation_id": "c15ca7eb-9f12-4442-bda7-cca4e4ea8c0f"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-26T05:58:16Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-27T09:58:16Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-28T01:58:16Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-126",
+    "contrat_ref": "CTR-184038",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

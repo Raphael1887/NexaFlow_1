@@ -1,0 +1,158 @@
+{
+  "_id": "03e2d878c0524b84afa5af6d67b48ac2",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02664",
+    "fac_key": "FAC-2025-02664--d5b2558561b7",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-08T04:30:18Z",
+    "Montant_TTC": 25008.34,
+    "Montant_HT": 23704.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "191707185"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "568637585"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T05:21:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 250
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T05:21:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-10T10:30:58Z",
+      "date_enregistrement": "2025-10-10T10:31:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T05:31:18Z",
+        "date_fin": "2025-10-09T13:43:29Z",
+        "duree_traitement_sec": 115931,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-09T13:43:29Z",
+        "date_fin": "2025-10-10T07:53:06Z",
+        "duree_traitement_sec": 65377,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-10T07:53:06Z",
+        "date_fin": "2025-10-10T10:30:58Z",
+        "duree_traitement_sec": 9472,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-10T10:30:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-11T23:59:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 704.04,
+      "montant_ligne_ht": 2543.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.72,
+      "prix_unitaire_ht": 745.27,
+      "montant_ligne_ht": 3296.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 9.64,
+      "prix_unitaire_ht": 3761.78,
+      "montant_ligne_ht": 17864.91,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-08T04:30:20Z",
+    "date_maj_technique": "2025-10-26T11:28:19Z",
+    "trace_id": "2387a790-a51a-45cb-8c80-3a31d84b21cc",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-11T04:30:18Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-09T07:30:18Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-09T18:30:18Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02664",
+    "invoiceDate": "2025-10-08T04:30:18Z",
+    "issuerName": "Beta Consulting"
+  }
+}

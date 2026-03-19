@@ -1,0 +1,173 @@
+{
+  "_id": "20be7a242a57446ca84f335776cc5918",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06916",
+    "fac_key": "FAC-2025-06916--67f6119d2d1f",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-23T04:03:27Z",
+    "Montant_TTC": 6306.52,
+    "Montant_HT": 5977.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "183454206"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "050164916"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-23T04:17:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 344
+      }
+    ],
+    "date_derniere_decision": "2025-04-23T04:17:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-24T06:03:26Z",
+      "date_enregistrement": "2025-04-24T06:03:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-23T04:36:27Z",
+        "date_fin": "2025-04-23T20:12:03Z",
+        "duree_traitement_sec": 56136,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-23T20:12:03Z",
+        "date_fin": "2025-04-24T06:03:26Z",
+        "duree_traitement_sec": 35483,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-24T06:03:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-27T01:42:23Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.63,
+      "prix_unitaire_ht": 2706.36,
+      "montant_ligne_ht": 3443.18,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 2.97,
+      "prix_unitaire_ht": 675.87,
+      "montant_ligne_ht": 1754.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 13.44,
+      "prix_unitaire_ht": 33.82,
+      "montant_ligne_ht": 161.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.96,
+      "prix_unitaire_ht": 66.72,
+      "montant_ligne_ht": 295.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 87.52,
+      "montant_ligne_ht": 323.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-04-23T04:03:27Z",
+    "updated_at": "2025-05-01T06:59:27Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-25T20:03:27Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-24T05:03:27Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-24T04:03:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-913",
+    "contrat_ref": "CTR-207319",
+    "commande_ref": "CMD-941265"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

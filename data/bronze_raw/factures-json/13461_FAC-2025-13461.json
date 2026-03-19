@@ -1,0 +1,127 @@
+{
+  "_id": "0e0d6d968e134b3fb5909cb9d3a5c7d1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13461",
+    "fac_key": "FAC-2025-13461--638666622a87",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-08T04:35:22Z",
+    "Montant_TTC": 11083.5,
+    "Montant_HT": 10075.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "732815933"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "833992528"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-08T05:30:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 605
+      }
+    ],
+    "date_derniere_decision": "2025-04-08T05:30:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-08T21:44:04Z",
+      "date_enregistrement": "2025-04-08T21:44:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-08T05:39:22Z",
+        "date_fin": "2025-04-08T10:04:13Z",
+        "duree_traitement_sec": 15891,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-08T10:04:13Z",
+        "date_fin": "2025-04-08T21:44:04Z",
+        "duree_traitement_sec": 41991,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-08T21:44:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-10T06:43:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.21,
+      "prix_unitaire_ht": 1113.53,
+      "montant_ligne_ht": 2813.31,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.54,
+      "prix_unitaire_ht": 1616.0,
+      "montant_ligne_ht": 7262.6,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 887528,
+    "depassement_sla": false,
+    "score_confiance": 0.93,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

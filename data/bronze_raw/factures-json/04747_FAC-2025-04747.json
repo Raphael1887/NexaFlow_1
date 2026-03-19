@@ -1,0 +1,143 @@
+{
+  "_id": "9014cabd79674c9ab542621262c2f377",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04747",
+    "fac_key": "FAC-2025-04747--2ce503015d1a",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-16T01:57:49Z",
+    "Montant_TTC": 9185.56,
+    "Montant_HT": 8350.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "232699616"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "021339864"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-16T02:33:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 55
+      }
+    ],
+    "date_derniere_decision": "2025-08-16T02:33:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-19T18:19:05Z",
+      "date_enregistrement": "2025-08-19T18:19:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-16T03:01:49Z",
+        "date_fin": "2025-08-17T02:10:13Z",
+        "duree_traitement_sec": 83304,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-17T02:10:13Z",
+        "date_fin": "2025-08-18T12:36:03Z",
+        "duree_traitement_sec": 123950,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-18T12:36:03Z",
+        "date_fin": "2025-08-19T18:19:05Z",
+        "duree_traitement_sec": 106982,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-19T18:19:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-21T03:27:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.36,
+      "prix_unitaire_ht": 1589.15,
+      "montant_ligne_ht": 4200.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 6.96,
+      "prix_unitaire_ht": 2089.51,
+      "montant_ligne_ht": 4149.8,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-16T01:57:49Z",
+    "updated_at": "2025-08-17T06:11:49Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-17T15:57:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

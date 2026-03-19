@@ -1,0 +1,115 @@
+{
+  "_id": "ad579474eb23498583d191788e351565",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-10913",
+    "fac_key": "FAC-2026-10913--127a8ba90558",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-01T00:17:26Z",
+    "Montant_TTC": 14172.54,
+    "Montant_HT": 13433.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "976205790"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-01T00:50:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 298
+      }
+    ],
+    "date_derniere_decision": "2026-02-01T00:50:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-04T16:47:00Z",
+      "date_enregistrement": "2026-02-04T16:47:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-01T01:09:26Z",
+        "date_fin": "2026-02-02T20:15:44Z",
+        "duree_traitement_sec": 155178,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-02T20:15:44Z",
+        "date_fin": "2026-02-04T16:47:00Z",
+        "duree_traitement_sec": 160276,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-04T16:47:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-06T02:17:11Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-34394"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-01T00:17:46Z",
+    "date_maj_technique": "2026-02-08T10:06:33Z",
+    "trace_id": "8ef6c04e-13a0-4702-be7c-23050933ab21",
+    "correlation_id": "82de96db-c358-40f5-a40e-abcdb6cf38ef"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-483",
+    "contrat_ref": "CTR-324788",
+    "commande_ref": "CMD-775582"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

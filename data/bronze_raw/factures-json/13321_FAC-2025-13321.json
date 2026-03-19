@@ -1,0 +1,105 @@
+{
+  "_id": "5cb92a333ed1406591aca9f007192fb0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13321",
+    "fac_key": "FAC-2025-13321--ba6d9a028123",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-13T05:17:52Z",
+    "Montant_TTC": 20480.57,
+    "Montant_HT": 18618.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "003247529"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "337157577"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-13T05:44:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 760
+      },
+      {
+        "date_retour": "2025-09-13T05:54:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 98
+      },
+      {
+        "date_retour": "2025-09-13T06:40:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 575
+      }
+    ],
+    "date_derniere_decision": "2025-09-13T06:40:52Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-13T05:18:21Z",
+    "date_maj_technique": "2025-09-27T23:13:12Z",
+    "trace_id": "6dc25767-eb41-4182-ab52-ef500704f48f",
+    "correlation_id": "d06c456e-2996-4946-9627-e61fd7071bfe"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-09-13T05:17:52Z",
+    "updated_at": "2025-09-18T13:09:52Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1202023,
+    "depassement_sla": true,
+    "score_confiance": 0.928,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-13T20:17:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-15T08:17:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-14T07:17:52Z"
+    }
+  ]
+}

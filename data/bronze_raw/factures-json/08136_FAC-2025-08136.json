@@ -1,0 +1,145 @@
+{
+  "_id": "0ef9c34133424145a3454a07e89ecf44",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-08136",
+    "fac_key": "FAC-2025-08136--e32395ba44c0",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-22T15:08:46Z",
+    "Montant_TTC": 1633.39,
+    "Montant_HT": 1633.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "879087024"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "665891112"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-22T16:04:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 381
+      }
+    ],
+    "date_derniere_decision": "2025-01-22T16:04:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-24T11:34:35Z",
+      "date_enregistrement": "2025-01-24T11:34:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-22T16:25:46Z",
+        "date_fin": "2025-01-22T17:52:07Z",
+        "duree_traitement_sec": 5181,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-22T17:52:07Z",
+        "date_fin": "2025-01-24T11:34:35Z",
+        "duree_traitement_sec": 150148,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-24T11:34:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-26T15:25:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-06748"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.52,
+      "prix_unitaire_ht": 34.76,
+      "montant_ligne_ht": 162.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 404.76,
+      "montant_ligne_ht": 666.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.97,
+      "prix_unitaire_ht": 465.39,
+      "montant_ligne_ht": 803.57,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-22T15:09:10Z",
+    "date_maj_technique": "2025-02-10T08:04:32Z",
+    "trace_id": "be9e0b15-ab40-4001-b4c7-ee9f1d231028",
+    "correlation_id": "67d897b3-9f87-4fd9-9877-7578046da6b8"
+  },
+  "kpi": {
+    "delai_total_sec": 4483,
+    "depassement_sla": true,
+    "score_confiance": 0.791,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-24T09:08:46Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-08136",
+    "invoiceDate": "2025-01-22T15:08:46Z",
+    "issuerName": "Beta Industrie"
+  }
+}

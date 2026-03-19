@@ -1,0 +1,180 @@
+{
+  "_id": "6c1b85cb01a14611b23b98581c255aa8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-01354",
+    "fac_key": "FAC-2026-01354--b555e6e49fe5",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-07T16:20:29Z",
+    "Montant_TTC": 8290.21,
+    "Montant_HT": 6908.51
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "290898415"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "834241105"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-07T16:55:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 191
+      }
+    ],
+    "date_derniere_decision": "2026-01-07T16:55:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-09T17:30:24Z",
+      "date_enregistrement": "2026-01-09T17:30:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-07T17:00:29Z",
+        "date_fin": "2026-01-08T11:53:52Z",
+        "duree_traitement_sec": 68003,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-08T11:53:52Z",
+        "date_fin": "2026-01-09T17:30:24Z",
+        "duree_traitement_sec": 106592,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-09T17:30:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-11T09:18:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.89,
+      "prix_unitaire_ht": 2529.49,
+      "montant_ligne_ht": 6908.51,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-07T16:20:30Z",
+    "date_maj_technique": "2026-01-26T23:40:45Z",
+    "trace_id": "ef76fbf2-6625-4fe1-ace2-5dbc253232f0",
+    "correlation_id": "3418c242-5255-4431-8fef-8f00e823124f"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-07T16:20:29Z",
+    "updated_at": "2026-01-09T20:39:29Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1991.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1113280,
+      "checksum": "9e0b89a9ca64404c888e2db7b230e178"
+    },
+    {
+      "nom_fichier": "piece_2_2815.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2741476,
+      "checksum": "5f6f1275ab874c8dbdb67a11f525d013"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-07T21:20:29Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-07T17:20:29Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-08T20:20:29Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-199",
+    "contrat_ref": "CTR-790925",
+    "commande_ref": "CMD-702185"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

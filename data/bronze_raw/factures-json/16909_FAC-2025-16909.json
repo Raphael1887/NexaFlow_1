@@ -1,0 +1,159 @@
+{
+  "_id": "0a82da69b4ce4be585e144c410d03201",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16909",
+    "fac_key": "FAC-2025-16909--c9b8c010868d",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-10T06:40:52Z",
+    "Montant_TTC": 14503.88,
+    "Montant_HT": 14503.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "786071630"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "188167917"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-10T07:11:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 268
+      }
+    ],
+    "date_derniere_decision": "2025-10-10T07:11:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-12T14:25:47Z",
+      "date_enregistrement": "2025-10-12T14:25:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-10T07:23:52Z",
+        "date_fin": "2025-10-11T19:02:39Z",
+        "duree_traitement_sec": 128327,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T19:02:39Z",
+        "date_fin": "2025-10-12T14:25:47Z",
+        "duree_traitement_sec": 69788,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-12T14:25:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-14T08:02:38Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-82176"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.53,
+      "prix_unitaire_ht": 1623.79,
+      "montant_ligne_ht": 6108.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.17,
+      "prix_unitaire_ht": 31.56,
+      "montant_ligne_ht": 156.47,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 16.58,
+      "prix_unitaire_ht": 1760.7,
+      "montant_ligne_ht": 4720.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 12.16,
+      "prix_unitaire_ht": 2065.29,
+      "montant_ligne_ht": 2376.26,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 12.13,
+      "prix_unitaire_ht": 246.29,
+      "montant_ligne_ht": 1142.23,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1887377,
+    "depassement_sla": true,
+    "score_confiance": 0.651,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-10T07:40:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

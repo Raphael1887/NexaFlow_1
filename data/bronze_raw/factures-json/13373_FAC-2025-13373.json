@@ -1,0 +1,149 @@
+{
+  "_id": "a8acb4bedef74868b5af0f66af4efd48",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13373",
+    "fac_key": "FAC-2025-13373--65b2d430157e",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-22T20:49:49Z",
+    "Montant_TTC": 13791.59,
+    "Montant_HT": 13791.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "406348595"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "183417334"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-22T21:27:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 109
+      }
+    ],
+    "date_derniere_decision": "2025-11-22T21:27:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-25T14:55:44Z",
+      "date_enregistrement": "2025-11-25T14:55:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-22T21:49:49Z",
+        "date_fin": "2025-11-23T04:08:00Z",
+        "duree_traitement_sec": 22691,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-23T04:08:00Z",
+        "date_fin": "2025-11-24T17:16:35Z",
+        "duree_traitement_sec": 133715,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-24T17:16:35Z",
+        "date_fin": "2025-11-25T14:55:44Z",
+        "duree_traitement_sec": 77949,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-25T14:55:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-27T03:53:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.76,
+      "prix_unitaire_ht": 1588.26,
+      "montant_ligne_ht": 2760.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.47,
+      "prix_unitaire_ht": 1246.32,
+      "montant_ligne_ht": 3217.49,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 10.93,
+      "prix_unitaire_ht": 3355.49,
+      "montant_ligne_ht": 7814.1,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-22T20:50:07Z",
+    "date_maj_technique": "2025-11-25T09:20:57Z",
+    "trace_id": "1348620a-f3d9-4357-b81e-2aba1b54cf3f",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-25T05:49:49Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-22T23:49:49Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-23T19:49:49Z"
+    }
+  ]
+}

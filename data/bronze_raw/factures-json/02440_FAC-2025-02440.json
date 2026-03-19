@@ -1,0 +1,152 @@
+{
+  "_id": "72d37dc9b49d4eab8ad83a092e1721b9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-02440",
+    "fac_key": "FAC-2025-02440--11d810c2b46c",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-30T05:26:19Z",
+    "Montant_TTC": 22139.72,
+    "Montant_HT": 20985.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "106771781"
+    },
+    "recepteur": {
+      "nom": "Atlas Services",
+      "siren": "132949499"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-30T05:34:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 42
+      }
+    ],
+    "date_derniere_decision": "2025-03-30T05:34:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-02T00:00:12Z",
+      "date_enregistrement": "2025-04-02T00:00:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-30T05:56:19Z",
+        "date_fin": "2025-03-30T14:08:02Z",
+        "duree_traitement_sec": 29503,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-30T14:08:02Z",
+        "date_fin": "2025-03-31T19:42:41Z",
+        "duree_traitement_sec": 106479,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-31T19:42:41Z",
+        "date_fin": "2025-04-02T00:00:12Z",
+        "duree_traitement_sec": 101851,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-02T00:00:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-03T16:49:32Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.16,
+      "prix_unitaire_ht": 1213.27,
+      "montant_ligne_ht": 2764.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.79,
+      "prix_unitaire_ht": 5840.26,
+      "montant_ligne_ht": 18221.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-30T05:26:21Z",
+    "date_maj_technique": "2025-04-01T09:03:31Z",
+    "trace_id": "934c1106-e184-4302-be8c-312a62d46445",
+    "correlation_id": "b248051f-53a1-4fad-b0e3-dda85333ed03"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-02440",
+    "invoiceDate": "2025-03-30T05:26:19Z",
+    "issuerName": "Delta Logistics"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "c915fbaadc0c4e738f07efd2c076199a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07204",
+    "fac_key": "FAC-2025-07204--b0645fe8abbd",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-08T21:15:23Z",
+    "Montant_TTC": 13390.85,
+    "Montant_HT": 12173.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "896853215"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "732653746"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-08T21:16:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 323
+      }
+    ],
+    "date_derniere_decision": "2025-11-08T21:16:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-12T19:05:53Z",
+      "date_enregistrement": "2025-11-12T19:05:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-08T21:32:23Z",
+        "date_fin": "2025-11-10T05:09:38Z",
+        "duree_traitement_sec": 113835,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-10T05:09:38Z",
+        "date_fin": "2025-11-11T18:37:50Z",
+        "duree_traitement_sec": 134892,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-11T18:37:50Z",
+        "date_fin": "2025-11-12T19:05:53Z",
+        "duree_traitement_sec": 88083,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-12T19:05:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-14T00:01:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.6,
+      "prix_unitaire_ht": 9201.34,
+      "montant_ligne_ht": 12173.5,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-08T21:15:23Z",
+    "updated_at": "2025-11-12T06:21:23Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3383.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 237979,
+      "checksum": "7588e9d534914415a263ac0931fb50bb"
+    },
+    {
+      "nom_fichier": "piece_2_5134.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3103386,
+      "checksum": "5ef4abf149cf43b5a589323d84819e33"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1602244,
+    "depassement_sla": false,
+    "score_confiance": 0.651,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

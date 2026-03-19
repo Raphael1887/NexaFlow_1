@@ -1,0 +1,103 @@
+{
+  "_id": "09d5b9fb484c4c2697f4f9218c609334",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02584",
+    "fac_key": "FAC-2025-02584--b7a86afafc00",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-20T18:17:48Z",
+    "Montant_TTC": 1635.61,
+    "Montant_HT": 1635.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "024239072"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "454622552"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-20T19:16:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 808
+      },
+      {
+        "date_retour": "2025-12-20T21:18:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 342
+      },
+      {
+        "date_retour": "2025-12-20T22:35:48Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 502
+      }
+    ],
+    "date_derniere_decision": "2025-12-20T22:35:48Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.71,
+      "prix_unitaire_ht": 166.21,
+      "montant_ligne_ht": 564.23,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.42,
+      "prix_unitaire_ht": 49.42,
+      "montant_ligne_ht": 55.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 14.67,
+      "prix_unitaire_ht": 209.28,
+      "montant_ligne_ht": 1016.38,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 350164,
+    "depassement_sla": false,
+    "score_confiance": 0.702,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

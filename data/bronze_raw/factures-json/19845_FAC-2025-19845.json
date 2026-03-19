@@ -1,0 +1,161 @@
+{
+  "_id": "207cb7f994e64d03bbd4da60e54cd71f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19845",
+    "fac_key": "FAC-2025-19845--63cbf9c196ab",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-15T00:30:29Z",
+    "Montant_TTC": 14035.87,
+    "Montant_HT": 12759.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "191624871"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-15T01:27:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 567
+      }
+    ],
+    "date_derniere_decision": "2025-03-15T01:27:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-16T04:48:01Z",
+      "date_enregistrement": "2025-03-16T04:48:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-15T01:45:29Z",
+        "date_fin": "2025-03-15T12:46:24Z",
+        "duree_traitement_sec": 39655,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-15T12:46:24Z",
+        "date_fin": "2025-03-16T04:48:01Z",
+        "duree_traitement_sec": 57697,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-16T04:48:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-18T15:40:42Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-87741"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 11.76,
+      "prix_unitaire_ht": 1725.09,
+      "montant_ligne_ht": 6921.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.9,
+      "prix_unitaire_ht": 2336.51,
+      "montant_ligne_ht": 3133.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 12.27,
+      "prix_unitaire_ht": 116.0,
+      "montant_ligne_ht": 563.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 15.02,
+      "prix_unitaire_ht": 50.91,
+      "montant_ligne_ht": 195.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 18.86,
+      "prix_unitaire_ht": 587.71,
+      "montant_ligne_ht": 1946.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 192641,
+    "depassement_sla": true,
+    "score_confiance": 0.994,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-15T20:30:29Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-16T19:30:29Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-16T08:30:29Z"
+    }
+  ]
+}

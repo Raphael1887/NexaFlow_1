@@ -1,0 +1,139 @@
+{
+  "_id": "f27735535b5b410a848e8d5d29eac763",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05456",
+    "fac_key": "FAC-2025-05456--6fbc9c1f3c0a",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-26T05:01:43Z",
+    "Montant_TTC": 10489.01,
+    "Montant_HT": 9535.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "741262811"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "341645574"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-26T05:59:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 660
+      },
+      {
+        "date_retour": "2025-06-26T08:46:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 472
+      },
+      {
+        "date_retour": "2025-06-26T09:49:43Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 355
+      }
+    ],
+    "date_derniere_decision": "2025-06-26T09:49:43Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.8,
+      "prix_unitaire_ht": 755.3,
+      "montant_ligne_ht": 968.3,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.38,
+      "prix_unitaire_ht": 180.39,
+      "montant_ligne_ht": 637.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 6.98,
+      "prix_unitaire_ht": 322.68,
+      "montant_ligne_ht": 914.74,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 17.7,
+      "prix_unitaire_ht": 1840.12,
+      "montant_ligne_ht": 4904.21,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 3.59,
+      "prix_unitaire_ht": 153.41,
+      "montant_ligne_ht": 507.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 17.86,
+      "prix_unitaire_ht": 907.21,
+      "montant_ligne_ht": 1603.15,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-26T05:01:43Z",
+    "updated_at": "2025-07-03T11:56:43Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-544",
+    "contrat_ref": "CTR-122270",
+    "commande_ref": "CMD-472100"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

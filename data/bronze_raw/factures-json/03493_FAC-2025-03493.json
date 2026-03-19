@@ -1,0 +1,165 @@
+{
+  "_id": "cc35fa3b0b9f421ba667b425453c558d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03493",
+    "fac_key": "FAC-2025-03493--f577dc6cf1cc",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-10T10:17:29Z",
+    "Montant_TTC": 3540.32,
+    "Montant_HT": 3218.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "370791622"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "846418594"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-10T10:51:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 557
+      }
+    ],
+    "date_derniere_decision": "2025-04-10T10:51:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-13T18:59:13Z",
+      "date_enregistrement": "2025-04-13T18:59:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-10T11:13:29Z",
+        "date_fin": "2025-04-11T21:25:56Z",
+        "duree_traitement_sec": 123147,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-11T21:25:56Z",
+        "date_fin": "2025-04-12T16:26:15Z",
+        "duree_traitement_sec": 68419,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-12T16:26:15Z",
+        "date_fin": "2025-04-13T18:59:13Z",
+        "duree_traitement_sec": 95578,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-13T18:59:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-15T23:17:44Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.62,
+      "prix_unitaire_ht": 280.92,
+      "montant_ligne_ht": 1149.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.15,
+      "prix_unitaire_ht": 849.89,
+      "montant_ligne_ht": 2068.78,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-10T10:17:59Z",
+    "date_maj_technique": "2025-04-24T08:45:29Z",
+    "trace_id": "c1d139ea-22ed-4e40-86d8-aa4c35c14253",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-10T10:17:29Z",
+    "updated_at": "2025-04-13T11:24:29Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2234845,
+    "depassement_sla": false,
+    "score_confiance": 0.825,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-772",
+    "contrat_ref": "CTR-362095",
+    "commande_ref": "CMD-110729"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_id": "d4f57678ee6e4e429164a5c01d618bc9",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04699",
+    "fac_key": "FAC-2025-04699--ee7daf6fd2ed",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-12T10:49:01Z",
+    "Montant_TTC": 5392.52,
+    "Montant_HT": 4493.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "368561386"
+    },
+    "recepteur": {
+      "nom": "Nova Services",
+      "siren": "558617340"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-12T11:40:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 394
+      }
+    ],
+    "date_derniere_decision": "2025-06-12T11:40:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-15T21:46:11Z",
+      "date_enregistrement": "2025-06-15T21:46:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-12T11:59:01Z",
+        "date_fin": "2025-06-14T00:56:59Z",
+        "duree_traitement_sec": 133078,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-14T00:56:59Z",
+        "date_fin": "2025-06-14T10:55:23Z",
+        "duree_traitement_sec": 35904,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-14T10:55:23Z",
+        "date_fin": "2025-06-15T21:46:11Z",
+        "duree_traitement_sec": 125448,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-15T21:46:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-18T03:38:23Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.92,
+      "prix_unitaire_ht": 908.67,
+      "montant_ligne_ht": 3002.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.99,
+      "prix_unitaire_ht": 20.26,
+      "montant_ligne_ht": 43.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 11.45,
+      "prix_unitaire_ht": 310.71,
+      "montant_ligne_ht": 1447.12,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-12T10:49:31Z",
+    "date_maj_technique": "2025-06-28T08:38:17Z",
+    "trace_id": "c5e32e1f-c2b1-44d5-b9d4-8d0d983aef8e",
+    "correlation_id": "79ae43d2-aaed-41e4-a961-40126303a0f5"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-12T10:49:01Z",
+    "updated_at": "2025-06-20T18:40:01Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-14T12:49:01Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-13T19:49:01Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-14T22:49:01Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-752",
+    "contrat_ref": "CTR-141242",
+    "commande_ref": "CMD-262281"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

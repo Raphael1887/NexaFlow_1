@@ -1,0 +1,156 @@
+{
+  "_id": "c4f7c4133d364869b1adfe2c66f9a4f0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00229",
+    "fac_key": "FAC-2025-00229--b156f17f763c",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-20T01:27:01Z",
+    "Montant_TTC": 19303.09,
+    "Montant_HT": 16085.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Groupe",
+      "siren": "684302116"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "290457598"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-20T01:48:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 887
+      }
+    ],
+    "date_derniere_decision": "2025-10-20T01:48:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-23T02:24:13Z",
+      "date_enregistrement": "2025-10-23T02:24:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-20T02:07:01Z",
+        "date_fin": "2025-10-21T21:21:28Z",
+        "duree_traitement_sec": 155667,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-21T21:21:28Z",
+        "date_fin": "2025-10-22T09:34:13Z",
+        "duree_traitement_sec": 43965,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-22T09:34:13Z",
+        "date_fin": "2025-10-23T02:24:13Z",
+        "duree_traitement_sec": 60600,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-23T02:24:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-24T07:15:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.78,
+      "prix_unitaire_ht": 5637.32,
+      "montant_ligne_ht": 16085.91,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-20T01:27:26Z",
+    "date_maj_technique": "2025-10-31T07:21:08Z",
+    "trace_id": "07c84ad2-f960-4773-a230-e3f98738cce2",
+    "correlation_id": "40d179d7-95b9-482a-9be1-79ed53ac1eab"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-10-20T01:27:01Z",
+    "updated_at": "2025-10-22T03:08:01Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-20T02:27:01Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-22T09:27:01Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-682",
+    "contrat_ref": "CTR-886038",
+    "commande_ref": "CMD-593297"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

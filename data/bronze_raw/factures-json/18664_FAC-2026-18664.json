@@ -1,0 +1,146 @@
+{
+  "_id": "39afff090e914b439b686cc28baffec1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-18664",
+    "fac_key": "FAC-2026-18664--f9951b55c3e1",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-08T14:23:54Z",
+    "Montant_TTC": 7420.46,
+    "Montant_HT": 7420.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "259246889"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "973899810"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-08T14:56:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 559
+      },
+      {
+        "date_retour": "2026-02-08T15:19:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 151
+      },
+      {
+        "date_retour": "2026-02-08T16:53:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 520
+      }
+    ],
+    "date_derniere_decision": "2026-02-08T16:53:54Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.81,
+      "prix_unitaire_ht": 2726.0,
+      "montant_ligne_ht": 4407.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.23,
+      "prix_unitaire_ht": 799.85,
+      "montant_ligne_ht": 1948.82,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 19.9,
+      "prix_unitaire_ht": 115.4,
+      "montant_ligne_ht": 406.7,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 10.53,
+      "prix_unitaire_ht": 35.48,
+      "montant_ligne_ht": 86.1,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 129.83,
+      "montant_ligne_ht": 571.67,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-08T14:23:54Z",
+    "updated_at": "2026-02-13T14:33:54Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4108.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 182633,
+      "checksum": "b684ae37881247658b9b58f14cb91e24"
+    },
+    {
+      "nom_fichier": "piece_2_7137.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1224495,
+      "checksum": "712472bbc0944df88781006482259dd2"
+    },
+    {
+      "nom_fichier": "piece_3_9194.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3563941,
+      "checksum": "78e7e5bae1cd45fab2dbc3c841ed222e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1428256,
+    "depassement_sla": false,
+    "score_confiance": 0.865,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

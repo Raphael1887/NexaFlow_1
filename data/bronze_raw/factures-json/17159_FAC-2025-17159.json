@@ -1,0 +1,194 @@
+{
+  "_id": "5ca5a522617045f08bd7196df97bcca5",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-17159",
+    "fac_key": "FAC-2025-17159--7d59c615ec2d",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-04T04:24:24Z",
+    "Montant_TTC": 13534.07,
+    "Montant_HT": 13534.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "497596033"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "099379974"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-04T04:35:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 299
+      }
+    ],
+    "date_derniere_decision": "2025-07-04T04:35:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-06T05:31:11Z",
+      "date_enregistrement": "2025-07-06T05:31:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-04T04:40:24Z",
+        "date_fin": "2025-07-05T15:07:45Z",
+        "duree_traitement_sec": 124041,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-05T15:07:45Z",
+        "date_fin": "2025-07-06T05:31:11Z",
+        "duree_traitement_sec": 51806,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-06T05:31:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-08T06:57:50Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-19223"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.19,
+      "prix_unitaire_ht": 1501.66,
+      "montant_ligne_ht": 5369.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.38,
+      "prix_unitaire_ht": 839.55,
+      "montant_ligne_ht": 1708.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.99,
+      "prix_unitaire_ht": 157.67,
+      "montant_ligne_ht": 726.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.67,
+      "prix_unitaire_ht": 1599.08,
+      "montant_ligne_ht": 2656.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 2.0,
+      "prix_unitaire_ht": 1.72,
+      "montant_ligne_ht": 7.02,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 2.19,
+      "prix_unitaire_ht": 935.52,
+      "montant_ligne_ht": 3066.68,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-07-04T04:24:29Z",
+    "date_maj_technique": "2025-07-17T15:33:56Z",
+    "trace_id": "d30620ff-2156-4988-bc16-c1120bae258a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-04T04:24:24Z",
+    "updated_at": "2025-07-14T11:25:24Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2141829,
+    "depassement_sla": true,
+    "score_confiance": 0.634,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-04T11:24:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-06T05:24:24Z"
+    }
+  ],
+  "fac_id": "FAC-2025-17159",
+  "fac_key": "FAC-2025-17159--7d59c615ec2d",
+  "fac_type": "P2P",
+  "fac_emet": "ISIE",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": false,
+  "fac_sdate": "2025-07-04T04:24:24Z",
+  "montant_ttc": 13534.07,
+  "montant_ht": 13534.07,
+  "emetteur_nom": "Hexa Santé",
+  "emetteur_siren": "497596033",
+  "recepteur_nom": "Hexa Services",
+  "recepteur_siren": "099379974"
+}

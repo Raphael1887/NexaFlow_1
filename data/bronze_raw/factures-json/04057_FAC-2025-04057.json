@@ -1,0 +1,170 @@
+{
+  "_id": "3c5d87e6052a4fecbd46d88cd018501d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04057",
+    "fac_key": "FAC-2025-04057--ae29cb01bfd2",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-18T18:05:48Z",
+    "Montant_TTC": 15029.03,
+    "Montant_HT": 14245.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "707834749"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "378814399"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-18T18:34:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 379
+      }
+    ],
+    "date_derniere_decision": "2025-03-18T18:34:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-22T18:11:45Z",
+      "date_enregistrement": "2025-03-22T18:11:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-18T18:47:48Z",
+        "date_fin": "2025-03-20T15:32:01Z",
+        "duree_traitement_sec": 161053,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-20T15:32:01Z",
+        "date_fin": "2025-03-21T01:53:52Z",
+        "duree_traitement_sec": 37311,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-21T01:53:52Z",
+        "date_fin": "2025-03-22T18:11:45Z",
+        "duree_traitement_sec": 145073,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-22T18:11:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-25T08:17:35Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 6.85,
+      "prix_unitaire_ht": 62.59,
+      "montant_ligne_ht": 213.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.03,
+      "prix_unitaire_ht": 161.36,
+      "montant_ligne_ht": 357.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 7.93,
+      "prix_unitaire_ht": 1174.38,
+      "montant_ligne_ht": 4030.48,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 9.22,
+      "prix_unitaire_ht": 3042.05,
+      "montant_ligne_ht": 4434.35,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 3.88,
+      "prix_unitaire_ht": 1903.08,
+      "montant_ligne_ht": 5209.41,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5912.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1968701,
+      "checksum": "f9047da70c534043915b490bc807eafe"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-19T04:05:48Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-21T15:05:48Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-20T23:05:48Z"
+    }
+  ]
+}

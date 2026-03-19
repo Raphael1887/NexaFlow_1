@@ -1,0 +1,150 @@
+{
+  "_id": "96433709f28f41e8af3491a1548f6cd3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12327",
+    "fac_key": "FAC-2025-12327--41718f100853",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-11T06:34:41Z",
+    "Montant_TTC": 2742.78,
+    "Montant_HT": 2493.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "988143422"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "589810164"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-11T07:01:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 546
+      }
+    ],
+    "date_derniere_decision": "2025-01-11T07:01:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-14T10:56:05Z",
+      "date_enregistrement": "2025-01-14T10:56:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-11T07:23:41Z",
+        "date_fin": "2025-01-12T11:31:13Z",
+        "duree_traitement_sec": 101252,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-12T11:31:13Z",
+        "date_fin": "2025-01-13T01:57:56Z",
+        "duree_traitement_sec": 52003,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-13T01:57:56Z",
+        "date_fin": "2025-01-14T10:56:05Z",
+        "duree_traitement_sec": 118689,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-14T10:56:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-16T16:33:04Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.07,
+      "prix_unitaire_ht": 152.78,
+      "montant_ligne_ht": 663.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.92,
+      "prix_unitaire_ht": 157.42,
+      "montant_ligne_ht": 549.85,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.94,
+      "prix_unitaire_ht": 263.38,
+      "montant_ligne_ht": 1279.69,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-11T06:34:45Z",
+    "date_maj_technique": "2025-01-12T00:29:21Z",
+    "trace_id": "434cdb6a-b5eb-47a0-ac79-9b27435443a0",
+    "correlation_id": "743735c6-18d5-409c-8544-bed355acff48"
+  },
+  "kpi": {
+    "delai_total_sec": 783857,
+    "depassement_sla": true,
+    "score_confiance": 0.855,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-12T12:34:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-11T22:34:41Z"
+    }
+  ]
+}

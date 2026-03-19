@@ -1,0 +1,120 @@
+{
+  "_id": "71ff0818ce5044a8bcbd454c3a81535d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14193",
+    "fac_key": "FAC-2025-14193--c345355fa4f3",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-15T21:25:09Z",
+    "Montant_TTC": 24674.52,
+    "Montant_HT": 24674.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "577576551"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "422328549"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-15T21:30:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 295
+      }
+    ],
+    "date_derniere_decision": "2025-09-15T21:30:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-16T18:53:35Z",
+      "date_enregistrement": "2025-09-16T18:53:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-15T21:53:09Z",
+        "date_fin": "2025-09-16T03:21:14Z",
+        "duree_traitement_sec": 19685,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-16T03:21:14Z",
+        "date_fin": "2025-09-16T18:53:35Z",
+        "duree_traitement_sec": 55941,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-16T18:53:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-18T01:44:56Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.53,
+      "prix_unitaire_ht": 9921.05,
+      "montant_ligne_ht": 24674.52,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-09-15T21:25:31Z",
+    "date_maj_technique": "2025-10-05T18:00:48Z",
+    "trace_id": "029e6129-7ef0-4f16-b27d-79cafcb28f05",
+    "correlation_id": "48814867-ff8d-43e5-abbd-c505d7e41fd5"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1780601,
+    "depassement_sla": true,
+    "score_confiance": 0.623,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

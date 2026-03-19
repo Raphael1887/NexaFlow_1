@@ -1,0 +1,166 @@
+{
+  "_id": "b2f761d36e604f58afd682652c3c7db7",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12814",
+    "fac_key": "FAC-2025-12814--01ef2c82f34c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-11T06:46:00Z",
+    "Montant_TTC": 16864.25,
+    "Montant_HT": 15331.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "461496769"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "805676869"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-11T07:16:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 811
+      }
+    ],
+    "date_derniere_decision": "2025-04-11T07:16:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-16T01:05:54Z",
+      "date_enregistrement": "2025-04-16T01:05:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-11T07:45:00Z",
+        "date_fin": "2025-04-12T20:57:49Z",
+        "duree_traitement_sec": 133969,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-12T20:57:49Z",
+        "date_fin": "2025-04-14T02:03:52Z",
+        "duree_traitement_sec": 104763,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-14T02:03:52Z",
+        "date_fin": "2025-04-16T01:05:54Z",
+        "duree_traitement_sec": 169322,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-16T01:05:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-17T19:44:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.92,
+      "prix_unitaire_ht": 4302.93,
+      "montant_ligne_ht": 5697.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.9,
+      "prix_unitaire_ht": 40.49,
+      "montant_ligne_ht": 149.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.81,
+      "prix_unitaire_ht": 2758.23,
+      "montant_ligne_ht": 6027.62,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.39,
+      "prix_unitaire_ht": 1506.3,
+      "montant_ligne_ht": 1842.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 18.51,
+      "prix_unitaire_ht": 425.11,
+      "montant_ligne_ht": 1614.18,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-04-11T06:46:00Z",
+    "updated_at": "2025-04-14T14:11:00Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-13T02:46:00Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12814",
+    "invoiceDate": "2025-04-11T06:46:00Z",
+    "issuerName": "Alpha Santé"
+  }
+}

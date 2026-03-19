@@ -1,0 +1,164 @@
+{
+  "_id": "30919d1b76b6481da82e24cbc789b3f7",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09209",
+    "fac_key": "FAC-2025-09209--7e5134fe3d3b",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-24T22:39:25Z",
+    "Montant_TTC": 18498.95,
+    "Montant_HT": 16817.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Logistics",
+      "siren": "943704086"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "702007013"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-24T23:04:25Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 91
+      },
+      {
+        "date_retour": "2025-07-25T01:09:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 191
+      }
+    ],
+    "date_derniere_decision": "2025-07-25T01:09:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-27T19:53:50Z",
+      "date_enregistrement": "2025-07-27T19:53:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-25T01:35:25Z",
+        "date_fin": "2025-07-26T17:01:20Z",
+        "duree_traitement_sec": 141955,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-26T17:01:20Z",
+        "date_fin": "2025-07-26T17:55:33Z",
+        "duree_traitement_sec": 3253,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-26T17:55:33Z",
+        "date_fin": "2025-07-27T19:53:50Z",
+        "duree_traitement_sec": 93497,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-27T19:53:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-29T23:25:42Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.26,
+      "prix_unitaire_ht": 4576.56,
+      "montant_ligne_ht": 16817.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-24T22:39:54Z",
+    "date_maj_technique": "2025-08-06T11:02:20Z",
+    "trace_id": "5aea9b19-7619-4e6d-94e6-b0992235c9a5",
+    "correlation_id": "f5f8341c-4b18-439e-9b09-5a3a67f0e760"
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9068.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3575631,
+      "checksum": "3ee2719e86d44792bcccb9006e7c6697"
+    },
+    {
+      "nom_fichier": "piece_2_1089.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 668166,
+      "checksum": "f64bf9152b9d4c60b8aed402cf2f6318"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2486584,
+    "depassement_sla": true,
+    "score_confiance": 0.896,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-27T06:39:25Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-25T03:39:25Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09209",
+    "invoiceDate": "2025-07-24T22:39:25Z",
+    "issuerName": "Sigma Logistics"
+  }
+}

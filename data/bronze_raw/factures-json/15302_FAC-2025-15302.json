@@ -1,0 +1,140 @@
+{
+  "_id": "0a2c26b4eaa94686a80ed7662adc77c0",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15302",
+    "fac_key": "FAC-2025-15302--5602f7e67abf",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-20T04:16:53Z",
+    "Montant_TTC": 8637.65,
+    "Montant_HT": 8187.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "945964001"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "652799630"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-20T04:24:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 584
+      },
+      {
+        "date_retour": "2025-08-20T05:58:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 607
+      },
+      {
+        "date_retour": "2025-08-20T06:01:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 857
+      }
+    ],
+    "date_derniere_decision": "2025-08-20T06:01:53Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.03,
+      "prix_unitaire_ht": 351.82,
+      "montant_ligne_ht": 1619.22,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.47,
+      "prix_unitaire_ht": 2311.25,
+      "montant_ligne_ht": 4200.37,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.77,
+      "prix_unitaire_ht": 1011.1,
+      "montant_ligne_ht": 1465.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 4.46,
+      "prix_unitaire_ht": 63.72,
+      "montant_ligne_ht": 273.06,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 13.09,
+      "prix_unitaire_ht": 136.5,
+      "montant_ligne_ht": 628.89,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-20T04:16:56Z",
+    "date_maj_technique": "2025-08-31T19:32:39Z",
+    "trace_id": "0288e7be-f16b-4ddc-8726-d38d031b31fd",
+    "correlation_id": "25984cdb-1214-4d82-8c77-3f44e8ccbdae"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-08-20T04:16:53Z",
+    "updated_at": "2025-08-21T04:34:53Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7030.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3857123,
+      "checksum": "698a78b58ed5440d89f563c05fbefa2a"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-476",
+    "contrat_ref": "CTR-651546",
+    "commande_ref": "CMD-496897"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "5c9b29c879d04f03a034a2a15a8f8dbd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14054",
+    "fac_key": "FAC-2025-14054--5515bb4deb5f",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-17T08:41:30Z",
+    "Montant_TTC": 19031.88,
+    "Montant_HT": 17301.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "092747177"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-17T09:01:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 293
+      }
+    ],
+    "date_derniere_decision": "2025-05-17T09:01:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-18T10:05:22Z",
+      "date_enregistrement": "2025-05-18T10:05:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-17T09:27:30Z",
+        "date_fin": "2025-05-18T04:56:04Z",
+        "duree_traitement_sec": 70114,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-18T04:56:04Z",
+        "date_fin": "2025-05-18T08:42:20Z",
+        "duree_traitement_sec": 13576,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-18T08:42:20Z",
+        "date_fin": "2025-05-18T10:05:22Z",
+        "duree_traitement_sec": 4982,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-18T10:05:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-18T22:48:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.05,
+      "prix_unitaire_ht": 2198.61,
+      "montant_ligne_ht": 9418.13,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 1.19,
+      "prix_unitaire_ht": 2034.19,
+      "montant_ligne_ht": 7883.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-17T08:41:55Z",
+    "date_maj_technique": "2025-06-04T14:14:14Z",
+    "trace_id": "df69e1df-17cd-4051-95ee-1817aab9ca4d",
+    "correlation_id": "a69f82ce-e074-457e-86ba-bb1a6cb8ec75"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-05-17T08:41:30Z",
+    "updated_at": "2025-05-22T17:17:30Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4680.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1237949,
+      "checksum": "8b394f446d51473fa5825053b25ac872"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-19T15:41:30Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE"
+}

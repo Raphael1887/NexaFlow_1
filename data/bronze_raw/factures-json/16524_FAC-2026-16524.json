@@ -1,0 +1,142 @@
+{
+  "_id": "c224b049e216420398774bab29afcb46",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-16524",
+    "fac_key": "FAC-2026-16524--7c55cabcebc2",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-21T09:56:10Z",
+    "Montant_TTC": 26352.56,
+    "Montant_HT": 24978.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "246406321"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "903870798"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-21T10:15:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 70
+      },
+      {
+        "date_retour": "2026-01-21T12:39:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 284
+      }
+    ],
+    "date_derniere_decision": "2026-01-21T12:39:10Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.92,
+      "prix_unitaire_ht": 4480.39,
+      "montant_ligne_ht": 6797.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 16.8,
+      "prix_unitaire_ht": 4765.22,
+      "montant_ligne_ht": 18181.65,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-21T09:56:32Z",
+    "date_maj_technique": "2026-02-02T02:00:58Z",
+    "trace_id": "f867154b-1fe6-4fa0-8adc-8462f74e932e",
+    "correlation_id": "c32857f1-7c47-4034-b6ca-52d76ab8d9fe"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-21T09:56:10Z",
+    "updated_at": "2026-01-22T13:54:10Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1440531,
+    "depassement_sla": false,
+    "score_confiance": 0.714,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-24T07:56:10Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-23T10:56:10Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-23T22:56:10Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-941",
+    "contrat_ref": "CTR-454240",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

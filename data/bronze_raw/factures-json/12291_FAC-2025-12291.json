@@ -1,0 +1,211 @@
+{
+  "_id": "80c328a78c81440983a899491aab3ff3",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-12291",
+    "fac_key": "FAC-2025-12291--185856457726",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-04T15:15:07Z",
+    "Montant_TTC": 21411.88,
+    "Montant_HT": 21411.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "643925691"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-04T15:55:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 875
+      }
+    ],
+    "date_derniere_decision": "2025-01-04T15:55:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-08T01:08:54Z",
+      "date_enregistrement": "2025-01-08T01:08:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-04T16:01:07Z",
+        "date_fin": "2025-01-06T15:32:44Z",
+        "duree_traitement_sec": 171097,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-06T15:32:44Z",
+        "date_fin": "2025-01-08T00:13:20Z",
+        "duree_traitement_sec": 117636,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-08T00:13:20Z",
+        "date_fin": "2025-01-08T01:08:54Z",
+        "duree_traitement_sec": 3334,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-08T01:08:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-09T10:47:43Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.74,
+      "prix_unitaire_ht": 5695.63,
+      "montant_ligne_ht": 10122.01,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.92,
+      "prix_unitaire_ht": 1565.79,
+      "montant_ligne_ht": 3488.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 2.07,
+      "prix_unitaire_ht": 890.0,
+      "montant_ligne_ht": 3010.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.12,
+      "prix_unitaire_ht": 1125.52,
+      "montant_ligne_ht": 1378.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 4.32,
+      "prix_unitaire_ht": 1443.17,
+      "montant_ligne_ht": 1881.29,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 16.87,
+      "prix_unitaire_ht": 872.9,
+      "montant_ligne_ht": 1532.07,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-04T15:15:07Z",
+    "updated_at": "2025-01-12T20:00:07Z",
+    "events_count": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1135578,
+    "depassement_sla": false,
+    "score_confiance": 0.69,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-04T17:15:07Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-05T14:15:07Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-06T20:15:07Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "fac_id": "FAC-2025-12291",
+  "fac_key": "FAC-2025-12291--185856457726",
+  "fac_type": "O2C",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": false,
+  "fac_sdate": "2025-01-04T15:15:07Z",
+  "montant_ttc": 21411.88,
+  "montant_ht": 21411.88,
+  "emetteur_nom": "Luna Santé",
+  "emetteur_siren": "643925691",
+  "recepteur_nom": "Hexa Industrie",
+  "recepteur_siren": null
+}

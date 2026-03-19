@@ -1,0 +1,116 @@
+{
+  "_id": "4d26e311cf0e419991886016977d4e94",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05270",
+    "fac_key": "FAC-2025-05270--813c2f8a60a4",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-25T12:31:37Z",
+    "Montant_TTC": 10168.99,
+    "Montant_HT": 8474.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "424490741"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "020224355"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-25T13:10:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 156
+      },
+      {
+        "date_retour": "2025-10-25T14:07:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 237
+      },
+      {
+        "date_retour": "2025-10-25T15:01:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 827
+      }
+    ],
+    "date_derniere_decision": "2025-10-25T15:01:37Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.91,
+      "prix_unitaire_ht": 2467.78,
+      "montant_ligne_ht": 3562.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.73,
+      "prix_unitaire_ht": 2146.02,
+      "montant_ligne_ht": 3152.85,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.92,
+      "prix_unitaire_ht": 446.81,
+      "montant_ligne_ht": 1759.26,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-25T12:31:50Z",
+    "date_maj_technique": "2025-10-31T07:46:42Z",
+    "trace_id": "44fa1919-7b86-474d-8d89-f17cc82bbd1a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 587120,
+    "depassement_sla": false,
+    "score_confiance": 0.969,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-863",
+    "contrat_ref": "CTR-334538",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

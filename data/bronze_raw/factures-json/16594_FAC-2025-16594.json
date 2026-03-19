@@ -1,0 +1,95 @@
+{
+  "_id": "e2ddc5ccc205434383ba9f1ceba9a7e9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-16594",
+    "fac_key": "FAC-2025-16594--8bb6bb19218b",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-03T07:21:57Z",
+    "Montant_TTC": 23486.04,
+    "Montant_HT": 19571.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "625050322"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T08:13:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 728
+      },
+      {
+        "date_retour": "2025-09-03T08:24:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 95
+      },
+      {
+        "date_retour": "2025-09-03T09:51:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 62
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T09:51:57Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 18.75,
+      "prix_unitaire_ht": 3759.78,
+      "montant_ligne_ht": 13556.17,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.75,
+      "prix_unitaire_ht": 1706.31,
+      "montant_ligne_ht": 3217.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.11,
+      "prix_unitaire_ht": 688.44,
+      "montant_ligne_ht": 2798.18,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-16594",
+    "invoiceDate": "2025-09-03T07:21:57Z",
+    "issuerName": "Luna Digital"
+  }
+}

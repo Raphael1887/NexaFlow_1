@@ -1,0 +1,174 @@
+{
+  "_id": "4ffe9e3a294a41aa81432469b8e33d68",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-00845",
+    "fac_key": "FAC-2025-00845--1a3f2e654cce",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-12T01:49:36Z",
+    "Montant_TTC": 23946.2,
+    "Montant_HT": 19955.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "775399543"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "186981421"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-12T02:26:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 257
+      }
+    ],
+    "date_derniere_decision": "2025-01-12T02:26:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-13T08:45:39Z",
+      "date_enregistrement": "2025-01-13T08:45:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T02:46:36Z",
+        "date_fin": "2025-01-12T13:20:11Z",
+        "duree_traitement_sec": 38015,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-12T13:20:11Z",
+        "date_fin": "2025-01-13T08:45:39Z",
+        "duree_traitement_sec": 69928,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-13T08:45:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-15T09:55:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-15269"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.78,
+      "prix_unitaire_ht": 473.49,
+      "montant_ligne_ht": 512.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.68,
+      "prix_unitaire_ht": 1863.48,
+      "montant_ligne_ht": 7808.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 18.37,
+      "prix_unitaire_ht": 686.12,
+      "montant_ligne_ht": 1884.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.82,
+      "prix_unitaire_ht": 2120.68,
+      "montant_ligne_ht": 9750.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-01-12T01:49:41Z",
+    "date_maj_technique": "2025-01-30T03:23:09Z",
+    "trace_id": "c6cebe14-69e0-4a66-baa3-ecb3ed759df0",
+    "correlation_id": "13883945-3256-457b-980a-8c44036a094f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-12T01:49:36Z",
+    "updated_at": "2025-01-22T09:57:36Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2472119,
+    "depassement_sla": true,
+    "score_confiance": 0.699,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-00845",
+    "invoiceDate": "2025-01-12T01:49:36Z",
+    "issuerName": "Hexa Retail"
+  }
+}

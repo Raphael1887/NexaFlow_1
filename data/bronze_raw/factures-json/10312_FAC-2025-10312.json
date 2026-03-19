@@ -1,0 +1,138 @@
+{
+  "_id": "eeae04a9b0ae4c83bd029e34cc15c133",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10312",
+    "fac_key": "FAC-2025-10312--815056f0774c",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-11T01:02:40Z",
+    "Montant_TTC": 5454.35,
+    "Montant_HT": 5454.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "218304554"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "883753839"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-11T01:27:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 500
+      }
+    ],
+    "date_derniere_decision": "2025-11-11T01:27:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-12T04:53:47Z",
+      "date_enregistrement": "2025-11-12T04:53:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-11T01:29:40Z",
+        "date_fin": "2025-11-11T02:50:31Z",
+        "duree_traitement_sec": 4851,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-11T02:50:31Z",
+        "date_fin": "2025-11-12T04:53:47Z",
+        "duree_traitement_sec": 93796,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-12T04:53:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-13T23:54:35Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-11T01:02:43Z",
+    "date_maj_technique": "2025-11-21T16:53:04Z",
+    "trace_id": "2095eed4-2fea-403d-8deb-84cb357cccac",
+    "correlation_id": "a3ac4211-968c-4aed-a8a1-92ffa618cfce"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-11T01:02:40Z",
+    "updated_at": "2025-11-18T02:24:40Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1868014,
+    "depassement_sla": true,
+    "score_confiance": 0.678,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-13T22:02:40Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-13T04:02:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-12T02:02:40Z"
+    }
+  ],
+  "source": "EDI"
+}

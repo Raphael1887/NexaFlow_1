@@ -1,0 +1,184 @@
+{
+  "_id": "6c3a1a1cf0f1482a8d243d2155d5694d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13104",
+    "fac_key": "FAC-2025-13104--c4551e1d9bce",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-11T23:44:21Z",
+    "Montant_TTC": 1359.26,
+    "Montant_HT": 1235.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "333398191"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-11T23:54:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 241
+      }
+    ],
+    "date_derniere_decision": "2025-01-11T23:54:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-15T23:26:55Z",
+      "date_enregistrement": "2025-01-15T23:26:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-12T00:02:21Z",
+        "date_fin": "2025-01-13T06:39:41Z",
+        "duree_traitement_sec": 110240,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-13T06:39:41Z",
+        "date_fin": "2025-01-14T22:37:49Z",
+        "duree_traitement_sec": 143888,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-14T22:37:49Z",
+        "date_fin": "2025-01-15T23:26:55Z",
+        "duree_traitement_sec": 89346,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-15T23:26:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-17T18:01:15Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.13,
+      "prix_unitaire_ht": 293.96,
+      "montant_ligne_ht": 814.12,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.96,
+      "prix_unitaire_ht": 35.91,
+      "montant_ligne_ht": 68.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.68,
+      "prix_unitaire_ht": 15.89,
+      "montant_ligne_ht": 77.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 14.75,
+      "prix_unitaire_ht": 124.86,
+      "montant_ligne_ht": 174.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 6.08,
+      "prix_unitaire_ht": 20.38,
+      "montant_ligne_ht": 100.45,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-11T23:44:23Z",
+    "date_maj_technique": "2025-01-23T10:54:43Z",
+    "trace_id": "02e4c29a-2e53-4051-b61a-251c25cf4ebd",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2423720,
+    "depassement_sla": false,
+    "score_confiance": 0.967,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-13T14:44:21Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-13T09:44:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "_id": "a520ecf7bd7a4d4bb9d95bcc8be473fd",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12034",
+    "fac_key": "FAC-2025-12034--78c848684336",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-05T17:05:46Z",
+    "Montant_TTC": 9343.74,
+    "Montant_HT": 9343.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "437527770"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-05T17:08:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 896
+      },
+      {
+        "date_retour": "2025-06-05T19:06:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 620
+      }
+    ],
+    "date_derniere_decision": "2025-06-05T19:06:46Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 3.51,
+      "prix_unitaire_ht": 4660.22,
+      "montant_ligne_ht": 9343.74,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-06-05T17:05:46Z",
+    "updated_at": "2025-06-14T18:11:46Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 996207,
+    "depassement_sla": true,
+    "score_confiance": 0.876,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-08T16:05:46Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-08T08:05:46Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-05T23:05:46Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-988",
+    "contrat_ref": "CTR-322650",
+    "commande_ref": "CMD-976690"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "_id": "7b399a7d53a24b17ad4a79408dac1206",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11108",
+    "fac_key": "FAC-2025-11108--56906e66a782",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T01:19:34Z",
+    "Montant_TTC": 18218.51,
+    "Montant_HT": 17268.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "063505786"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "073827669"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T01:22:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 525
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T01:22:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-20T03:00:48Z",
+      "date_enregistrement": "2025-02-20T03:00:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T01:39:34Z",
+        "date_fin": "2025-02-16T20:31:50Z",
+        "duree_traitement_sec": 154336,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-16T20:31:50Z",
+        "date_fin": "2025-02-18T05:16:07Z",
+        "duree_traitement_sec": 117857,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-18T05:16:07Z",
+        "date_fin": "2025-02-20T03:00:48Z",
+        "duree_traitement_sec": 164681,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-20T03:00:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-21T00:49:06Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-15T01:20:04Z",
+    "date_maj_technique": "2025-02-25T16:36:29Z",
+    "trace_id": "57148ace-b581-497a-9479-4d65fc4cf53d",
+    "correlation_id": "ab203468-a287-4ea6-9fc6-ba3f82fc52a5"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-02-15T01:19:34Z",
+    "updated_at": "2025-02-25T01:56:34Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1412193,
+    "depassement_sla": false,
+    "score_confiance": 0.976,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-15T09:19:34Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-15T06:19:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-181",
+    "contrat_ref": "CTR-541749",
+    "commande_ref": "CMD-219168"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "c415365af67f41bbad386cec7c3064db",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12540",
+    "fac_key": "FAC-2025-12540--ae3d8de40329",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-02T18:33:56Z",
+    "Montant_TTC": 21852.41,
+    "Montant_HT": 18210.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "349899158"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "640695032"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-02T18:37:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 221
+      }
+    ],
+    "date_derniere_decision": "2025-08-02T18:37:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-06T07:34:39Z",
+      "date_enregistrement": "2025-08-06T07:34:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-02T19:05:56Z",
+        "date_fin": "2025-08-04T12:20:52Z",
+        "duree_traitement_sec": 148496,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-04T12:20:52Z",
+        "date_fin": "2025-08-06T07:34:39Z",
+        "duree_traitement_sec": 155627,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-06T07:34:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-07T07:54:54Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.54,
+      "prix_unitaire_ht": 3901.86,
+      "montant_ligne_ht": 18210.34,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-02T18:33:57Z",
+    "date_maj_technique": "2025-08-20T23:04:24Z",
+    "trace_id": "c28432e9-1f1d-40a4-987d-9ab353a1ebbc",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-02T18:33:56Z",
+    "updated_at": "2025-08-08T23:26:56Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2013928,
+    "depassement_sla": true,
+    "score_confiance": 0.895,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-477",
+    "contrat_ref": "CTR-360628",
+    "commande_ref": "CMD-898996"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

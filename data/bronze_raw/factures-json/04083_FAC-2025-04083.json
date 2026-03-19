@@ -1,0 +1,124 @@
+{
+  "_id": "a05dbdc77ace42c2b72bc8db1e4a025e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04083",
+    "fac_key": "FAC-2025-04083--54b64acb33e3",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-28T04:45:44Z",
+    "Montant_TTC": 18691.7,
+    "Montant_HT": 17717.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "391355538"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "400473320"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-28T05:31:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      },
+      {
+        "date_retour": "2025-01-28T07:52:44Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 749
+      }
+    ],
+    "date_derniere_decision": "2025-01-28T07:52:44Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 8.74,
+      "prix_unitaire_ht": 8836.64,
+      "montant_ligne_ht": 9530.66,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.78,
+      "prix_unitaire_ht": 6756.2,
+      "montant_ligne_ht": 8186.59,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-01-28T04:46:02Z",
+    "date_maj_technique": "2025-02-14T03:29:14Z",
+    "trace_id": "4af49805-4686-4189-a98a-3d1ac4e69ef8",
+    "correlation_id": "4360ab2f-d4d4-4362-9d02-342c7a5ce0f6"
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-28T04:45:44Z",
+    "updated_at": "2025-02-02T08:15:44Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2261208,
+    "depassement_sla": true,
+    "score_confiance": 0.957,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-28T15:45:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-29T08:45:44Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-30T06:45:44Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-993",
+    "contrat_ref": "CTR-458368",
+    "commande_ref": "CMD-120495"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

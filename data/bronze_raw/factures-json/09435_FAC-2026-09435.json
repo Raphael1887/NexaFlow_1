@@ -1,0 +1,134 @@
+{
+  "_id": "57ada6a7b1eb4e04b072a0c205b1b6d4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-09435",
+    "fac_key": "FAC-2026-09435--f472e8cbcc9e",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-26T10:22:01Z",
+    "Montant_TTC": 17563.27,
+    "Montant_HT": 14636.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "283592153"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "899845428"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-26T11:12:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 513
+      },
+      {
+        "date_retour": "2026-01-26T11:37:01Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 15
+      },
+      {
+        "date_retour": "2026-01-26T13:04:01Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 687
+      }
+    ],
+    "date_derniere_decision": "2026-01-26T13:04:01Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.91,
+      "prix_unitaire_ht": 3585.74,
+      "montant_ligne_ht": 6970.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.05,
+      "prix_unitaire_ht": 1790.67,
+      "montant_ligne_ht": 4877.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.15,
+      "prix_unitaire_ht": 819.91,
+      "montant_ligne_ht": 1842.41,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 13.56,
+      "prix_unitaire_ht": 310.3,
+      "montant_ligne_ht": 946.09,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2026-01-26T10:22:01Z",
+    "updated_at": "2026-02-02T16:09:01Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1095608,
+    "depassement_sla": true,
+    "score_confiance": 0.855,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-29T10:22:01Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-29T02:22:01Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-911",
+    "contrat_ref": "CTR-254890",
+    "commande_ref": "CMD-416969"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

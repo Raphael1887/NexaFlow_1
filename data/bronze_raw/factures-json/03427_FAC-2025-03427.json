@@ -1,0 +1,125 @@
+{
+  "_id": "1c5db43109eb44ac972d1a2e00e83bf9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03427",
+    "fac_key": "FAC-2025-03427--7ad25c1b3e85",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-16T07:24:04Z",
+    "Montant_TTC": 15677.58,
+    "Montant_HT": 14860.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "552846507"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "823212819"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-16T07:51:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 627
+      }
+    ],
+    "date_derniere_decision": "2025-10-16T07:51:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-18T16:22:05Z",
+      "date_enregistrement": "2025-10-18T16:22:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-16T07:52:04Z",
+        "date_fin": "2025-10-16T11:50:32Z",
+        "duree_traitement_sec": 14308,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-16T11:50:32Z",
+        "date_fin": "2025-10-17T13:54:56Z",
+        "duree_traitement_sec": 93864,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-17T13:54:56Z",
+        "date_fin": "2025-10-18T16:22:05Z",
+        "duree_traitement_sec": 95229,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-18T16:22:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-19T10:09:34Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-16T07:24:10Z",
+    "date_maj_technique": "2025-11-02T00:32:16Z",
+    "trace_id": "b034fbfa-bd0c-4dea-9acc-86e98b51abcb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-17T20:24:04Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-19T00:24:04Z"
+    }
+  ]
+}

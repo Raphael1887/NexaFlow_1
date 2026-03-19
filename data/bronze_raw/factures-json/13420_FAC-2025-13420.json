@@ -1,0 +1,145 @@
+{
+  "_id": "6bdd16f7c2144aa389e0aab1b3d6018a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-13420",
+    "fac_key": "FAC-2025-13420--3ea7554ea6e8",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-03T19:20:21Z",
+    "Montant_TTC": 7754.91,
+    "Montant_HT": 7049.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "872131667"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "764510937"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-03T19:47:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 586
+      }
+    ],
+    "date_derniere_decision": "2025-09-03T19:47:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-06T00:58:31Z",
+      "date_enregistrement": "2025-09-06T00:58:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-03T20:13:21Z",
+        "date_fin": "2025-09-04T02:26:19Z",
+        "duree_traitement_sec": 22378,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-04T02:26:19Z",
+        "date_fin": "2025-09-05T12:50:40Z",
+        "duree_traitement_sec": 123861,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-05T12:50:40Z",
+        "date_fin": "2025-09-06T00:58:31Z",
+        "duree_traitement_sec": 43671,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-06T00:58:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-07T05:28:35Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.73,
+      "prix_unitaire_ht": 137.26,
+      "montant_ligne_ht": 355.27,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.92,
+      "prix_unitaire_ht": 2408.77,
+      "montant_ligne_ht": 6694.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-03T19:20:21Z",
+    "date_maj_technique": "2025-09-19T18:57:17Z",
+    "trace_id": "91d2339e-c369-4c6a-aec0-0a34a8e052a2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 861594,
+    "depassement_sla": false,
+    "score_confiance": 0.607,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-05T17:20:21Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

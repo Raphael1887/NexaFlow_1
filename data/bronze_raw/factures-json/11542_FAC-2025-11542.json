@@ -1,0 +1,158 @@
+{
+  "_id": "5d3b08caa512465697cc3e31923b2e50",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11542",
+    "fac_key": "FAC-2025-11542--a54c83bb5fc9",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-20T10:05:32Z",
+    "Montant_TTC": 9814.8,
+    "Montant_HT": 9814.8
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "044049694"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-20T10:52:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 468
+      }
+    ],
+    "date_derniere_decision": "2025-11-20T10:52:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-25T10:42:04Z",
+      "date_enregistrement": "2025-11-25T10:42:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-20T11:18:32Z",
+        "date_fin": "2025-11-22T07:15:35Z",
+        "duree_traitement_sec": 158223,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-22T07:15:35Z",
+        "date_fin": "2025-11-24T06:02:57Z",
+        "duree_traitement_sec": 168442,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-24T06:02:57Z",
+        "date_fin": "2025-11-25T10:42:04Z",
+        "duree_traitement_sec": 103147,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-25T10:42:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-27T21:48:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.21,
+      "prix_unitaire_ht": 1108.05,
+      "montant_ligne_ht": 5243.33,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.64,
+      "prix_unitaire_ht": 2011.0,
+      "montant_ligne_ht": 4571.47,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-20T10:05:32Z",
+    "date_maj_technique": "2025-12-04T18:01:43Z",
+    "trace_id": "41744799-fa2a-41f7-9f61-3227a5cbd856",
+    "correlation_id": "f50be4b6-a32c-408d-a0b8-9f86bc66e313"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-11-20T10:05:32Z",
+    "updated_at": "2025-11-30T10:06:32Z",
+    "events_count": 13
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-859",
+    "contrat_ref": "CTR-129742",
+    "commande_ref": "CMD-117556"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

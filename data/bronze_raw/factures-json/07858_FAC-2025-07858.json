@@ -1,0 +1,152 @@
+{
+  "_id": "90e5b8b7d5404c2c8a99c88d49d1a780",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07858",
+    "fac_key": "FAC-2025-07858--8465529842c2",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-13T14:23:15Z",
+    "Montant_TTC": 23116.14,
+    "Montant_HT": 19263.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "831492861"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "291768010"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-13T14:46:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 850
+      }
+    ],
+    "date_derniere_decision": "2025-04-13T14:46:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-16T08:13:28Z",
+      "date_enregistrement": "2025-04-16T08:13:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-13T14:52:15Z",
+        "date_fin": "2025-04-15T06:32:30Z",
+        "duree_traitement_sec": 142815,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T06:32:30Z",
+        "date_fin": "2025-04-16T08:13:28Z",
+        "duree_traitement_sec": 92458,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-16T08:13:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-16T17:00:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.22,
+      "prix_unitaire_ht": 279.92,
+      "montant_ligne_ht": 1105.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.14,
+      "prix_unitaire_ht": 2764.05,
+      "montant_ligne_ht": 11381.2,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.88,
+      "prix_unitaire_ht": 148.21,
+      "montant_ligne_ht": 426.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.85,
+      "prix_unitaire_ht": 811.84,
+      "montant_ligne_ht": 3743.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 4.36,
+      "prix_unitaire_ht": 1010.64,
+      "montant_ligne_ht": 2606.84,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-04-13T14:23:25Z",
+    "date_maj_technique": "2025-04-13T20:02:10Z",
+    "trace_id": "794bf816-de1a-485c-acb9-a8874f0c99d6",
+    "correlation_id": "d826b69d-69ad-4532-b04d-de220680cd99"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2111857,
+    "depassement_sla": false,
+    "score_confiance": 0.725,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

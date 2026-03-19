@@ -1,0 +1,125 @@
+{
+  "_id": "c0637caeb0c24c6aa0e47f9845aa5a5a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-11014",
+    "fac_key": "FAC-2026-11014--081b94e7f14c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-05T12:32:56Z",
+    "Montant_TTC": 3114.71,
+    "Montant_HT": 2595.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "017892788"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "589990377"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-05T12:36:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 100
+      },
+      {
+        "date_retour": "2026-02-05T12:40:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 674
+      }
+    ],
+    "date_derniere_decision": "2026-02-05T12:40:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-08T16:28:32Z",
+      "date_enregistrement": "2026-02-08T16:28:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-05T12:59:56Z",
+        "date_fin": "2026-02-06T17:29:31Z",
+        "duree_traitement_sec": 102575,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-06T17:29:31Z",
+        "date_fin": "2026-02-07T01:13:52Z",
+        "duree_traitement_sec": 27861,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-07T01:13:52Z",
+        "date_fin": "2026-02-08T16:28:32Z",
+        "duree_traitement_sec": 141280,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-08T16:28:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-11T05:40:49Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-05T12:33:12Z",
+    "date_maj_technique": "2026-02-21T00:13:03Z",
+    "trace_id": "d77400aa-eb85-442b-93f8-3e444f983dd1",
+    "correlation_id": "76f35776-f2b4-4f9d-8a8b-64f173f8d452"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-05T12:32:56Z",
+    "updated_at": "2026-02-10T22:22:56Z",
+    "events_count": 15
+  }
+}

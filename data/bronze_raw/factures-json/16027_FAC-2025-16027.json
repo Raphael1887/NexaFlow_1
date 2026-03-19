@@ -1,0 +1,134 @@
+{
+  "_id": "b9b5390268f14a30b1a0eaf15e6e72ff",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16027",
+    "fac_key": "FAC-2025-16027--abba3b403d77",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-08T11:16:10Z",
+    "Montant_TTC": 3759.54,
+    "Montant_HT": 3132.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "588936145"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "986117694"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-08T12:02:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 859
+      }
+    ],
+    "date_derniere_decision": "2025-08-08T12:02:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-10T09:44:00Z",
+      "date_enregistrement": "2025-08-10T09:44:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-08T12:09:10Z",
+        "date_fin": "2025-08-09T22:56:05Z",
+        "duree_traitement_sec": 125215,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-09T22:56:05Z",
+        "date_fin": "2025-08-10T09:44:00Z",
+        "duree_traitement_sec": 38875,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-10T09:44:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-12T05:26:06Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-91228"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 6.12,
+      "prix_unitaire_ht": 166.82,
+      "montant_ligne_ht": 819.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.67,
+      "prix_unitaire_ht": 625.54,
+      "montant_ligne_ht": 2313.77,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-08T11:16:10Z",
+    "updated_at": "2025-08-16T13:05:10Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2457422,
+    "depassement_sla": true,
+    "score_confiance": 0.867,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

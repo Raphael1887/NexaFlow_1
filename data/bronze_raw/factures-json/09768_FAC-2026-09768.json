@@ -1,0 +1,141 @@
+{
+  "_id": "21eb3005ee9e42d783b19bfd6c5e2734",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-09768",
+    "fac_key": "FAC-2026-09768--51f2c9a21fdd",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-22T10:03:09Z",
+    "Montant_TTC": 12403.84,
+    "Montant_HT": 11276.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "312314588"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "036975280"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-22T10:29:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 519
+      }
+    ],
+    "date_derniere_decision": "2026-01-22T10:29:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-25T02:45:17Z",
+      "date_enregistrement": "2026-01-25T02:45:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-22T10:31:09Z",
+        "date_fin": "2026-01-23T05:38:20Z",
+        "duree_traitement_sec": 68831,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-23T05:38:20Z",
+        "date_fin": "2026-01-24T15:38:22Z",
+        "duree_traitement_sec": 122402,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-24T15:38:22Z",
+        "date_fin": "2026-01-25T02:45:17Z",
+        "duree_traitement_sec": 40015,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-25T02:45:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-26T02:16:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 1.63,
+      "prix_unitaire_ht": 5070.81,
+      "montant_ligne_ht": 7488.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.17,
+      "prix_unitaire_ht": 608.7,
+      "montant_ligne_ht": 2561.34,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.16,
+      "prix_unitaire_ht": 179.43,
+      "montant_ligne_ht": 317.98,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.18,
+      "prix_unitaire_ht": 447.68,
+      "montant_ligne_ht": 908.37,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1382851,
+    "depassement_sla": true,
+    "score_confiance": 0.713,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

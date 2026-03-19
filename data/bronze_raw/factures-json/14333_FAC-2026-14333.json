@@ -1,0 +1,128 @@
+{
+  "_id": "206cb98579df4086b028f418ad9cec3e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-14333",
+    "fac_key": "FAC-2026-14333--347fcf8a5ad7",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-04T22:35:48Z",
+    "Montant_TTC": 24633.7,
+    "Montant_HT": 20528.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "276769085"
+    },
+    "recepteur": {
+      "nom": "Beta Énergie",
+      "siren": "120983879"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-04T23:23:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 674
+      }
+    ],
+    "date_derniere_decision": "2026-01-04T23:23:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-06T12:52:55Z",
+      "date_enregistrement": "2026-01-06T12:52:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-04T23:50:48Z",
+        "date_fin": "2026-01-05T06:46:25Z",
+        "duree_traitement_sec": 24937,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-05T06:46:25Z",
+        "date_fin": "2026-01-05T18:50:33Z",
+        "duree_traitement_sec": 43448,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-05T18:50:33Z",
+        "date_fin": "2026-01-06T12:52:55Z",
+        "duree_traitement_sec": 64942,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-06T12:52:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-07T20:27:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.05,
+      "prix_unitaire_ht": 3505.16,
+      "montant_ligne_ht": 11040.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.5,
+      "prix_unitaire_ht": 1823.84,
+      "montant_ligne_ht": 4759.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.33,
+      "prix_unitaire_ht": 1651.68,
+      "montant_ligne_ht": 4728.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "source": "GED",
+  "fac_id": "FAC-2026-14333"
+}

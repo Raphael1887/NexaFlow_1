@@ -1,0 +1,171 @@
+{
+  "_id": "e74f0cede51b4128aef27dad5a0e5656",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-12967",
+    "fac_key": "FAC-2026-12967--a8566baba36d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-05T15:15:15Z",
+    "Montant_TTC": 1023.39,
+    "Montant_HT": 930.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "733634681"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "627633465"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-05T15:43:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 855
+      }
+    ],
+    "date_derniere_decision": "2026-02-05T15:43:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-07T08:33:17Z",
+      "date_enregistrement": "2026-02-07T08:33:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-05T15:44:15Z",
+        "date_fin": "2026-02-05T18:14:48Z",
+        "duree_traitement_sec": 9033,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-05T18:14:48Z",
+        "date_fin": "2026-02-07T08:33:17Z",
+        "duree_traitement_sec": 137909,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-07T08:33:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-08T21:29:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.8,
+      "prix_unitaire_ht": 79.51,
+      "montant_ligne_ht": 222.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 62.33,
+      "montant_ligne_ht": 260.51,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 12.35,
+      "prix_unitaire_ht": 24.95,
+      "montant_ligne_ht": 119.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 11.18,
+      "prix_unitaire_ht": 73.61,
+      "montant_ligne_ht": 149.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 1.33,
+      "prix_unitaire_ht": 71.71,
+      "montant_ligne_ht": 177.94,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-05T15:15:15Z",
+    "updated_at": "2026-02-13T19:54:15Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-07T17:15:15Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-682",
+    "contrat_ref": "CTR-213315",
+    "commande_ref": "CMD-198351"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

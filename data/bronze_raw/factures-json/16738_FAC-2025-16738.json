@@ -1,0 +1,180 @@
+{
+  "_id": "ab44b57ad3b6469b90df1a230f725e44",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16738",
+    "fac_key": "FAC-2025-16738--c085c3ca62f9",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-24T20:45:10Z",
+    "Montant_TTC": 4368.23,
+    "Montant_HT": 3640.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "800280065"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "914680180"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-24T21:17:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 612
+      }
+    ],
+    "date_derniere_decision": "2025-05-24T21:17:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-27T07:38:01Z",
+      "date_enregistrement": "2025-05-27T07:38:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-24T21:24:10Z",
+        "date_fin": "2025-05-26T10:54:56Z",
+        "duree_traitement_sec": 135046,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-26T10:54:56Z",
+        "date_fin": "2025-05-26T21:15:53Z",
+        "duree_traitement_sec": 37257,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-26T21:15:53Z",
+        "date_fin": "2025-05-27T07:38:01Z",
+        "duree_traitement_sec": 37328,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-27T07:38:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-28T13:04:41Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.11,
+      "prix_unitaire_ht": 187.25,
+      "montant_ligne_ht": 717.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.4,
+      "prix_unitaire_ht": 1291.37,
+      "montant_ligne_ht": 1309.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 9.21,
+      "prix_unitaire_ht": 275.25,
+      "montant_ligne_ht": 1086.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.04,
+      "prix_unitaire_ht": 14.96,
+      "montant_ligne_ht": 54.8,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 8.41,
+      "prix_unitaire_ht": 137.26,
+      "montant_ligne_ht": 472.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-24T20:45:18Z",
+    "date_maj_technique": "2025-06-03T15:56:13Z",
+    "trace_id": "75c3e892-fcbc-4ae1-84a2-efdc56d80666",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 863751,
+    "depassement_sla": true,
+    "score_confiance": 0.984,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-27T08:45:10Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-27T10:45:10Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-27T07:45:10Z"
+    }
+  ]
+}

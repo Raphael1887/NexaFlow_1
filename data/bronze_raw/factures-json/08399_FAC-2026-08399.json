@@ -1,0 +1,163 @@
+{
+  "_id": "754e8a260dd14d47b12ac5b728be3dd8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-08399",
+    "fac_key": "FAC-2026-08399--00d2b9d08d58",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-12T07:57:12Z",
+    "Montant_TTC": 2057.17,
+    "Montant_HT": 1870.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "831227080"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "002632405"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-12T08:12:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 616
+      }
+    ],
+    "date_derniere_decision": "2026-02-12T08:12:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-14T21:38:01Z",
+      "date_enregistrement": "2026-02-14T21:38:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-12T08:36:12Z",
+        "date_fin": "2026-02-13T19:15:23Z",
+        "duree_traitement_sec": 124751,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-13T19:15:23Z",
+        "date_fin": "2026-02-14T21:38:01Z",
+        "duree_traitement_sec": 94958,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-14T21:38:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-15T23:55:33Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.54,
+      "prix_unitaire_ht": 697.89,
+      "montant_ligne_ht": 1870.15,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-12T07:57:34Z",
+    "date_maj_technique": "2026-02-28T08:05:19Z",
+    "trace_id": "03cf1d05-fd77-458e-92dd-a3aefc87441f",
+    "correlation_id": "11d19b49-40f6-4919-a4b7-13c2c652d093"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-12T07:57:12Z",
+    "updated_at": "2026-02-19T10:08:12Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5828.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 868982,
+      "checksum": "263cd21b0fcd4cf9b39064bc2568ce23"
+    },
+    {
+      "nom_fichier": "piece_2_9997.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 487358,
+      "checksum": "8288d34da2e443f9b3d0dd071be17561"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 243974,
+    "depassement_sla": false,
+    "score_confiance": 0.62,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-226",
+    "contrat_ref": "CTR-603984",
+    "commande_ref": "CMD-289144"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

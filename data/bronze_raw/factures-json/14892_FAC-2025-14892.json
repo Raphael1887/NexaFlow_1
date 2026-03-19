@@ -1,0 +1,169 @@
+{
+  "_id": "2158529978d548d182ce292f1d27ec25",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14892",
+    "fac_key": "FAC-2025-14892--89c754531d4e",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-04T19:54:50Z",
+    "Montant_TTC": 5328.16,
+    "Montant_HT": 4440.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "616709140"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": "769365724"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-04T19:59:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 713
+      }
+    ],
+    "date_derniere_decision": "2025-06-04T19:59:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-07T10:13:23Z",
+      "date_enregistrement": "2025-06-07T10:13:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-04T20:01:50Z",
+        "date_fin": "2025-06-06T06:55:19Z",
+        "duree_traitement_sec": 125609,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T06:55:19Z",
+        "date_fin": "2025-06-07T10:13:23Z",
+        "duree_traitement_sec": 98284,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-07T10:13:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-09T23:10:17Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.72,
+      "prix_unitaire_ht": 1636.97,
+      "montant_ligne_ht": 2643.28,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.74,
+      "prix_unitaire_ht": 135.61,
+      "montant_ligne_ht": 504.8,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.82,
+      "prix_unitaire_ht": 182.01,
+      "montant_ligne_ht": 842.16,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 16.09,
+      "prix_unitaire_ht": 67.95,
+      "montant_ligne_ht": 86.69,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 10.95,
+      "prix_unitaire_ht": 178.86,
+      "montant_ligne_ht": 363.2,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7420.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1117106,
+      "checksum": "92a30f6999da483e8060529ee5bbf25b"
+    },
+    {
+      "nom_fichier": "piece_2_2848.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3530227,
+      "checksum": "80cbd6dbf03c43408690da0dfa80fbb2"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2014108,
+    "depassement_sla": false,
+    "score_confiance": 0.957,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-05T03:54:50Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-06T21:54:50Z"
+    }
+  ]
+}

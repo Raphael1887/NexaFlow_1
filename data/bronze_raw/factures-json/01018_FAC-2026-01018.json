@@ -1,0 +1,151 @@
+{
+  "_id": "4e7c745aa04440d0b4f4985bc1c03445",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-01018",
+    "fac_key": "FAC-2026-01018--5e66ef500dac",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T05:03:00Z",
+    "Montant_TTC": 9923.14,
+    "Montant_HT": 8269.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "686314687"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "115166955"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T05:09:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 558
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T05:09:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-04T18:32:31Z",
+      "date_enregistrement": "2026-03-04T18:32:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T05:14:00Z",
+        "date_fin": "2026-03-01T02:12:19Z",
+        "duree_traitement_sec": 75499,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-01T02:12:19Z",
+        "date_fin": "2026-03-03T02:03:45Z",
+        "duree_traitement_sec": 172286,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-03T02:03:45Z",
+        "date_fin": "2026-03-04T18:32:31Z",
+        "duree_traitement_sec": 145726,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-04T18:32:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-06T11:38:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-28T05:03:05Z",
+    "date_maj_technique": "2026-03-05T11:36:39Z",
+    "trace_id": "8aa58419-9d78-41b2-948d-894830152793",
+    "correlation_id": "e9422492-bfe8-4319-8512-b941805477af"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T05:03:00Z",
+    "updated_at": "2026-03-01T12:51:00Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 989812,
+    "depassement_sla": true,
+    "score_confiance": 0.941,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-124",
+    "contrat_ref": "CTR-327569",
+    "commande_ref": "CMD-602851"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

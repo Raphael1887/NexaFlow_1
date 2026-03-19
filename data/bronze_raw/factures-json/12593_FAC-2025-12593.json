@@ -1,0 +1,174 @@
+{
+  "_id": "323d65f42a1c42b8a3db563e6001cb52",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12593",
+    "fac_key": "FAC-2025-12593--8be78efb4b8f",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-29T00:46:02Z",
+    "Montant_TTC": 20179.66,
+    "Montant_HT": 20179.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "441803042"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "657126502"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-29T01:23:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 465
+      },
+      {
+        "date_retour": "2025-04-29T01:29:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 191
+      }
+    ],
+    "date_derniere_decision": "2025-04-29T01:29:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-01T23:10:32Z",
+      "date_enregistrement": "2025-05-01T23:10:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-29T01:59:02Z",
+        "date_fin": "2025-04-30T07:24:29Z",
+        "duree_traitement_sec": 105927,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-30T07:24:29Z",
+        "date_fin": "2025-05-01T23:10:32Z",
+        "duree_traitement_sec": 143163,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-01T23:10:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-03T19:32:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.08,
+      "prix_unitaire_ht": 3599.59,
+      "montant_ligne_ht": 13092.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 2.64,
+      "prix_unitaire_ht": 9.47,
+      "montant_ligne_ht": 46.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 3.63,
+      "prix_unitaire_ht": 1032.49,
+      "montant_ligne_ht": 2139.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 11.04,
+      "prix_unitaire_ht": 292.95,
+      "montant_ligne_ht": 1464.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 6.72,
+      "prix_unitaire_ht": 1359.56,
+      "montant_ligne_ht": 3437.06,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 12124,
+    "depassement_sla": false,
+    "score_confiance": 0.762,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-262",
+    "contrat_ref": "CTR-470255",
+    "commande_ref": "CMD-310238"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

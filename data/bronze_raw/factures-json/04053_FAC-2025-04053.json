@@ -1,0 +1,166 @@
+{
+  "_id": "2dcd07a795c64e3883f7336b60530d46",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04053",
+    "fac_key": "FAC-2025-04053--4384d5ea7512",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-02T13:38:20Z",
+    "Montant_TTC": 20244.63,
+    "Montant_HT": 19189.22
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "398882232"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": "454031223"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T13:50:20Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 65
+      },
+      {
+        "date_retour": "2025-05-02T16:26:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 745
+      }
+    ],
+    "date_derniere_decision": "2025-05-02T16:26:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-04T02:09:44Z",
+      "date_enregistrement": "2025-05-04T02:09:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-02T16:45:20Z",
+        "date_fin": "2025-05-03T17:03:14Z",
+        "duree_traitement_sec": 87474,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-03T17:03:14Z",
+        "date_fin": "2025-05-04T02:09:44Z",
+        "duree_traitement_sec": 32790,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-04T02:09:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-05T15:50:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.07,
+      "prix_unitaire_ht": 1898.64,
+      "montant_ligne_ht": 9066.61,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 17.64,
+      "prix_unitaire_ht": 1179.05,
+      "montant_ligne_ht": 2231.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 8.75,
+      "prix_unitaire_ht": 2071.79,
+      "montant_ligne_ht": 3813.7,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 7.19,
+      "prix_unitaire_ht": 1361.45,
+      "montant_ligne_ht": 1383.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 6.81,
+      "prix_unitaire_ht": 821.65,
+      "montant_ligne_ht": 2694.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-02T13:38:45Z",
+    "date_maj_technique": "2025-05-12T17:59:37Z",
+    "trace_id": "39d693dc-c7d7-45a5-bda7-cb74904122d5",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

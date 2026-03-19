@@ -1,0 +1,181 @@
+{
+  "_id": "b4380b12154c4fbb86072d5264622ed6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08110",
+    "fac_key": "FAC-2025-08110--a01fb3040baa",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-09T12:57:53Z",
+    "Montant_TTC": 18594.29,
+    "Montant_HT": 16903.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "690730462"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "965505775"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-09T13:50:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 420
+      }
+    ],
+    "date_derniere_decision": "2025-09-09T13:50:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-10T14:02:34Z",
+      "date_enregistrement": "2025-09-10T14:02:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-09T13:51:53Z",
+        "date_fin": "2025-09-10T01:41:48Z",
+        "duree_traitement_sec": 42595,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-10T01:41:48Z",
+        "date_fin": "2025-09-10T14:02:34Z",
+        "duree_traitement_sec": 44446,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-10T14:02:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-13T08:36:49Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-33173"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.82,
+      "prix_unitaire_ht": 804.99,
+      "montant_ligne_ht": 2875.19,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 9.71,
+      "prix_unitaire_ht": 745.19,
+      "montant_ligne_ht": 3088.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 16.27,
+      "prix_unitaire_ht": 4524.76,
+      "montant_ligne_ht": 10939.81,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-09T12:57:56Z",
+    "date_maj_technique": "2025-09-09T14:09:56Z",
+    "trace_id": "c0405be0-8a42-422b-997c-648366976d0e",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-09-09T12:57:53Z",
+    "updated_at": "2025-09-17T21:40:53Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3981.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 332043,
+      "checksum": "23c85c705b2d4c5b927bf3f01715aa6e"
+    },
+    {
+      "nom_fichier": "piece_2_2333.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1151902,
+      "checksum": "968ac9aeda06473b8d55ada589056db6"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1676921,
+    "depassement_sla": true,
+    "score_confiance": 0.877,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-09T14:57:53Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-10T18:57:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-10T10:57:53Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-224",
+    "contrat_ref": "CTR-902828",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

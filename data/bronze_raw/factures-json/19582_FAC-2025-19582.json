@@ -1,0 +1,133 @@
+{
+  "_id": "e7abf08abe2946aeb8537a0fcd7a5518",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19582",
+    "fac_key": "FAC-2025-19582--e6d9b9795725",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-29T00:56:08Z",
+    "Montant_TTC": 7492.76,
+    "Montant_HT": 6243.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "126872650"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-29T01:04:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 306
+      }
+    ],
+    "date_derniere_decision": "2025-11-29T01:04:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-01T23:25:21Z",
+      "date_enregistrement": "2025-12-01T23:25:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-29T01:13:08Z",
+        "date_fin": "2025-11-29T15:16:27Z",
+        "duree_traitement_sec": 50599,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-29T15:16:27Z",
+        "date_fin": "2025-12-01T07:20:43Z",
+        "duree_traitement_sec": 144256,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-01T07:20:43Z",
+        "date_fin": "2025-12-01T23:25:21Z",
+        "duree_traitement_sec": 57878,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-01T23:25:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-02T18:06:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 18.37,
+      "prix_unitaire_ht": 29.02,
+      "montant_ligne_ht": 61.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.81,
+      "prix_unitaire_ht": 1111.18,
+      "montant_ligne_ht": 3653.63,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 554.05,
+      "montant_ligne_ht": 2529.33,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2447312,
+    "depassement_sla": true,
+    "score_confiance": 0.981,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

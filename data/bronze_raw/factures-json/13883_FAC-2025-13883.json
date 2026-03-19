@@ -1,0 +1,162 @@
+{
+  "_id": "4d0f6dec2d5e4042b1190d1e0d8726c2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13883",
+    "fac_key": "FAC-2025-13883--d17b40c2ddf7",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-09T14:49:05Z",
+    "Montant_TTC": 23317.37,
+    "Montant_HT": 23317.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "206537214"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-09T15:05:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 897
+      }
+    ],
+    "date_derniere_decision": "2025-06-09T15:05:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-12T13:23:26Z",
+      "date_enregistrement": "2025-06-12T13:23:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-09T15:33:05Z",
+        "date_fin": "2025-06-10T18:43:27Z",
+        "duree_traitement_sec": 97822,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-10T18:43:27Z",
+        "date_fin": "2025-06-11T23:24:11Z",
+        "duree_traitement_sec": 103244,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-11T23:24:11Z",
+        "date_fin": "2025-06-12T13:23:26Z",
+        "duree_traitement_sec": 50355,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-12T13:23:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-13T10:53:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.24,
+      "prix_unitaire_ht": 689.73,
+      "montant_ligne_ht": 2659.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 3.6,
+      "prix_unitaire_ht": 2251.47,
+      "montant_ligne_ht": 2547.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 7.03,
+      "prix_unitaire_ht": 4974.22,
+      "montant_ligne_ht": 18109.82,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-06-09T14:49:17Z",
+    "date_maj_technique": "2025-06-15T14:37:13Z",
+    "trace_id": "6b919652-96ce-4835-b527-8d80a919aa2c",
+    "correlation_id": "9203c795-d224-4c10-944e-d35e1bceec52"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-09T14:49:05Z",
+    "updated_at": "2025-06-17T18:28:05Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3229.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1367028,
+      "checksum": "37db65bb5d5b484483733a07d239c58a"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

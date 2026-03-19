@@ -1,0 +1,180 @@
+{
+  "_id": "03245859f41c4aa5a15d958c5875c50d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05608",
+    "fac_key": "FAC-2025-05608--c24592363862",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-28T22:21:02Z",
+    "Montant_TTC": 1278.28,
+    "Montant_HT": 1278.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "649943310"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "259505575"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-28T22:52:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 113
+      }
+    ],
+    "date_derniere_decision": "2025-05-28T22:52:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-31T15:39:04Z",
+      "date_enregistrement": "2025-05-31T15:39:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-28T23:18:02Z",
+        "date_fin": "2025-05-29T06:56:52Z",
+        "duree_traitement_sec": 27530,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-29T06:56:52Z",
+        "date_fin": "2025-05-30T01:29:11Z",
+        "duree_traitement_sec": 66739,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-30T01:29:11Z",
+        "date_fin": "2025-05-31T15:39:04Z",
+        "duree_traitement_sec": 137393,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-31T15:39:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-31T21:47:36Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.34,
+      "prix_unitaire_ht": 170.16,
+      "montant_ligne_ht": 828.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 77.65,
+      "montant_ligne_ht": 258.54,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.85,
+      "prix_unitaire_ht": 15.17,
+      "montant_ligne_ht": 72.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 4.58,
+      "prix_unitaire_ht": 10.96,
+      "montant_ligne_ht": 16.99,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 19.79,
+      "prix_unitaire_ht": 34.25,
+      "montant_ligne_ht": 101.4,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-28T22:21:02Z",
+    "updated_at": "2025-06-05T05:54:02Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-31T03:21:02Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-30T20:21:02Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-29T13:21:02Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI"
+}

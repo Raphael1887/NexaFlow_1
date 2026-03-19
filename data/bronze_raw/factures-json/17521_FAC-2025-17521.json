@@ -1,0 +1,173 @@
+{
+  "_id": "8688d4b19f2242e3abe9c8559f634c23",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17521",
+    "fac_key": "FAC-2025-17521--bfc64a6338d1",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-30T01:06:44Z",
+    "Montant_TTC": 2727.81,
+    "Montant_HT": 2727.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "222578595"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-30T01:31:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 416
+      }
+    ],
+    "date_derniere_decision": "2025-06-30T01:31:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-01T15:11:39Z",
+      "date_enregistrement": "2025-07-01T15:11:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-30T01:41:44Z",
+        "date_fin": "2025-07-01T10:44:57Z",
+        "duree_traitement_sec": 118993,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-01T10:44:57Z",
+        "date_fin": "2025-07-01T15:11:39Z",
+        "duree_traitement_sec": 16002,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-01T15:11:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-03T05:03:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-87792"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.43,
+      "prix_unitaire_ht": 583.3,
+      "montant_ligne_ht": 1790.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.03,
+      "prix_unitaire_ht": 34.95,
+      "montant_ligne_ht": 72.27,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 18.77,
+      "prix_unitaire_ht": 3.92,
+      "montant_ligne_ht": 12.3,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 6.17,
+      "prix_unitaire_ht": 153.43,
+      "montant_ligne_ht": 481.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 14.28,
+      "prix_unitaire_ht": 60.59,
+      "montant_ligne_ht": 138.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 18.37,
+      "prix_unitaire_ht": 49.67,
+      "montant_ligne_ht": 232.69,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-30T01:07:05Z",
+    "date_maj_technique": "2025-07-12T12:50:50Z",
+    "trace_id": "cf68ac6f-dcda-46f7-aa4d-8f28fe799052",
+    "correlation_id": "43a2f649-97b7-4fde-b9fa-0b2b27f770c2"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-30T01:06:44Z",
+    "updated_at": "2025-07-05T02:04:44Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 2173366,
+    "depassement_sla": true,
+    "score_confiance": 0.517,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "GES",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "source": "API",
+  "fac_id": "FAC-2025-17521"
+}

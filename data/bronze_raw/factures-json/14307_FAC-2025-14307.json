@@ -1,0 +1,136 @@
+{
+  "_id": "f55988d178994b539a44e80a0ec2ccb1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14307",
+    "fac_key": "FAC-2025-14307--aa0a82c7c8f7",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-14T02:18:38Z",
+    "Montant_TTC": 2753.71,
+    "Montant_HT": 2503.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "576815698"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": "155819360"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T02:53:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 618
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T02:53:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-17T03:57:08Z",
+      "date_enregistrement": "2025-05-17T03:57:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T03:20:38Z",
+        "date_fin": "2025-05-16T01:16:10Z",
+        "duree_traitement_sec": 165332,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T01:16:10Z",
+        "date_fin": "2025-05-17T03:57:08Z",
+        "duree_traitement_sec": 96058,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-17T03:57:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-17T15:26:25Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.82,
+      "prix_unitaire_ht": 537.48,
+      "montant_ligne_ht": 721.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.98,
+      "prix_unitaire_ht": 58.89,
+      "montant_ligne_ht": 223.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 19.54,
+      "prix_unitaire_ht": 345.76,
+      "montant_ligne_ht": 1559.07,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-14T02:18:56Z",
+    "date_maj_technique": "2025-05-14T19:29:36Z",
+    "trace_id": "b1221512-30c7-4082-9830-0648790516d4",
+    "correlation_id": "560b30b7-82c1-4b6c-9b22-b6bab5630b0f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2501376,
+    "depassement_sla": false,
+    "score_confiance": 0.984,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

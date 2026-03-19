@@ -1,0 +1,164 @@
+{
+  "_id": "3fd7df8cf1774447a335bad2dd28824d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07512",
+    "fac_key": "FAC-2025-07512--2704ab877998",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-28T03:46:23Z",
+    "Montant_TTC": 577.55,
+    "Montant_HT": 577.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "312878488"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "767144306"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-28T04:27:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 47
+      }
+    ],
+    "date_derniere_decision": "2025-11-28T04:27:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-30T08:32:49Z",
+      "date_enregistrement": "2025-11-30T08:32:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-28T04:37:23Z",
+        "date_fin": "2025-11-29T10:42:54Z",
+        "duree_traitement_sec": 108331,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-29T10:42:54Z",
+        "date_fin": "2025-11-30T08:32:49Z",
+        "duree_traitement_sec": 78595,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-30T08:32:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-12-02T05:52:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-54289"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 13.3,
+      "prix_unitaire_ht": 37.18,
+      "montant_ligne_ht": 163.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.69,
+      "prix_unitaire_ht": 2.67,
+      "montant_ligne_ht": 8.94,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.5,
+      "prix_unitaire_ht": 50.89,
+      "montant_ligne_ht": 165.61,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.23,
+      "prix_unitaire_ht": 52.81,
+      "montant_ligne_ht": 150.7,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 12.79,
+      "prix_unitaire_ht": 55.15,
+      "montant_ligne_ht": 88.33,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-28T03:46:53Z",
+    "date_maj_technique": "2025-12-12T12:42:03Z",
+    "trace_id": "ad7023b4-452b-4604-a4fb-09dde979e6d5",
+    "correlation_id": "9988e3d4-e141-4a16-ab42-5c1229cfe717"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2270903,
+    "depassement_sla": false,
+    "score_confiance": 0.929,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-177",
+    "contrat_ref": "CTR-474641",
+    "commande_ref": "CMD-232296"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

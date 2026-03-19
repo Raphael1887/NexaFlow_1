@@ -1,0 +1,118 @@
+{
+  "_id": "1b93911c0ce7486cae7784215b1d7941",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-08131",
+    "fac_key": "FAC-2026-08131--0131b6f841b1",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-27T13:30:54Z",
+    "Montant_TTC": 22654.02,
+    "Montant_HT": 20594.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "333869603"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "364869450"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-27T13:47:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 695
+      },
+      {
+        "date_retour": "2026-02-27T14:23:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 165
+      },
+      {
+        "date_retour": "2026-02-27T16:41:54Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 21
+      }
+    ],
+    "date_derniere_decision": "2026-02-27T16:41:54Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.01,
+      "prix_unitaire_ht": 7930.17,
+      "montant_ligne_ht": 20594.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-27T13:31:13Z",
+    "date_maj_technique": "2026-02-28T04:12:51Z",
+    "trace_id": "11b8beb7-6153-49d6-ad68-71136511e5c9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-27T13:30:54Z",
+    "updated_at": "2026-03-09T21:48:54Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-01T07:30:54Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-02T07:30:54Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-02T10:30:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

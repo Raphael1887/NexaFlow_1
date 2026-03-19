@@ -1,0 +1,178 @@
+{
+  "_id": "e49c62722f2945998142e10dbcf52975",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01411",
+    "fac_key": "FAC-2025-01411--de298f628d88",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-15T23:17:28Z",
+    "Montant_TTC": 24048.43,
+    "Montant_HT": 24048.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "885065094"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "048693572"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-15T23:54:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 683
+      }
+    ],
+    "date_derniere_decision": "2025-05-15T23:54:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-17T19:55:05Z",
+      "date_enregistrement": "2025-05-17T19:55:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-16T00:13:28Z",
+        "date_fin": "2025-05-16T01:07:10Z",
+        "duree_traitement_sec": 3222,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T01:07:10Z",
+        "date_fin": "2025-05-16T20:15:54Z",
+        "duree_traitement_sec": 68924,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-16T20:15:54Z",
+        "date_fin": "2025-05-17T19:55:05Z",
+        "duree_traitement_sec": 85151,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-17T19:55:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-19T01:45:47Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 5.09,
+      "prix_unitaire_ht": 1219.15,
+      "montant_ligne_ht": 3365.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 15.43,
+      "prix_unitaire_ht": 3155.06,
+      "montant_ligne_ht": 5832.1,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.99,
+      "prix_unitaire_ht": 1730.24,
+      "montant_ligne_ht": 4633.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 11.07,
+      "prix_unitaire_ht": 148.96,
+      "montant_ligne_ht": 612.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 15.34,
+      "prix_unitaire_ht": 5750.98,
+      "montant_ligne_ht": 9604.05,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-15T23:17:50Z",
+    "date_maj_technique": "2025-06-05T08:04:37Z",
+    "trace_id": "dd873b1a-8db9-4146-ad2e-139d7934b47a",
+    "correlation_id": "33e163de-2175-4c06-9cf2-e414affeb5e5"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-15T23:17:28Z",
+    "updated_at": "2025-05-26T02:38:28Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-18T09:17:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

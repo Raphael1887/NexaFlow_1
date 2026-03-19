@@ -1,0 +1,161 @@
+{
+  "_id": "59f172f7c2ea4cc7b831488a649f86ea",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16480",
+    "fac_key": "FAC-2025-16480--39fd34d81e56",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-05T05:32:15Z",
+    "Montant_TTC": 3518.95,
+    "Montant_HT": 3335.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "990289033"
+    },
+    "recepteur": {
+      "nom": "Omega Consulting",
+      "siren": "951814927"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-05T06:27:15Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 45
+      }
+    ],
+    "date_derniere_decision": "2025-07-05T06:27:15Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-06T16:45:20Z",
+      "date_enregistrement": "2025-07-06T16:45:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-05T06:36:15Z",
+        "date_fin": "2025-07-06T08:23:07Z",
+        "duree_traitement_sec": 92812,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-06T08:23:07Z",
+        "date_fin": "2025-07-06T16:45:20Z",
+        "duree_traitement_sec": 30133,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-06T16:45:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-07-08T19:05:20Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-27695"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.39,
+      "prix_unitaire_ht": 588.24,
+      "montant_ligne_ht": 1874.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 10.72,
+      "prix_unitaire_ht": 264.35,
+      "montant_ligne_ht": 598.38,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.62,
+      "prix_unitaire_ht": 526.0,
+      "montant_ligne_ht": 862.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1131229,
+    "depassement_sla": true,
+    "score_confiance": 0.602,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-07T07:32:15Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-08T02:32:15Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-05T09:32:15Z"
+    }
+  ],
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-893",
+    "contrat_ref": "CTR-390530",
+    "commande_ref": "CMD-140010"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "_id": "c9ae98cae28f47a1831878afd0c1cca1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-17937",
+    "fac_key": "FAC-2025-17937--7409880839f6",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-10T00:18:31Z",
+    "Montant_TTC": 14972.89,
+    "Montant_HT": 14192.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "033667051"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "726722089"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-10T00:49:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 696
+      },
+      {
+        "date_retour": "2025-05-10T02:30:31Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 285
+      },
+      {
+        "date_retour": "2025-05-10T02:42:31Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 291
+      }
+    ],
+    "date_derniere_decision": "2025-05-10T02:42:31Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.03,
+      "prix_unitaire_ht": 2900.96,
+      "montant_ligne_ht": 14192.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-10T00:18:59Z",
+    "date_maj_technique": "2025-05-15T07:49:52Z",
+    "trace_id": "8da80f17-d3b2-4def-b101-da54a570b7df",
+    "correlation_id": "a0eaac97-9535-4577-9bae-20813aa8c167"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-10T07:18:31Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-12T12:18:31Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-11T18:18:31Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-17937",
+    "invoiceDate": "2025-05-10T00:18:31Z",
+    "issuerName": "Sigma Consulting"
+  }
+}

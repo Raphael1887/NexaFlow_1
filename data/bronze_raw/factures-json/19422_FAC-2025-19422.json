@@ -1,0 +1,174 @@
+{
+  "_id": "15d0246757f34175a4136bb91b5832f1",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19422",
+    "fac_key": "FAC-2025-19422--10015df691aa",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-27T23:44:38Z",
+    "Montant_TTC": 2925.95,
+    "Montant_HT": 2925.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "082268303"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-27T23:53:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 138
+      }
+    ],
+    "date_derniere_decision": "2025-08-27T23:53:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-30T18:33:53Z",
+      "date_enregistrement": "2025-08-30T18:33:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-28T00:18:38Z",
+        "date_fin": "2025-08-29T21:42:33Z",
+        "duree_traitement_sec": 163435,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-29T21:42:33Z",
+        "date_fin": "2025-08-30T02:10:40Z",
+        "duree_traitement_sec": 16087,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-30T02:10:40Z",
+        "date_fin": "2025-08-30T18:33:53Z",
+        "duree_traitement_sec": 58993,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-30T18:33:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-01T01:01:04Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.27,
+      "prix_unitaire_ht": 967.54,
+      "montant_ligne_ht": 1519.61,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.04,
+      "prix_unitaire_ht": 155.7,
+      "montant_ligne_ht": 353.16,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.73,
+      "prix_unitaire_ht": 746.03,
+      "montant_ligne_ht": 1053.18,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-27T23:44:38Z",
+    "updated_at": "2025-08-31T09:26:38Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2182861,
+    "depassement_sla": true,
+    "score_confiance": 0.774,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-30T04:44:38Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-30T17:44:38Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-30T19:44:38Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-777",
+    "contrat_ref": "CTR-151529",
+    "commande_ref": "CMD-180229"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "_id": "c11c2fc1db644d60bf6c89ce41b4a889",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05895",
+    "fac_key": "FAC-2025-05895--0c0ee53119aa",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-05T08:51:12Z",
+    "Montant_TTC": 27286.62,
+    "Montant_HT": 22738.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "809991826"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "444301982"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-05T09:25:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 338
+      }
+    ],
+    "date_derniere_decision": "2025-01-05T09:25:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-07T03:06:00Z",
+      "date_enregistrement": "2025-01-07T03:06:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-05T09:44:12Z",
+        "date_fin": "2025-01-06T12:48:18Z",
+        "duree_traitement_sec": 97446,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-06T12:48:18Z",
+        "date_fin": "2025-01-07T03:06:00Z",
+        "duree_traitement_sec": 51462,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-07T03:06:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-08T10:26:19Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-11421"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.4,
+      "prix_unitaire_ht": 3614.51,
+      "montant_ligne_ht": 13651.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.11,
+      "prix_unitaire_ht": 2716.92,
+      "montant_ligne_ht": 9087.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-01-05T08:51:12Z",
+    "updated_at": "2025-01-12T13:41:12Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9144.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1972769,
+      "checksum": "298b12019e5843f7ad5862eda2b9d950"
+    },
+    {
+      "nom_fichier": "piece_2_9159.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 765877,
+      "checksum": "661e2791fc304919a72cfca75322f2c4"
+    },
+    {
+      "nom_fichier": "piece_3_6455.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1650818,
+      "checksum": "4a3779f715214b84a353657ae83610bc"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1447212,
+    "depassement_sla": true,
+    "score_confiance": 0.628,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": true
+  }
+}

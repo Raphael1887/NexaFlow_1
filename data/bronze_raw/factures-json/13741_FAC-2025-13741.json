@@ -1,0 +1,165 @@
+{
+  "_id": "bfdc144c29734a358cbb66efd7d01ab8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13741",
+    "fac_key": "FAC-2025-13741--6849702bd999",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-31T05:31:52Z",
+    "Montant_TTC": 10759.6,
+    "Montant_HT": 10759.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "987413317"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "668562998"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-31T05:56:52Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 900
+      },
+      {
+        "date_retour": "2025-12-31T06:53:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 873
+      }
+    ],
+    "date_derniere_decision": "2025-12-31T06:53:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-01T10:04:30Z",
+      "date_enregistrement": "2026-01-01T10:04:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-31T06:59:52Z",
+        "date_fin": "2025-12-31T23:27:49Z",
+        "duree_traitement_sec": 59277,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-31T23:27:49Z",
+        "date_fin": "2026-01-01T06:38:19Z",
+        "duree_traitement_sec": 25830,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-01T06:38:19Z",
+        "date_fin": "2026-01-01T10:04:30Z",
+        "duree_traitement_sec": 12371,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-01T10:04:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T14:23:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 10.4,
+      "prix_unitaire_ht": 589.16,
+      "montant_ligne_ht": 2785.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.52,
+      "prix_unitaire_ht": 845.61,
+      "montant_ligne_ht": 3633.67,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 8.76,
+      "prix_unitaire_ht": 682.32,
+      "montant_ligne_ht": 710.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.97,
+      "prix_unitaire_ht": 99.33,
+      "montant_ligne_ht": 349.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 19.31,
+      "prix_unitaire_ht": 919.87,
+      "montant_ligne_ht": 3279.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-243",
+    "contrat_ref": "CTR-770592",
+    "commande_ref": "CMD-663054"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

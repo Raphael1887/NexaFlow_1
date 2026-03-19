@@ -1,0 +1,121 @@
+{
+  "_id": "dcd4c9745efa4c3c8d2c4319195698fe",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04592",
+    "fac_key": "FAC-2025-04592--ba3820967303",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-26T05:38:06Z",
+    "Montant_TTC": 9879.91,
+    "Montant_HT": 8233.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "731872271"
+    },
+    "recepteur": {
+      "nom": "Nova Énergie",
+      "siren": "552958564"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-26T06:09:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 536
+      }
+    ],
+    "date_derniere_decision": "2025-07-26T06:09:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-26T11:30:04Z",
+      "date_enregistrement": "2025-07-26T11:30:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-26T06:20:06Z",
+        "date_fin": "2025-07-26T08:17:49Z",
+        "duree_traitement_sec": 7063,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-26T08:17:49Z",
+        "date_fin": "2025-07-26T11:30:04Z",
+        "duree_traitement_sec": 11535,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-26T11:30:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-28T19:58:35Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-20913"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 2.29,
+      "prix_unitaire_ht": 1687.76,
+      "montant_ligne_ht": 8233.26,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-26T05:38:10Z",
+    "date_maj_technique": "2025-08-07T20:43:59Z",
+    "trace_id": "e845da27-2e5c-46f1-a921-42368e6adf23",
+    "correlation_id": "31b2c838-1205-4c96-8ada-70326a878ece"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-27T18:38:06Z"
+    }
+  ]
+}

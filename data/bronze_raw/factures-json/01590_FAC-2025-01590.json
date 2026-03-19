@@ -1,0 +1,162 @@
+{
+  "_id": "0dfd2c02bf9b4edcb6702fd4e5216417",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01590",
+    "fac_key": "FAC-2025-01590--4ac8b524cc8b",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-09T03:44:57Z",
+    "Montant_TTC": 3734.07,
+    "Montant_HT": 3394.61
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "151140430"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "793520123"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-09T04:14:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 522
+      }
+    ],
+    "date_derniere_decision": "2025-11-09T04:14:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-12T02:54:26Z",
+      "date_enregistrement": "2025-11-12T02:54:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-09T04:44:57Z",
+        "date_fin": "2025-11-10T07:01:18Z",
+        "duree_traitement_sec": 94581,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-10T07:01:18Z",
+        "date_fin": "2025-11-11T13:28:37Z",
+        "duree_traitement_sec": 109639,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-11T13:28:37Z",
+        "date_fin": "2025-11-12T02:54:26Z",
+        "duree_traitement_sec": 48349,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-12T02:54:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-13T07:19:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.42,
+      "prix_unitaire_ht": 96.36,
+      "montant_ligne_ht": 403.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.27,
+      "prix_unitaire_ht": 673.03,
+      "montant_ligne_ht": 2991.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-09T03:45:21Z",
+    "date_maj_technique": "2025-11-12T23:03:44Z",
+    "trace_id": "6af87b4c-ebf3-4e66-8767-40e93f55338b",
+    "correlation_id": "55a60745-b7a1-43c6-97fb-b5bd3a0bb255"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-09T03:44:57Z",
+    "updated_at": "2025-11-16T07:23:57Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-12T00:44:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-263",
+    "contrat_ref": "CTR-470114",
+    "commande_ref": "CMD-654273"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

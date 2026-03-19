@@ -1,0 +1,125 @@
+{
+  "_id": "a3eb3a9fb0e4465eb4f4e7db4e4aacc1",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03987",
+    "fac_key": "FAC-2025-03987--c50097f3c127",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-20T15:20:02Z",
+    "Montant_TTC": 22808.75,
+    "Montant_HT": 22808.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "937193923"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "684945793"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-20T16:01:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 171
+      },
+      {
+        "date_retour": "2025-09-20T16:15:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 877
+      },
+      {
+        "date_retour": "2025-09-20T19:06:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 486
+      }
+    ],
+    "date_derniere_decision": "2025-09-20T19:06:02Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.93,
+      "prix_unitaire_ht": 4109.58,
+      "montant_ligne_ht": 11373.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 2.51,
+      "prix_unitaire_ht": 6540.46,
+      "montant_ligne_ht": 11435.75,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-09-20T15:20:29Z",
+    "date_maj_technique": "2025-09-20T17:02:21Z",
+    "trace_id": "0161295d-2595-47a3-97f6-2bdbf011fb8b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-21T07:20:02Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-21T07:20:02Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-22T20:20:02Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-813",
+    "contrat_ref": "CTR-961412",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

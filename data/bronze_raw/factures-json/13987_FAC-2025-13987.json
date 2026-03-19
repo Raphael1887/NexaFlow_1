@@ -1,0 +1,161 @@
+{
+  "_id": "79318ad4275f4f8fa8d76b7474e1180e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13987",
+    "fac_key": "FAC-2025-13987--066cb4d3d3bc",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-18T23:11:26Z",
+    "Montant_TTC": 15215.39,
+    "Montant_HT": 15215.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "976310723"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "425746895"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-18T23:50:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 876
+      }
+    ],
+    "date_derniere_decision": "2025-04-18T23:50:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-23T15:28:08Z",
+      "date_enregistrement": "2025-04-23T15:28:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-19T00:14:26Z",
+        "date_fin": "2025-04-19T23:43:11Z",
+        "duree_traitement_sec": 84525,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-19T23:43:11Z",
+        "date_fin": "2025-04-21T22:51:26Z",
+        "duree_traitement_sec": 169695,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-21T22:51:26Z",
+        "date_fin": "2025-04-23T15:28:08Z",
+        "duree_traitement_sec": 146202,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-23T15:28:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-25T01:19:29Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 3783.41,
+      "montant_ligne_ht": 15215.39,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6270.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 127624,
+      "checksum": "82cee88f12d6419094cc9a4901c065d8"
+    },
+    {
+      "nom_fichier": "piece_2_8610.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1916375,
+      "checksum": "748f21a9223e4cca9d668ccee2f45d56"
+    },
+    {
+      "nom_fichier": "piece_3_8364.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2501547,
+      "checksum": "889af88c47da45a98db3fb75e235bca5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1845707,
+    "depassement_sla": true,
+    "score_confiance": 0.664,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-20T20:11:26Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-20T16:11:26Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

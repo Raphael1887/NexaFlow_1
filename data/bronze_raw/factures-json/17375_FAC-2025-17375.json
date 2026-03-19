@@ -1,0 +1,135 @@
+{
+  "_id": "c3dfee746a6147ba948b9ba109c91e94",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17375",
+    "fac_key": "FAC-2025-17375--d1d6c4b7e21c",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-05T13:16:47Z",
+    "Montant_TTC": 8105.9,
+    "Montant_HT": 6754.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "246101935"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "839614578"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-05T13:33:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 638
+      },
+      {
+        "date_retour": "2025-06-05T13:53:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 439
+      },
+      {
+        "date_retour": "2025-06-05T15:09:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 468
+      }
+    ],
+    "date_derniere_decision": "2025-06-05T15:09:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-09T18:09:11Z",
+      "date_enregistrement": "2025-06-09T18:09:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-05T15:14:47Z",
+        "date_fin": "2025-06-06T05:09:52Z",
+        "duree_traitement_sec": 50105,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T05:09:52Z",
+        "date_fin": "2025-06-07T18:42:43Z",
+        "duree_traitement_sec": 135171,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-07T18:42:43Z",
+        "date_fin": "2025-06-09T18:09:11Z",
+        "duree_traitement_sec": 170788,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-09T18:09:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-11T18:34:52Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 11.94,
+      "prix_unitaire_ht": 2964.73,
+      "montant_ligne_ht": 6754.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-05T13:17:09Z",
+    "date_maj_technique": "2025-06-09T03:11:18Z",
+    "trace_id": "3caeb819-583b-48c4-966a-73e08e23cba6",
+    "correlation_id": "590d5e5c-d13f-46df-bc0b-9dcf767fd0fc"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  }
+}

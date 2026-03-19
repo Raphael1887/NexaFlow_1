@@ -1,0 +1,123 @@
+{
+  "_id": "caebec3dd5194ddbabb59929448f9a8a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00923",
+    "fac_key": "FAC-2025-00923--387a14b3a2a5",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-11T16:33:26Z",
+    "Montant_TTC": 16640.56,
+    "Montant_HT": 15773.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "936895297"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "335235845"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-11T17:09:26Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 229
+      }
+    ],
+    "date_derniere_decision": "2025-07-11T17:09:26Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-15T03:40:03Z",
+      "date_enregistrement": "2025-07-15T03:40:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-11T17:11:26Z",
+        "date_fin": "2025-07-13T02:00:11Z",
+        "duree_traitement_sec": 118125,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-13T02:00:11Z",
+        "date_fin": "2025-07-13T07:10:23Z",
+        "duree_traitement_sec": 18612,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-13T07:10:23Z",
+        "date_fin": "2025-07-15T03:40:03Z",
+        "duree_traitement_sec": 160180,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-15T03:40:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T06:23:11Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-11T16:33:53Z",
+    "date_maj_technique": "2025-07-31T16:48:13Z",
+    "trace_id": "f3ead537-5332-4b87-832d-21337c51678f",
+    "correlation_id": "70e8311e-62e3-4afb-bea8-c0123a63ad0d"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1024490,
+    "depassement_sla": false,
+    "score_confiance": 0.738,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "GES",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "ac93bdd5317642fdbb8873737514f82a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07403",
+    "fac_key": "FAC-2025-07403--a39129f9f144",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-09T07:11:14Z",
+    "Montant_TTC": 14826.35,
+    "Montant_HT": 13478.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "901507631"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "092616417"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-09T07:26:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 548
+      }
+    ],
+    "date_derniere_decision": "2025-02-09T07:26:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-12T12:51:42Z",
+      "date_enregistrement": "2025-02-12T12:51:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-09T07:43:14Z",
+        "date_fin": "2025-02-09T17:51:49Z",
+        "duree_traitement_sec": 36515,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-09T17:51:49Z",
+        "date_fin": "2025-02-11T08:24:17Z",
+        "duree_traitement_sec": 138748,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-11T08:24:17Z",
+        "date_fin": "2025-02-12T12:51:42Z",
+        "duree_traitement_sec": 102445,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-12T12:51:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-14T00:58:06Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.24,
+      "prix_unitaire_ht": 2143.15,
+      "montant_ligne_ht": 6302.69,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.16,
+      "prix_unitaire_ht": 1353.0,
+      "montant_ligne_ht": 4207.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.63,
+      "prix_unitaire_ht": 5.58,
+      "montant_ligne_ht": 11.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 5.38,
+      "prix_unitaire_ht": 818.42,
+      "montant_ligne_ht": 2956.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-09T07:11:14Z",
+    "updated_at": "2025-02-11T16:30:14Z",
+    "events_count": 7
+  }
+}

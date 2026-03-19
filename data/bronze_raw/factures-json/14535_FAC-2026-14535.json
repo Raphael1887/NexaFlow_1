@@ -1,0 +1,205 @@
+{
+  "_id": "1bd949efd99842d7945b8f2180e15da4",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-14535",
+    "fac_key": "FAC-2026-14535--b80cfe2926ff",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-23T11:07:19Z",
+    "Montant_TTC": 16080.44,
+    "Montant_HT": 15242.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "863458214"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "611555824"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-23T11:10:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 534
+      }
+    ],
+    "date_derniere_decision": "2026-02-23T11:10:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-26T14:43:19Z",
+      "date_enregistrement": "2026-02-26T14:43:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-23T11:24:19Z",
+        "date_fin": "2026-02-23T17:55:57Z",
+        "duree_traitement_sec": 23498,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-23T17:55:57Z",
+        "date_fin": "2026-02-24T16:08:29Z",
+        "duree_traitement_sec": 79952,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-24T16:08:29Z",
+        "date_fin": "2026-02-26T14:43:19Z",
+        "duree_traitement_sec": 167690,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-26T14:43:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-28T18:14:19Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.62,
+      "prix_unitaire_ht": 328.01,
+      "montant_ligne_ht": 1160.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 1.69,
+      "prix_unitaire_ht": 5826.78,
+      "montant_ligne_ht": 6675.48,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.27,
+      "prix_unitaire_ht": 281.97,
+      "montant_ligne_ht": 1107.63,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 2.03,
+      "prix_unitaire_ht": 706.25,
+      "montant_ligne_ht": 1759.07,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 18.29,
+      "prix_unitaire_ht": 1340.42,
+      "montant_ligne_ht": 2981.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 16.23,
+      "prix_unitaire_ht": 471.33,
+      "montant_ligne_ht": 1557.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-23T11:07:25Z",
+    "date_maj_technique": "2026-02-25T22:23:39Z",
+    "trace_id": "5b63d2e0-335d-4d9f-a193-f895c48fc828",
+    "correlation_id": "11c89194-74c1-49e1-b66e-d8078f85ea9b"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2474902,
+    "depassement_sla": false,
+    "score_confiance": 0.765,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-24T10:07:19Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-24T03:07:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2026-14535",
+  "fac_key": "FAC-2026-14535--b80cfe2926ff",
+  "fac_type": "P2P",
+  "fac_emet": "OCTAVE",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": false,
+  "fac_sdate": "2026-02-23T11:07:19Z",
+  "montant_ttc": 16080.44,
+  "montant_ht": 15242.12,
+  "emetteur_nom": "Alpha Holding",
+  "emetteur_siren": "863458214",
+  "recepteur_nom": "Alpha Industrie",
+  "recepteur_siren": "611555824"
+}

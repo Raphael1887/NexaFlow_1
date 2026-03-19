@@ -1,0 +1,172 @@
+{
+  "_id": "23518b3aecdd4e6fb3ac300925f2f7a9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-16069",
+    "fac_key": "FAC-2026-16069--d608293d21f9",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T09:19:53Z",
+    "Montant_TTC": 3371.35,
+    "Montant_HT": 2809.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "215364005"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": "472840635"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T10:02:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 481
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T10:02:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-26T21:52:23Z",
+      "date_enregistrement": "2026-01-26T21:52:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T10:11:53Z",
+        "date_fin": "2026-01-25T23:46:14Z",
+        "duree_traitement_sec": 135261,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-25T23:46:14Z",
+        "date_fin": "2026-01-26T21:52:23Z",
+        "duree_traitement_sec": 79569,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-26T21:52:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-27T14:02:53Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.15,
+      "prix_unitaire_ht": 658.19,
+      "montant_ligne_ht": 1608.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.73,
+      "prix_unitaire_ht": 216.74,
+      "montant_ligne_ht": 764.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.48,
+      "prix_unitaire_ht": 6.26,
+      "montant_ligne_ht": 21.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.0,
+      "prix_unitaire_ht": 106.17,
+      "montant_ligne_ht": 415.48,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-24T09:19:55Z",
+    "date_maj_technique": "2026-02-01T07:58:16Z",
+    "trace_id": "b253eff1-ee97-4a4f-a022-0989e647eb20",
+    "correlation_id": "33c7f574-4873-4970-a470-4497e5608462"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-24T09:19:53Z",
+    "updated_at": "2026-01-24T11:56:53Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9666.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3089452,
+      "checksum": "e069614d938f4a8e8f3a91128cff81c5"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1780227,
+    "depassement_sla": false,
+    "score_confiance": 0.99,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "GES",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-16069",
+    "invoiceDate": "2026-01-24T09:19:53Z",
+    "issuerName": "Atlas Énergie"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "ffbd5924565b4c8f84704ba9217af49c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08073",
+    "fac_key": "FAC-2025-08073--4c74ceb3564b",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-13T15:45:30Z",
+    "Montant_TTC": 17582.93,
+    "Montant_HT": 16666.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "961528683"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "111298830"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-13T16:14:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 673
+      },
+      {
+        "date_retour": "2025-04-13T18:26:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 481
+      },
+      {
+        "date_retour": "2025-04-13T18:38:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 779
+      }
+    ],
+    "date_derniere_decision": "2025-04-13T18:38:30Z"
+  },
+  "kpi": {
+    "delai_total_sec": 1791144,
+    "depassement_sla": true,
+    "score_confiance": 0.663,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-16T15:45:30Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-15T04:45:30Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-15T15:45:30Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-977",
+    "contrat_ref": "CTR-765120",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

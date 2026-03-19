@@ -1,0 +1,84 @@
+{
+  "_id": "722ec6e74f2046cf8444db7b5ac5a12a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09907",
+    "fac_key": "FAC-2025-09907--1d9118500282",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-12T07:30:11Z",
+    "Montant_TTC": 29812.81,
+    "Montant_HT": 24844.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "305719501"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "059281323"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-12T08:18:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 524
+      },
+      {
+        "date_retour": "2025-09-12T11:10:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 847
+      },
+      {
+        "date_retour": "2025-09-12T12:52:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 612
+      }
+    ],
+    "date_derniere_decision": "2025-09-12T12:52:11Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.13,
+      "prix_unitaire_ht": 8043.49,
+      "montant_ligne_ht": 24844.01,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-14T13:30:11Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-13T07:30:11Z"
+    }
+  ]
+}

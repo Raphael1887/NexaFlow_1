@@ -1,0 +1,95 @@
+{
+  "_id": "b979c3a23b834ca896f903b67f50c61f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04377",
+    "fac_key": "FAC-2026-04377--9258fc6aba0b",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-04T02:26:04Z",
+    "Montant_TTC": 13526.68,
+    "Montant_HT": 11272.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "640066232"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "801650115"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-04T02:53:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 802
+      },
+      {
+        "date_retour": "2026-03-04T03:50:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 749
+      },
+      {
+        "date_retour": "2026-03-04T04:46:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 883
+      }
+    ],
+    "date_derniere_decision": "2026-03-04T04:46:04Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.94,
+      "prix_unitaire_ht": 2273.04,
+      "montant_ligne_ht": 3018.21,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.72,
+      "prix_unitaire_ht": 1923.18,
+      "montant_ligne_ht": 8254.02,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 441108,
+    "depassement_sla": false,
+    "score_confiance": 0.633,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

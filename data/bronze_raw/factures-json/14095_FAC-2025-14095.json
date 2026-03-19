@@ -1,0 +1,179 @@
+{
+  "_id": "abb938cecbb9486685dce2c0841b1914",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14095",
+    "fac_key": "FAC-2025-14095--aae9093895c1",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-15T08:44:43Z",
+    "Montant_TTC": 1947.46,
+    "Montant_HT": 1770.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Santé",
+      "siren": "252940436"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-15T09:00:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 356
+      }
+    ],
+    "date_derniere_decision": "2025-11-15T09:00:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-20T06:17:05Z",
+      "date_enregistrement": "2025-11-20T06:17:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-15T09:10:43Z",
+        "date_fin": "2025-11-17T04:19:29Z",
+        "duree_traitement_sec": 155326,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-17T04:19:29Z",
+        "date_fin": "2025-11-18T11:03:00Z",
+        "duree_traitement_sec": 110611,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-18T11:03:00Z",
+        "date_fin": "2025-11-20T06:17:05Z",
+        "duree_traitement_sec": 155645,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-20T06:17:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-20T16:04:32Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 6.57,
+      "prix_unitaire_ht": 268.25,
+      "montant_ligne_ht": 987.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 1.11,
+      "prix_unitaire_ht": 162.08,
+      "montant_ligne_ht": 445.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.52,
+      "prix_unitaire_ht": 30.31,
+      "montant_ligne_ht": 143.84,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.03,
+      "prix_unitaire_ht": 20.49,
+      "montant_ligne_ht": 65.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 12.99,
+      "prix_unitaire_ht": 33.23,
+      "montant_ligne_ht": 127.4,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-11-15T08:44:43Z",
+    "updated_at": "2025-11-19T11:58:43Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1179.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3955744,
+      "checksum": "f7d9132e574b472ca91f5c945417f174"
+    },
+    {
+      "nom_fichier": "piece_2_8419.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3679768,
+      "checksum": "2521d5422609425eb18ae370c68131fc"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-17T15:44:43Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-17T13:44:43Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-14095"
+}

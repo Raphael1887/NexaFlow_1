@@ -1,0 +1,107 @@
+{
+  "_id": "c6b5adcee00f4879bea882429e9d5120",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03228",
+    "fac_key": "FAC-2025-03228--5b0c43de62c3",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-25T04:51:00Z",
+    "Montant_TTC": 26664.66,
+    "Montant_HT": 24240.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "679081136"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "747606532"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-25T05:49:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 167
+      },
+      {
+        "date_retour": "2025-04-25T08:14:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 161
+      },
+      {
+        "date_retour": "2025-04-25T10:26:00Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 704
+      }
+    ],
+    "date_derniere_decision": "2025-04-25T10:26:00Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.2,
+      "prix_unitaire_ht": 13127.34,
+      "montant_ligne_ht": 16046.9,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.66,
+      "prix_unitaire_ht": 2795.28,
+      "montant_ligne_ht": 8193.7,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-25T04:51:12Z",
+    "date_maj_technique": "2025-04-27T23:47:10Z",
+    "trace_id": "d1370b76-670a-4806-ba5f-01526cdd0153",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-26T21:51:00Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-26T04:51:00Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-252",
+    "contrat_ref": "CTR-700719",
+    "commande_ref": "CMD-407107"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

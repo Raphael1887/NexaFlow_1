@@ -1,0 +1,150 @@
+{
+  "_id": "88813b697eb047dfb8d6c01c2b83f6d6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07862",
+    "fac_key": "FAC-2025-07862--52146dfb09e9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-23T11:04:07Z",
+    "Montant_TTC": 15873.35,
+    "Montant_HT": 14430.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "047575520"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "796261739"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-23T11:49:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 553
+      }
+    ],
+    "date_derniere_decision": "2025-05-23T11:49:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-27T01:22:12Z",
+      "date_enregistrement": "2025-05-27T01:22:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-23T12:18:07Z",
+        "date_fin": "2025-05-24T05:54:57Z",
+        "duree_traitement_sec": 63410,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-24T05:54:57Z",
+        "date_fin": "2025-05-25T11:18:51Z",
+        "duree_traitement_sec": 105834,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-25T11:18:51Z",
+        "date_fin": "2025-05-27T01:22:12Z",
+        "duree_traitement_sec": 137001,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-27T01:22:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-29T12:38:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.1,
+      "prix_unitaire_ht": 4249.4,
+      "montant_ligne_ht": 6833.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.37,
+      "prix_unitaire_ht": 2538.11,
+      "montant_ligne_ht": 3918.67,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.28,
+      "prix_unitaire_ht": 188.37,
+      "montant_ligne_ht": 596.19,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 5.65,
+      "prix_unitaire_ht": 263.05,
+      "montant_ligne_ht": 786.36,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 15.66,
+      "prix_unitaire_ht": 122.55,
+      "montant_ligne_ht": 516.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 1.57,
+      "prix_unitaire_ht": 1091.8,
+      "montant_ligne_ht": 1779.53,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  }
+}

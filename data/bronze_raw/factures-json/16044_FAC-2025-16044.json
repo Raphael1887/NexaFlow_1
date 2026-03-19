@@ -1,0 +1,158 @@
+{
+  "_id": "27a8f46f484847758b9ea034ecd2cd6e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16044",
+    "fac_key": "FAC-2025-16044--951638fd7479",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-17T18:51:32Z",
+    "Montant_TTC": 11453.9,
+    "Montant_HT": 10412.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "617971369"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "099108425"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-17T19:32:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 357
+      }
+    ],
+    "date_derniere_decision": "2025-05-17T19:32:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-21T03:36:40Z",
+      "date_enregistrement": "2025-05-21T03:36:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-17T19:46:32Z",
+        "date_fin": "2025-05-18T05:01:06Z",
+        "duree_traitement_sec": 33274,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-18T05:01:06Z",
+        "date_fin": "2025-05-19T11:03:32Z",
+        "duree_traitement_sec": 108146,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-19T11:03:32Z",
+        "date_fin": "2025-05-21T03:36:40Z",
+        "duree_traitement_sec": 145988,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-21T03:36:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-23T15:33:45Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.03,
+      "prix_unitaire_ht": 1275.82,
+      "montant_ligne_ht": 5590.79,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 17.83,
+      "prix_unitaire_ht": 2716.14,
+      "montant_ligne_ht": 4821.85,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-17T18:51:56Z",
+    "date_maj_technique": "2025-05-18T06:05:16Z",
+    "trace_id": "0003c11a-52c7-4a65-856f-c0b242a7b14d",
+    "correlation_id": "b9a97dac-e8b3-4b74-93e0-3e6abc267532"
+  },
+  "kpi": {
+    "delai_total_sec": 920594,
+    "depassement_sla": false,
+    "score_confiance": 0.57,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-19T21:51:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-19T20:51:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-19T02:51:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

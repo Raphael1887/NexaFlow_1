@@ -1,0 +1,171 @@
+{
+  "_id": "2c319a3bf3804824a923b52df7b05010",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19358",
+    "fac_key": "FAC-2025-19358--d60b73217eb2",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T10:16:11Z",
+    "Montant_TTC": 7036.21,
+    "Montant_HT": 6669.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "721818930"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "425920517"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T10:27:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 783
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T10:27:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-16T13:46:09Z",
+      "date_enregistrement": "2025-02-16T13:46:12Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T10:29:11Z",
+        "date_fin": "2025-02-16T05:00:02Z",
+        "duree_traitement_sec": 66651,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-16T05:00:02Z",
+        "date_fin": "2025-02-16T13:46:09Z",
+        "duree_traitement_sec": 31567,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-16T13:46:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-19T10:36:07Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-78937"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 18.46,
+      "prix_unitaire_ht": 439.99,
+      "montant_ligne_ht": 737.87,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.1,
+      "prix_unitaire_ht": 673.47,
+      "montant_ligne_ht": 2320.84,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 16.0,
+      "prix_unitaire_ht": 547.38,
+      "montant_ligne_ht": 2362.05,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 8.47,
+      "prix_unitaire_ht": 258.31,
+      "montant_ligne_ht": 1248.63,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3428.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1825961,
+      "checksum": "601a0e2aceab410ea271b0ad31a858b3"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 552604,
+    "depassement_sla": true,
+    "score_confiance": 0.915,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-16T23:16:11Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-16T14:16:11Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-16T07:16:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

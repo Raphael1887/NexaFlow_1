@@ -1,0 +1,164 @@
+{
+  "_id": "822702e9b7a14d1a95d735ef09b92479",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04710",
+    "fac_key": "FAC-2025-04710--b40790084a1e",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-25T04:20:56Z",
+    "Montant_TTC": 11174.7,
+    "Montant_HT": 10158.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "405939555"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": "614484114"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T04:43:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 208
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T04:43:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-27T05:35:18Z",
+      "date_enregistrement": "2025-03-27T05:35:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T04:48:56Z",
+        "date_fin": "2025-03-25T14:00:17Z",
+        "duree_traitement_sec": 33081,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T14:00:17Z",
+        "date_fin": "2025-03-26T04:25:50Z",
+        "duree_traitement_sec": 51933,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-26T04:25:50Z",
+        "date_fin": "2025-03-27T05:35:18Z",
+        "duree_traitement_sec": 90568,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-27T05:35:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-29T03:26:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.4,
+      "prix_unitaire_ht": 650.98,
+      "montant_ligne_ht": 1767.59,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 6.23,
+      "prix_unitaire_ht": 1227.99,
+      "montant_ligne_ht": 4610.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 16.17,
+      "prix_unitaire_ht": 153.03,
+      "montant_ligne_ht": 697.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.66,
+      "prix_unitaire_ht": 1081.68,
+      "montant_ligne_ht": 1154.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 3.87,
+      "prix_unitaire_ht": 1922.43,
+      "montant_ligne_ht": 1929.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-25T04:21:11Z",
+    "date_maj_technique": "2025-04-13T08:08:25Z",
+    "trace_id": "0b23bcd8-7ef9-4b47-ba91-bd92d9cd5622",
+    "correlation_id": "1f939989-60a2-4bc6-8619-a3bca3d9b026"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1329974,
+    "depassement_sla": true,
+    "score_confiance": 0.834,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

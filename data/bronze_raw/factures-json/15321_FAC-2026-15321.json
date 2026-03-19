@@ -1,0 +1,136 @@
+{
+  "_id": "749060828fb6496294ff712cecd9fdd3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15321",
+    "fac_key": "FAC-2026-15321--3cb6e03d9e14",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-11T06:17:21Z",
+    "Montant_TTC": 2943.42,
+    "Montant_HT": 2675.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "123925594"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "302861988"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-11T06:32:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 196
+      }
+    ],
+    "date_derniere_decision": "2026-02-11T06:32:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-12T19:21:42Z",
+      "date_enregistrement": "2026-02-12T19:21:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-11T07:00:21Z",
+        "date_fin": "2026-02-12T03:05:35Z",
+        "duree_traitement_sec": 72314,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-12T03:05:35Z",
+        "date_fin": "2026-02-12T19:21:42Z",
+        "duree_traitement_sec": 58567,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-12T19:21:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-14T09:18:48Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-96608"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 13.03,
+      "prix_unitaire_ht": 784.39,
+      "montant_ligne_ht": 2675.84,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-11T06:17:21Z",
+    "updated_at": "2026-02-21T09:50:21Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5169.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3816026,
+      "checksum": "79b5d631ba164192843b263d761d3830"
+    },
+    {
+      "nom_fichier": "piece_2_2121.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3875651,
+      "checksum": "4540718c3e5d4d8ab619bdb4e7499881"
+    },
+    {
+      "nom_fichier": "piece_3_6682.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2479319,
+      "checksum": "b75da56973474d03aea9d869289c7333"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2191980,
+    "depassement_sla": false,
+    "score_confiance": 0.933,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "6db674bc990e4556ac533b4f03a93376",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08888",
+    "fac_key": "FAC-2025-08888--877bfeaec201",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-10T07:26:42Z",
+    "Montant_TTC": 5942.92,
+    "Montant_HT": 4952.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "638319364"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "842160472"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T07:35:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 591
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T07:35:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-13T11:21:45Z",
+      "date_enregistrement": "2025-01-13T11:21:46Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-10T07:57:42Z",
+        "date_fin": "2025-01-10T08:41:55Z",
+        "duree_traitement_sec": 2653,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-10T08:41:55Z",
+        "date_fin": "2025-01-12T05:39:34Z",
+        "duree_traitement_sec": 161859,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-12T05:39:34Z",
+        "date_fin": "2025-01-13T11:21:45Z",
+        "duree_traitement_sec": 106931,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-13T11:21:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-14T10:08:02Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3018.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3134416,
+      "checksum": "5428e2b521714b91b2877f1e5bc23e7a"
+    },
+    {
+      "nom_fichier": "piece_2_9925.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1229994,
+      "checksum": "bb6097059ea14cdf835bcbdba77230a9"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-13T01:26:42Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-12T19:26:42Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-08888"
+}

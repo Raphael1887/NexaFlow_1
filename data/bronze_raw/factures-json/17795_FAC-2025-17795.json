@@ -1,0 +1,184 @@
+{
+  "_id": "b742ee6e34bd405eb969fc8699e85723",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-17795",
+    "fac_key": "FAC-2025-17795--94d7c68e4505",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-16T19:10:42Z",
+    "Montant_TTC": 8659.24,
+    "Montant_HT": 7216.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "544747000"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "423792102"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T19:18:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 300
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T19:18:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-19T06:56:20Z",
+      "date_enregistrement": "2025-03-19T06:56:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T19:19:42Z",
+        "date_fin": "2025-03-17T20:33:34Z",
+        "duree_traitement_sec": 90832,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-17T20:33:34Z",
+        "date_fin": "2025-03-18T05:32:37Z",
+        "duree_traitement_sec": 32343,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-18T05:32:37Z",
+        "date_fin": "2025-03-19T06:56:20Z",
+        "duree_traitement_sec": 91423,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-19T06:56:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-21T05:48:52Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.66,
+      "prix_unitaire_ht": 524.14,
+      "montant_ligne_ht": 1779.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.07,
+      "prix_unitaire_ht": 766.66,
+      "montant_ligne_ht": 2580.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 5.69,
+      "prix_unitaire_ht": 15.44,
+      "montant_ligne_ht": 52.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 9.86,
+      "prix_unitaire_ht": 4.0,
+      "montant_ligne_ht": 18.77,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 7.05,
+      "prix_unitaire_ht": 370.17,
+      "montant_ligne_ht": 1492.32,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 16.02,
+      "prix_unitaire_ht": 278.98,
+      "montant_ligne_ht": 1291.81,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-16T19:11:09Z",
+    "date_maj_technique": "2025-04-05T13:35:39Z",
+    "trace_id": "26935fd0-3665-49ee-9613-d2c9ea47d113",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE",
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-17795",
+    "invoiceDate": "2025-03-16T19:10:42Z",
+    "issuerName": "Gamma Groupe"
+  }
+}

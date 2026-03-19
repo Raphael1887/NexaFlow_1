@@ -1,0 +1,172 @@
+{
+  "_id": "b95e0ef083b6410f946fb77a67c3bc02",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19475",
+    "fac_key": "FAC-2025-19475--0412a3244ef6",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-21T18:09:00Z",
+    "Montant_TTC": 2219.55,
+    "Montant_HT": 2017.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "207056768"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "182016094"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-21T18:12:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 64
+      }
+    ],
+    "date_derniere_decision": "2025-07-21T18:12:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-23T18:20:35Z",
+      "date_enregistrement": "2025-07-23T18:20:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-21T18:15:00Z",
+        "date_fin": "2025-07-22T02:16:39Z",
+        "duree_traitement_sec": 28899,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-22T02:16:39Z",
+        "date_fin": "2025-07-23T17:36:46Z",
+        "duree_traitement_sec": 141607,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-23T17:36:46Z",
+        "date_fin": "2025-07-23T18:20:35Z",
+        "duree_traitement_sec": 2629,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-23T18:20:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-26T14:12:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.93,
+      "prix_unitaire_ht": 347.49,
+      "montant_ligne_ht": 993.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 11.0,
+      "prix_unitaire_ht": 204.22,
+      "montant_ligne_ht": 228.87,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 15.27,
+      "prix_unitaire_ht": 92.84,
+      "montant_ligne_ht": 389.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.6,
+      "prix_unitaire_ht": 28.97,
+      "montant_ligne_ht": 107.73,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 19.99,
+      "prix_unitaire_ht": 209.05,
+      "montant_ligne_ht": 298.28,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-22T04:09:00Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-22T21:09:00Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-22T11:09:00Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

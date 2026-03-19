@@ -1,0 +1,167 @@
+{
+  "_id": "6941bb80e24545ce91ff22b3eea2d8d1",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-01033",
+    "fac_key": "FAC-2025-01033--543e8074eccb",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-04T14:47:41Z",
+    "Montant_TTC": 28311.46,
+    "Montant_HT": 23592.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "455451175"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "398215709"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-04T15:07:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 401
+      }
+    ],
+    "date_derniere_decision": "2025-05-04T15:07:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-06T23:02:22Z",
+      "date_enregistrement": "2025-05-06T23:02:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-04T15:20:41Z",
+        "date_fin": "2025-05-05T23:21:00Z",
+        "duree_traitement_sec": 115219,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-05T23:21:00Z",
+        "date_fin": "2025-05-05T23:36:50Z",
+        "duree_traitement_sec": 950,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-05T23:36:50Z",
+        "date_fin": "2025-05-06T23:02:22Z",
+        "duree_traitement_sec": 84332,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-06T23:02:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-08T06:53:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.58,
+      "prix_unitaire_ht": 2092.81,
+      "montant_ligne_ht": 9557.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.16,
+      "prix_unitaire_ht": 2288.3,
+      "montant_ligne_ht": 7304.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.26,
+      "prix_unitaire_ht": 201.72,
+      "montant_ligne_ht": 961.29,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.96,
+      "prix_unitaire_ht": 4142.45,
+      "montant_ligne_ht": 5770.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-04T14:47:41Z",
+    "updated_at": "2025-05-09T16:17:41Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-07T14:47:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-06T22:47:41Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-568",
+    "contrat_ref": "CTR-579031",
+    "commande_ref": "CMD-759755"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

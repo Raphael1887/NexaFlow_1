@@ -1,0 +1,131 @@
+{
+  "_id": "ef28f81884f745aa9bf566d2a112ef10",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08596",
+    "fac_key": "FAC-2025-08596--edc8075066c0",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-25T18:51:55Z",
+    "Montant_TTC": 4176.25,
+    "Montant_HT": 3796.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "904012111"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "478493667"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-25T19:18:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 716
+      }
+    ],
+    "date_derniere_decision": "2025-11-25T19:18:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-29T22:47:19Z",
+      "date_enregistrement": "2025-11-29T22:47:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-25T19:30:55Z",
+        "date_fin": "2025-11-27T12:44:58Z",
+        "duree_traitement_sec": 148443,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-27T12:44:58Z",
+        "date_fin": "2025-11-29T11:20:02Z",
+        "duree_traitement_sec": 167704,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-29T11:20:02Z",
+        "date_fin": "2025-11-29T22:47:19Z",
+        "duree_traitement_sec": 41237,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-29T22:47:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-01T19:36:58Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 13.86,
+      "prix_unitaire_ht": 1085.87,
+      "montant_ligne_ht": 3796.59,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-25T18:51:55Z",
+    "updated_at": "2025-11-27T01:36:55Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-28T06:51:55Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-25T20:51:55Z"
+    }
+  ]
+}

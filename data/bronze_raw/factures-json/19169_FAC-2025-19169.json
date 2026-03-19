@@ -1,0 +1,142 @@
+{
+  "_id": "3e4462e7d8cb4ed7b2f3ccbf15f00b23",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19169",
+    "fac_key": "FAC-2025-19169--cc5ed3b18a45",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-09T05:20:06Z",
+    "Montant_TTC": 22107.98,
+    "Montant_HT": 20955.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "732896525"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "772771589"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-09T05:21:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 336
+      },
+      {
+        "date_retour": "2025-08-09T07:56:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 554
+      },
+      {
+        "date_retour": "2025-08-09T09:39:06Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 821
+      }
+    ],
+    "date_derniere_decision": "2025-08-09T09:39:06Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 2750.06,
+      "montant_ligne_ht": 10949.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.24,
+      "prix_unitaire_ht": 3725.04,
+      "montant_ligne_ht": 6664.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 19.9,
+      "prix_unitaire_ht": 888.04,
+      "montant_ligne_ht": 2121.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.44,
+      "prix_unitaire_ht": 372.62,
+      "montant_ligne_ht": 1219.51,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-09T05:20:23Z",
+    "date_maj_technique": "2025-08-12T08:27:46Z",
+    "trace_id": "43bbd09c-c989-42dd-bb8c-0dd7fd65ea5f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-09T05:20:06Z",
+    "updated_at": "2025-08-11T06:38:06Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5056.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3136857,
+      "checksum": "a53aa0e598c14812b1dbe6c6b01005b7"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-803",
+    "contrat_ref": "CTR-821653",
+    "commande_ref": "CMD-434998"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

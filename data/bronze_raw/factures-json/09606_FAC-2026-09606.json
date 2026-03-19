@@ -1,0 +1,176 @@
+{
+  "_id": "bcc60749e3a4495db0bb3320f40b3e18",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-09606",
+    "fac_key": "FAC-2026-09606--c04830a5e5f6",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-13T09:54:19Z",
+    "Montant_TTC": 5058.3,
+    "Montant_HT": 4215.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "574719236"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "843908382"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-13T10:36:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 167
+      }
+    ],
+    "date_derniere_decision": "2026-01-13T10:36:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-15T18:34:22Z",
+      "date_enregistrement": "2026-01-15T18:34:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-13T10:49:19Z",
+        "date_fin": "2026-01-14T04:55:13Z",
+        "duree_traitement_sec": 65154,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-14T04:55:13Z",
+        "date_fin": "2026-01-15T05:38:51Z",
+        "duree_traitement_sec": 89018,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-15T05:38:51Z",
+        "date_fin": "2026-01-15T18:34:22Z",
+        "duree_traitement_sec": 46531,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-15T18:34:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-17T17:06:19Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.62,
+      "prix_unitaire_ht": 595.88,
+      "montant_ligne_ht": 2142.6,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 3.21,
+      "prix_unitaire_ht": 53.25,
+      "montant_ligne_ht": 225.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.45,
+      "prix_unitaire_ht": 169.56,
+      "montant_ligne_ht": 830.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 4.77,
+      "prix_unitaire_ht": 247.74,
+      "montant_ligne_ht": 1016.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-13T09:54:40Z",
+    "date_maj_technique": "2026-01-18T06:08:25Z",
+    "trace_id": "421cec61-326e-4d06-a266-22fca5877cd2",
+    "correlation_id": "c7f1db02-9cbd-4352-93e4-369780cd1a5b"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-15T15:54:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-15T06:54:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-15T23:54:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-09606",
+    "invoiceDate": "2026-01-13T09:54:19Z",
+    "issuerName": "Luna Holding"
+  }
+}

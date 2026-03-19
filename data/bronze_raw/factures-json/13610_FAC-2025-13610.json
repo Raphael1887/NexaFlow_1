@@ -1,0 +1,155 @@
+{
+  "_id": "cb150a66b58f4651bfd08e6ab3593353",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13610",
+    "fac_key": "FAC-2025-13610--1e5effef9183",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-01T04:16:21Z",
+    "Montant_TTC": 11321.92,
+    "Montant_HT": 10731.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "771149788"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "028417418"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T04:39:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 641
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T04:39:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-03T23:20:41Z",
+      "date_enregistrement": "2025-08-03T23:20:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T04:56:21Z",
+        "date_fin": "2025-08-02T12:47:46Z",
+        "duree_traitement_sec": 114685,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-02T12:47:46Z",
+        "date_fin": "2025-08-03T23:20:41Z",
+        "duree_traitement_sec": 124375,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-03T23:20:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-06T02:12:38Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.92,
+      "prix_unitaire_ht": 1542.99,
+      "montant_ligne_ht": 2088.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 5.78,
+      "prix_unitaire_ht": 2670.65,
+      "montant_ligne_ht": 3179.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 11.83,
+      "prix_unitaire_ht": 3364.88,
+      "montant_ligne_ht": 5463.61,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-01T04:16:47Z",
+    "date_maj_technique": "2025-08-06T18:54:27Z",
+    "trace_id": "a003d217-0ec7-47f7-9481-feaaa382a82c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-01T04:16:21Z",
+    "updated_at": "2025-08-06T11:54:21Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 669382,
+    "depassement_sla": false,
+    "score_confiance": 0.806,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-280",
+    "contrat_ref": "CTR-493489",
+    "commande_ref": "CMD-277515"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

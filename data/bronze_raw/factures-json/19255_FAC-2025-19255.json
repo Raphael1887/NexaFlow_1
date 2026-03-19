@@ -1,0 +1,160 @@
+{
+  "_id": "2dc531acf25742f28442661844035444",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19255",
+    "fac_key": "FAC-2025-19255--32657e4228e3",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-20T16:49:17Z",
+    "Montant_TTC": 28720.61,
+    "Montant_HT": 23933.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "436314131"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "718590605"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-20T16:58:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 89
+      }
+    ],
+    "date_derniere_decision": "2025-05-20T16:58:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-23T15:32:18Z",
+      "date_enregistrement": "2025-05-23T15:32:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-20T17:07:17Z",
+        "date_fin": "2025-05-20T22:21:57Z",
+        "duree_traitement_sec": 18880,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-20T22:21:57Z",
+        "date_fin": "2025-05-22T09:15:58Z",
+        "duree_traitement_sec": 125641,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-22T09:15:58Z",
+        "date_fin": "2025-05-23T15:32:18Z",
+        "duree_traitement_sec": 108980,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-23T15:32:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-24T17:05:09Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.98,
+      "prix_unitaire_ht": 3716.76,
+      "montant_ligne_ht": 6383.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 6.35,
+      "prix_unitaire_ht": 4203.38,
+      "montant_ligne_ht": 17550.06,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-20T16:49:28Z",
+    "date_maj_technique": "2025-05-21T01:58:28Z",
+    "trace_id": "d4ccc353-cbab-4eb4-b9dd-65fa29599e7d",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-05-20T16:49:17Z",
+    "updated_at": "2025-05-31T00:51:17Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 16913,
+    "depassement_sla": true,
+    "score_confiance": 0.558,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-20T17:49:17Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-22T23:49:17Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL"
+}

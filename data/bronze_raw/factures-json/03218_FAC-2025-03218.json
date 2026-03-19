@@ -1,0 +1,176 @@
+{
+  "_id": "42d9427ffac14777979ea9af6d24ee66",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-03218",
+    "fac_key": "FAC-2025-03218--b3240e54f910",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-25T18:01:09Z",
+    "Montant_TTC": 13481.98,
+    "Montant_HT": 13481.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "878012354"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "956283326"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T18:22:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 368
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T18:22:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-29T00:51:12Z",
+      "date_enregistrement": "2025-03-29T00:51:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T18:46:09Z",
+        "date_fin": "2025-03-26T21:04:30Z",
+        "duree_traitement_sec": 94701,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-26T21:04:30Z",
+        "date_fin": "2025-03-28T08:38:45Z",
+        "duree_traitement_sec": 128055,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-28T08:38:45Z",
+        "date_fin": "2025-03-29T00:51:12Z",
+        "duree_traitement_sec": 58347,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-29T00:51:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-30T20:50:58Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 17.81,
+      "prix_unitaire_ht": 1156.33,
+      "montant_ligne_ht": 2008.91,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 7.0,
+      "prix_unitaire_ht": 1399.22,
+      "montant_ligne_ht": 1999.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.44,
+      "prix_unitaire_ht": 571.16,
+      "montant_ligne_ht": 2149.3,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.21,
+      "prix_unitaire_ht": 1643.94,
+      "montant_ligne_ht": 2168.18,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 17.2,
+      "prix_unitaire_ht": 4441.35,
+      "montant_ligne_ht": 5156.06,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2164791,
+    "depassement_sla": true,
+    "score_confiance": 0.787,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-27T12:01:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-28T09:01:09Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-03218",
+    "invoiceDate": "2025-03-25T18:01:09Z",
+    "issuerName": "Nova Digital"
+  }
+}

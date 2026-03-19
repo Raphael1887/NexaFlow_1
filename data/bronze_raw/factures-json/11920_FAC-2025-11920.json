@@ -1,0 +1,120 @@
+{
+  "_id": "3a105c913e69468fb0497fc0170e4a1c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11920",
+    "fac_key": "FAC-2025-11920--7dbbc6131aeb",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-17T06:04:29Z",
+    "Montant_TTC": 12248.2,
+    "Montant_HT": 10206.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "563006325"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "814882643"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-17T06:40:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 738
+      }
+    ],
+    "date_derniere_decision": "2025-07-17T06:40:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-07-19T10:21:50Z",
+      "date_enregistrement": "2025-07-19T10:21:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-17T07:04:29Z",
+        "date_fin": "2025-07-18T07:40:08Z",
+        "duree_traitement_sec": 88539,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-18T07:40:08Z",
+        "date_fin": "2025-07-19T10:21:50Z",
+        "duree_traitement_sec": 96102,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-07-19T10:21:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-07-20T21:54:56Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-17T06:04:29Z",
+    "updated_at": "2025-07-21T12:31:29Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 530117,
+    "depassement_sla": true,
+    "score_confiance": 0.894,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-20T03:04:29Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-20T04:04:29Z"
+    }
+  ]
+}

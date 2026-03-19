@@ -1,0 +1,172 @@
+{
+  "_id": "2803966287cc4634b8d11db01566c8ce",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14334",
+    "fac_key": "FAC-2025-14334--b10e01a07c4b",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-04T16:26:07Z",
+    "Montant_TTC": 5675.06,
+    "Montant_HT": 5675.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "073396879"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "117866134"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T16:52:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 498
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T16:52:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-06T17:02:22Z",
+      "date_enregistrement": "2025-02-06T17:02:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-04T17:13:07Z",
+        "date_fin": "2025-02-05T05:51:16Z",
+        "duree_traitement_sec": 45489,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-05T05:51:16Z",
+        "date_fin": "2025-02-06T06:10:49Z",
+        "duree_traitement_sec": 87573,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-06T06:10:49Z",
+        "date_fin": "2025-02-06T17:02:22Z",
+        "duree_traitement_sec": 39093,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-06T17:02:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-07T14:45:40Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.86,
+      "prix_unitaire_ht": 164.57,
+      "montant_ligne_ht": 356.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 15.55,
+      "prix_unitaire_ht": 1212.09,
+      "montant_ligne_ht": 2475.11,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.95,
+      "prix_unitaire_ht": 584.68,
+      "montant_ligne_ht": 2843.67,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-02-04T16:26:07Z",
+    "updated_at": "2025-02-08T23:32:07Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 2022443,
+    "depassement_sla": false,
+    "score_confiance": 0.593,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-06T08:26:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-06T13:26:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-05T12:26:07Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-340",
+    "contrat_ref": "CTR-358961",
+    "commande_ref": "CMD-958156"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

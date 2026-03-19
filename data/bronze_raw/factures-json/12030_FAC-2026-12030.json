@@ -1,0 +1,167 @@
+{
+  "_id": "2159a23ec364475c8382592bad044c5d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-12030",
+    "fac_key": "FAC-2026-12030--fc65f34a8724",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-23T04:00:51Z",
+    "Montant_TTC": 29348.9,
+    "Montant_HT": 24457.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "749725919"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "094187334"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-23T04:35:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 641
+      }
+    ],
+    "date_derniere_decision": "2026-02-23T04:35:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-23T21:29:40Z",
+      "date_enregistrement": "2026-02-23T21:29:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-23T04:39:51Z",
+        "date_fin": "2026-02-23T08:56:48Z",
+        "duree_traitement_sec": 15417,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-23T08:56:48Z",
+        "date_fin": "2026-02-23T21:29:40Z",
+        "duree_traitement_sec": 45172,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-23T21:29:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-26T03:27:34Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.23,
+      "prix_unitaire_ht": 1967.88,
+      "montant_ligne_ht": 8685.78,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.08,
+      "prix_unitaire_ht": 948.91,
+      "montant_ligne_ht": 1626.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.12,
+      "prix_unitaire_ht": 1909.96,
+      "montant_ligne_ht": 9099.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 4.76,
+      "prix_unitaire_ht": 255.03,
+      "montant_ligne_ht": 1119.41,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 19.93,
+      "prix_unitaire_ht": 17.28,
+      "montant_ligne_ht": 81.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 9.74,
+      "prix_unitaire_ht": 1445.83,
+      "montant_ligne_ht": 3845.44,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-23T04:01:13Z",
+    "date_maj_technique": "2026-03-09T21:01:48Z",
+    "trace_id": "b077ddc7-5791-4d96-ae1c-159367059bd2",
+    "correlation_id": "c552fb2e-a0f9-4546-bb4b-963a60a6329f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-23T04:00:51Z",
+    "updated_at": "2026-03-01T09:36:51Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 590693,
+    "depassement_sla": false,
+    "score_confiance": 0.641,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

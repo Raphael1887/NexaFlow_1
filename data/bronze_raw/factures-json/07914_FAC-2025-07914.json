@@ -1,0 +1,192 @@
+{
+  "_id": "3060f58309a64918bbdb465352e72ba5",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-07914",
+    "fac_key": "FAC-2025-07914--0b2afd4eccae",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-08T10:44:42Z",
+    "Montant_TTC": 19798.53,
+    "Montant_HT": 17998.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "165858639"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "001423827"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-08T11:40:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 883
+      }
+    ],
+    "date_derniere_decision": "2025-03-08T11:40:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-11T07:18:00Z",
+      "date_enregistrement": "2025-03-11T07:18:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-08T11:42:42Z",
+        "date_fin": "2025-03-08T23:00:50Z",
+        "duree_traitement_sec": 40688,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-08T23:00:50Z",
+        "date_fin": "2025-03-10T11:15:42Z",
+        "duree_traitement_sec": 130492,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-10T11:15:42Z",
+        "date_fin": "2025-03-11T07:18:00Z",
+        "duree_traitement_sec": 72138,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-11T07:18:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-11T15:58:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.38,
+      "prix_unitaire_ht": 2021.96,
+      "montant_ligne_ht": 7700.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 1.64,
+      "prix_unitaire_ht": 1491.42,
+      "montant_ligne_ht": 2894.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.97,
+      "prix_unitaire_ht": 1077.41,
+      "montant_ligne_ht": 4607.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 2.89,
+      "prix_unitaire_ht": 129.17,
+      "montant_ligne_ht": 610.02,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 2.8,
+      "prix_unitaire_ht": 203.34,
+      "montant_ligne_ht": 811.37,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 12.71,
+      "prix_unitaire_ht": 368.03,
+      "montant_ligne_ht": 1375.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-08T10:45:08Z",
+    "date_maj_technique": "2025-03-13T19:59:07Z",
+    "trace_id": "dc028ec7-482f-45d1-91cc-399479b52d81",
+    "correlation_id": "3dcb243f-59ad-46fe-b369-9bbee965804a"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-08T17:44:42Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-07914",
+  "fac_key": "FAC-2025-07914--0b2afd4eccae",
+  "fac_type": "P2P",
+  "fac_emet": "NEXA",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": true,
+  "fac_sdate": "2025-03-08T10:44:42Z",
+  "montant_ttc": 19798.53,
+  "montant_ht": 17998.66,
+  "emetteur_nom": "Gamma Consulting",
+  "emetteur_siren": "165858639",
+  "recepteur_nom": "Atlas Énergie",
+  "recepteur_siren": "001423827"
+}

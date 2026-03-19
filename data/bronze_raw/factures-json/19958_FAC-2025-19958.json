@@ -1,0 +1,158 @@
+{
+  "_id": "b348a5a4e2824df099d892d1ff097a1a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19958",
+    "fac_key": "FAC-2025-19958--2e5a4396e7b1",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-24T06:33:06Z",
+    "Montant_TTC": 24240.74,
+    "Montant_HT": 22037.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "554420456"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "845165344"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-24T07:20:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 653
+      }
+    ],
+    "date_derniere_decision": "2025-10-24T07:20:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-26T06:39:31Z",
+      "date_enregistrement": "2025-10-26T06:39:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-24T07:23:06Z",
+        "date_fin": "2025-10-25T18:43:13Z",
+        "duree_traitement_sec": 127207,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-25T18:43:13Z",
+        "date_fin": "2025-10-25T22:24:56Z",
+        "duree_traitement_sec": 13303,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-25T22:24:56Z",
+        "date_fin": "2025-10-26T06:39:31Z",
+        "duree_traitement_sec": 29675,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-26T06:39:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-27T02:33:01Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.53,
+      "prix_unitaire_ht": 11636.48,
+      "montant_ligne_ht": 13564.53,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.14,
+      "prix_unitaire_ht": 113.61,
+      "montant_ligne_ht": 155.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.65,
+      "prix_unitaire_ht": 2036.23,
+      "montant_ligne_ht": 5649.89,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.71,
+      "prix_unitaire_ht": 728.72,
+      "montant_ligne_ht": 2667.06,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-26T13:33:06Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-26T01:33:06Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

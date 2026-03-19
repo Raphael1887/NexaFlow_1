@@ -1,0 +1,132 @@
+{
+  "_id": "78e8e6ecece145ad9212633d5ab38cc0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07995",
+    "fac_key": "FAC-2025-07995--fdbc9d616121",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-30T04:19:12Z",
+    "Montant_TTC": 9306.42,
+    "Montant_HT": 9306.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Holding",
+      "siren": "023783919"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "056869151"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-30T04:27:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 656
+      }
+    ],
+    "date_derniere_decision": "2025-12-30T04:27:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-02T15:41:30Z",
+      "date_enregistrement": "2026-01-02T15:41:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-30T04:35:12Z",
+        "date_fin": "2025-12-31T05:51:19Z",
+        "duree_traitement_sec": 90967,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-31T05:51:19Z",
+        "date_fin": "2026-01-01T12:24:59Z",
+        "duree_traitement_sec": 110020,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-01T12:24:59Z",
+        "date_fin": "2026-01-02T15:41:30Z",
+        "duree_traitement_sec": 98191,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-02T15:41:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-03T22:19:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.89,
+      "prix_unitaire_ht": 7453.06,
+      "montant_ligne_ht": 9306.42,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-30T04:19:12Z",
+    "updated_at": "2026-01-05T05:28:12Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1898737,
+    "depassement_sla": false,
+    "score_confiance": 0.748,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-31T17:19:12Z"
+    }
+  ]
+}

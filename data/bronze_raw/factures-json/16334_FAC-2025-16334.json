@@ -1,0 +1,145 @@
+{
+  "_id": "57472167257e4a18847a72d5109bafc4",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-16334",
+    "fac_key": "FAC-2025-16334--c2a6ea9c525d",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-01T11:34:59Z",
+    "Montant_TTC": 395.84,
+    "Montant_HT": 395.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "456615606"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "275534089"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-01T12:12:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 167
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T12:12:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-03T10:18:08Z",
+      "date_enregistrement": "2025-03-03T10:18:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-01T12:30:59Z",
+        "date_fin": "2025-03-03T00:43:00Z",
+        "duree_traitement_sec": 130321,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-03T00:43:00Z",
+        "date_fin": "2025-03-03T10:18:08Z",
+        "duree_traitement_sec": 34508,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-03T10:18:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-05T18:27:54Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-31187"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.5,
+      "prix_unitaire_ht": 98.36,
+      "montant_ligne_ht": 261.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.4,
+      "prix_unitaire_ht": 17.45,
+      "montant_ligne_ht": 63.69,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.14,
+      "prix_unitaire_ht": 23.27,
+      "montant_ligne_ht": 70.5,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-01T11:35:08Z",
+    "date_maj_technique": "2025-03-06T11:48:38Z",
+    "trace_id": "5920e3f3-4762-4dab-8988-0dfa734c50bb",
+    "correlation_id": "253b85a5-6204-4c56-b410-64c546449293"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-03-01T11:34:59Z",
+    "updated_at": "2025-03-05T19:31:59Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1140334,
+    "depassement_sla": true,
+    "score_confiance": 0.862,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-16334"
+}

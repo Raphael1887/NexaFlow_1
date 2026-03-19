@@ -1,0 +1,149 @@
+{
+  "_id": "4a490573dae94ab2adee7ce00e26c2c6",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19265",
+    "fac_key": "FAC-2025-19265--50baf5d09a64",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-01T09:09:39Z",
+    "Montant_TTC": 18059.48,
+    "Montant_HT": 16417.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "851748818"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "877125224"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-01T09:44:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 44
+      }
+    ],
+    "date_derniere_decision": "2025-12-01T09:44:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-03T22:07:49Z",
+      "date_enregistrement": "2025-12-03T22:07:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-01T09:52:39Z",
+        "date_fin": "2025-12-02T10:31:56Z",
+        "duree_traitement_sec": 88757,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-02T10:31:56Z",
+        "date_fin": "2025-12-03T22:07:49Z",
+        "duree_traitement_sec": 128153,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-03T22:07:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-12-05T01:56:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-99482"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.0,
+      "prix_unitaire_ht": 6005.62,
+      "montant_ligne_ht": 16417.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-01T09:09:59Z",
+    "date_maj_technique": "2025-12-01T13:46:04Z",
+    "trace_id": "c52e9e99-d1f2-4f10-beb2-17a42335a3ec",
+    "correlation_id": "646311a7-a9fb-45e7-b19d-6441927add16"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2025-12-01T09:09:39Z",
+    "updated_at": "2025-12-11T13:03:39Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1313379,
+    "depassement_sla": true,
+    "score_confiance": 0.767,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-700",
+    "contrat_ref": "CTR-979047",
+    "commande_ref": "CMD-540082"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

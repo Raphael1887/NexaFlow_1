@@ -1,0 +1,122 @@
+{
+  "_id": "de1c98c422bd482e8596e80856be6928",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04278",
+    "fac_key": "FAC-2025-04278--5c81c05809a9",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-16T16:49:11Z",
+    "Montant_TTC": 18862.82,
+    "Montant_HT": 17148.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "123374607"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "054928027"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T17:47:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 520
+      },
+      {
+        "date_retour": "2025-03-16T20:12:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 579
+      },
+      {
+        "date_retour": "2025-03-16T22:52:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 536
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T22:52:11Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 10.64,
+      "prix_unitaire_ht": 2410.71,
+      "montant_ligne_ht": 2557.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.4,
+      "prix_unitaire_ht": 1477.26,
+      "montant_ligne_ht": 4423.54,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 18.59,
+      "prix_unitaire_ht": 3450.16,
+      "montant_ligne_ht": 6436.13,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 3526.65,
+      "montant_ligne_ht": 3731.02,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 2423204,
+    "depassement_sla": true,
+    "score_confiance": 0.604,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-17T21:49:11Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-17T17:49:11Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-16T21:49:11Z"
+    }
+  ],
+  "source": "EMAIL"
+}

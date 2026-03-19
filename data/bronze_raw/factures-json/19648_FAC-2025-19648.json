@@ -1,0 +1,150 @@
+{
+  "_id": "c3742ecb713f46e18314ca98ca3068a4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19648",
+    "fac_key": "FAC-2025-19648--fb0b5a769472",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-16T12:12:33Z",
+    "Montant_TTC": 7815.17,
+    "Montant_HT": 7815.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "462211333"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-16T13:04:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 302
+      }
+    ],
+    "date_derniere_decision": "2025-06-16T13:04:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-20T23:15:03Z",
+      "date_enregistrement": "2025-06-20T23:15:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-16T13:32:33Z",
+        "date_fin": "2025-06-17T17:26:46Z",
+        "duree_traitement_sec": 100453,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-17T17:26:46Z",
+        "date_fin": "2025-06-18T23:44:53Z",
+        "duree_traitement_sec": 109087,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-18T23:44:53Z",
+        "date_fin": "2025-06-20T23:15:03Z",
+        "duree_traitement_sec": 171010,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-20T23:15:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-23T05:02:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.63,
+      "prix_unitaire_ht": 5949.74,
+      "montant_ligne_ht": 7815.17,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-16T12:12:46Z",
+    "date_maj_technique": "2025-06-25T08:54:00Z",
+    "trace_id": "41f2243f-ac9c-43f3-8aac-f7b0962256e9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-16T12:12:33Z",
+    "updated_at": "2025-06-20T15:36:33Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4943.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 119673,
+      "checksum": "ae8f5b57963b460a9ef8a4612b679bdd"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-19T07:12:33Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-17T19:12:33Z"
+    }
+  ]
+}

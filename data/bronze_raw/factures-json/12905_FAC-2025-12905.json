@@ -1,0 +1,163 @@
+{
+  "_id": "48ec3cf4f43c4b5cafafeebe775623d9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12905",
+    "fac_key": "FAC-2025-12905--ca6a257b6c56",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-14T04:20:24Z",
+    "Montant_TTC": 17496.7,
+    "Montant_HT": 16584.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "305655978"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "022105709"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-14T04:42:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 556
+      }
+    ],
+    "date_derniere_decision": "2025-07-14T04:42:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-16T00:32:33Z",
+      "date_enregistrement": "2025-07-16T00:32:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-14T05:04:24Z",
+        "date_fin": "2025-07-14T06:05:45Z",
+        "duree_traitement_sec": 3681,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-14T06:05:45Z",
+        "date_fin": "2025-07-14T20:34:17Z",
+        "duree_traitement_sec": 52112,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T20:34:17Z",
+        "date_fin": "2025-07-16T00:32:33Z",
+        "duree_traitement_sec": 100696,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-16T00:32:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-17T01:05:06Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.43,
+      "prix_unitaire_ht": 4328.85,
+      "montant_ligne_ht": 7666.5,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 19.83,
+      "prix_unitaire_ht": 3585.5,
+      "montant_ligne_ht": 5849.69,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 1.52,
+      "prix_unitaire_ht": 215.48,
+      "montant_ligne_ht": 626.94,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 4.37,
+      "prix_unitaire_ht": 2221.11,
+      "montant_ligne_ht": 2441.42,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-17T02:20:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-14T17:20:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-16T16:20:24Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12905",
+    "invoiceDate": "2025-07-14T04:20:24Z",
+    "issuerName": "Omega Holding"
+  }
+}

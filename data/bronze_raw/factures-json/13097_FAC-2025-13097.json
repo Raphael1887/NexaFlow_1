@@ -1,0 +1,168 @@
+{
+  "_id": "aa4c5b4393784d6ab5b6e6243511f8e0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13097",
+    "fac_key": "FAC-2025-13097--abbaaabf888a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-17T06:45:16Z",
+    "Montant_TTC": 6333.38,
+    "Montant_HT": 5277.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "208906343"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "432448327"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-17T07:27:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 662
+      }
+    ],
+    "date_derniere_decision": "2025-07-17T07:27:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-20T20:31:31Z",
+      "date_enregistrement": "2025-07-20T20:31:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-17T07:45:16Z",
+        "date_fin": "2025-07-18T17:02:35Z",
+        "duree_traitement_sec": 119839,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-18T17:02:35Z",
+        "date_fin": "2025-07-19T01:40:34Z",
+        "duree_traitement_sec": 31079,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-19T01:40:34Z",
+        "date_fin": "2025-07-20T20:31:31Z",
+        "duree_traitement_sec": 154257,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-20T20:31:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-22T20:53:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 276.36,
+      "montant_ligne_ht": 701.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 6.64,
+      "prix_unitaire_ht": 445.83,
+      "montant_ligne_ht": 2065.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 12.07,
+      "prix_unitaire_ht": 188.01,
+      "montant_ligne_ht": 843.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 58.08,
+      "montant_ligne_ht": 137.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 18.19,
+      "prix_unitaire_ht": 1023.21,
+      "montant_ligne_ht": 1530.58,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-17T06:45:37Z",
+    "date_maj_technique": "2025-07-28T18:20:59Z",
+    "trace_id": "9a8247eb-cffb-418d-b37d-e8fc523cb0ca",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1467.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3876966,
+      "checksum": "5a6c2ec325644421b8394d5c25d77f3a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 35388,
+    "depassement_sla": true,
+    "score_confiance": 0.898,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

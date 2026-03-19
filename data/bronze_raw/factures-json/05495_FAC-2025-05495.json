@@ -1,0 +1,172 @@
+{
+  "_id": "4d13bb36403a4e7f8096678bb6e147cd",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05495",
+    "fac_key": "FAC-2025-05495--94b46824be47",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-17T07:01:53Z",
+    "Montant_TTC": 17513.85,
+    "Montant_HT": 17513.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "557665003"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-17T07:15:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 539
+      }
+    ],
+    "date_derniere_decision": "2025-12-17T07:15:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-21T14:50:53Z",
+      "date_enregistrement": "2025-12-21T14:50:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-17T07:29:53Z",
+        "date_fin": "2025-12-19T04:43:10Z",
+        "duree_traitement_sec": 162797,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T04:43:10Z",
+        "date_fin": "2025-12-19T23:07:24Z",
+        "duree_traitement_sec": 66254,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-19T23:07:24Z",
+        "date_fin": "2025-12-21T14:50:53Z",
+        "duree_traitement_sec": 143009,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-21T14:50:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-22T15:15:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 342.38,
+      "montant_ligne_ht": 926.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.15,
+      "prix_unitaire_ht": 1199.47,
+      "montant_ligne_ht": 5364.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 1.64,
+      "prix_unitaire_ht": 82.97,
+      "montant_ligne_ht": 110.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 10.35,
+      "prix_unitaire_ht": 2158.8,
+      "montant_ligne_ht": 6440.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 19.89,
+      "prix_unitaire_ht": 2831.66,
+      "montant_ligne_ht": 4672.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-17T07:02:11Z",
+    "date_maj_technique": "2025-12-29T13:52:15Z",
+    "trace_id": "6514b7a2-d670-4702-95e1-17d03f626feb",
+    "correlation_id": "9f38a736-3904-47ce-a6e8-9a3386c2d014"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-18T03:01:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

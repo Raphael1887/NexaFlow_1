@@ -1,0 +1,168 @@
+{
+  "_id": "8e712f2900b9496cbdf2b9147a46f74e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15174",
+    "fac_key": "FAC-2025-15174--b183e7765d72",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-06T19:00:01Z",
+    "Montant_TTC": 2115.04,
+    "Montant_HT": 1762.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Holding",
+      "siren": "154092698"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "698656362"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-06T19:04:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 359
+      }
+    ],
+    "date_derniere_decision": "2025-03-06T19:04:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-10T21:47:58Z",
+      "date_enregistrement": "2025-03-10T21:48:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-06T19:13:01Z",
+        "date_fin": "2025-03-08T09:13:51Z",
+        "duree_traitement_sec": 136850,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-08T09:13:51Z",
+        "date_fin": "2025-03-09T06:14:28Z",
+        "duree_traitement_sec": 75637,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-09T06:14:28Z",
+        "date_fin": "2025-03-10T21:47:58Z",
+        "duree_traitement_sec": 142410,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-10T21:47:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-12T18:53:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.07,
+      "prix_unitaire_ht": 684.01,
+      "montant_ligne_ht": 1010.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.81,
+      "prix_unitaire_ht": 47.44,
+      "montant_ligne_ht": 114.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.47,
+      "prix_unitaire_ht": 4.09,
+      "montant_ligne_ht": 18.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.88,
+      "prix_unitaire_ht": 121.8,
+      "montant_ligne_ht": 385.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 6.87,
+      "prix_unitaire_ht": 73.53,
+      "montant_ligne_ht": 106.17,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 12.16,
+      "prix_unitaire_ht": 31.95,
+      "montant_ligne_ht": 127.78,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-06T19:00:05Z",
+    "date_maj_technique": "2025-03-23T20:13:50Z",
+    "trace_id": "04d13b29-349f-4e72-8f8d-dd3f9417c88e",
+    "correlation_id": "278d63aa-f76c-47e8-987c-4d78fa1d694e"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-03-06T19:00:01Z",
+    "updated_at": "2025-03-10T02:32:01Z",
+    "events_count": 9
+  }
+}

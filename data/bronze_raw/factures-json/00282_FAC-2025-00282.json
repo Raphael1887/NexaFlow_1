@@ -1,0 +1,169 @@
+{
+  "_id": "3e30be82d1bc40f59fb0aba926ab0ff0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00282",
+    "fac_key": "FAC-2025-00282--89f1c2edd7b1",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-09T07:25:55Z",
+    "Montant_TTC": 15509.18,
+    "Montant_HT": 12924.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "998656422"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "208235309"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-09T08:04:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 277
+      },
+      {
+        "date_retour": "2025-01-09T10:28:55Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 592
+      },
+      {
+        "date_retour": "2025-01-09T12:48:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 846
+      }
+    ],
+    "date_derniere_decision": "2025-01-09T12:48:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-11T09:14:40Z",
+      "date_enregistrement": "2025-01-11T09:14:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-09T13:06:55Z",
+        "date_fin": "2025-01-09T22:43:21Z",
+        "duree_traitement_sec": 34586,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-09T22:43:21Z",
+        "date_fin": "2025-01-11T09:14:40Z",
+        "duree_traitement_sec": 124279,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-11T09:14:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-13T21:05:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-74957"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.38,
+      "prix_unitaire_ht": 353.13,
+      "montant_ligne_ht": 1387.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 7577.72,
+      "montant_ligne_ht": 7781.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.32,
+      "prix_unitaire_ht": 442.19,
+      "montant_ligne_ht": 655.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 7.04,
+      "prix_unitaire_ht": 638.09,
+      "montant_ligne_ht": 3099.48,
+      "taux_tva": 0.2
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 217449,
+    "depassement_sla": false,
+    "score_confiance": 0.745,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-11T13:25:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-09T13:25:55Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-00282"
+}

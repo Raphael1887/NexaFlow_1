@@ -1,0 +1,160 @@
+{
+  "_id": "40dc402511704a1483efe4a155a5d583",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19031",
+    "fac_key": "FAC-2025-19031--d24b8e380c9d",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-26T07:19:55Z",
+    "Montant_TTC": 18892.19,
+    "Montant_HT": 18892.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "630639523"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "479827052"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-26T07:30:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 351
+      }
+    ],
+    "date_derniere_decision": "2025-08-26T07:30:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-28T00:08:36Z",
+      "date_enregistrement": "2025-08-28T00:08:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-26T07:32:55Z",
+        "date_fin": "2025-08-27T22:01:08Z",
+        "duree_traitement_sec": 138493,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-27T22:01:08Z",
+        "date_fin": "2025-08-28T00:08:36Z",
+        "duree_traitement_sec": 7648,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-28T00:08:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-29T03:45:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 16.15,
+      "prix_unitaire_ht": 1463.48,
+      "montant_ligne_ht": 2365.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 1291.16,
+      "montant_ligne_ht": 2588.12,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.29,
+      "prix_unitaire_ht": 6619.34,
+      "montant_ligne_ht": 13938.48,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-08-26T07:20:05Z",
+    "date_maj_technique": "2025-09-14T08:06:14Z",
+    "trace_id": "a90572d5-aebf-4c27-b263-ede285f0ffe6",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-26T07:19:55Z",
+    "updated_at": "2025-09-02T12:59:55Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-27T16:19:55Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-28T05:19:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-26T16:19:55Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE"
+}

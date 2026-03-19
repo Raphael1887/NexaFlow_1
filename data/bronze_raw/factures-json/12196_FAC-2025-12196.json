@@ -1,0 +1,146 @@
+{
+  "_id": "8c07f32067e942c89348a6f74306a0ad",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12196",
+    "fac_key": "FAC-2025-12196--cb2ed2f3873d",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-18T09:43:14Z",
+    "Montant_TTC": 5605.05,
+    "Montant_HT": 5095.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "982750071"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "286305388"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T10:24:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 783
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T10:24:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-21T11:45:41Z",
+      "date_enregistrement": "2025-10-21T11:45:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-18T10:33:14Z",
+        "date_fin": "2025-10-20T05:07:21Z",
+        "duree_traitement_sec": 153247,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-20T05:07:21Z",
+        "date_fin": "2025-10-21T11:45:41Z",
+        "duree_traitement_sec": 110300,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-21T11:45:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-10-23T03:15:05Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-69214"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-10-18T09:43:14Z",
+    "date_maj_technique": "2025-10-26T17:00:17Z",
+    "trace_id": "89a7b92d-37df-4f6d-ba3c-b5b6a5a60d7f",
+    "correlation_id": "73b28c1d-e8f8-4847-8def-0efc35e5a470"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-18T09:43:14Z",
+    "updated_at": "2025-10-28T16:26:14Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-20T19:43:14Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-20T09:43:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-20T12:43:14Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "NORMALE",
+  "source": "GED",
+  "fac_id": "FAC-2025-12196"
+}

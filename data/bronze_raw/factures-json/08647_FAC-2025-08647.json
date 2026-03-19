@@ -1,0 +1,153 @@
+{
+  "_id": "0a6b67b79a244ee7b9e69607066d067f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-08647",
+    "fac_key": "FAC-2025-08647--65b6e1055e81",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-14T05:09:34Z",
+    "Montant_TTC": 3448.64,
+    "Montant_HT": 3268.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "850692154"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-14T05:52:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 663
+      }
+    ],
+    "date_derniere_decision": "2025-04-14T05:52:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-04-16T12:20:44Z",
+      "date_enregistrement": "2025-04-16T12:20:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-14T06:12:34Z",
+        "date_fin": "2025-04-15T04:35:39Z",
+        "duree_traitement_sec": 80585,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T04:35:39Z",
+        "date_fin": "2025-04-16T12:20:44Z",
+        "duree_traitement_sec": 114305,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-04-16T12:20:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-04-18T07:13:17Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.5,
+      "prix_unitaire_ht": 246.66,
+      "montant_ligne_ht": 796.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 11.44,
+      "prix_unitaire_ht": 605.77,
+      "montant_ligne_ht": 1573.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.1,
+      "prix_unitaire_ht": 239.11,
+      "montant_ligne_ht": 592.91,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 6.0,
+      "prix_unitaire_ht": 8.63,
+      "montant_ligne_ht": 39.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 8.12,
+      "prix_unitaire_ht": 140.22,
+      "montant_ligne_ht": 265.98,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-14T05:09:39Z",
+    "date_maj_technique": "2025-04-25T22:36:30Z",
+    "trace_id": "aa710bf4-e44f-40c3-a743-54abf9a52a34",
+    "correlation_id": "9473b9f5-9106-4c5e-84fa-a2a8706f4985"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-16T07:09:34Z"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "_id": "29c895dece5a4ba3a1603c753eb26741",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06818",
+    "fac_key": "FAC-2025-06818--4bde209cdc8d",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-27T04:51:51Z",
+    "Montant_TTC": 17552.12,
+    "Montant_HT": 15956.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "416101144"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "557841118"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-27T05:32:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 688
+      },
+      {
+        "date_retour": "2025-01-27T05:47:51Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 654
+      }
+    ],
+    "date_derniere_decision": "2025-01-27T05:47:51Z"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-01-27T04:51:51Z",
+    "updated_at": "2025-02-06T14:08:51Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9853.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2270308,
+      "checksum": "d48ed93bdfed40d2b67f5e35e459f5a0"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-28T19:51:51Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-28T10:51:51Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-28T17:51:51Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "source": "SFTP"
+}

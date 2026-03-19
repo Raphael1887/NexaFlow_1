@@ -1,0 +1,153 @@
+{
+  "_id": "da4ded5e57424b3b8caf986767769d59",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10944",
+    "fac_key": "FAC-2025-10944--052a0735e78b",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-15T20:26:35Z",
+    "Montant_TTC": 2324.16,
+    "Montant_HT": 2324.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "389507963"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-15T20:39:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 740
+      }
+    ],
+    "date_derniere_decision": "2025-02-15T20:39:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-19T07:50:27Z",
+      "date_enregistrement": "2025-02-19T07:50:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-15T21:09:35Z",
+        "date_fin": "2025-02-17T16:25:56Z",
+        "duree_traitement_sec": 155781,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-17T16:25:56Z",
+        "date_fin": "2025-02-18T19:05:46Z",
+        "duree_traitement_sec": 95990,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-18T19:05:46Z",
+        "date_fin": "2025-02-19T07:50:27Z",
+        "duree_traitement_sec": 45881,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-19T07:50:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-20T16:09:43Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.18,
+      "prix_unitaire_ht": 254.97,
+      "montant_ligne_ht": 664.24,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 14.28,
+      "prix_unitaire_ht": 2.95,
+      "montant_ligne_ht": 7.58,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.08,
+      "prix_unitaire_ht": 1177.66,
+      "montant_ligne_ht": 1652.34,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-15T20:26:54Z",
+    "date_maj_technique": "2025-02-22T05:28:11Z",
+    "trace_id": "4f5753a1-87b5-4339-8aaa-8406e9d77b06",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-15T20:26:35Z",
+    "updated_at": "2025-02-26T01:16:35Z",
+    "events_count": 13
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-16T09:26:35Z"
+    }
+  ],
+  "source": "EDI"
+}

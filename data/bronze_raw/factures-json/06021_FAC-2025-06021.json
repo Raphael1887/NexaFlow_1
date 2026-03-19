@@ -1,0 +1,179 @@
+{
+  "_id": "b5b39271c6b84e22ab8cfe043b61f801",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06021",
+    "fac_key": "FAC-2025-06021--9d8f86f050a8",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-26T03:33:46Z",
+    "Montant_TTC": 4895.21,
+    "Montant_HT": 4450.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Consulting",
+      "siren": "446366366"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "892857644"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-26T04:30:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 754
+      }
+    ],
+    "date_derniere_decision": "2025-10-26T04:30:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-27T06:22:49Z",
+      "date_enregistrement": "2025-10-27T06:22:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-26T04:55:46Z",
+        "date_fin": "2025-10-26T09:37:08Z",
+        "duree_traitement_sec": 16882,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-26T09:37:08Z",
+        "date_fin": "2025-10-27T06:22:49Z",
+        "duree_traitement_sec": 74741,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-27T06:22:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-29T02:04:59Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.53,
+      "prix_unitaire_ht": 717.52,
+      "montant_ligne_ht": 1604.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 8.38,
+      "prix_unitaire_ht": 20.02,
+      "montant_ligne_ht": 67.95,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 18.27,
+      "prix_unitaire_ht": 189.55,
+      "montant_ligne_ht": 448.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.24,
+      "prix_unitaire_ht": 170.83,
+      "montant_ligne_ht": 678.67,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 10.09,
+      "prix_unitaire_ht": 297.64,
+      "montant_ligne_ht": 1063.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 14.66,
+      "prix_unitaire_ht": 124.37,
+      "montant_ligne_ht": 586.59,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-26T03:34:07Z",
+    "date_maj_technique": "2025-11-11T17:10:08Z",
+    "trace_id": "303f4fae-e334-4c9c-bbf4-3d746c1608b6",
+    "correlation_id": "b59161c3-4581-4252-8873-aaa16c95a3c3"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-26T03:33:46Z",
+    "updated_at": "2025-10-29T07:34:46Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06021",
+    "invoiceDate": "2025-10-26T03:33:46Z",
+    "issuerName": "Sigma Consulting"
+  }
+}

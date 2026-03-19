@@ -1,0 +1,189 @@
+{
+  "_id": "8d535c9f9fbc45bead6b37bed731d51e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06518",
+    "fac_key": "FAC-2025-06518--18e6bb3a1254",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-06T04:29:37Z",
+    "Montant_TTC": 28832.63,
+    "Montant_HT": 24027.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "569951308"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "145364214"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-06T04:55:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 604
+      }
+    ],
+    "date_derniere_decision": "2025-04-06T04:55:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-08T00:54:56Z",
+      "date_enregistrement": "2025-04-08T00:54:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-06T05:06:37Z",
+        "date_fin": "2025-04-06T06:05:53Z",
+        "duree_traitement_sec": 3556,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-06T06:05:53Z",
+        "date_fin": "2025-04-07T23:06:49Z",
+        "duree_traitement_sec": 147656,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-07T23:06:49Z",
+        "date_fin": "2025-04-08T00:54:56Z",
+        "duree_traitement_sec": 6487,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-08T00:54:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-08T15:57:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.32,
+      "prix_unitaire_ht": 1485.62,
+      "montant_ligne_ht": 4826.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 9.56,
+      "prix_unitaire_ht": 6914.41,
+      "montant_ligne_ht": 11486.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 9.31,
+      "prix_unitaire_ht": 88.05,
+      "montant_ligne_ht": 409.46,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 12.89,
+      "prix_unitaire_ht": 322.73,
+      "montant_ligne_ht": 717.54,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 1961.6,
+      "montant_ligne_ht": 2919.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 1.31,
+      "prix_unitaire_ht": 1347.27,
+      "montant_ligne_ht": 3668.84,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 658067,
+    "depassement_sla": true,
+    "score_confiance": 0.543,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-06T18:29:37Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-08T23:29:37Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T09:29:37Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-852",
+    "contrat_ref": "CTR-924247",
+    "commande_ref": "CMD-710342"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

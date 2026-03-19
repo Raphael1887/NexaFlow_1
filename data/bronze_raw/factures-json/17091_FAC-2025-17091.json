@@ -1,0 +1,154 @@
+{
+  "_id": "e00fb17e9a4e4fd8a4cd9c76f9f2c813",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17091",
+    "fac_key": "FAC-2025-17091--381ec100c007",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-05T16:28:57Z",
+    "Montant_TTC": 3023.64,
+    "Montant_HT": 3023.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "501771607"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": "463062253"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-05T17:20:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 305
+      },
+      {
+        "date_retour": "2025-07-05T18:50:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 834
+      },
+      {
+        "date_retour": "2025-07-05T20:04:57Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 601
+      }
+    ],
+    "date_derniere_decision": "2025-07-05T20:04:57Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.92,
+      "prix_unitaire_ht": 361.88,
+      "montant_ligne_ht": 803.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.54,
+      "prix_unitaire_ht": 135.05,
+      "montant_ligne_ht": 186.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 5.45,
+      "prix_unitaire_ht": 276.82,
+      "montant_ligne_ht": 1340.9,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 9.62,
+      "prix_unitaire_ht": 119.88,
+      "montant_ligne_ht": 345.76,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 8.27,
+      "prix_unitaire_ht": 150.48,
+      "montant_ligne_ht": 240.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 18.02,
+      "prix_unitaire_ht": 23.77,
+      "montant_ligne_ht": 106.76,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-05T16:29:03Z",
+    "date_maj_technique": "2025-07-06T11:26:07Z",
+    "trace_id": "95241385-9ae2-43f5-b090-caab67df47b2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 2507099,
+    "depassement_sla": true,
+    "score_confiance": 0.753,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-08T15:28:57Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-08T05:28:57Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-858",
+    "contrat_ref": "CTR-658790",
+    "commande_ref": "CMD-412545"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

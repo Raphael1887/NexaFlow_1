@@ -1,0 +1,85 @@
+{
+  "_id": "6b759789fea54e589cdd9889a5c00acb",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11550",
+    "fac_key": "FAC-2025-11550--ce51c7082dcb",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-22T23:20:53Z",
+    "Montant_TTC": 929.64,
+    "Montant_HT": 845.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "074928816"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-23T00:02:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 50
+      },
+      {
+        "date_retour": "2025-08-23T00:59:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 481
+      },
+      {
+        "date_retour": "2025-08-23T01:20:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 230
+      }
+    ],
+    "date_derniere_decision": "2025-08-23T01:20:53Z"
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-22T23:21:07Z",
+    "date_maj_technique": "2025-08-25T00:52:17Z",
+    "trace_id": "3db0e493-40c8-441c-b209-3b520c7750de",
+    "correlation_id": "711f5fbf-e72e-45ce-b622-23ae0a71f6fa"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-22T23:20:53Z",
+    "updated_at": "2025-08-30T01:12:53Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1166616,
+    "depassement_sla": true,
+    "score_confiance": 0.65,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

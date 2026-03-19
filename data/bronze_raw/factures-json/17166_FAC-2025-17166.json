@@ -1,0 +1,164 @@
+{
+  "_id": "cba935effb5a43d988b884e4158a6062",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17166",
+    "fac_key": "FAC-2025-17166--b0d5e4d3e424",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-09T10:10:02Z",
+    "Montant_TTC": 29200.68,
+    "Montant_HT": 24333.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "971906899"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "845769474"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-09T10:32:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 554
+      }
+    ],
+    "date_derniere_decision": "2025-09-09T10:32:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-10T07:21:09Z",
+      "date_enregistrement": "2025-09-10T07:21:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-09T10:49:02Z",
+        "date_fin": "2025-09-10T02:36:06Z",
+        "duree_traitement_sec": 56824,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-10T02:36:06Z",
+        "date_fin": "2025-09-10T07:21:09Z",
+        "duree_traitement_sec": 17103,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-10T07:21:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-12T00:41:14Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.41,
+      "prix_unitaire_ht": 2083.7,
+      "montant_ligne_ht": 8838.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.75,
+      "prix_unitaire_ht": 1288.25,
+      "montant_ligne_ht": 5711.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.31,
+      "prix_unitaire_ht": 1147.75,
+      "montant_ligne_ht": 4616.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 19.85,
+      "prix_unitaire_ht": 54.44,
+      "montant_ligne_ht": 205.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 5.75,
+      "prix_unitaire_ht": 707.87,
+      "montant_ligne_ht": 2653.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 18.03,
+      "prix_unitaire_ht": 1061.96,
+      "montant_ligne_ht": 2307.9,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-919",
+    "contrat_ref": "CTR-279667",
+    "commande_ref": "CMD-695929"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "_id": "7975bc2250104f398474d7063f9472f7",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-00120",
+    "fac_key": "FAC-2026-00120--ea49c5798d39",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-23T11:15:16Z",
+    "Montant_TTC": 4968.88,
+    "Montant_HT": 4709.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "097005140"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-23T11:41:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      }
+    ],
+    "date_derniere_decision": "2026-01-23T11:41:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-26T00:34:59Z",
+      "date_enregistrement": "2026-01-26T00:35:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-23T11:45:16Z",
+        "date_fin": "2026-01-24T11:53:49Z",
+        "duree_traitement_sec": 86913,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-24T11:53:49Z",
+        "date_fin": "2026-01-26T00:34:59Z",
+        "duree_traitement_sec": 132070,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-26T00:34:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-27T03:58:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.77,
+      "prix_unitaire_ht": 394.82,
+      "montant_ligne_ht": 1529.49,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.95,
+      "prix_unitaire_ht": 1259.69,
+      "montant_ligne_ht": 1969.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.81,
+      "prix_unitaire_ht": 155.94,
+      "montant_ligne_ht": 610.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 7.49,
+      "prix_unitaire_ht": 66.53,
+      "montant_ligne_ht": 275.52,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 12.85,
+      "prix_unitaire_ht": 16.89,
+      "montant_ligne_ht": 80.41,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 17.92,
+      "prix_unitaire_ht": 59.68,
+      "montant_ligne_ht": 244.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-23T11:15:34Z",
+    "date_maj_technique": "2026-02-13T05:22:07Z",
+    "trace_id": "e033439f-362d-46cd-99cb-6fd8abf657d3",
+    "correlation_id": "ea25dbf7-619c-40ea-a791-e5ba55cef3e5"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-23T11:15:16Z",
+    "updated_at": "2026-01-24T16:01:16Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 751621,
+    "depassement_sla": false,
+    "score_confiance": 0.629,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-00120",
+    "invoiceDate": "2026-01-23T11:15:16Z",
+    "issuerName": "Sigma Holding"
+  }
+}

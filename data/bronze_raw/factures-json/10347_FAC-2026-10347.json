@@ -1,0 +1,128 @@
+{
+  "_id": "00c64d7ddfb54fa294fe7ccb87438200",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10347",
+    "fac_key": "FAC-2026-10347--4a864a260e63",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-23T01:15:09Z",
+    "Montant_TTC": 18140.32,
+    "Montant_HT": 18140.32
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Services",
+      "siren": "865848271"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-23T01:47:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 823
+      }
+    ],
+    "date_derniere_decision": "2026-02-23T01:47:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-26T10:46:45Z",
+      "date_enregistrement": "2026-02-26T10:46:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-23T02:07:09Z",
+        "date_fin": "2026-02-25T01:28:56Z",
+        "duree_traitement_sec": 170507,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-25T01:28:56Z",
+        "date_fin": "2026-02-26T10:46:45Z",
+        "duree_traitement_sec": 119869,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-26T10:46:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-28T00:58:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-23T01:15:14Z",
+    "date_maj_technique": "2026-02-24T19:44:13Z",
+    "trace_id": "9ad82d73-5a7c-46b5-9609-b0606930dce4",
+    "correlation_id": "7aeb119c-b1d3-45fb-a119-92c1b0791f22"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1551021,
+    "depassement_sla": true,
+    "score_confiance": 0.946,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-24T14:15:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-23T14:15:09Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE"
+}

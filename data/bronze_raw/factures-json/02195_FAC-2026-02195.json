@@ -1,0 +1,137 @@
+{
+  "_id": "2d8f830f2f31449b989e74fd26da883e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02195",
+    "fac_key": "FAC-2026-02195--d528dd977463",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-17T07:26:00Z",
+    "Montant_TTC": 22603.77,
+    "Montant_HT": 22603.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "345010852"
+    },
+    "recepteur": {
+      "nom": "Alpha Industrie",
+      "siren": "849889788"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-17T07:52:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 478
+      }
+    ],
+    "date_derniere_decision": "2026-02-17T07:52:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-19T03:59:29Z",
+      "date_enregistrement": "2026-02-19T03:59:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-17T08:19:00Z",
+        "date_fin": "2026-02-18T02:44:42Z",
+        "duree_traitement_sec": 66342,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-18T02:44:42Z",
+        "date_fin": "2026-02-18T15:18:03Z",
+        "duree_traitement_sec": 45201,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-18T15:18:03Z",
+        "date_fin": "2026-02-19T03:59:29Z",
+        "duree_traitement_sec": 45686,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-19T03:59:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-21T06:10:21Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.9,
+      "prix_unitaire_ht": 1065.19,
+      "montant_ligne_ht": 5059.72,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 4.44,
+      "prix_unitaire_ht": 935.76,
+      "montant_ligne_ht": 1207.74,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.07,
+      "prix_unitaire_ht": 3681.1,
+      "montant_ligne_ht": 16336.31,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-02-17T07:26:21Z",
+    "date_maj_technique": "2026-02-20T23:24:15Z",
+    "trace_id": "e861d55b-f232-4707-b98c-0b8e1b22c17f",
+    "correlation_id": "e5e8ca41-1aef-48d2-94fd-574b0976014a"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  }
+}

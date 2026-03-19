@@ -1,0 +1,153 @@
+{
+  "_id": "3bf2977674bf4522a4b06ca665a13a6a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17663",
+    "fac_key": "FAC-2025-17663--a1f255444f2d",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-10T05:34:56Z",
+    "Montant_TTC": 10311.15,
+    "Montant_HT": 10311.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "334251695"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "715387360"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T05:41:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 838
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T05:41:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-12T21:44:11Z",
+      "date_enregistrement": "2025-01-12T21:44:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-10T05:53:56Z",
+        "date_fin": "2025-01-11T09:25:24Z",
+        "duree_traitement_sec": 99088,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-11T09:25:24Z",
+        "date_fin": "2025-01-12T21:44:11Z",
+        "duree_traitement_sec": 130727,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-12T21:44:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-14T10:52:00Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-27407"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.75,
+      "prix_unitaire_ht": 963.23,
+      "montant_ligne_ht": 4253.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 8.95,
+      "prix_unitaire_ht": 824.57,
+      "montant_ligne_ht": 2742.43,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 12.81,
+      "prix_unitaire_ht": 849.22,
+      "montant_ligne_ht": 1814.34,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 1.94,
+      "prix_unitaire_ht": 317.42,
+      "montant_ligne_ht": 969.77,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 9.9,
+      "prix_unitaire_ht": 157.85,
+      "montant_ligne_ht": 359.42,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 2.8,
+      "prix_unitaire_ht": 66.68,
+      "montant_ligne_ht": 172.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-10T05:35:20Z",
+    "date_maj_technique": "2025-01-29T14:23:21Z",
+    "trace_id": "084fd8ca-bfe5-4ad1-a102-170639823996",
+    "correlation_id": "5a1b12e9-116c-47b6-b4a8-b7c4676eeb85"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  }
+}

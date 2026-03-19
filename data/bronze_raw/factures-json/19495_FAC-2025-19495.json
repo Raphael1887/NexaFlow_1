@@ -1,0 +1,159 @@
+{
+  "_id": "3becc2701288456fa936c7fcbd8591ad",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19495",
+    "fac_key": "FAC-2025-19495--28f4aadf5ff3",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-10T03:32:47Z",
+    "Montant_TTC": 14827.98,
+    "Montant_HT": 13479.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "343065952"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "082945490"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-10T03:52:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 461
+      }
+    ],
+    "date_derniere_decision": "2025-09-10T03:52:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-12T06:46:08Z",
+      "date_enregistrement": "2025-09-12T06:46:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-10T03:56:47Z",
+        "date_fin": "2025-09-10T19:00:57Z",
+        "duree_traitement_sec": 54250,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-10T19:00:57Z",
+        "date_fin": "2025-09-12T06:46:08Z",
+        "duree_traitement_sec": 128711,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-12T06:46:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-13T11:42:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-59437"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 752.39,
+      "montant_ligne_ht": 2499.76,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 14.58,
+      "prix_unitaire_ht": 1654.3,
+      "montant_ligne_ht": 7524.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 13.39,
+      "prix_unitaire_ht": 106.59,
+      "montant_ligne_ht": 324.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 8.67,
+      "prix_unitaire_ht": 111.04,
+      "montant_ligne_ht": 443.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 18.34,
+      "prix_unitaire_ht": 800.2,
+      "montant_ligne_ht": 2688.36,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-10T03:33:02Z",
+    "date_maj_technique": "2025-09-22T03:05:25Z",
+    "trace_id": "52d5a439-3b31-4e13-af36-c6c335eed0fd",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-11T07:32:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-10T19:32:47Z"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "_id": "2bc90774443a418db5977d9e8dc38ba8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06193",
+    "fac_key": "FAC-2025-06193--507a491fba2f",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-19T13:52:40Z",
+    "Montant_TTC": 28620.66,
+    "Montant_HT": 23850.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "399938569"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "049204898"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-19T14:19:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 831
+      }
+    ],
+    "date_derniere_decision": "2025-12-19T14:19:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-23T05:40:39Z",
+      "date_enregistrement": "2025-12-23T05:40:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-19T14:20:40Z",
+        "date_fin": "2025-12-21T05:58:47Z",
+        "duree_traitement_sec": 142687,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-21T05:58:47Z",
+        "date_fin": "2025-12-21T07:20:54Z",
+        "duree_traitement_sec": 4927,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-21T07:20:54Z",
+        "date_fin": "2025-12-23T05:40:39Z",
+        "duree_traitement_sec": 166785,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-23T05:40:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-25T12:19:00Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.85,
+      "prix_unitaire_ht": 688.63,
+      "montant_ligne_ht": 1302.26,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.6,
+      "prix_unitaire_ht": 1837.87,
+      "montant_ligne_ht": 9185.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 17.56,
+      "prix_unitaire_ht": 5.14,
+      "montant_ligne_ht": 23.1,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 6.18,
+      "prix_unitaire_ht": 1712.25,
+      "montant_ligne_ht": 6213.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 8.22,
+      "prix_unitaire_ht": 2028.35,
+      "montant_ligne_ht": 7126.23,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  }
+}

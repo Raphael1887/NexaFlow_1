@@ -1,0 +1,109 @@
+{
+  "_id": "7de37219b3c747d6be6c3d2fdd167f68",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-06593",
+    "fac_key": "FAC-2026-06593--1cdb0ae59629",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-05T08:34:47Z",
+    "Montant_TTC": 29032.2,
+    "Montant_HT": 24193.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "351734569"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "331430388"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-05T08:55:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 656
+      },
+      {
+        "date_retour": "2026-03-05T10:16:47Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 525
+      }
+    ],
+    "date_derniere_decision": "2026-03-05T10:16:47Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.4,
+      "prix_unitaire_ht": 6904.15,
+      "montant_ligne_ht": 7323.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.67,
+      "prix_unitaire_ht": 7033.76,
+      "montant_ligne_ht": 10889.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.97,
+      "prix_unitaire_ht": 3487.69,
+      "montant_ligne_ht": 5980.53,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-03-05T08:35:02Z",
+    "date_maj_technique": "2026-03-09T06:48:45Z",
+    "trace_id": "80c98bba-9a8d-432d-a560-0444685c8b62",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-03-05T08:34:47Z",
+    "updated_at": "2026-03-15T13:29:47Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-07T22:34:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-08T06:34:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-07T21:34:47Z"
+    }
+  ]
+}

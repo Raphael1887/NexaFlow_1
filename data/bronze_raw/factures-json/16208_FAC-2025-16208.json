@@ -1,0 +1,138 @@
+{
+  "_id": "c49aca239b6b4b04bfd43bfd227aebbd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16208",
+    "fac_key": "FAC-2025-16208--1c4a1a6f8829",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-25T21:45:12Z",
+    "Montant_TTC": 1835.42,
+    "Montant_HT": 1529.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Services",
+      "siren": "826058606"
+    },
+    "recepteur": {
+      "nom": "Gamma Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-25T22:24:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 335
+      }
+    ],
+    "date_derniere_decision": "2025-09-25T22:24:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-09-28T09:20:33Z",
+      "date_enregistrement": "2025-09-28T09:20:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-25T22:25:12Z",
+        "date_fin": "2025-09-26T19:49:08Z",
+        "duree_traitement_sec": 77036,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-26T19:49:08Z",
+        "date_fin": "2025-09-28T09:20:33Z",
+        "duree_traitement_sec": 135085,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-09-28T09:20:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-09-30T02:17:38Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-41652"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 13.45,
+      "prix_unitaire_ht": 141.0,
+      "montant_ligne_ht": 247.7,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.86,
+      "prix_unitaire_ht": 152.41,
+      "montant_ligne_ht": 261.26,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 374.43,
+      "montant_ligne_ht": 1020.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-28T09:45:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-27T23:45:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-28T11:45:12Z"
+    }
+  ]
+}

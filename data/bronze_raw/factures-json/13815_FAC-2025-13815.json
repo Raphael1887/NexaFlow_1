@@ -1,0 +1,162 @@
+{
+  "_id": "4c96e12f07af4744bbbcb70f0bd32635",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13815",
+    "fac_key": "FAC-2025-13815--b2bfeeb41940",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-21T02:05:52Z",
+    "Montant_TTC": 17499.83,
+    "Montant_HT": 16587.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "330063156"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "875522133"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-21T02:27:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 850
+      }
+    ],
+    "date_derniere_decision": "2025-11-21T02:27:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-24T08:31:47Z",
+      "date_enregistrement": "2025-11-24T08:31:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-21T02:52:52Z",
+        "date_fin": "2025-11-23T00:37:41Z",
+        "duree_traitement_sec": 164689,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-23T00:37:41Z",
+        "date_fin": "2025-11-23T08:26:40Z",
+        "duree_traitement_sec": 28139,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-23T08:26:40Z",
+        "date_fin": "2025-11-24T08:31:47Z",
+        "duree_traitement_sec": 86707,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-24T08:31:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-26T08:26:37Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.65,
+      "prix_unitaire_ht": 1196.22,
+      "montant_ligne_ht": 4363.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 2.74,
+      "prix_unitaire_ht": 1433.24,
+      "montant_ligne_ht": 3838.62,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 3.99,
+      "prix_unitaire_ht": 2691.8,
+      "montant_ligne_ht": 2712.29,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 15.92,
+      "prix_unitaire_ht": 1863.87,
+      "montant_ligne_ht": 5673.6,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-21T02:05:55Z",
+    "date_maj_technique": "2025-12-05T13:34:38Z",
+    "trace_id": "450073d1-5e98-46f3-b4f0-40d8eb45d157",
+    "correlation_id": "079e10ef-dba6-4204-8314-11989926544c"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 987691,
+    "depassement_sla": true,
+    "score_confiance": 0.689,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

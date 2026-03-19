@@ -1,0 +1,143 @@
+{
+  "_id": "85e83e2b67d5465c8e04be296474dcdf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14105",
+    "fac_key": "FAC-2025-14105--9cdd5b8134e2",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-27T08:39:04Z",
+    "Montant_TTC": 5555.12,
+    "Montant_HT": 5265.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "591431808"
+    },
+    "recepteur": {
+      "nom": "Beta Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-27T09:20:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 802
+      },
+      {
+        "date_retour": "2025-10-27T10:15:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 14
+      },
+      {
+        "date_retour": "2025-10-27T12:09:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 749
+      }
+    ],
+    "date_derniere_decision": "2025-10-27T12:09:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T03:19:00Z",
+      "date_enregistrement": "2025-10-30T03:19:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-27T12:19:04Z",
+        "date_fin": "2025-10-28T16:12:01Z",
+        "duree_traitement_sec": 100377,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T16:12:01Z",
+        "date_fin": "2025-10-29T04:27:19Z",
+        "duree_traitement_sec": 44118,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-29T04:27:19Z",
+        "date_fin": "2025-10-30T03:19:00Z",
+        "duree_traitement_sec": 82301,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T03:19:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-30T19:58:01Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-10-27T08:39:04Z",
+    "updated_at": "2025-10-28T10:38:04Z",
+    "events_count": 7
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-499",
+    "contrat_ref": "CTR-935609",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

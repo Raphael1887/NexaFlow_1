@@ -1,0 +1,175 @@
+{
+  "_id": "c36a0307ba044ed9940892bbbfede18c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-02023",
+    "fac_key": "FAC-2026-02023--5bc6ef0fd0cb",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-23T17:09:32Z",
+    "Montant_TTC": 22591.22,
+    "Montant_HT": 21413.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "431719534"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "318418054"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-23T17:23:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 342
+      }
+    ],
+    "date_derniere_decision": "2026-02-23T17:23:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-24T03:05:39Z",
+      "date_enregistrement": "2026-02-24T03:05:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-23T17:30:32Z",
+        "date_fin": "2026-02-23T22:46:44Z",
+        "duree_traitement_sec": 18972,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-23T22:46:44Z",
+        "date_fin": "2026-02-24T02:09:07Z",
+        "duree_traitement_sec": 12143,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-24T02:09:07Z",
+        "date_fin": "2026-02-24T03:05:39Z",
+        "duree_traitement_sec": 3392,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-24T03:05:39Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-26T11:59:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.86,
+      "prix_unitaire_ht": 842.11,
+      "montant_ligne_ht": 3698.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.21,
+      "prix_unitaire_ht": 3938.21,
+      "montant_ligne_ht": 11451.72,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 10.7,
+      "prix_unitaire_ht": 2287.66,
+      "montant_ligne_ht": 3851.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 16.71,
+      "prix_unitaire_ht": 922.0,
+      "montant_ligne_ht": 1577.08,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 14.25,
+      "prix_unitaire_ht": 176.06,
+      "montant_ligne_ht": 834.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2157464,
+    "depassement_sla": false,
+    "score_confiance": 0.78,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-719",
+    "contrat_ref": "CTR-845196",
+    "commande_ref": "CMD-105435"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

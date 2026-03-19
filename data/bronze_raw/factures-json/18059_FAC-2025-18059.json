@@ -1,0 +1,166 @@
+{
+  "_id": "a8071611bdcf4024a1fac736e7556b47",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-18059",
+    "fac_key": "FAC-2025-18059--05039d6efc2e",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-28T06:17:23Z",
+    "Montant_TTC": 22778.79,
+    "Montant_HT": 21591.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Digital",
+      "siren": "015145346"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "581675266"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-28T06:21:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 236
+      }
+    ],
+    "date_derniere_decision": "2025-01-28T06:21:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-31T05:15:40Z",
+      "date_enregistrement": "2025-01-31T05:15:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-28T06:32:23Z",
+        "date_fin": "2025-01-30T05:29:43Z",
+        "duree_traitement_sec": 169040,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T05:29:43Z",
+        "date_fin": "2025-01-30T21:20:12Z",
+        "duree_traitement_sec": 57029,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-30T21:20:12Z",
+        "date_fin": "2025-01-31T05:15:40Z",
+        "duree_traitement_sec": 28528,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-31T05:15:40Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-02T17:53:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 6.45,
+      "prix_unitaire_ht": 4289.42,
+      "montant_ligne_ht": 11701.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 10.99,
+      "prix_unitaire_ht": 2926.91,
+      "montant_ligne_ht": 5080.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.26,
+      "prix_unitaire_ht": 4133.9,
+      "montant_ligne_ht": 4809.52,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-28T06:17:42Z",
+    "date_maj_technique": "2025-02-17T23:48:18Z",
+    "trace_id": "c3761693-0473-4f30-8fb9-a79b69044f40",
+    "correlation_id": "884b4d8d-058b-48d3-8039-1ba26f47e868"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-30T20:17:23Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-28T13:17:23Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-28T12:17:23Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-18059",
+    "invoiceDate": "2025-01-28T06:17:23Z",
+    "issuerName": "Hexa Digital"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "4c4042cc149d49d591df54e69ab82e8d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13609",
+    "fac_key": "FAC-2025-13609--69f6ea492098",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-04T13:22:30Z",
+    "Montant_TTC": 24393.69,
+    "Montant_HT": 24393.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "630047602"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "296141132"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-04T14:02:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 519
+      }
+    ],
+    "date_derniere_decision": "2025-11-04T14:02:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-07T12:48:52Z",
+      "date_enregistrement": "2025-11-07T12:48:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-04T14:07:30Z",
+        "date_fin": "2025-11-06T09:24:44Z",
+        "duree_traitement_sec": 155834,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-06T09:24:44Z",
+        "date_fin": "2025-11-07T12:48:52Z",
+        "duree_traitement_sec": 98648,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-07T12:48:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-11-09T18:41:01Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-82271"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 10.67,
+      "prix_unitaire_ht": 2533.46,
+      "montant_ligne_ht": 10634.04,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 7.75,
+      "prix_unitaire_ht": 6744.55,
+      "montant_ligne_ht": 13759.65,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-11-04T13:22:34Z",
+    "date_maj_technique": "2025-11-20T08:17:40Z",
+    "trace_id": "5362110e-1b2b-40de-8de7-176a172e107c",
+    "correlation_id": "f2bf47d8-a617-4ab5-b8a2-a16faeaf2b42"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8906.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1114960,
+      "checksum": "8a3c7733abc14bad9e67fccd316ce860"
+    },
+    {
+      "nom_fichier": "piece_2_9999.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3010874,
+      "checksum": "98fe2b4892e44aae9c4312635dbbfd37"
+    },
+    {
+      "nom_fichier": "piece_3_6502.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3267218,
+      "checksum": "a2e77f5d6b814d6b8b3b893d073aef9d"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2058602,
+    "depassement_sla": false,
+    "score_confiance": 0.923,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-05T16:22:30Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-04T15:22:30Z"
+    }
+  ]
+}

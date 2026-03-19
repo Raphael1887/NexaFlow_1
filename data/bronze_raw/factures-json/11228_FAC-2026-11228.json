@@ -1,0 +1,138 @@
+{
+  "_id": "78630b0624dd4b3da817d5f8e733a003",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-11228",
+    "fac_key": "FAC-2026-11228--6be9df1accad",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-09T19:00:09Z",
+    "Montant_TTC": 19590.18,
+    "Montant_HT": 16325.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "928040576"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "303166309"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-09T19:30:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 61
+      },
+      {
+        "date_retour": "2026-01-09T20:55:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 277
+      },
+      {
+        "date_retour": "2026-01-09T22:56:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 193
+      }
+    ],
+    "date_derniere_decision": "2026-01-09T22:56:09Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.98,
+      "prix_unitaire_ht": 8471.12,
+      "montant_ligne_ht": 16325.15,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-09T19:00:11Z",
+    "date_maj_technique": "2026-01-11T16:42:22Z",
+    "trace_id": "1211d378-a385-40cd-be9a-9ff1755a66b7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-01-09T19:00:09Z",
+    "updated_at": "2026-01-18T19:24:09Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8739.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 27090,
+      "checksum": "df76a56f7a6341d9b9437d0f2520ac96"
+    },
+    {
+      "nom_fichier": "piece_2_3308.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3015950,
+      "checksum": "6478f375d0f94c639c5819bbcde6b1b4"
+    },
+    {
+      "nom_fichier": "piece_3_9021.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1925786,
+      "checksum": "37e7ae1615c34898800012d2de15d340"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2338410,
+    "depassement_sla": true,
+    "score_confiance": 0.744,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-10T00:00:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-11T01:00:09Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-11228",
+    "invoiceDate": "2026-01-09T19:00:09Z",
+    "issuerName": "Nova Retail"
+  }
+}

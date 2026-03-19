@@ -1,0 +1,153 @@
+{
+  "_id": "774b639a5f8f48089f65c94c49182e04",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00926",
+    "fac_key": "FAC-2025-00926--5366938e53d2",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-03T13:56:10Z",
+    "Montant_TTC": 16078.17,
+    "Montant_HT": 16078.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "766163984"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "722512574"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-03T14:08:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 659
+      },
+      {
+        "date_retour": "2025-02-03T14:22:10Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 886
+      }
+    ],
+    "date_derniere_decision": "2025-02-03T14:22:10Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 7.67,
+      "prix_unitaire_ht": 40.46,
+      "montant_ligne_ht": 68.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.6,
+      "prix_unitaire_ht": 2534.89,
+      "montant_ligne_ht": 8674.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 498.84,
+      "montant_ligne_ht": 1286.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 11.41,
+      "prix_unitaire_ht": 59.88,
+      "montant_ligne_ht": 238.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 15.58,
+      "prix_unitaire_ht": 3126.51,
+      "montant_ligne_ht": 5810.22,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-03T13:56:10Z",
+    "updated_at": "2025-02-04T15:51:10Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6562.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2489254,
+      "checksum": "c56a9641f1cf46248aad5bad02c06ff3"
+    },
+    {
+      "nom_fichier": "piece_2_7861.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2345827,
+      "checksum": "1cd8d6659c904c42a633f62fbaa47086"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1021833,
+    "depassement_sla": true,
+    "score_confiance": 0.53,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-06T13:56:10Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-05T05:56:10Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-00926"
+}

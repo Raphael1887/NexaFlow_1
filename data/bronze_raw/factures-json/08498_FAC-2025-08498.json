@@ -1,0 +1,182 @@
+{
+  "_id": "bbc904c35b3e41ecbd9dc37d1173e28d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08498",
+    "fac_key": "FAC-2025-08498--32c761c65f2b",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-04T18:32:58Z",
+    "Montant_TTC": 11297.35,
+    "Montant_HT": 10708.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "908511329"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "791333568"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-04T19:18:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 324
+      }
+    ],
+    "date_derniere_decision": "2025-06-04T19:18:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-09T06:26:54Z",
+      "date_enregistrement": "2025-06-09T06:26:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-04T19:21:58Z",
+        "date_fin": "2025-06-06T12:23:11Z",
+        "duree_traitement_sec": 147673,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T12:23:11Z",
+        "date_fin": "2025-06-07T08:35:52Z",
+        "duree_traitement_sec": 72761,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-07T08:35:52Z",
+        "date_fin": "2025-06-09T06:26:54Z",
+        "duree_traitement_sec": 165062,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-09T06:26:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-11T21:19:03Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.59,
+      "prix_unitaire_ht": 949.15,
+      "montant_ligne_ht": 2251.45,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.22,
+      "prix_unitaire_ht": 1269.42,
+      "montant_ligne_ht": 5089.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 8.14,
+      "prix_unitaire_ht": 923.95,
+      "montant_ligne_ht": 1796.23,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.63,
+      "prix_unitaire_ht": 1057.7,
+      "montant_ligne_ht": 1570.95,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-04T18:32:58Z",
+    "updated_at": "2025-06-06T22:55:58Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 947750,
+    "depassement_sla": true,
+    "score_confiance": 0.867,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-05T01:32:58Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-664",
+    "contrat_ref": "CTR-764433",
+    "commande_ref": "CMD-854842"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

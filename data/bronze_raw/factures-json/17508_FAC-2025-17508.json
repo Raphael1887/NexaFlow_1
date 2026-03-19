@@ -1,0 +1,155 @@
+{
+  "_id": "cb8dd34a058549009d1641e3cc27ca33",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17508",
+    "fac_key": "FAC-2025-17508--488b8b03e7c6",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-17T06:51:59Z",
+    "Montant_TTC": 3533.77,
+    "Montant_HT": 2944.81
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "195229854"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": "379273457"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-17T07:25:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 791
+      }
+    ],
+    "date_derniere_decision": "2025-08-17T07:25:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-18T22:10:13Z",
+      "date_enregistrement": "2025-08-18T22:10:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-17T07:32:59Z",
+        "date_fin": "2025-08-18T10:37:19Z",
+        "duree_traitement_sec": 97460,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-18T10:37:19Z",
+        "date_fin": "2025-08-18T12:45:44Z",
+        "duree_traitement_sec": 7705,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-18T12:45:44Z",
+        "date_fin": "2025-08-18T22:10:13Z",
+        "duree_traitement_sec": 33869,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-18T22:10:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-19T15:17:47Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.27,
+      "prix_unitaire_ht": 2511.04,
+      "montant_ligne_ht": 2944.81,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-17T06:51:59Z",
+    "updated_at": "2025-08-23T16:22:59Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8852.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2843433,
+      "checksum": "047afb3574614e60bffb53cebc22f816"
+    },
+    {
+      "nom_fichier": "piece_2_1615.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 847861,
+      "checksum": "dcc9a07468044e808530de2b308efccb"
+    },
+    {
+      "nom_fichier": "piece_3_6512.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3892450,
+      "checksum": "4bbd728f4c184930a2ca809384dbff77"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2390283,
+    "depassement_sla": true,
+    "score_confiance": 0.707,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "PORTAIL"
+}

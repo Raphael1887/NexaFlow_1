@@ -1,0 +1,145 @@
+{
+  "_id": "a0f27330237d412da779aec1eae873a7",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14599",
+    "fac_key": "FAC-2025-14599--a0e1b397ebf9",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-28T16:34:17Z",
+    "Montant_TTC": 10633.34,
+    "Montant_HT": 8861.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "111862390"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "248809906"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-28T17:01:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 133
+      }
+    ],
+    "date_derniere_decision": "2025-06-28T17:01:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-29T20:50:13Z",
+      "date_enregistrement": "2025-06-29T20:50:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-28T17:07:17Z",
+        "date_fin": "2025-06-28T23:31:39Z",
+        "duree_traitement_sec": 23062,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-28T23:31:39Z",
+        "date_fin": "2025-06-29T05:45:39Z",
+        "duree_traitement_sec": 22440,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-29T05:45:39Z",
+        "date_fin": "2025-06-29T20:50:13Z",
+        "duree_traitement_sec": 54274,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-29T20:50:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-01T12:16:47Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 12.86,
+      "prix_unitaire_ht": 361.26,
+      "montant_ligne_ht": 646.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.14,
+      "prix_unitaire_ht": 1335.86,
+      "montant_ligne_ht": 5621.22,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.77,
+      "prix_unitaire_ht": 787.67,
+      "montant_ligne_ht": 2593.15,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-28T16:34:26Z",
+    "date_maj_technique": "2025-07-06T22:31:52Z",
+    "trace_id": "477b8e0a-879d-46ac-95d5-4bf396c687f2",
+    "correlation_id": "3253a966-628d-4f24-a394-f75cfd2d60f9"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-30T07:34:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-30T02:34:17Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-14599"
+}

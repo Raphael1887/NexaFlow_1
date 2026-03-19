@@ -1,0 +1,113 @@
+{
+  "_id": "ebe7324e45c44e508666d8974d531d4d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11924",
+    "fac_key": "FAC-2025-11924--29d9d7cf2835",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-06T13:36:34Z",
+    "Montant_TTC": 21859.13,
+    "Montant_HT": 18215.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "500681699"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "353752144"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-06T14:26:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 280
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T14:26:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-09T19:46:03Z",
+      "date_enregistrement": "2025-08-09T19:46:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-06T14:27:34Z",
+        "date_fin": "2025-08-07T21:24:30Z",
+        "duree_traitement_sec": 111416,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-07T21:24:30Z",
+        "date_fin": "2025-08-09T19:46:03Z",
+        "duree_traitement_sec": 166893,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-09T19:46:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-11T08:15:55Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-11975"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 7555.76,
+      "montant_ligne_ht": 18215.94,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-08-06T13:36:59Z",
+    "date_maj_technique": "2025-08-06T20:39:19Z",
+    "trace_id": "dffcfbb9-b6a9-4ab7-a567-e4c859b6fad7",
+    "correlation_id": "d5aebcbd-faa2-46ac-8157-e44f71c36b1c"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  }
+}

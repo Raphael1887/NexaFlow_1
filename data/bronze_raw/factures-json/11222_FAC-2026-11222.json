@@ -1,0 +1,180 @@
+{
+  "_id": "2e4f81329e7341e5a250707c5904531c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-11222",
+    "fac_key": "FAC-2026-11222--049a6b6af7d9",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T13:55:07Z",
+    "Montant_TTC": 8442.14,
+    "Montant_HT": 8442.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "717803725"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T14:10:07Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 727
+      },
+      {
+        "date_retour": "2026-01-24T16:30:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 90
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T16:30:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-28T09:52:35Z",
+      "date_enregistrement": "2026-01-28T09:52:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T16:54:07Z",
+        "date_fin": "2026-01-26T14:27:34Z",
+        "duree_traitement_sec": 164007,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T14:27:34Z",
+        "date_fin": "2026-01-27T19:14:31Z",
+        "duree_traitement_sec": 103617,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-27T19:14:31Z",
+        "date_fin": "2026-01-28T09:52:35Z",
+        "duree_traitement_sec": 52684,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-28T09:52:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-30T20:32:10Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.53,
+      "prix_unitaire_ht": 3452.76,
+      "montant_ligne_ht": 4693.81,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.95,
+      "prix_unitaire_ht": 1336.18,
+      "montant_ligne_ht": 1964.35,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.59,
+      "prix_unitaire_ht": 124.47,
+      "montant_ligne_ht": 401.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 2.59,
+      "prix_unitaire_ht": 13.16,
+      "montant_ligne_ht": 56.48,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 14.7,
+      "prix_unitaire_ht": 387.9,
+      "montant_ligne_ht": 1325.71,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2026-01-24T13:55:12Z",
+    "date_maj_technique": "2026-01-27T08:37:33Z",
+    "trace_id": "aad08f05-75b6-45cf-8a6e-d13ff2a9e06d",
+    "correlation_id": "bcc92fb6-88b3-433d-911f-63932d7cdab6"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1310.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 693228,
+      "checksum": "e22a14810d91443696dfa83e4ae26b36"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-908",
+    "contrat_ref": "CTR-855085",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "656d651c63d44f2bbb0ceba0a08d6d1d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09001",
+    "fac_key": "FAC-2025-09001--34ef2035043b",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-13T05:31:02Z",
+    "Montant_TTC": 1524.95,
+    "Montant_HT": 1524.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "819570596"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "912103003"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-13T05:32:02Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 175
+      },
+      {
+        "date_retour": "2025-05-13T06:08:02Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 295
+      }
+    ],
+    "date_derniere_decision": "2025-05-13T06:08:02Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-15T14:09:58Z",
+      "date_enregistrement": "2025-05-15T14:10:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-13T06:10:02Z",
+        "date_fin": "2025-05-14T04:28:03Z",
+        "duree_traitement_sec": 80281,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-14T04:28:03Z",
+        "date_fin": "2025-05-15T05:09:34Z",
+        "duree_traitement_sec": 88891,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-15T05:09:34Z",
+        "date_fin": "2025-05-15T14:09:58Z",
+        "duree_traitement_sec": 32424,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-15T14:09:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-17T02:17:26Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.04,
+      "prix_unitaire_ht": 527.88,
+      "montant_ligne_ht": 724.73,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.86,
+      "prix_unitaire_ht": 76.46,
+      "montant_ligne_ht": 190.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.5,
+      "prix_unitaire_ht": 365.41,
+      "montant_ligne_ht": 610.0,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-13T05:31:08Z",
+    "date_maj_technique": "2025-05-20T17:16:54Z",
+    "trace_id": "d792b3b5-8955-46dd-9e95-a65ffeeab0cd",
+    "correlation_id": "0cc33258-9429-4cdf-9068-68b6e54c6a11"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1489188,
+    "depassement_sla": false,
+    "score_confiance": 0.778,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

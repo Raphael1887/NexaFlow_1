@@ -1,0 +1,137 @@
+{
+  "_id": "8bd68af18f644465bafa387845f330f7",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05900",
+    "fac_key": "FAC-2025-05900--8770a27ae34e",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-06T12:49:35Z",
+    "Montant_TTC": 11316.17,
+    "Montant_HT": 10287.43
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Énergie",
+      "siren": "961957940"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "308330017"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-06T13:40:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 781
+      }
+    ],
+    "date_derniere_decision": "2025-03-06T13:40:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-09T21:56:11Z",
+      "date_enregistrement": "2025-03-09T21:56:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-06T13:41:35Z",
+        "date_fin": "2025-03-07T21:07:18Z",
+        "duree_traitement_sec": 113143,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-07T21:07:18Z",
+        "date_fin": "2025-03-08T18:19:29Z",
+        "duree_traitement_sec": 76331,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-08T18:19:29Z",
+        "date_fin": "2025-03-09T21:56:11Z",
+        "duree_traitement_sec": 99402,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-09T21:56:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-11T17:51:15Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.33,
+      "prix_unitaire_ht": 936.22,
+      "montant_ligne_ht": 3081.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.13,
+      "prix_unitaire_ht": 325.74,
+      "montant_ligne_ht": 1387.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 11.52,
+      "prix_unitaire_ht": 3621.38,
+      "montant_ligne_ht": 5819.1,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-06T12:49:42Z",
+    "date_maj_technique": "2025-03-16T13:16:00Z",
+    "trace_id": "9c346987-7c82-40bb-b1b9-4ee91b8281f4",
+    "correlation_id": "ea120ad0-265d-4f3a-9fb1-fad264bd6cb9"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  }
+}

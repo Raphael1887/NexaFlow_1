@@ -1,0 +1,145 @@
+{
+  "_id": "9b1f0acba1604d828a1ae1fc25421281",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00331",
+    "fac_key": "FAC-2025-00331--b3f107c4bb14",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-06T04:49:40Z",
+    "Montant_TTC": 17163.16,
+    "Montant_HT": 16268.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "323654018"
+    },
+    "recepteur": {
+      "nom": "Beta Consulting",
+      "siren": "248420243"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-06T04:50:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 724
+      }
+    ],
+    "date_derniere_decision": "2025-06-06T04:50:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-08T06:07:09Z",
+      "date_enregistrement": "2025-06-08T06:07:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-06T05:13:40Z",
+        "date_fin": "2025-06-06T11:51:38Z",
+        "duree_traitement_sec": 23878,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-06T11:51:38Z",
+        "date_fin": "2025-06-08T01:21:37Z",
+        "duree_traitement_sec": 134999,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-08T01:21:37Z",
+        "date_fin": "2025-06-08T06:07:09Z",
+        "duree_traitement_sec": 17132,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-08T06:07:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-09T11:58:07Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 14.43,
+      "prix_unitaire_ht": 1541.45,
+      "montant_ligne_ht": 7073.74,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.74,
+      "prix_unitaire_ht": 4097.11,
+      "montant_ligne_ht": 9194.66,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 837385,
+    "depassement_sla": false,
+    "score_confiance": 0.692,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-07T11:49:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-08T12:49:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-07T02:49:40Z"
+    }
+  ]
+}

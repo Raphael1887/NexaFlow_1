@@ -1,0 +1,141 @@
+{
+  "_id": "5ef91b6109bb42b89666e51ede3aecd4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15608",
+    "fac_key": "FAC-2025-15608--857eb42dbaa6",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-10T08:22:28Z",
+    "Montant_TTC": 5827.22,
+    "Montant_HT": 4856.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "411212057"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "839583119"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-10T08:57:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 35
+      }
+    ],
+    "date_derniere_decision": "2025-03-10T08:57:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-14T01:29:18Z",
+      "date_enregistrement": "2025-03-14T01:29:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-10T09:20:28Z",
+        "date_fin": "2025-03-12T05:24:08Z",
+        "duree_traitement_sec": 158620,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-12T05:24:08Z",
+        "date_fin": "2025-03-13T17:33:01Z",
+        "duree_traitement_sec": 130133,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-13T17:33:01Z",
+        "date_fin": "2025-03-14T01:29:18Z",
+        "duree_traitement_sec": 28577,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-14T01:29:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-15T20:18:52Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-10T08:22:49Z",
+    "date_maj_technique": "2025-03-19T13:39:08Z",
+    "trace_id": "4c916ace-ccce-4782-bc5d-c91095a42157",
+    "correlation_id": "502de1fc-219e-4eef-8e2c-bcb0c3177d4c"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-10T11:22:28Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-11T04:22:28Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-12T16:22:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

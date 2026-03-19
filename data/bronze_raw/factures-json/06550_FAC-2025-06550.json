@@ -1,0 +1,174 @@
+{
+  "_id": "0ae2e8cfbab24497bee34dd75eaecf9a",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06550",
+    "fac_key": "FAC-2025-06550--fd0cb408c109",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-18T00:32:53Z",
+    "Montant_TTC": 14974.84,
+    "Montant_HT": 12479.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "583897450"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "049742623"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-18T01:09:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 272
+      }
+    ],
+    "date_derniere_decision": "2025-04-18T01:09:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-22T09:02:54Z",
+      "date_enregistrement": "2025-04-22T09:02:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-18T01:12:53Z",
+        "date_fin": "2025-04-19T17:40:35Z",
+        "duree_traitement_sec": 145662,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-19T17:40:35Z",
+        "date_fin": "2025-04-21T04:08:00Z",
+        "duree_traitement_sec": 124045,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-21T04:08:00Z",
+        "date_fin": "2025-04-22T09:02:54Z",
+        "duree_traitement_sec": 104094,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-22T09:02:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-24T20:35:00Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.81,
+      "prix_unitaire_ht": 2620.28,
+      "montant_ligne_ht": 12479.03,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-04-18T00:33:03Z",
+    "date_maj_technique": "2025-04-19T08:26:18Z",
+    "trace_id": "f6c48069-4a6b-4049-905b-f438273cf2a4",
+    "correlation_id": "5a1608cc-e35f-479b-ac5f-7c86c6ed5d4e"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4586.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1238206,
+      "checksum": "5c5115d97e554f34a034a09ff95a7051"
+    },
+    {
+      "nom_fichier": "piece_2_2884.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1199046,
+      "checksum": "a9fdab9b58f247f89eedd5be0eeda0fd"
+    },
+    {
+      "nom_fichier": "piece_3_7638.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 316691,
+      "checksum": "ccdc91e4767f414aafafd935221304de"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2450785,
+    "depassement_sla": false,
+    "score_confiance": 0.582,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-18T07:32:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-19T20:32:53Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-927",
+    "contrat_ref": "CTR-477620",
+    "commande_ref": "CMD-290202"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

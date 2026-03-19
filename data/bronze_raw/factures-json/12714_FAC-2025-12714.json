@@ -1,0 +1,170 @@
+{
+  "_id": "a54ad1776ed34060a7e650ae751a6f1a",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-12714",
+    "fac_key": "FAC-2025-12714--b3b0385d4985",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-07T23:20:14Z",
+    "Montant_TTC": 15326.42,
+    "Montant_HT": 15326.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "999391621"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "450369586"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-07T23:58:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 520
+      }
+    ],
+    "date_derniere_decision": "2025-10-07T23:58:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-09T02:32:28Z",
+      "date_enregistrement": "2025-10-09T02:32:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T00:06:14Z",
+        "date_fin": "2025-10-08T07:12:22Z",
+        "duree_traitement_sec": 25568,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-08T07:12:22Z",
+        "date_fin": "2025-10-09T01:16:13Z",
+        "duree_traitement_sec": 65031,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-09T01:16:13Z",
+        "date_fin": "2025-10-09T02:32:28Z",
+        "duree_traitement_sec": 4575,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-09T02:32:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-10T15:06:45Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.27,
+      "prix_unitaire_ht": 3536.36,
+      "montant_ligne_ht": 5348.56,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.6,
+      "prix_unitaire_ht": 1094.29,
+      "montant_ligne_ht": 4468.19,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.18,
+      "prix_unitaire_ht": 3589.53,
+      "montant_ligne_ht": 5509.67,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-07T23:20:14Z",
+    "updated_at": "2025-10-17T03:23:14Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6130.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2488873,
+      "checksum": "963062ca530442159b3a0fcacfed3bb0"
+    },
+    {
+      "nom_fichier": "piece_2_4146.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2824860,
+      "checksum": "6a0af4a7eac14e51a7f370c74eb47969"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-08T10:20:14Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-08T07:20:14Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-12714",
+    "invoiceDate": "2025-10-07T23:20:14Z",
+    "issuerName": "Sigma Retail"
+  }
+}

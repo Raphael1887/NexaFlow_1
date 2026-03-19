@@ -1,0 +1,130 @@
+{
+  "_id": "4193fee05df94cea80443743153faaa8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10784",
+    "fac_key": "FAC-2025-10784--f60f6b527b29",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-18T17:06:40Z",
+    "Montant_TTC": 23530.75,
+    "Montant_HT": 21391.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "524977056"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "230977267"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-18T18:04:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 340
+      }
+    ],
+    "date_derniere_decision": "2025-03-18T18:04:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-20T19:16:33Z",
+      "date_enregistrement": "2025-03-20T19:16:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-18T18:33:40Z",
+        "date_fin": "2025-03-20T05:34:08Z",
+        "duree_traitement_sec": 126028,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-20T05:34:08Z",
+        "date_fin": "2025-03-20T19:16:33Z",
+        "duree_traitement_sec": 49345,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-20T19:16:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-22T02:41:15Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-57925"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 16.51,
+      "prix_unitaire_ht": 3101.41,
+      "montant_ligne_ht": 8114.61,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.34,
+      "prix_unitaire_ht": 3948.45,
+      "montant_ligne_ht": 13276.98,
+      "taux_tva": 0.1
+    }
+  ],
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-03-18T17:06:40Z",
+    "updated_at": "2025-03-25T17:30:40Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 2202601,
+    "depassement_sla": true,
+    "score_confiance": 0.624,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-21T13:06:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-19T20:06:40Z"
+    }
+  ]
+}

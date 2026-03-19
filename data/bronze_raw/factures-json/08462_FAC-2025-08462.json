@@ -1,0 +1,196 @@
+{
+  "_id": "04cbb4dbdfad400d9a97252936d85741",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08462",
+    "fac_key": "FAC-2025-08462--97d85ea3c875",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-25T23:02:12Z",
+    "Montant_TTC": 15378.6,
+    "Montant_HT": 12815.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "789037023"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-25T23:45:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 771
+      }
+    ],
+    "date_derniere_decision": "2025-10-25T23:45:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T11:06:31Z",
+      "date_enregistrement": "2025-10-30T11:06:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-25T23:52:12Z",
+        "date_fin": "2025-10-27T14:48:56Z",
+        "duree_traitement_sec": 140204,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-27T14:48:56Z",
+        "date_fin": "2025-10-28T16:28:09Z",
+        "duree_traitement_sec": 92353,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-28T16:28:09Z",
+        "date_fin": "2025-10-30T11:06:31Z",
+        "duree_traitement_sec": 153502,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T11:06:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-31T08:05:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 2.34,
+      "prix_unitaire_ht": 4104.06,
+      "montant_ligne_ht": 7430.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 4.14,
+      "prix_unitaire_ht": 422.29,
+      "montant_ligne_ht": 1764.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.15,
+      "prix_unitaire_ht": 28.83,
+      "montant_ligne_ht": 47.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 8.57,
+      "prix_unitaire_ht": 376.92,
+      "montant_ligne_ht": 1545.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 9.78,
+      "prix_unitaire_ht": 1691.36,
+      "montant_ligne_ht": 2027.77,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-25T23:02:26Z",
+    "date_maj_technique": "2025-11-12T16:56:32Z",
+    "trace_id": "6a30c6ba-5ffa-4b82-9c86-ef6338641891",
+    "correlation_id": "fa3533df-60c5-408c-b754-a31cba539205"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-10-25T23:02:12Z",
+    "updated_at": "2025-10-28T00:36:12Z",
+    "events_count": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-28T00:02:12Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-26T09:02:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-26T11:02:12Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "source": "GED",
+  "fac_id": "FAC-2025-08462"
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "8706c13732ce4caba951a22a8ae85c2c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15476",
+    "fac_key": "FAC-2026-15476--413e9d78922a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-11T07:53:54Z",
+    "Montant_TTC": 10325.57,
+    "Montant_HT": 8604.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "964544218"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "256203935"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T08:33:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 45
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T08:33:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-14T04:05:06Z",
+      "date_enregistrement": "2026-01-14T04:05:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T08:50:54Z",
+        "date_fin": "2026-01-13T08:19:38Z",
+        "duree_traitement_sec": 170924,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-13T08:19:38Z",
+        "date_fin": "2026-01-14T04:05:06Z",
+        "duree_traitement_sec": 71128,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-14T04:05:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-15T17:11:01Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.01,
+      "prix_unitaire_ht": 120.96,
+      "montant_ligne_ht": 520.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 1753.39,
+      "montant_ligne_ht": 5347.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 4.8,
+      "prix_unitaire_ht": 894.08,
+      "montant_ligne_ht": 1647.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 18.91,
+      "prix_unitaire_ht": 357.91,
+      "montant_ligne_ht": 666.9,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 3.65,
+      "prix_unitaire_ht": 20.08,
+      "montant_ligne_ht": 40.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 5.78,
+      "prix_unitaire_ht": 258.67,
+      "montant_ligne_ht": 381.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 538447,
+    "depassement_sla": true,
+    "score_confiance": 0.804,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

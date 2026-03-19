@@ -1,0 +1,119 @@
+{
+  "_id": "22da05f5473d4a8ea28d68d9a7493888",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03735",
+    "fac_key": "FAC-2025-03735--fc8b7cd1b95a",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-01T23:46:49Z",
+    "Montant_TTC": 25089.97,
+    "Montant_HT": 20908.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "981233079"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "205193113"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-02T00:37:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 849
+      },
+      {
+        "date_retour": "2025-05-02T02:43:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 639
+      },
+      {
+        "date_retour": "2025-05-02T04:49:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 673
+      }
+    ],
+    "date_derniere_decision": "2025-05-02T04:49:49Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 2125.87,
+      "montant_ligne_ht": 8845.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 6.77,
+      "prix_unitaire_ht": 360.37,
+      "montant_ligne_ht": 1090.77,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 8.52,
+      "prix_unitaire_ht": 2025.93,
+      "montant_ligne_ht": 4986.47,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.81,
+      "prix_unitaire_ht": 2515.77,
+      "montant_ligne_ht": 5985.24,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-05-01T23:47:04Z",
+    "date_maj_technique": "2025-05-18T08:53:57Z",
+    "trace_id": "9f721e0a-60e1-4b71-b613-aa59516c92a1",
+    "correlation_id": "e8a5ac67-a683-4366-9160-09fa6ee61b98"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-01T23:46:49Z",
+    "updated_at": "2025-05-09T07:08:49Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 1561238,
+    "depassement_sla": true,
+    "score_confiance": 0.557,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

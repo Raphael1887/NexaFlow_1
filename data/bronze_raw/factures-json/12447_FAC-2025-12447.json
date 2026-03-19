@@ -1,0 +1,166 @@
+{
+  "_id": "a8d0f4efe1554cbb956e9fcd1a8a1bcc",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12447",
+    "fac_key": "FAC-2025-12447--d60c46f667fe",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-02T11:45:55Z",
+    "Montant_TTC": 8256.51,
+    "Montant_HT": 7826.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "228206547"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "130430367"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-02T12:28:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 706
+      }
+    ],
+    "date_derniere_decision": "2025-11-02T12:28:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-05T03:45:38Z",
+      "date_enregistrement": "2025-11-05T03:45:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-02T12:50:55Z",
+        "date_fin": "2025-11-02T20:34:39Z",
+        "duree_traitement_sec": 27824,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-02T20:34:39Z",
+        "date_fin": "2025-11-04T04:13:35Z",
+        "duree_traitement_sec": 113936,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-04T04:13:35Z",
+        "date_fin": "2025-11-05T03:45:38Z",
+        "duree_traitement_sec": 84723,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-05T03:45:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-06T10:23:25Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 19.79,
+      "prix_unitaire_ht": 1204.06,
+      "montant_ligne_ht": 4385.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 6.61,
+      "prix_unitaire_ht": 37.63,
+      "montant_ligne_ht": 152.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 2.37,
+      "prix_unitaire_ht": 294.07,
+      "montant_ligne_ht": 1096.73,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 16.31,
+      "prix_unitaire_ht": 2172.97,
+      "montant_ligne_ht": 2191.33,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-02T11:46:25Z",
+    "date_maj_technique": "2025-11-17T06:57:19Z",
+    "trace_id": "be2199fc-0dd9-4d15-aa64-24df06e194c9",
+    "correlation_id": "cb6d49cf-0818-4665-8aa2-62012a9f78f0"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-11-02T11:45:55Z",
+    "updated_at": "2025-11-02T21:08:55Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-03T11:45:55Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-03T20:45:55Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-03T17:45:55Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-12447"
+}

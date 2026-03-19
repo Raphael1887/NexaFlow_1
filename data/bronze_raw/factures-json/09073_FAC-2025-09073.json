@@ -1,0 +1,100 @@
+{
+  "_id": "7c19c55efa5b4eecaba5c750618503c9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09073",
+    "fac_key": "FAC-2025-09073--d9394908c5b4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-08T18:53:53Z",
+    "Montant_TTC": 13183.86,
+    "Montant_HT": 13183.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "586539364"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "729937072"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-08T19:06:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 722
+      },
+      {
+        "date_retour": "2025-11-08T20:32:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 744
+      },
+      {
+        "date_retour": "2025-11-08T21:51:53Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 73
+      }
+    ],
+    "date_derniere_decision": "2025-11-08T21:51:53Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 6.78,
+      "prix_unitaire_ht": 4950.61,
+      "montant_ligne_ht": 5476.45,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 2139.0,
+      "montant_ligne_ht": 7707.41,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-08T18:53:53Z",
+    "date_maj_technique": "2025-11-28T04:26:13Z",
+    "trace_id": "4f29bb5d-d36f-410b-a8bd-1eb0fc766850",
+    "correlation_id": "1e129b35-9de8-445a-9a60-9fda0cb34540"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-08T18:53:53Z",
+    "updated_at": "2025-11-11T19:49:53Z",
+    "events_count": 2
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE"
+}

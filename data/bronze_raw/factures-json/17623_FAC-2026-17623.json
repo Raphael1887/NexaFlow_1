@@ -1,0 +1,163 @@
+{
+  "_id": "70192bc3eafd46da8f1f4601e5ee37cd",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-17623",
+    "fac_key": "FAC-2026-17623--4b354afaaf75",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-01T07:17:56Z",
+    "Montant_TTC": 19841.5,
+    "Montant_HT": 19841.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Consulting",
+      "siren": "522138769"
+    },
+    "recepteur": {
+      "nom": "Atlas Digital",
+      "siren": "083724503"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-01T07:31:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 316
+      }
+    ],
+    "date_derniere_decision": "2026-01-01T07:31:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-04T12:34:22Z",
+      "date_enregistrement": "2026-01-04T12:34:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-01T07:40:56Z",
+        "date_fin": "2026-01-02T11:07:21Z",
+        "duree_traitement_sec": 98785,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-02T11:07:21Z",
+        "date_fin": "2026-01-03T13:03:36Z",
+        "duree_traitement_sec": 93375,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-03T13:03:36Z",
+        "date_fin": "2026-01-04T12:34:22Z",
+        "duree_traitement_sec": 84646,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-04T12:34:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-06T06:34:13Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 5.27,
+      "prix_unitaire_ht": 4432.88,
+      "montant_ligne_ht": 4485.8,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.63,
+      "prix_unitaire_ht": 404.06,
+      "montant_ligne_ht": 1516.18,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.52,
+      "prix_unitaire_ht": 4042.76,
+      "montant_ligne_ht": 13839.52,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-01T07:18:02Z",
+    "date_maj_technique": "2026-01-15T23:51:48Z",
+    "trace_id": "ca68d048-7b4c-4d75-b191-815b8cf00fde",
+    "correlation_id": "0be88e05-b963-400f-a4a9-034343dd8dc9"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-02T16:17:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-01T15:17:56Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2026-17623"
+}

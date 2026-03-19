@@ -1,0 +1,148 @@
+{
+  "_id": "2cf198da740b4a4e8e17e3cb5fa9419c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06022",
+    "fac_key": "FAC-2025-06022--49602846109d",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-23T00:48:40Z",
+    "Montant_TTC": 7375.67,
+    "Montant_HT": 6146.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "233878411"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "441824465"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T01:24:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 773
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T01:24:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-25T07:43:17Z",
+      "date_enregistrement": "2025-10-25T07:43:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T01:48:40Z",
+        "date_fin": "2025-10-24T16:43:09Z",
+        "duree_traitement_sec": 140069,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-24T16:43:09Z",
+        "date_fin": "2025-10-25T07:43:17Z",
+        "duree_traitement_sec": 54008,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-25T07:43:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-25T22:47:55Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.26,
+      "prix_unitaire_ht": 518.13,
+      "montant_ligne_ht": 2076.67,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.17,
+      "prix_unitaire_ht": 1054.81,
+      "montant_ligne_ht": 4069.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-23T00:49:04Z",
+    "date_maj_technique": "2025-11-05T19:01:53Z",
+    "trace_id": "e3b43596-0e2d-4476-a78f-b436b3316979",
+    "correlation_id": "6c63cf79-7ec2-47d4-ab0c-cadc4031a149"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1769810,
+    "depassement_sla": true,
+    "score_confiance": 0.969,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-25T12:48:40Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-23T19:48:40Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-25T04:48:40Z"
+    }
+  ]
+}

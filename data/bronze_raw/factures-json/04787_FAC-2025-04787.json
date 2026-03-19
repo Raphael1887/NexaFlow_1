@@ -1,0 +1,151 @@
+{
+  "_id": "638e85d3b445445c8c31fea67c9fe554",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04787",
+    "fac_key": "FAC-2025-04787--213b42d87aa4",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-18T15:50:06Z",
+    "Montant_TTC": 3605.56,
+    "Montant_HT": 3004.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "204352079"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "919888172"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-18T16:23:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 37
+      }
+    ],
+    "date_derniere_decision": "2025-10-18T16:23:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-24T01:47:09Z",
+      "date_enregistrement": "2025-10-24T01:47:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-18T16:52:06Z",
+        "date_fin": "2025-10-20T07:26:55Z",
+        "duree_traitement_sec": 138889,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-20T07:26:55Z",
+        "date_fin": "2025-10-22T03:17:51Z",
+        "duree_traitement_sec": 157856,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-22T03:17:51Z",
+        "date_fin": "2025-10-24T01:47:09Z",
+        "duree_traitement_sec": 167358,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-24T01:47:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T11:53:33Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.62,
+      "prix_unitaire_ht": 187.14,
+      "montant_ligne_ht": 633.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.04,
+      "prix_unitaire_ht": 292.37,
+      "montant_ligne_ht": 1232.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.97,
+      "prix_unitaire_ht": 152.86,
+      "montant_ligne_ht": 623.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 6.66,
+      "prix_unitaire_ht": 126.43,
+      "montant_ligne_ht": 514.77,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 447256,
+    "depassement_sla": false,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

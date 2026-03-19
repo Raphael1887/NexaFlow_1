@@ -1,0 +1,135 @@
+{
+  "_id": "c42a84a311ce46278d5daec90db334be",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17033",
+    "fac_key": "FAC-2025-17033--6235e4260182",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-03T03:15:45Z",
+    "Montant_TTC": 15873.07,
+    "Montant_HT": 13227.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "858286903"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "606745253"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-03T03:39:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 235
+      }
+    ],
+    "date_derniere_decision": "2025-02-03T03:39:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-04T08:33:16Z",
+      "date_enregistrement": "2025-02-04T08:33:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-03T04:08:45Z",
+        "date_fin": "2025-02-03T17:12:00Z",
+        "duree_traitement_sec": 46995,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-03T17:12:00Z",
+        "date_fin": "2025-02-03T20:08:19Z",
+        "duree_traitement_sec": 10579,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-03T20:08:19Z",
+        "date_fin": "2025-02-04T08:33:16Z",
+        "duree_traitement_sec": 44697,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-04T08:33:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-05T10:10:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 10.8,
+      "prix_unitaire_ht": 8294.15,
+      "montant_ligne_ht": 13227.56,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-03T03:16:12Z",
+    "date_maj_technique": "2025-02-07T12:26:35Z",
+    "trace_id": "a093acc1-abc3-428a-bb74-1cd87e61b881",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-03T03:15:45Z",
+    "updated_at": "2025-02-03T03:52:45Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 790641,
+    "depassement_sla": true,
+    "score_confiance": 0.745,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  }
+}

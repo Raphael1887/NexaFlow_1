@@ -1,0 +1,144 @@
+{
+  "_id": "db77fe80cff74c038ad58dd3f446f029",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-10375",
+    "fac_key": "FAC-2025-10375--fb80643c8c41",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-06T00:32:52Z",
+    "Montant_TTC": 3315.68,
+    "Montant_HT": 3142.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "839461735"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "114664889"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T01:22:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 577
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T01:22:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-09T17:27:59Z",
+      "date_enregistrement": "2025-01-09T17:28:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T01:47:52Z",
+        "date_fin": "2025-01-07T10:38:50Z",
+        "duree_traitement_sec": 118258,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-07T10:38:50Z",
+        "date_fin": "2025-01-08T14:09:15Z",
+        "duree_traitement_sec": 99025,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-08T14:09:15Z",
+        "date_fin": "2025-01-09T17:27:59Z",
+        "duree_traitement_sec": 98324,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-09T17:27:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-10T05:42:31Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 7.58,
+      "prix_unitaire_ht": 1367.31,
+      "montant_ligne_ht": 3142.82,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-01-06T00:32:52Z",
+    "updated_at": "2025-01-09T07:12:52Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-08T13:32:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-10375",
+    "invoiceDate": "2025-01-06T00:32:52Z",
+    "issuerName": "Gamma Santé"
+  }
+}

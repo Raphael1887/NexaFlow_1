@@ -1,0 +1,86 @@
+{
+  "_id": "b573b89495b6467299b1f06034b3599a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19295",
+    "fac_key": "FAC-2025-19295--7586d77d675a",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-08T09:45:03Z",
+    "Montant_TTC": 25962.06,
+    "Montant_HT": 21635.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "741658245"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "281409109"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-08T10:08:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 152
+      },
+      {
+        "date_retour": "2025-03-08T12:20:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 659
+      },
+      {
+        "date_retour": "2025-03-08T12:28:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 50
+      }
+    ],
+    "date_derniere_decision": "2025-03-08T12:28:03Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.21,
+      "prix_unitaire_ht": 2391.01,
+      "montant_ligne_ht": 5182.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.56,
+      "prix_unitaire_ht": 2058.1,
+      "montant_ligne_ht": 7432.33,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 5.49,
+      "prix_unitaire_ht": 2392.39,
+      "montant_ligne_ht": 9020.07,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  }
+}

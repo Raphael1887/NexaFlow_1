@@ -1,0 +1,152 @@
+{
+  "_id": "e54d96778e684b35bcfef8ca55937244",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17421",
+    "fac_key": "FAC-2025-17421--a998c4b50b4c",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-28T21:13:17Z",
+    "Montant_TTC": 20940.36,
+    "Montant_HT": 19036.69
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "613031413"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "174919665"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-28T21:36:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 409
+      }
+    ],
+    "date_derniere_decision": "2025-03-28T21:36:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-31T10:29:42Z",
+      "date_enregistrement": "2025-03-31T10:29:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-28T21:48:17Z",
+        "date_fin": "2025-03-29T11:52:53Z",
+        "duree_traitement_sec": 50676,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-29T11:52:53Z",
+        "date_fin": "2025-03-30T16:08:32Z",
+        "duree_traitement_sec": 101739,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-30T16:08:32Z",
+        "date_fin": "2025-03-31T10:29:42Z",
+        "duree_traitement_sec": 66070,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-31T10:29:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-01T03:59:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 7.89,
+      "prix_unitaire_ht": 1995.07,
+      "montant_ligne_ht": 3827.93,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 18.93,
+      "prix_unitaire_ht": 1578.2,
+      "montant_ligne_ht": 2493.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 864.27,
+      "montant_ligne_ht": 3192.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 3055.29,
+      "montant_ligne_ht": 9522.78,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-28T21:13:32Z",
+    "date_maj_technique": "2025-04-05T16:44:42Z",
+    "trace_id": "7ceaedfd-c240-46cb-9b9e-4bd60202fc9b",
+    "correlation_id": "a882059a-f83d-48fe-b43d-64a94c882513"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-03-28T21:13:17Z",
+    "updated_at": "2025-04-07T02:44:17Z",
+    "events_count": 6
+  }
+}

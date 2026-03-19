@@ -1,0 +1,103 @@
+{
+  "_id": "6cb1f9ba4cc64901898505eec8b4c4a2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-02172",
+    "fac_key": "FAC-2026-02172--707f19dac07d",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-10T13:04:34Z",
+    "Montant_TTC": 28177.0,
+    "Montant_HT": 23480.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "130090787"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-10T14:00:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 241
+      }
+    ],
+    "date_derniere_decision": "2026-02-10T14:00:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-12T02:12:44Z",
+      "date_enregistrement": "2026-02-12T02:12:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-10T14:22:34Z",
+        "date_fin": "2026-02-12T00:34:27Z",
+        "duree_traitement_sec": 123113,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-12T00:34:27Z",
+        "date_fin": "2026-02-12T02:12:44Z",
+        "duree_traitement_sec": 5897,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-12T02:12:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-13T06:37:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-91561"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-10T13:05:01Z",
+    "date_maj_technique": "2026-02-11T17:33:24Z",
+    "trace_id": "a5212124-adc3-4acf-9536-4ed8c0f67c91",
+    "correlation_id": "b9dec698-f458-4335-9c37-c221e3f56449"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  }
+}

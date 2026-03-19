@@ -1,0 +1,129 @@
+{
+  "_id": "2ea1aa813343490fa0ef897ea2cbadf0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00557",
+    "fac_key": "FAC-2025-00557--fc2d0232ff74",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-01T06:51:12Z",
+    "Montant_TTC": 16817.12,
+    "Montant_HT": 15288.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "741698436"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "756184535"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-01T07:23:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 547
+      }
+    ],
+    "date_derniere_decision": "2025-08-01T07:23:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-03T14:24:57Z",
+      "date_enregistrement": "2025-08-03T14:24:59Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-01T07:32:12Z",
+        "date_fin": "2025-08-02T08:15:10Z",
+        "duree_traitement_sec": 88978,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-02T08:15:10Z",
+        "date_fin": "2025-08-03T14:24:57Z",
+        "duree_traitement_sec": 108587,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-03T14:24:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-05T14:36:32Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-08-01T06:51:12Z",
+    "updated_at": "2025-08-11T07:54:12Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9471.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2601445,
+      "checksum": "3d102adb18c647f8a40c30ee597de90a"
+    },
+    {
+      "nom_fichier": "piece_2_6453.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2339479,
+      "checksum": "126990edf69849c985018afb9cfd8fdf"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-02T12:51:12Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-02T09:51:12Z"
+    }
+  ],
+  "source": "API",
+  "fac_id": "FAC-2025-00557"
+}

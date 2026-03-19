@@ -1,0 +1,121 @@
+{
+  "_id": "8f84c681b6394d259268e0d6879356f5",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01212",
+    "fac_key": "FAC-2025-01212--c03a1db25b54",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-28T18:30:59Z",
+    "Montant_TTC": 25677.41,
+    "Montant_HT": 21397.84
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "934797032"
+    },
+    "recepteur": {
+      "nom": "Luna Groupe",
+      "siren": "044656594"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-28T19:26:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 409
+      }
+    ],
+    "date_derniere_decision": "2025-09-28T19:26:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-01T22:28:29Z",
+      "date_enregistrement": "2025-10-01T22:28:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-28T19:44:59Z",
+        "date_fin": "2025-09-30T17:08:00Z",
+        "duree_traitement_sec": 163381,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-30T17:08:00Z",
+        "date_fin": "2025-10-01T22:28:29Z",
+        "duree_traitement_sec": 105629,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-01T22:28:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-10-02T21:07:53Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-55584"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 2.18,
+      "prix_unitaire_ht": 6032.23,
+      "montant_ligne_ht": 21397.84,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2546732,
+    "depassement_sla": false,
+    "score_confiance": 0.759,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP",
+  "fac_id": "FAC-2025-01212"
+}

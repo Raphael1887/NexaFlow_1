@@ -1,0 +1,127 @@
+{
+  "_id": "85b80a86828c4ae596a5ceb2962cf7d9",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19527",
+    "fac_key": "FAC-2025-19527--542525605e2e",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-25T05:53:38Z",
+    "Montant_TTC": 6505.72,
+    "Montant_HT": 5914.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "993440375"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "718289582"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T06:18:38Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 449
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T06:18:38Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-26T23:54:28Z",
+      "date_enregistrement": "2025-03-26T23:54:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T06:33:38Z",
+        "date_fin": "2025-03-25T11:56:10Z",
+        "duree_traitement_sec": 19352,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T11:56:10Z",
+        "date_fin": "2025-03-25T22:31:15Z",
+        "duree_traitement_sec": 38105,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-25T22:31:15Z",
+        "date_fin": "2025-03-26T23:54:28Z",
+        "duree_traitement_sec": 91393,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-26T23:54:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-28T05:04:02Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.78,
+      "prix_unitaire_ht": 2851.47,
+      "montant_ligne_ht": 5914.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 873814,
+    "depassement_sla": true,
+    "score_confiance": 0.817,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-25T23:53:38Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2025-19527"
+}

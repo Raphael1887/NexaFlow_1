@@ -1,0 +1,138 @@
+{
+  "_id": "2590ae0d3040442d895044bca9a779f2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12640",
+    "fac_key": "FAC-2025-12640--6c5c50fb8b94",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-08T08:51:30Z",
+    "Montant_TTC": 1392.39,
+    "Montant_HT": 1392.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "120597456"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "259647770"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-08T09:47:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 563
+      }
+    ],
+    "date_derniere_decision": "2025-02-08T09:47:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-10T07:57:28Z",
+      "date_enregistrement": "2025-02-10T07:57:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-08T10:10:30Z",
+        "date_fin": "2025-02-10T02:49:22Z",
+        "duree_traitement_sec": 146332,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-10T02:49:22Z",
+        "date_fin": "2025-02-10T07:57:28Z",
+        "duree_traitement_sec": 18486,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-10T07:57:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-11T20:01:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-22703"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 3.48,
+      "prix_unitaire_ht": 57.51,
+      "montant_ligne_ht": 62.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.94,
+      "prix_unitaire_ht": 948.1,
+      "montant_ligne_ht": 1330.18,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-08T08:51:40Z",
+    "date_maj_technique": "2025-02-26T13:45:43Z",
+    "trace_id": "9d971b7e-2f1b-4cc9-b556-7c645d14b538",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-08T08:51:30Z",
+    "updated_at": "2025-02-08T13:39:30Z",
+    "events_count": 8
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "_id": "4e6fc58d6f964c08bc245d75530c0f53",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02940",
+    "fac_key": "FAC-2025-02940--7eeb669417cc",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-14T03:21:39Z",
+    "Montant_TTC": 19149.34,
+    "Montant_HT": 15957.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "682281093"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "339464032"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T03:54:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 266
+      }
+    ],
+    "date_derniere_decision": "2025-12-14T03:54:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-17T16:02:47Z",
+      "date_enregistrement": "2025-12-17T16:02:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-14T04:20:39Z",
+        "date_fin": "2025-12-15T11:49:00Z",
+        "duree_traitement_sec": 113301,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-15T11:49:00Z",
+        "date_fin": "2025-12-17T04:59:44Z",
+        "duree_traitement_sec": 148244,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-17T04:59:44Z",
+        "date_fin": "2025-12-17T16:02:47Z",
+        "duree_traitement_sec": 39783,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-17T16:02:47Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-19T15:07:57Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 17.66,
+      "prix_unitaire_ht": 439.87,
+      "montant_ligne_ht": 2160.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.81,
+      "prix_unitaire_ht": 4406.46,
+      "montant_ligne_ht": 5039.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.73,
+      "prix_unitaire_ht": 727.14,
+      "montant_ligne_ht": 1364.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 14.85,
+      "prix_unitaire_ht": 1510.46,
+      "montant_ligne_ht": 7393.34,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-14T03:21:42Z",
+    "date_maj_technique": "2025-12-26T17:59:09Z",
+    "trace_id": "03a30459-3e5a-4173-9419-1167b25cf88f",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2439045,
+    "depassement_sla": true,
+    "score_confiance": 0.78,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

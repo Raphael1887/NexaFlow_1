@@ -1,0 +1,158 @@
+{
+  "_id": "c11ee2ef4df041edb21b660c5aa7aa80",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02967",
+    "fac_key": "FAC-2025-02967--23292896abaa",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-27T14:12:11Z",
+    "Montant_TTC": 11168.34,
+    "Montant_HT": 10153.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "694591539"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "346771490"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-27T14:52:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 402
+      }
+    ],
+    "date_derniere_decision": "2025-12-27T14:52:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-01T12:52:54Z",
+      "date_enregistrement": "2026-01-01T12:52:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-27T15:10:11Z",
+        "date_fin": "2025-12-28T18:34:10Z",
+        "duree_traitement_sec": 98639,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-28T18:34:10Z",
+        "date_fin": "2025-12-30T15:11:31Z",
+        "duree_traitement_sec": 160641,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-30T15:11:31Z",
+        "date_fin": "2026-01-01T12:52:54Z",
+        "duree_traitement_sec": 164483,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-01T12:52:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-02T08:58:11Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 1360.99,
+      "montant_ligne_ht": 5130.45,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.49,
+      "prix_unitaire_ht": 2142.34,
+      "montant_ligne_ht": 5022.59,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-27T14:12:15Z",
+    "date_maj_technique": "2026-01-05T06:57:30Z",
+    "trace_id": "bdc5f948-ec0e-4a64-8f63-ab315ff6a326",
+    "correlation_id": null
+  },
+  "kpi": {
+    "delai_total_sec": 1758472,
+    "depassement_sla": true,
+    "score_confiance": 0.856,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-30T14:12:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-29T01:12:11Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-28T19:12:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

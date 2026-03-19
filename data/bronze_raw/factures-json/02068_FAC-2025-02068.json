@@ -1,0 +1,138 @@
+{
+  "_id": "06ae3319900f4813a388d8c1eaeac43b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02068",
+    "fac_key": "FAC-2025-02068--ecb57174c609",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-12T13:09:59Z",
+    "Montant_TTC": 16110.25,
+    "Montant_HT": 14645.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "906112467"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-12T13:32:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 749
+      }
+    ],
+    "date_derniere_decision": "2025-03-12T13:32:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-17T01:49:16Z",
+      "date_enregistrement": "2025-03-17T01:49:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-12T13:37:59Z",
+        "date_fin": "2025-03-13T05:21:48Z",
+        "duree_traitement_sec": 56629,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-13T05:21:48Z",
+        "date_fin": "2025-03-15T04:21:51Z",
+        "duree_traitement_sec": 169203,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-15T04:21:51Z",
+        "date_fin": "2025-03-17T01:49:16Z",
+        "duree_traitement_sec": 163645,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-17T01:49:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-17T15:22:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.21,
+      "prix_unitaire_ht": 3099.97,
+      "montant_ligne_ht": 6449.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.79,
+      "prix_unitaire_ht": 554.73,
+      "montant_ligne_ht": 1426.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.28,
+      "prix_unitaire_ht": 3063.8,
+      "montant_ligne_ht": 6769.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-12T13:10:29Z",
+    "date_maj_technique": "2025-03-19T08:05:46Z",
+    "trace_id": "bdc40f5b-5915-4f5b-8158-5bcb618a5aa5",
+    "correlation_id": "da87666b-f81e-4340-807c-1b458f3387e2"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "source": "SFTP"
+}

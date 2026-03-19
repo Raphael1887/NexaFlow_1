@@ -1,0 +1,135 @@
+{
+  "_id": "5305eb461cd3484698f1094f045c1e61",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13634",
+    "fac_key": "FAC-2025-13634--933c33bcf33d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-06T20:19:09Z",
+    "Montant_TTC": 4694.9,
+    "Montant_HT": 4694.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "387766045"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "343251212"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-06T21:18:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 456
+      },
+      {
+        "date_retour": "2025-05-06T23:38:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 545
+      }
+    ],
+    "date_derniere_decision": "2025-05-06T23:38:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-09T12:39:02Z",
+      "date_enregistrement": "2025-05-09T12:39:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-06T23:39:09Z",
+        "date_fin": "2025-05-08T09:55:19Z",
+        "duree_traitement_sec": 123370,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-08T09:55:19Z",
+        "date_fin": "2025-05-09T05:52:45Z",
+        "duree_traitement_sec": 71846,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-09T05:52:45Z",
+        "date_fin": "2025-05-09T12:39:02Z",
+        "duree_traitement_sec": 24377,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-09T12:39:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-11T10:36:21Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.58,
+      "prix_unitaire_ht": 983.56,
+      "montant_ligne_ht": 1670.98,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.7,
+      "prix_unitaire_ht": 2098.05,
+      "montant_ligne_ht": 3023.92,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

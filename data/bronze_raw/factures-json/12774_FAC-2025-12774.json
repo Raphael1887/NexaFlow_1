@@ -1,0 +1,175 @@
+{
+  "_id": "9fdf555b782445258fee444b90be33a5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12774",
+    "fac_key": "FAC-2025-12774--622a411933e5",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-18T12:28:41Z",
+    "Montant_TTC": 2138.85,
+    "Montant_HT": 1944.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "261521998"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "721696631"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-18T13:03:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 541
+      }
+    ],
+    "date_derniere_decision": "2025-06-18T13:03:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-21T04:10:25Z",
+      "date_enregistrement": "2025-06-21T04:10:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-18T13:06:41Z",
+        "date_fin": "2025-06-18T16:49:41Z",
+        "duree_traitement_sec": 13380,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-18T16:49:41Z",
+        "date_fin": "2025-06-20T06:22:51Z",
+        "duree_traitement_sec": 135190,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-20T06:22:51Z",
+        "date_fin": "2025-06-21T04:10:25Z",
+        "duree_traitement_sec": 78454,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-21T04:10:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-21T14:05:11Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.63,
+      "prix_unitaire_ht": 164.33,
+      "montant_ligne_ht": 414.8,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 2.87,
+      "prix_unitaire_ht": 264.45,
+      "montant_ligne_ht": 321.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 16.9,
+      "prix_unitaire_ht": 164.47,
+      "montant_ligne_ht": 224.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 14.67,
+      "prix_unitaire_ht": 117.23,
+      "montant_ligne_ht": 435.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 17.99,
+      "prix_unitaire_ht": 50.39,
+      "montant_ligne_ht": 240.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 2.01,
+      "prix_unitaire_ht": 79.81,
+      "montant_ligne_ht": 308.28,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-18T12:28:41Z",
+    "updated_at": "2025-06-27T20:34:41Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-19T07:28:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "_id": "deb1cf3f7a4d4235bc449f5a109a0f59",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-09782",
+    "fac_key": "FAC-2026-09782--34dacc5e4e2d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-21T05:27:35Z",
+    "Montant_TTC": 13338.4,
+    "Montant_HT": 12643.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "049484644"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-21T05:43:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 766
+      }
+    ],
+    "date_derniere_decision": "2026-01-21T05:43:35Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-01-24T09:52:38Z",
+      "date_enregistrement": "2026-01-24T09:52:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-21T06:09:35Z",
+        "date_fin": "2026-01-22T09:56:31Z",
+        "duree_traitement_sec": 100016,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-22T09:56:31Z",
+        "date_fin": "2026-01-24T09:52:38Z",
+        "duree_traitement_sec": 172567,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-01-24T09:52:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-01-26T23:06:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-64716"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.95,
+      "prix_unitaire_ht": 5812.27,
+      "montant_ligne_ht": 12643.03,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-21T05:27:38Z",
+    "date_maj_technique": "2026-02-10T03:49:24Z",
+    "trace_id": "29f3b985-8e07-4e37-81c2-23356f19f1cf",
+    "correlation_id": "b8fd8179-215d-46e8-b27f-48fbf5f9c30d"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-21T05:27:35Z",
+    "updated_at": "2026-01-30T12:00:35Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7531.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3946424,
+      "checksum": "305c819a77ab420982a4c6a15d04e1ec"
+    },
+    {
+      "nom_fichier": "piece_2_3031.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2771006,
+      "checksum": "19fef754a4be48ed9efa5c6189fd2515"
+    },
+    {
+      "nom_fichier": "piece_3_6160.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1789923,
+      "checksum": "06108c3f38b04be3aa6ae10f10362138"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-320",
+    "contrat_ref": "CTR-799376",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

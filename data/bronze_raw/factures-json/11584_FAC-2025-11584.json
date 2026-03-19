@@ -1,0 +1,193 @@
+{
+  "_id": "f92d2f15fce6414bbbb9a974116623dd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11584",
+    "fac_key": "FAC-2025-11584--1640b81bb4dc",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-08T04:44:32Z",
+    "Montant_TTC": 9411.55,
+    "Montant_HT": 8920.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Digital",
+      "siren": "108590052"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "594142628"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-08T04:58:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 128
+      }
+    ],
+    "date_derniere_decision": "2025-09-08T04:58:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-12T05:08:02Z",
+      "date_enregistrement": "2025-09-12T05:08:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-08T05:00:32Z",
+        "date_fin": "2025-09-09T18:33:06Z",
+        "duree_traitement_sec": 135154,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-09T18:33:06Z",
+        "date_fin": "2025-09-10T07:06:33Z",
+        "duree_traitement_sec": 45207,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-10T07:06:33Z",
+        "date_fin": "2025-09-12T05:08:02Z",
+        "duree_traitement_sec": 165689,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-12T05:08:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-13T13:17:28Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.43,
+      "prix_unitaire_ht": 172.28,
+      "montant_ligne_ht": 487.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 1343.48,
+      "montant_ligne_ht": 2637.09,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 19.45,
+      "prix_unitaire_ht": 6.41,
+      "montant_ligne_ht": 11.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 15.33,
+      "prix_unitaire_ht": 134.71,
+      "montant_ligne_ht": 274.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 9.49,
+      "prix_unitaire_ht": 1823.72,
+      "montant_ligne_ht": 5510.61,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-09-08T04:44:32Z",
+    "updated_at": "2025-09-10T09:41:32Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3097.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 223277,
+      "checksum": "da9b81c258a1447ea0660c03e8ecf0c0"
+    },
+    {
+      "nom_fichier": "piece_2_3021.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3435204,
+      "checksum": "fff1fd0cc0184efe842a5a847b940c2d"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-10T17:44:32Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-08T09:44:32Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-10T08:44:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

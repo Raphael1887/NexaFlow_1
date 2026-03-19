@@ -1,0 +1,150 @@
+{
+  "_id": "8f1ac52ac1194808b98a0e43a55dcef6",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12151",
+    "fac_key": "FAC-2025-12151--2e9bdb050a38",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-12T05:26:27Z",
+    "Montant_TTC": 2947.75,
+    "Montant_HT": 2794.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "469473040"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "774625381"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-12T05:35:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 678
+      }
+    ],
+    "date_derniere_decision": "2025-09-12T05:35:27Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-16T05:59:28Z",
+      "date_enregistrement": "2025-09-16T05:59:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-12T05:57:27Z",
+        "date_fin": "2025-09-13T02:36:23Z",
+        "duree_traitement_sec": 74336,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-13T02:36:23Z",
+        "date_fin": "2025-09-15T00:25:10Z",
+        "duree_traitement_sec": 164927,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-15T00:25:10Z",
+        "date_fin": "2025-09-16T05:59:28Z",
+        "duree_traitement_sec": 106458,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-16T05:59:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-18T11:56:54Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.23,
+      "prix_unitaire_ht": 312.95,
+      "montant_ligne_ht": 1162.54,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 5.06,
+      "prix_unitaire_ht": 400.7,
+      "montant_ligne_ht": 1631.54,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-12T05:26:27Z",
+    "updated_at": "2025-09-22T12:40:27Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5529.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1347265,
+      "checksum": "30932c4d1fbe4f54b8708412286f54da"
+    },
+    {
+      "nom_fichier": "piece_2_2600.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1139200,
+      "checksum": "11225be9b9424055b69f8c74ea3b9f3f"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "SFTP"
+}

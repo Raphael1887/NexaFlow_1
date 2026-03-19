@@ -1,0 +1,142 @@
+{
+  "_id": "dda3133938d14f59aad20589c86a78e0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12122",
+    "fac_key": "FAC-2025-12122--84610c9923f8",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-03T17:17:56Z",
+    "Montant_TTC": 4000.46,
+    "Montant_HT": 4000.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "847488269"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "640327016"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-03T17:22:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 753
+      },
+      {
+        "date_retour": "2025-03-03T20:21:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 96
+      },
+      {
+        "date_retour": "2025-03-03T22:10:56Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 414
+      }
+    ],
+    "date_derniere_decision": "2025-03-03T22:10:56Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.65,
+      "prix_unitaire_ht": 176.79,
+      "montant_ligne_ht": 472.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.95,
+      "prix_unitaire_ht": 867.03,
+      "montant_ligne_ht": 2098.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 2.46,
+      "prix_unitaire_ht": 61.23,
+      "montant_ligne_ht": 185.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.9,
+      "prix_unitaire_ht": 80.27,
+      "montant_ligne_ht": 195.2,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 16.54,
+      "prix_unitaire_ht": 135.53,
+      "montant_ligne_ht": 628.86,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 104.64,
+      "montant_ligne_ht": 420.25,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-03-03T17:18:20Z",
+    "date_maj_technique": "2025-03-20T05:29:02Z",
+    "trace_id": "83979ad1-8962-4271-bc67-db139dece9ba",
+    "correlation_id": "1914aece-a81e-410b-a552-07873c168fef"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 838606,
+    "depassement_sla": false,
+    "score_confiance": 0.684,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-04T02:17:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-04T09:17:56Z"
+    }
+  ]
+}

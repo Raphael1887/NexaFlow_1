@@ -1,0 +1,140 @@
+{
+  "_id": "ff283ebd92e94edd8549c4e04d60145e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04797",
+    "fac_key": "FAC-2025-04797--d07c4def126a",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-16T04:33:30Z",
+    "Montant_TTC": 15096.62,
+    "Montant_HT": 13724.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "589041749"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "039664952"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-16T05:31:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 388
+      },
+      {
+        "date_retour": "2025-06-16T06:41:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 532
+      },
+      {
+        "date_retour": "2025-06-16T08:28:30Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 739
+      }
+    ],
+    "date_derniere_decision": "2025-06-16T08:28:30Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.01,
+      "prix_unitaire_ht": 4871.09,
+      "montant_ligne_ht": 6245.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 9.06,
+      "prix_unitaire_ht": 1026.53,
+      "montant_ligne_ht": 4075.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 1.98,
+      "prix_unitaire_ht": 688.89,
+      "montant_ligne_ht": 1483.01,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 16.19,
+      "prix_unitaire_ht": 160.75,
+      "montant_ligne_ht": 212.47,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 1.6,
+      "prix_unitaire_ht": 178.96,
+      "montant_ligne_ht": 850.89,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 17.39,
+      "prix_unitaire_ht": 309.79,
+      "montant_ligne_ht": 856.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-16T04:33:39Z",
+    "date_maj_technique": "2025-07-03T21:27:12Z",
+    "trace_id": "0140cf90-4b7e-4b97-ac2f-6ffc76f65e98",
+    "correlation_id": "18d1bea2-dbd0-4dbc-927d-94342ba6b483"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1435465,
+    "depassement_sla": true,
+    "score_confiance": 0.647,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-906",
+    "contrat_ref": "CTR-902443",
+    "commande_ref": "CMD-841210"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

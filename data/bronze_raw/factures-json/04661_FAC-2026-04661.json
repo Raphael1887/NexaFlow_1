@@ -1,0 +1,156 @@
+{
+  "_id": "d54c04de32ad49b5a91dfa44ae0c5b72",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-04661",
+    "fac_key": "FAC-2026-04661--7be7e2e113ba",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-30T22:58:41Z",
+    "Montant_TTC": 15410.2,
+    "Montant_HT": 15410.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Digital",
+      "siren": "991639357"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-30T23:25:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 526
+      }
+    ],
+    "date_derniere_decision": "2026-01-30T23:25:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-02T00:20:37Z",
+      "date_enregistrement": "2026-02-02T00:20:40Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-30T23:53:41Z",
+        "date_fin": "2026-01-31T11:12:48Z",
+        "duree_traitement_sec": 40747,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-31T11:12:48Z",
+        "date_fin": "2026-02-02T00:20:37Z",
+        "duree_traitement_sec": 133669,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-02T00:20:37Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-03T02:31:58Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-95363"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.0,
+      "prix_unitaire_ht": 135.05,
+      "montant_ligne_ht": 487.45,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 14.17,
+      "prix_unitaire_ht": 13836.3,
+      "montant_ligne_ht": 14922.75,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-01-30T22:58:41Z",
+    "updated_at": "2026-02-01T03:05:41Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 2276318,
+    "depassement_sla": true,
+    "score_confiance": 0.982,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-31T21:58:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-31T21:58:41Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-02T08:58:41Z"
+    }
+  ],
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-640",
+    "contrat_ref": "CTR-797560",
+    "commande_ref": "CMD-473828"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

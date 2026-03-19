@@ -1,0 +1,81 @@
+{
+  "_id": "69dce657fa574f9da7a3569a76941a8c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19493",
+    "fac_key": "FAC-2025-19493--c6d4076741cc",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-21T06:48:22Z",
+    "Montant_TTC": 12838.55,
+    "Montant_HT": 12169.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "493279389"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "295243303"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-21T07:27:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 813
+      },
+      {
+        "date_retour": "2025-07-21T09:43:22Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 664
+      }
+    ],
+    "date_derniere_decision": "2025-07-21T09:43:22Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.66,
+      "prix_unitaire_ht": 4662.07,
+      "montant_ligne_ht": 12169.24,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-21T06:48:34Z",
+    "date_maj_technique": "2025-08-07T10:17:12Z",
+    "trace_id": "e7e30ebd-b4ad-4854-bb9d-4d2992ee250f",
+    "correlation_id": "31565dfb-bde0-407e-9185-161f79e6b74b"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 732492,
+    "depassement_sla": true,
+    "score_confiance": 0.771,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "_id": "1f01621121eb4f5081c20741e4928573",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15596",
+    "fac_key": "FAC-2026-15596--773efe2e82d5",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-17T11:04:13Z",
+    "Montant_TTC": 17960.27,
+    "Montant_HT": 17960.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "336722795"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": "790946872"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-17T11:18:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 576
+      }
+    ],
+    "date_derniere_decision": "2026-01-17T11:18:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-20T00:39:58Z",
+      "date_enregistrement": "2026-01-20T00:40:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-17T11:25:13Z",
+        "date_fin": "2026-01-18T00:07:21Z",
+        "duree_traitement_sec": 45728,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-18T00:07:21Z",
+        "date_fin": "2026-01-19T12:54:42Z",
+        "duree_traitement_sec": 132441,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-19T12:54:42Z",
+        "date_fin": "2026-01-20T00:39:58Z",
+        "duree_traitement_sec": 42316,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-20T00:39:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-21T07:25:23Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.22,
+      "prix_unitaire_ht": 4170.81,
+      "montant_ligne_ht": 5387.4,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 13.82,
+      "prix_unitaire_ht": 100.03,
+      "montant_ligne_ht": 283.18,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.49,
+      "prix_unitaire_ht": 5760.23,
+      "montant_ligne_ht": 12289.69,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-01-17T11:04:27Z",
+    "date_maj_technique": "2026-01-20T00:34:11Z",
+    "trace_id": "ba432e01-c0a3-4fcd-95c1-609a57f4f7ec",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-01-17T11:04:13Z",
+    "updated_at": "2026-01-24T18:06:13Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8009.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 438926,
+      "checksum": "6cc3c2eeaeb44aeebf31453285a24ca1"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-19T06:04:13Z"
+    }
+  ]
+}

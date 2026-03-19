@@ -1,0 +1,171 @@
+{
+  "_id": "7d92c428defa45aaad314abb2af4d49a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-14352",
+    "fac_key": "FAC-2025-14352--fcd224f84e8a",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-03T02:52:42Z",
+    "Montant_TTC": 23338.81,
+    "Montant_HT": 21217.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Groupe",
+      "siren": "823503993"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "623607992"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-03T03:51:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 217
+      }
+    ],
+    "date_derniere_decision": "2025-12-03T03:51:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-06T06:15:44Z",
+      "date_enregistrement": "2025-12-06T06:15:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-03T03:52:42Z",
+        "date_fin": "2025-12-04T14:34:11Z",
+        "duree_traitement_sec": 124889,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-04T14:34:11Z",
+        "date_fin": "2025-12-06T06:15:44Z",
+        "duree_traitement_sec": 142893,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-06T06:15:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-07T05:29:33Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.55,
+      "prix_unitaire_ht": 1816.4,
+      "montant_ligne_ht": 6955.91,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.98,
+      "prix_unitaire_ht": 1901.74,
+      "montant_ligne_ht": 8587.56,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.5,
+      "prix_unitaire_ht": 947.55,
+      "montant_ligne_ht": 1823.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.58,
+      "prix_unitaire_ht": 1119.19,
+      "montant_ligne_ht": 2557.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 16.95,
+      "prix_unitaire_ht": 311.87,
+      "montant_ligne_ht": 1292.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-03T02:52:58Z",
+    "date_maj_technique": "2025-12-03T05:51:39Z",
+    "trace_id": "9459d85a-2adb-425b-889f-572753fa2e69",
+    "correlation_id": "008d995e-df74-4591-bf37-764f0ea6c2b0"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1152669,
+    "depassement_sla": true,
+    "score_confiance": 0.814,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-03T07:52:42Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI"
+}

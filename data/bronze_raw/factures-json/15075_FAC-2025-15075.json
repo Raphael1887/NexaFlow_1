@@ -1,0 +1,148 @@
+{
+  "_id": "58e8110e9331456dac44175017f59dab",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15075",
+    "fac_key": "FAC-2025-15075--7a0f226adb5d",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-06T17:23:19Z",
+    "Montant_TTC": 6341.14,
+    "Montant_HT": 5284.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "289946965"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "913954315"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-06T17:54:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 298
+      }
+    ],
+    "date_derniere_decision": "2025-04-06T17:54:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-10T11:49:18Z",
+      "date_enregistrement": "2025-04-10T11:49:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-06T18:02:19Z",
+        "date_fin": "2025-04-08T16:22:31Z",
+        "duree_traitement_sec": 166812,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-08T16:22:31Z",
+        "date_fin": "2025-04-09T18:59:15Z",
+        "duree_traitement_sec": 95804,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-09T18:59:15Z",
+        "date_fin": "2025-04-10T11:49:18Z",
+        "duree_traitement_sec": 60603,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-10T11:49:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-12T01:00:54Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.0,
+      "prix_unitaire_ht": 2005.75,
+      "montant_ligne_ht": 5284.28,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-06T17:23:48Z",
+    "date_maj_technique": "2025-04-15T05:15:12Z",
+    "trace_id": "4acd268f-af73-46d2-88e1-34c806f2d6bd",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-06T17:23:19Z",
+    "updated_at": "2025-04-16T19:02:19Z",
+    "events_count": 14
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-08T20:23:19Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-07T19:23:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-04-09T00:23:19Z"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "_id": "6223f2dcbb7b43b8b4409f75e5a8d888",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-13045",
+    "fac_key": "FAC-2026-13045--40a24b14fac1",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-30T04:11:46Z",
+    "Montant_TTC": 2953.98,
+    "Montant_HT": 2461.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "104928383"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "519642753"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-30T04:39:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 220
+      },
+      {
+        "date_retour": "2026-01-30T05:35:46Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 792
+      }
+    ],
+    "date_derniere_decision": "2026-01-30T05:35:46Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.23,
+      "prix_unitaire_ht": 55.28,
+      "montant_ligne_ht": 107.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 18.27,
+      "prix_unitaire_ht": 578.5,
+      "montant_ligne_ht": 2353.69,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-30T04:11:46Z",
+    "updated_at": "2026-02-06T08:14:46Z",
+    "events_count": 15
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5363.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1872259,
+      "checksum": "391f03289faa486ab44f03f6b8dbc3ea"
+    },
+    {
+      "nom_fichier": "piece_2_4594.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 789223,
+      "checksum": "5eeb552297bf40f582cbaebac3687e15"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1575406,
+    "depassement_sla": true,
+    "score_confiance": 0.754,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-102",
+    "contrat_ref": "CTR-500586",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

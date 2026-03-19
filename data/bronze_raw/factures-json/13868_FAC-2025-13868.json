@@ -1,0 +1,158 @@
+{
+  "_id": "6e36873ba1794557bf497dd7cfe08ddf",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-13868",
+    "fac_key": "FAC-2025-13868--ba319ec06358",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-10T02:11:57Z",
+    "Montant_TTC": 14430.49,
+    "Montant_HT": 13118.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "779550914"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "965958046"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-10T03:04:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 21
+      }
+    ],
+    "date_derniere_decision": "2025-01-10T03:04:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-13T02:36:30Z",
+      "date_enregistrement": "2025-01-13T02:36:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-10T03:29:57Z",
+        "date_fin": "2025-01-11T19:10:44Z",
+        "duree_traitement_sec": 142847,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-11T19:10:44Z",
+        "date_fin": "2025-01-12T20:59:13Z",
+        "duree_traitement_sec": 92909,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-12T20:59:13Z",
+        "date_fin": "2025-01-13T02:36:30Z",
+        "duree_traitement_sec": 20237,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-13T02:36:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-13T17:37:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-10T02:12:12Z",
+    "date_maj_technique": "2025-01-13T06:07:02Z",
+    "trace_id": "013f20d2-4919-4f6b-a48c-84ddf0db8de8",
+    "correlation_id": "1bf12b10-59a8-4295-8a4d-104b38676191"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9690.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3038951,
+      "checksum": "13a8e23ce20444c7ae02c53b2304021e"
+    },
+    {
+      "nom_fichier": "piece_2_2866.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 970676,
+      "checksum": "8ee6b893c52445dca5ca0b81a4b88faa"
+    },
+    {
+      "nom_fichier": "piece_3_4991.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1381337,
+      "checksum": "47089fd06e384b90a5359cbb219f2034"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-12T21:11:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-13868",
+    "invoiceDate": "2025-01-10T02:11:57Z",
+    "issuerName": "Alpha Énergie"
+  }
+}

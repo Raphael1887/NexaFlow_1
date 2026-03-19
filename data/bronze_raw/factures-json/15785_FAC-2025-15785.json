@@ -1,0 +1,165 @@
+{
+  "_id": "70e7f55715e940468568532953ee4914",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15785",
+    "fac_key": "FAC-2025-15785--02d0c99aab71",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-08T22:19:52Z",
+    "Montant_TTC": 8007.19,
+    "Montant_HT": 6672.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "208277951"
+    },
+    "recepteur": {
+      "nom": "Omega Énergie",
+      "siren": "614291199"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-08T23:08:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 386
+      }
+    ],
+    "date_derniere_decision": "2025-04-08T23:08:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-10T13:19:22Z",
+      "date_enregistrement": "2025-04-10T13:19:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-08T23:15:52Z",
+        "date_fin": "2025-04-10T00:59:34Z",
+        "duree_traitement_sec": 92622,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-10T00:59:34Z",
+        "date_fin": "2025-04-10T11:46:35Z",
+        "duree_traitement_sec": 38821,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-10T11:46:35Z",
+        "date_fin": "2025-04-10T13:19:22Z",
+        "duree_traitement_sec": 5567,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-10T13:19:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-11T10:20:20Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.13,
+      "prix_unitaire_ht": 973.78,
+      "montant_ligne_ht": 4417.14,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 308.86,
+      "montant_ligne_ht": 642.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 19.09,
+      "prix_unitaire_ht": 175.13,
+      "montant_ligne_ht": 732.01,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 11.25,
+      "prix_unitaire_ht": 364.43,
+      "montant_ligne_ht": 880.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 2575980,
+    "depassement_sla": false,
+    "score_confiance": 0.969,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-11T21:19:52Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-11T02:19:52Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

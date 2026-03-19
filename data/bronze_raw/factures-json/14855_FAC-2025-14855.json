@@ -1,0 +1,155 @@
+{
+  "_id": "33abb0d46b7143f1b7e23bc2b800db8b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14855",
+    "fac_key": "FAC-2025-14855--d112fea7a5ef",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-15T00:29:11Z",
+    "Montant_TTC": 24820.03,
+    "Montant_HT": 24820.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Services",
+      "siren": "154087650"
+    },
+    "recepteur": {
+      "nom": "Nova Logistics",
+      "siren": "760959981"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-15T00:50:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 570
+      }
+    ],
+    "date_derniere_decision": "2025-04-15T00:50:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-16T09:46:57Z",
+      "date_enregistrement": "2025-04-16T09:47:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-15T01:04:11Z",
+        "date_fin": "2025-04-15T03:05:21Z",
+        "duree_traitement_sec": 7270,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T03:05:21Z",
+        "date_fin": "2025-04-15T13:54:29Z",
+        "duree_traitement_sec": 38948,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-15T13:54:29Z",
+        "date_fin": "2025-04-16T09:46:57Z",
+        "duree_traitement_sec": 71548,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-16T09:46:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-16T19:19:08Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.12,
+      "prix_unitaire_ht": 2859.12,
+      "montant_ligne_ht": 10809.5,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.0,
+      "prix_unitaire_ht": 5916.99,
+      "montant_ligne_ht": 14010.53,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-15T00:29:17Z",
+    "date_maj_technique": "2025-05-04T18:30:37Z",
+    "trace_id": "179840ba-9718-4bf6-9079-2a72f548bde4",
+    "correlation_id": "a2798b2b-6189-4719-97c7-c5294ca2910d"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-04-15T00:29:11Z",
+    "updated_at": "2025-04-18T03:41:11Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2321838,
+    "depassement_sla": true,
+    "score_confiance": 0.683,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-811",
+    "contrat_ref": "CTR-321247",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

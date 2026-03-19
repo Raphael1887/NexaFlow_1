@@ -1,0 +1,126 @@
+{
+  "_id": "26981fb831da4a89833ee9b27987861a",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-11392",
+    "fac_key": "FAC-2025-11392--054520e3cae8",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-24T09:10:43Z",
+    "Montant_TTC": 10010.6,
+    "Montant_HT": 10010.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "093635073"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "316751246"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-24T10:05:43Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 16
+      }
+    ],
+    "date_derniere_decision": "2025-04-24T10:05:43Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-29T10:03:28Z",
+      "date_enregistrement": "2025-04-29T10:03:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-24T10:30:43Z",
+        "date_fin": "2025-04-25T22:22:22Z",
+        "duree_traitement_sec": 129099,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-25T22:22:22Z",
+        "date_fin": "2025-04-27T17:36:17Z",
+        "duree_traitement_sec": 155635,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-27T17:36:17Z",
+        "date_fin": "2025-04-29T10:03:28Z",
+        "duree_traitement_sec": 145631,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-29T10:03:28Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-01T07:34:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 12.64,
+      "prix_unitaire_ht": 9779.28,
+      "montant_ligne_ht": 10010.6,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-04-24T09:10:43Z",
+    "updated_at": "2025-04-27T15:30:43Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-25T07:10:43Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

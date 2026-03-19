@@ -1,0 +1,133 @@
+{
+  "_id": "8b0285044e2649cbbd86d06d15b1c85d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11481",
+    "fac_key": "FAC-2025-11481--6a9100ff387f",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-26T11:27:08Z",
+    "Montant_TTC": 28983.94,
+    "Montant_HT": 24153.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "719856799"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "336570766"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-26T11:51:08Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 373
+      }
+    ],
+    "date_derniere_decision": "2025-10-26T11:51:08Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T08:57:44Z",
+      "date_enregistrement": "2025-10-30T08:57:49Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-26T12:20:08Z",
+        "date_fin": "2025-10-28T06:35:42Z",
+        "duree_traitement_sec": 152134,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-28T06:35:42Z",
+        "date_fin": "2025-10-29T19:44:11Z",
+        "duree_traitement_sec": 133709,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-29T19:44:11Z",
+        "date_fin": "2025-10-30T08:57:44Z",
+        "duree_traitement_sec": 47613,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T08:57:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-01T02:42:05Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-26T11:27:33Z",
+    "date_maj_technique": "2025-11-04T20:51:21Z",
+    "trace_id": "4c06aaea-e321-4eaf-80d5-83db8434f78a",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8483.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3958627,
+      "checksum": "a00b4a2690274302b49d8719391ab534"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-29T11:27:08Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-29T03:27:08Z"
+    }
+  ]
+}

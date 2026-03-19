@@ -1,0 +1,117 @@
+{
+  "_id": "0aa9497b03fc420383b39d70f003709e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18697",
+    "fac_key": "FAC-2025-18697--89f6d93266cb",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-20T10:51:07Z",
+    "Montant_TTC": 12912.98,
+    "Montant_HT": 12912.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "169825486"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "332213717"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T11:00:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 516
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T11:00:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-22T04:51:17Z",
+      "date_enregistrement": "2025-06-22T04:51:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T11:14:07Z",
+        "date_fin": "2025-06-21T05:25:24Z",
+        "duree_traitement_sec": 65477,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-21T05:25:24Z",
+        "date_fin": "2025-06-21T09:48:27Z",
+        "duree_traitement_sec": 15783,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-21T09:48:27Z",
+        "date_fin": "2025-06-22T04:51:17Z",
+        "duree_traitement_sec": 68570,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-22T04:51:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-23T13:58:12Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 13.91,
+      "prix_unitaire_ht": 8310.77,
+      "montant_ligne_ht": 12912.98,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-20T10:51:07Z",
+    "updated_at": "2025-06-30T13:36:07Z",
+    "events_count": 11
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "_id": "c2d5db7ec08647ba978f052ffc9b396f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-17642",
+    "fac_key": "FAC-2026-17642--17776d729795",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-03T04:35:22Z",
+    "Montant_TTC": 24146.2,
+    "Montant_HT": 21951.09
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "246420337"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "395134084"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-03T04:46:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 643
+      }
+    ],
+    "date_derniere_decision": "2026-02-03T04:46:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-06T05:40:53Z",
+      "date_enregistrement": "2026-02-06T05:40:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-03T05:01:22Z",
+        "date_fin": "2026-02-04T11:27:38Z",
+        "duree_traitement_sec": 109576,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-04T11:27:38Z",
+        "date_fin": "2026-02-06T05:40:53Z",
+        "duree_traitement_sec": 151995,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-06T05:40:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-02-07T04:03:48Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-89506"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.31,
+      "prix_unitaire_ht": 4968.28,
+      "montant_ligne_ht": 8101.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.47,
+      "prix_unitaire_ht": 2879.55,
+      "montant_ligne_ht": 3065.74,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 14.69,
+      "prix_unitaire_ht": 4879.75,
+      "montant_ligne_ht": 10783.86,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-03T04:35:22Z",
+    "updated_at": "2026-02-12T11:39:22Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4528.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3511565,
+      "checksum": "f688eb6c6ff84d3091d0a0fbb15417d5"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-03T15:35:22Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-03T12:35:22Z"
+    }
+  ]
+}

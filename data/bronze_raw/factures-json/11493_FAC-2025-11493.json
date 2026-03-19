@@ -1,0 +1,107 @@
+{
+  "_id": "2324918573bd4404b973ab91c35751e3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11493",
+    "fac_key": "FAC-2025-11493--5fc436e59ef0",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-13T01:48:04Z",
+    "Montant_TTC": 30.23,
+    "Montant_HT": 28.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "351870831"
+    },
+    "recepteur": {
+      "nom": "Atlas Logistics",
+      "siren": "698595645"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-13T02:33:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 873
+      }
+    ],
+    "date_derniere_decision": "2025-03-13T02:33:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-17T05:07:42Z",
+      "date_enregistrement": "2025-03-17T05:07:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-13T02:54:04Z",
+        "date_fin": "2025-03-14T08:41:16Z",
+        "duree_traitement_sec": 107232,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-14T08:41:16Z",
+        "date_fin": "2025-03-16T05:05:46Z",
+        "duree_traitement_sec": 159870,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-16T05:05:46Z",
+        "date_fin": "2025-03-17T05:07:42Z",
+        "duree_traitement_sec": 86516,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-17T05:07:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-18T15:52:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1625916,
+    "depassement_sla": false,
+    "score_confiance": 0.957,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

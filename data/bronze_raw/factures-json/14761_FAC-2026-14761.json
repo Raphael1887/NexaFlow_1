@@ -1,0 +1,193 @@
+{
+  "_id": "986f026a9f7244a7871009b673d74785",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-14761",
+    "fac_key": "FAC-2026-14761--34d26d2395c2",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-04T16:47:06Z",
+    "Montant_TTC": 4619.76,
+    "Montant_HT": 4199.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "243804943"
+    },
+    "recepteur": {
+      "nom": "Atlas Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-04T16:59:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 316
+      }
+    ],
+    "date_derniere_decision": "2026-03-04T16:59:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-07T22:01:22Z",
+      "date_enregistrement": "2026-03-07T22:01:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-04T17:27:06Z",
+        "date_fin": "2026-03-05T19:51:54Z",
+        "duree_traitement_sec": 95088,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-05T19:51:54Z",
+        "date_fin": "2026-03-07T09:24:06Z",
+        "duree_traitement_sec": 135132,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-07T09:24:06Z",
+        "date_fin": "2026-03-07T22:01:22Z",
+        "duree_traitement_sec": 45436,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-07T22:01:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-08T11:12:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.12,
+      "prix_unitaire_ht": 2.34,
+      "montant_ligne_ht": 11.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.03,
+      "prix_unitaire_ht": 1.75,
+      "montant_ligne_ht": 7.55,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.21,
+      "prix_unitaire_ht": 47.25,
+      "montant_ligne_ht": 183.11,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 18.7,
+      "prix_unitaire_ht": 71.57,
+      "montant_ligne_ht": 166.34,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 11.6,
+      "prix_unitaire_ht": 2898.69,
+      "montant_ligne_ht": 3831.39,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-03-04T16:47:15Z",
+    "date_maj_technique": "2026-03-14T07:09:12Z",
+    "trace_id": "267bdd34-3806-44bf-91f1-f4eeb01176c2",
+    "correlation_id": "071af026-ff34-4bb0-8146-93871a0da712"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-04T16:47:06Z",
+    "updated_at": "2026-03-06T23:18:06Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1641162,
+    "depassement_sla": false,
+    "score_confiance": 0.782,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-436",
+    "contrat_ref": "CTR-414102",
+    "commande_ref": "CMD-564441"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

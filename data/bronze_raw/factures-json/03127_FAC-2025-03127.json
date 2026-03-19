@@ -1,0 +1,188 @@
+{
+  "_id": "fd8f35bff5e14995b581adb3ee61b947",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-03127",
+    "fac_key": "FAC-2025-03127--5cc0ebea373d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-24T20:40:57Z",
+    "Montant_TTC": 14491.79,
+    "Montant_HT": 12076.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "890992268"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "107504921"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-24T21:36:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 434
+      }
+    ],
+    "date_derniere_decision": "2025-11-24T21:36:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-27T05:58:12Z",
+      "date_enregistrement": "2025-11-27T05:58:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-24T21:37:57Z",
+        "date_fin": "2025-11-25T05:18:21Z",
+        "duree_traitement_sec": 27624,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-25T05:18:21Z",
+        "date_fin": "2025-11-26T03:07:11Z",
+        "duree_traitement_sec": 78530,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-26T03:07:11Z",
+        "date_fin": "2025-11-27T05:58:12Z",
+        "duree_traitement_sec": 96661,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-27T05:58:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-29T01:00:53Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.19,
+      "prix_unitaire_ht": 488.53,
+      "montant_ligne_ht": 1169.16,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 3593.28,
+      "montant_ligne_ht": 7156.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 13.98,
+      "prix_unitaire_ht": 499.5,
+      "montant_ligne_ht": 1683.48,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 13.8,
+      "prix_unitaire_ht": 1668.43,
+      "montant_ligne_ht": 2067.32,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-24T20:41:06Z",
+    "date_maj_technique": "2025-12-15T09:17:42Z",
+    "trace_id": "06c6d98f-c9ab-4557-8470-1ed5ef8801a2",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-24T20:40:57Z",
+    "updated_at": "2025-11-29T01:30:57Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 458494,
+    "depassement_sla": true,
+    "score_confiance": 0.745,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-26T23:40:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-27T16:40:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-27T13:40:57Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-03127",
+    "invoiceDate": "2025-11-24T20:40:57Z",
+    "issuerName": "Atlas Énergie"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "7976f9e83b49469894aa8a9d5e63454c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01919",
+    "fac_key": "FAC-2025-01919--d20b1b71ca73",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-04T20:48:52Z",
+    "Montant_TTC": 8783.5,
+    "Montant_HT": 8783.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "834244101"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "833202047"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-04T21:41:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 495
+      }
+    ],
+    "date_derniere_decision": "2025-03-04T21:41:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-07T13:28:56Z",
+      "date_enregistrement": "2025-03-07T13:28:57Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-04T22:01:52Z",
+        "date_fin": "2025-03-05T02:27:56Z",
+        "duree_traitement_sec": 15964,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-05T02:27:56Z",
+        "date_fin": "2025-03-06T19:21:17Z",
+        "duree_traitement_sec": 147201,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-06T19:21:17Z",
+        "date_fin": "2025-03-07T13:28:56Z",
+        "duree_traitement_sec": 65259,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-07T13:28:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-09T02:39:42Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.37,
+      "prix_unitaire_ht": 12.06,
+      "montant_ligne_ht": 15.87,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 918.84,
+      "montant_ligne_ht": 3390.0,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 1.42,
+      "prix_unitaire_ht": 482.06,
+      "montant_ligne_ht": 1999.94,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 18.46,
+      "prix_unitaire_ht": 2092.43,
+      "montant_ligne_ht": 3377.69,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  }
+}

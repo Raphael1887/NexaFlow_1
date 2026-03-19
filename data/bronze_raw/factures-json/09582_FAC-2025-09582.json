@@ -1,0 +1,167 @@
+{
+  "_id": "b07b440776c746ecbe8e3a0c4adb932f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09582",
+    "fac_key": "FAC-2025-09582--a70681224166",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-16T03:58:47Z",
+    "Montant_TTC": 8730.71,
+    "Montant_HT": 8275.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "010007992"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "090545947"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-16T04:02:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 700
+      }
+    ],
+    "date_derniere_decision": "2025-05-16T04:02:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-19T03:56:54Z",
+      "date_enregistrement": "2025-05-19T03:56:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-16T04:20:47Z",
+        "date_fin": "2025-05-17T03:46:38Z",
+        "duree_traitement_sec": 84351,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-17T03:46:38Z",
+        "date_fin": "2025-05-17T08:10:33Z",
+        "duree_traitement_sec": 15835,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-17T08:10:33Z",
+        "date_fin": "2025-05-19T03:56:54Z",
+        "duree_traitement_sec": 157581,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-19T03:56:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-20T22:17:13Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 6.25,
+      "prix_unitaire_ht": 153.02,
+      "montant_ligne_ht": 474.59,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 3.94,
+      "prix_unitaire_ht": 2767.99,
+      "montant_ligne_ht": 7800.96,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-05-16T03:59:08Z",
+    "date_maj_technique": "2025-05-17T14:39:51Z",
+    "trace_id": "f5ee8bff-af31-42c9-a7ad-14e6420199ea",
+    "correlation_id": "abe232d0-e915-4061-afc8-ecc38bddf527"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-05-16T03:58:47Z",
+    "updated_at": "2025-05-24T04:46:47Z",
+    "events_count": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1083408,
+    "depassement_sla": true,
+    "score_confiance": 0.854,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-16T17:58:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-19T00:58:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-16T13:58:47Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-220",
+    "contrat_ref": "CTR-652166",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

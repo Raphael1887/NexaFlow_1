@@ -1,0 +1,150 @@
+{
+  "_id": "cf67af756362497798cb25efe7c638b5",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04180",
+    "fac_key": "FAC-2025-04180--bae118fa1e10",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-13T23:59:40Z",
+    "Montant_TTC": 21747.33,
+    "Montant_HT": 20613.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "615410569"
+    },
+    "recepteur": {
+      "nom": "Luna Digital",
+      "siren": "254509273"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T00:29:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 488
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T00:29:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-14T19:08:06Z",
+      "date_enregistrement": "2025-05-14T19:08:07Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T00:56:40Z",
+        "date_fin": "2025-05-14T01:18:47Z",
+        "duree_traitement_sec": 1327,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-14T01:18:47Z",
+        "date_fin": "2025-05-14T19:08:06Z",
+        "duree_traitement_sec": 64159,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-14T19:08:06Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-16T01:43:16Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-74788"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.63,
+      "prix_unitaire_ht": 1916.69,
+      "montant_ligne_ht": 7274.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 10.74,
+      "prix_unitaire_ht": 1447.93,
+      "montant_ligne_ht": 6338.25,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 7.52,
+      "prix_unitaire_ht": 1723.48,
+      "montant_ligne_ht": 7000.65,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-13T23:59:40Z",
+    "updated_at": "2025-05-16T08:25:40Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-14T17:59:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-16T19:59:40Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-16T02:59:40Z"
+    }
+  ],
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "source": "GED"
+}

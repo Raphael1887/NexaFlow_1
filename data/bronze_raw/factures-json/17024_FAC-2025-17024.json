@@ -1,0 +1,134 @@
+{
+  "_id": "475aef75ad5645b9ab75aadc7dc9284b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17024",
+    "fac_key": "FAC-2025-17024--6e87496c0dd8",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-22T12:32:12Z",
+    "Montant_TTC": 19926.56,
+    "Montant_HT": 18887.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "476724687"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "173722600"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-22T13:21:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 142
+      }
+    ],
+    "date_derniere_decision": "2025-10-22T13:21:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-24T08:30:23Z",
+      "date_enregistrement": "2025-10-24T08:30:27Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-22T13:32:12Z",
+        "date_fin": "2025-10-22T16:44:53Z",
+        "duree_traitement_sec": 11561,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-22T16:44:53Z",
+        "date_fin": "2025-10-22T17:41:34Z",
+        "duree_traitement_sec": 3401,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-22T17:41:34Z",
+        "date_fin": "2025-10-24T08:30:23Z",
+        "duree_traitement_sec": 139729,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-24T08:30:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-26T13:13:55Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.36,
+      "prix_unitaire_ht": 16524.85,
+      "montant_ligne_ht": 18887.73,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-22T12:32:39Z",
+    "date_maj_technique": "2025-11-06T04:12:55Z",
+    "trace_id": "1926f4ae-776d-47ff-9ac2-b13f2a1373da",
+    "correlation_id": "42458b33-4cc7-43c5-a4a9-e880e55a7be9"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-22T12:32:12Z",
+    "updated_at": "2025-10-24T20:06:12Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-24T13:32:12Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-24T22:32:12Z"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "33730175e4de4ac588cea7ca3b08ccff",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-20000",
+    "fac_key": "FAC-2026-20000--deb2bdcc5882",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-15T09:39:37Z",
+    "Montant_TTC": 17503.0,
+    "Montant_HT": 17503.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Industrie",
+      "siren": "376083952"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "961446442"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-15T09:54:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 513
+      },
+      {
+        "date_retour": "2026-02-15T10:34:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 563
+      },
+      {
+        "date_retour": "2026-02-15T12:55:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 72
+      }
+    ],
+    "date_derniere_decision": "2026-02-15T12:55:37Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.93,
+      "prix_unitaire_ht": 2145.95,
+      "montant_ligne_ht": 3871.53,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 12.89,
+      "prix_unitaire_ht": 1633.57,
+      "montant_ligne_ht": 6005.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 9.76,
+      "prix_unitaire_ht": 1436.28,
+      "montant_ligne_ht": 4236.38,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 12.9,
+      "prix_unitaire_ht": 3055.16,
+      "montant_ligne_ht": 3389.45,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-15T09:40:00Z",
+    "date_maj_technique": "2026-02-24T04:26:31Z",
+    "trace_id": "e13379f9-883b-4890-ac5a-31c991f1e620",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2026-02-15T09:39:37Z",
+    "updated_at": "2026-02-20T11:28:37Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1952822,
+    "depassement_sla": true,
+    "score_confiance": 0.678,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-17T04:39:37Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-16T07:39:37Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-16T09:39:37Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-404",
+    "contrat_ref": "CTR-606470",
+    "commande_ref": "CMD-522469"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

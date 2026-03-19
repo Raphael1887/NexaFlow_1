@@ -1,0 +1,160 @@
+{
+  "_id": "66019c27b8ac4b80bb33e04eaee27111",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04201",
+    "fac_key": "FAC-2025-04201--3fb7da6f3c07",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-27T22:55:56Z",
+    "Montant_TTC": 23847.82,
+    "Montant_HT": 22604.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Digital",
+      "siren": "698247373"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "145514264"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-27T23:20:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 716
+      }
+    ],
+    "date_derniere_decision": "2025-05-27T23:20:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-01T02:41:44Z",
+      "date_enregistrement": "2025-06-01T02:41:47Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-27T23:27:56Z",
+        "date_fin": "2025-05-29T19:30:59Z",
+        "duree_traitement_sec": 158583,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-29T19:30:59Z",
+        "date_fin": "2025-05-31T17:04:53Z",
+        "duree_traitement_sec": 164034,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-31T17:04:53Z",
+        "date_fin": "2025-06-01T02:41:44Z",
+        "duree_traitement_sec": 34611,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-01T02:41:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-01T16:29:55Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 11.55,
+      "prix_unitaire_ht": 2164.16,
+      "montant_ligne_ht": 7169.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 2.87,
+      "prix_unitaire_ht": 2428.61,
+      "montant_ligne_ht": 10756.47,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.77,
+      "prix_unitaire_ht": 1945.0,
+      "montant_ligne_ht": 4678.55,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-27T22:55:56Z",
+    "updated_at": "2025-05-28T02:25:56Z",
+    "events_count": 6
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6198.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 374875,
+      "checksum": "0de6c478a7144fb99ef4442720c7a519"
+    },
+    {
+      "nom_fichier": "piece_2_9989.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2643315,
+      "checksum": "0b09c62010934d4ba1697ad6fef83b11"
+    },
+    {
+      "nom_fichier": "piece_3_9401.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2150530,
+      "checksum": "501448dd7146402b971b10636405a782"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2225949,
+    "depassement_sla": false,
+    "score_confiance": 0.774,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  }
+}

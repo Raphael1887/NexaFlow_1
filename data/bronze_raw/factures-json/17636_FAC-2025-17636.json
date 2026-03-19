@@ -1,0 +1,173 @@
+{
+  "_id": "178cbb3a7bbc4e49855bd1edce79b9a2",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17636",
+    "fac_key": "FAC-2025-17636--b7d70c0d83ed",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-12T18:41:05Z",
+    "Montant_TTC": 23290.11,
+    "Montant_HT": 23290.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "324945433"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "015859669"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-12T19:37:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 455
+      }
+    ],
+    "date_derniere_decision": "2025-06-12T19:37:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-16T18:05:00Z",
+      "date_enregistrement": "2025-06-16T18:05:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-12T19:45:05Z",
+        "date_fin": "2025-06-14T06:14:08Z",
+        "duree_traitement_sec": 124143,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-14T06:14:08Z",
+        "date_fin": "2025-06-15T02:43:59Z",
+        "duree_traitement_sec": 73791,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-15T02:43:59Z",
+        "date_fin": "2025-06-16T18:05:00Z",
+        "duree_traitement_sec": 141661,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-16T18:05:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-18T15:02:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.86,
+      "prix_unitaire_ht": 461.76,
+      "montant_ligne_ht": 1895.97,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 6.83,
+      "prix_unitaire_ht": 1369.9,
+      "montant_ligne_ht": 5961.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 4.49,
+      "prix_unitaire_ht": 7813.03,
+      "montant_ligne_ht": 15432.26,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-12T18:41:14Z",
+    "date_maj_technique": "2025-06-16T07:02:08Z",
+    "trace_id": "a915f1df-e665-4afc-8c6c-fd26c666f10c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-06-12T18:41:05Z",
+    "updated_at": "2025-06-20T03:14:05Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 150941,
+    "depassement_sla": false,
+    "score_confiance": 0.693,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-526",
+    "contrat_ref": "CTR-202194",
+    "commande_ref": "CMD-804053"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

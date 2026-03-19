@@ -1,0 +1,127 @@
+{
+  "_id": "5535486ee0b34bd8b5867c70ac70b7a6",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11268",
+    "fac_key": "FAC-2025-11268--ed2728e7d295",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-21T01:00:45Z",
+    "Montant_TTC": 7456.71,
+    "Montant_HT": 6778.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Retail",
+      "siren": "529588930"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "803594996"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-21T01:37:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 46
+      },
+      {
+        "date_retour": "2025-05-21T03:18:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 587
+      },
+      {
+        "date_retour": "2025-05-21T04:35:45Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 142
+      }
+    ],
+    "date_derniere_decision": "2025-05-21T04:35:45Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.54,
+      "prix_unitaire_ht": 196.21,
+      "montant_ligne_ht": 791.6,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 7.2,
+      "prix_unitaire_ht": 481.18,
+      "montant_ligne_ht": 2345.68,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 15.63,
+      "prix_unitaire_ht": 1072.16,
+      "montant_ligne_ht": 3641.55,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7476.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2365205,
+      "checksum": "5f81d88641904e41a0eb42717a2507d1"
+    },
+    {
+      "nom_fichier": "piece_2_2172.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 546984,
+      "checksum": "67cf2c9c94a1402ab827280a080fa4a9"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 478085,
+    "depassement_sla": true,
+    "score_confiance": 0.636,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-22T07:00:45Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-22T04:00:45Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-21T23:00:45Z"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "_id": "d5d9a024283a487bab4c1cb979ad96ea",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14029",
+    "fac_key": "FAC-2025-14029--57652ea42897",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-17T05:05:47Z",
+    "Montant_TTC": 7228.01,
+    "Montant_HT": 6023.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "943203017"
+    },
+    "recepteur": {
+      "nom": "Delta Consulting",
+      "siren": "263970990"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-17T05:37:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 732
+      }
+    ],
+    "date_derniere_decision": "2025-12-17T05:37:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-22T06:35:09Z",
+      "date_enregistrement": "2025-12-22T06:35:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-17T05:55:47Z",
+        "date_fin": "2025-12-18T13:40:27Z",
+        "duree_traitement_sec": 114280,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-18T13:40:27Z",
+        "date_fin": "2025-12-20T09:22:03Z",
+        "duree_traitement_sec": 157296,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-20T09:22:03Z",
+        "date_fin": "2025-12-22T06:35:09Z",
+        "duree_traitement_sec": 162786,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-22T06:35:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-25T05:14:02Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-12-17T05:05:49Z",
+    "date_maj_technique": "2026-01-06T13:10:36Z",
+    "trace_id": "145c4d15-faae-42ee-a61b-63d13591870b",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-17T05:05:47Z",
+    "updated_at": "2025-12-25T10:29:47Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1476401,
+    "depassement_sla": false,
+    "score_confiance": 0.513,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-19T20:05:47Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-12-19T21:05:47Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-18T16:05:47Z"
+    }
+  ]
+}

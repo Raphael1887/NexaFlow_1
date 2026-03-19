@@ -1,0 +1,150 @@
+{
+  "_id": "2664c62810a648f0ae832d5cf24c9019",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07299",
+    "fac_key": "FAC-2025-07299--707cab87ddab",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-04T03:23:30Z",
+    "Montant_TTC": 23102.46,
+    "Montant_HT": 21898.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "418233208"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "007433101"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-04T04:01:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 670
+      }
+    ],
+    "date_derniere_decision": "2025-01-04T04:01:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-07T13:36:12Z",
+      "date_enregistrement": "2025-01-07T13:36:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-04T04:15:30Z",
+        "date_fin": "2025-01-04T18:17:27Z",
+        "duree_traitement_sec": 50517,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-04T18:17:27Z",
+        "date_fin": "2025-01-05T14:15:22Z",
+        "duree_traitement_sec": 71875,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-05T14:15:22Z",
+        "date_fin": "2025-01-07T13:36:12Z",
+        "duree_traitement_sec": 170450,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-07T13:36:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-08T22:30:26Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.53,
+      "prix_unitaire_ht": 4573.69,
+      "montant_ligne_ht": 21898.07,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-04T03:23:59Z",
+    "date_maj_technique": "2025-01-07T22:44:31Z",
+    "trace_id": "1865040a-364e-4b0d-b106-eb961a74125f",
+    "correlation_id": "e470f9af-89e5-429b-8801-86fbbc533a71"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-04T03:23:30Z",
+    "updated_at": "2025-01-09T05:28:30Z",
+    "events_count": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-133",
+    "contrat_ref": "CTR-624621",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

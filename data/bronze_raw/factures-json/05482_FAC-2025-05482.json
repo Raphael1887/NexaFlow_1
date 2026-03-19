@@ -1,0 +1,119 @@
+{
+  "_id": "add19bb73831479a926f6f757a88d7da",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05482",
+    "fac_key": "FAC-2025-05482--2caa9600b80a",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-08T04:33:05Z",
+    "Montant_TTC": 18873.48,
+    "Montant_HT": 15727.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "304028394"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "620596359"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-08T05:11:05Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 522
+      }
+    ],
+    "date_derniere_decision": "2025-01-08T05:11:05Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-10T19:44:34Z",
+      "date_enregistrement": "2025-01-10T19:44:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-08T05:38:05Z",
+        "date_fin": "2025-01-10T05:35:23Z",
+        "duree_traitement_sec": 172638,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-10T05:35:23Z",
+        "date_fin": "2025-01-10T19:44:34Z",
+        "duree_traitement_sec": 50951,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-10T19:44:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-01-13T00:40:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-01856"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.05,
+      "prix_unitaire_ht": 565.36,
+      "montant_ligne_ht": 1953.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.16,
+      "prix_unitaire_ht": 669.98,
+      "montant_ligne_ht": 1584.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.5,
+      "prix_unitaire_ht": 6616.77,
+      "montant_ligne_ht": 12190.13,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "source": "PORTAIL"
+}

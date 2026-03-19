@@ -1,0 +1,191 @@
+{
+  "_id": "df579ea7912a4547a5efa439fe6c8546",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-02631",
+    "fac_key": "FAC-2025-02631--4976eae83e22",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-17T21:35:12Z",
+    "Montant_TTC": 24481.71,
+    "Montant_HT": 24481.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "311930766"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "610731125"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-17T21:53:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 73
+      }
+    ],
+    "date_derniere_decision": "2025-12-17T21:53:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-21T09:30:32Z",
+      "date_enregistrement": "2025-12-21T09:30:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-17T22:15:12Z",
+        "date_fin": "2025-12-19T20:23:16Z",
+        "duree_traitement_sec": 166084,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T20:23:16Z",
+        "date_fin": "2025-12-19T21:43:32Z",
+        "duree_traitement_sec": 4816,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-19T21:43:32Z",
+        "date_fin": "2025-12-21T09:30:32Z",
+        "duree_traitement_sec": 128820,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-21T09:30:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-23T02:04:33Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.56,
+      "prix_unitaire_ht": 3541.7,
+      "montant_ligne_ht": 15697.96,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 1.68,
+      "prix_unitaire_ht": 2036.76,
+      "montant_ligne_ht": 3726.64,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.02,
+      "prix_unitaire_ht": 261.36,
+      "montant_ligne_ht": 671.66,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 12.76,
+      "prix_unitaire_ht": 520.15,
+      "montant_ligne_ht": 1940.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 9.58,
+      "prix_unitaire_ht": 862.85,
+      "montant_ligne_ht": 1527.83,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 12.48,
+      "prix_unitaire_ht": 325.52,
+      "montant_ligne_ht": 916.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-17T21:35:31Z",
+    "date_maj_technique": "2026-01-01T07:41:53Z",
+    "trace_id": "5f2315c0-e62d-4090-b7ae-6f5d6bbe80c2",
+    "correlation_id": "a7efad23-82f5-43e7-bd1b-e07e7f32014a"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 798436,
+    "depassement_sla": true,
+    "score_confiance": 0.741,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-02631",
+  "fac_key": "FAC-2025-02631--4976eae83e22",
+  "fac_type": "O2C",
+  "fac_emet": "PRIM",
+  "fac_nom": "Facture maintenance préventive",
+  "fac_assu": true,
+  "fac_sdate": "2025-12-17T21:35:12Z",
+  "montant_ttc": 24481.71,
+  "montant_ht": 24481.71,
+  "emetteur_nom": "Sigma Holding",
+  "emetteur_siren": "311930766",
+  "recepteur_nom": "Nova Digital",
+  "recepteur_siren": "610731125"
+}

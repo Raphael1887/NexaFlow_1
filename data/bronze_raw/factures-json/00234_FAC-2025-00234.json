@@ -1,0 +1,136 @@
+{
+  "_id": "36dbc32ebcbb4833a717548eb80d98c2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00234",
+    "fac_key": "FAC-2025-00234--56cfe6d4d8ad",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-13T10:13:31Z",
+    "Montant_TTC": 8410.48,
+    "Montant_HT": 7972.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "744701732"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "523777296"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-13T10:26:31Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 209
+      }
+    ],
+    "date_derniere_decision": "2025-10-13T10:26:31Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-18T02:39:05Z",
+      "date_enregistrement": "2025-10-18T02:39:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-13T10:28:31Z",
+        "date_fin": "2025-10-15T09:30:38Z",
+        "duree_traitement_sec": 169327,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T09:30:38Z",
+        "date_fin": "2025-10-16T11:31:52Z",
+        "duree_traitement_sec": 93674,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T11:31:52Z",
+        "date_fin": "2025-10-18T02:39:05Z",
+        "duree_traitement_sec": 140833,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-18T02:39:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-20T04:03:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 4.39,
+      "prix_unitaire_ht": 1787.35,
+      "montant_ligne_ht": 2702.64,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 4.54,
+      "prix_unitaire_ht": 1847.31,
+      "montant_ligne_ht": 5269.38,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-14T12:13:31Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

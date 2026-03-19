@@ -1,0 +1,112 @@
+{
+  "_id": "7d2888ab13424fa5afeaae5a3bdfc819",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-10294",
+    "fac_key": "FAC-2025-10294--3ddad585cc9b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-20T17:14:37Z",
+    "Montant_TTC": 16862.26,
+    "Montant_HT": 16862.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "027595658"
+    },
+    "recepteur": {
+      "nom": "Sigma Santé",
+      "siren": "388340958"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T18:08:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 454
+      },
+      {
+        "date_retour": "2025-06-20T20:05:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 64
+      },
+      {
+        "date_retour": "2025-06-20T22:50:37Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 111
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T22:50:37Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.01,
+      "prix_unitaire_ht": 2190.0,
+      "montant_ligne_ht": 4605.13,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 16.83,
+      "prix_unitaire_ht": 6492.47,
+      "montant_ligne_ht": 12257.13,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-06-20T17:14:44Z",
+    "date_maj_technique": "2025-07-08T18:54:30Z",
+    "trace_id": "5f7a6c6b-5aa5-4853-ab2e-3c93861db971",
+    "correlation_id": "8ebbf47e-2e76-4651-ac36-31a82cece704"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-06-20T17:14:37Z",
+    "updated_at": "2025-06-27T01:38:37Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 50789,
+    "depassement_sla": true,
+    "score_confiance": 0.973,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-10294",
+    "invoiceDate": "2025-06-20T17:14:37Z",
+    "issuerName": "Alpha Retail"
+  }
+}

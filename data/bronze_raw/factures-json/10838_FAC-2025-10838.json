@@ -1,0 +1,90 @@
+{
+  "_id": "f9ad6051e1224392b3cdf1b4e47cf170",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10838",
+    "fac_key": "FAC-2025-10838--2daea9446210",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-11T15:05:39Z",
+    "Montant_TTC": 15663.79,
+    "Montant_HT": 13053.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "924321281"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "847327252"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-11T15:20:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 395
+      },
+      {
+        "date_retour": "2025-06-11T17:39:39Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 508
+      },
+      {
+        "date_retour": "2025-06-11T20:21:39Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 365
+      }
+    ],
+    "date_derniere_decision": "2025-06-11T20:21:39Z"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-06-11T15:05:39Z",
+    "updated_at": "2025-06-20T18:15:39Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 2145075,
+    "depassement_sla": true,
+    "score_confiance": 0.678,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-11T22:05:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-11T22:05:39Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-10838"
+}

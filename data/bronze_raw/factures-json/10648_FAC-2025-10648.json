@@ -1,0 +1,143 @@
+{
+  "_id": "eb22af736f1d4585a6631e988cdca90d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10648",
+    "fac_key": "FAC-2025-10648--b77287f22ee7",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-23T02:08:30Z",
+    "Montant_TTC": 22536.62,
+    "Montant_HT": 22536.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "056305319"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "840199618"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-23T02:47:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 756
+      }
+    ],
+    "date_derniere_decision": "2025-12-23T02:47:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-25T20:44:04Z",
+      "date_enregistrement": "2025-12-25T20:44:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-23T03:05:30Z",
+        "date_fin": "2025-12-23T21:36:42Z",
+        "duree_traitement_sec": 66672,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-23T21:36:42Z",
+        "date_fin": "2025-12-24T01:13:39Z",
+        "duree_traitement_sec": 13017,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-24T01:13:39Z",
+        "date_fin": "2025-12-25T20:44:04Z",
+        "duree_traitement_sec": 156625,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-25T20:44:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-27T09:37:48Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.68,
+      "prix_unitaire_ht": 5149.52,
+      "montant_ligne_ht": 15583.36,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.41,
+      "prix_unitaire_ht": 1587.93,
+      "montant_ligne_ht": 6953.26,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-12-23T02:08:55Z",
+    "date_maj_technique": "2025-12-27T20:37:57Z",
+    "trace_id": "ff21b421-0a3a-49cc-9bfe-06f38d73cd98",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-12-23T02:08:30Z",
+    "updated_at": "2025-12-28T06:54:30Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1274206,
+    "depassement_sla": true,
+    "score_confiance": 0.884,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  }
+}

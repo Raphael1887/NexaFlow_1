@@ -1,0 +1,174 @@
+{
+  "_id": "14abf2facb3f4808a77f5cf0f4c8ed8d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16417",
+    "fac_key": "FAC-2025-16417--aed034fc7eef",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-18T14:32:58Z",
+    "Montant_TTC": 28869.22,
+    "Montant_HT": 24057.68
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Groupe",
+      "siren": "595226610"
+    },
+    "recepteur": {
+      "nom": "Gamma Santé",
+      "siren": "200468612"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-18T14:54:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 678
+      }
+    ],
+    "date_derniere_decision": "2025-11-18T14:54:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-21T00:14:19Z",
+      "date_enregistrement": "2025-11-21T00:14:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-18T15:05:58Z",
+        "date_fin": "2025-11-18T19:00:27Z",
+        "duree_traitement_sec": 14069,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-18T19:00:27Z",
+        "date_fin": "2025-11-19T06:52:52Z",
+        "duree_traitement_sec": 42745,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-19T06:52:52Z",
+        "date_fin": "2025-11-21T00:14:19Z",
+        "duree_traitement_sec": 148887,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-21T00:14:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-23T12:02:28Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 17.98,
+      "prix_unitaire_ht": 5560.11,
+      "montant_ligne_ht": 24057.68,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-18T14:33:14Z",
+    "date_maj_technique": "2025-12-07T06:02:52Z",
+    "trace_id": "0f8ecb71-82d8-4e37-86ef-e5a0a20497e8",
+    "correlation_id": "13523862-e927-403f-8757-230a84c8fca1"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-11-18T14:32:58Z",
+    "updated_at": "2025-11-24T00:06:58Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-20T07:32:58Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-20T03:32:58Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-21T08:32:58Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-934",
+    "contrat_ref": "CTR-286674",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

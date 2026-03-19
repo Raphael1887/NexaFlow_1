@@ -1,0 +1,189 @@
+{
+  "_id": "9c3fb20dab1543cf9556c4d21fe753c8",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-06024",
+    "fac_key": "FAC-2025-06024--158621dc19d4",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-16T02:49:45Z",
+    "Montant_TTC": 25754.7,
+    "Montant_HT": 21462.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "023134796"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "028389252"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-16T03:05:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 539
+      }
+    ],
+    "date_derniere_decision": "2025-05-16T03:05:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-18T18:34:46Z",
+      "date_enregistrement": "2025-05-18T18:34:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-16T03:12:45Z",
+        "date_fin": "2025-05-16T20:29:50Z",
+        "duree_traitement_sec": 62225,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-16T20:29:50Z",
+        "date_fin": "2025-05-18T18:34:46Z",
+        "duree_traitement_sec": 165896,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-18T18:34:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-05-20T06:14:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-85588"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.28,
+      "prix_unitaire_ht": 1202.63,
+      "montant_ligne_ht": 4405.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.2,
+      "prix_unitaire_ht": 1549.26,
+      "montant_ligne_ht": 7241.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 11.64,
+      "prix_unitaire_ht": 206.96,
+      "montant_ligne_ht": 851.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.25,
+      "prix_unitaire_ht": 685.58,
+      "montant_ligne_ht": 2123.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 14.81,
+      "prix_unitaire_ht": 538.44,
+      "montant_ligne_ht": 1483.1,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 6.92,
+      "prix_unitaire_ht": 1321.71,
+      "montant_ligne_ht": 5357.91,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-05-16T02:49:45Z",
+    "updated_at": "2025-05-24T08:32:45Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 427063,
+    "depassement_sla": false,
+    "score_confiance": 0.781,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-05-17T15:49:45Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-18T08:49:45Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-05-18T06:49:45Z"
+    }
+  ],
+  "fac_id": "FAC-2025-06024",
+  "fac_key": "FAC-2025-06024--158621dc19d4",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture prestations de conseil",
+  "fac_assu": true,
+  "fac_sdate": "2025-05-16T02:49:45Z",
+  "montant_ttc": 25754.7,
+  "montant_ht": 21462.25,
+  "emetteur_nom": "Luna Logistics",
+  "emetteur_siren": "023134796",
+  "recepteur_nom": "Hexa Santé",
+  "recepteur_siren": "028389252"
+}

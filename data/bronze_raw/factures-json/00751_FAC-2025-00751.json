@@ -1,0 +1,186 @@
+{
+  "_id": "2f87facafde94f26ae016626b01fb0bf",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00751",
+    "fac_key": "FAC-2025-00751--e7a1781ed1f0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-15T04:42:40Z",
+    "Montant_TTC": 8013.72,
+    "Montant_HT": 6678.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Consulting",
+      "siren": "642508823"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "969647732"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-15T05:38:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 615
+      }
+    ],
+    "date_derniere_decision": "2025-11-15T05:38:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-15T22:59:00Z",
+      "date_enregistrement": "2025-11-15T22:59:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-15T05:46:40Z",
+        "date_fin": "2025-11-15T22:34:47Z",
+        "duree_traitement_sec": 60487,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-15T22:34:47Z",
+        "date_fin": "2025-11-15T22:59:00Z",
+        "duree_traitement_sec": 1453,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-15T22:59:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-18T10:50:53Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 18.32,
+      "prix_unitaire_ht": 1370.25,
+      "montant_ligne_ht": 2753.05,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.71,
+      "prix_unitaire_ht": 389.18,
+      "montant_ligne_ht": 1022.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.19,
+      "prix_unitaire_ht": 548.56,
+      "montant_ligne_ht": 731.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 17.81,
+      "prix_unitaire_ht": 550.07,
+      "montant_ligne_ht": 2171.09,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-15T04:43:04Z",
+    "date_maj_technique": "2025-11-26T01:06:50Z",
+    "trace_id": "26041ce8-8f70-4e80-ba0e-91fbcd17a262",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-15T04:42:40Z",
+    "updated_at": "2025-11-15T09:46:40Z",
+    "events_count": 3
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3399.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2850795,
+      "checksum": "d1abc027800e4eefbfdcbc25b2c53217"
+    },
+    {
+      "nom_fichier": "piece_2_7823.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1583728,
+      "checksum": "d156964643874109b3bce9544b7b34f3"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 295060,
+    "depassement_sla": false,
+    "score_confiance": 0.527,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-16T20:42:40Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-15T06:42:40Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-15T14:42:40Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

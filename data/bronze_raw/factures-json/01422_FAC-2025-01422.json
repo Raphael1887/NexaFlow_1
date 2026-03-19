@@ -1,0 +1,118 @@
+{
+  "_id": "21a85320b7214bf3bb01c0db5d91478c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01422",
+    "fac_key": "FAC-2025-01422--3d4d13ba3bf4",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-21T01:50:18Z",
+    "Montant_TTC": 9630.59,
+    "Montant_HT": 9630.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "065177924"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "384868174"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-21T02:27:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 721
+      }
+    ],
+    "date_derniere_decision": "2025-04-21T02:27:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-22T20:09:21Z",
+      "date_enregistrement": "2025-04-22T20:09:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-21T02:33:18Z",
+        "date_fin": "2025-04-22T02:02:39Z",
+        "duree_traitement_sec": 84561,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-22T02:02:39Z",
+        "date_fin": "2025-04-22T20:09:21Z",
+        "duree_traitement_sec": 65202,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-22T20:09:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-23T21:22:34Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-97135"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-04-21T01:50:43Z",
+    "date_maj_technique": "2025-05-11T12:30:09Z",
+    "trace_id": "e5368015-7f25-45ed-8919-ca7ae415e562",
+    "correlation_id": "fbb9a461-e30d-41b1-8904-e24b7ed55ea6"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 549243,
+    "depassement_sla": true,
+    "score_confiance": 0.592,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-22T00:50:18Z"
+    }
+  ]
+}

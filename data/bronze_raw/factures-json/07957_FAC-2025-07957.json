@@ -1,0 +1,120 @@
+{
+  "_id": "0755fa1b206f4c5fa55f02f4f6e87325",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-07957",
+    "fac_key": "FAC-2025-07957--90e6110ca0b7",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-05T20:15:24Z",
+    "Montant_TTC": 2507.74,
+    "Montant_HT": 2279.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "386951849"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "491447059"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-05T20:35:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 819
+      },
+      {
+        "date_retour": "2025-08-05T22:40:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 371
+      },
+      {
+        "date_retour": "2025-08-06T00:23:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 445
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T00:23:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.02,
+      "prix_unitaire_ht": 428.46,
+      "montant_ligne_ht": 1259.77,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 9.2,
+      "prix_unitaire_ht": 276.95,
+      "montant_ligne_ht": 660.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 6.83,
+      "prix_unitaire_ht": 85.08,
+      "montant_ligne_ht": 131.99,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 5.93,
+      "prix_unitaire_ht": 60.0,
+      "montant_ligne_ht": 227.48,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-05T20:15:53Z",
+    "date_maj_technique": "2025-08-09T08:44:35Z",
+    "trace_id": "586a5191-0f45-469a-bd1e-394c877da503",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-07T15:15:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-06T21:15:24Z"
+    }
+  ],
+  "source": "SFTP"
+}

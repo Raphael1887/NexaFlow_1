@@ -1,0 +1,155 @@
+{
+  "_id": "d047c28bdb124a0fa231c8f1fffc35e9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-10588",
+    "fac_key": "FAC-2026-10588--9ce5dd1d9cfa",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-18T08:03:41Z",
+    "Montant_TTC": 7764.41,
+    "Montant_HT": 7764.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "509168714"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "258065067"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-18T08:40:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 638
+      }
+    ],
+    "date_derniere_decision": "2026-02-18T08:40:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-21T04:12:11Z",
+      "date_enregistrement": "2026-02-21T04:12:11Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-18T08:54:41Z",
+        "date_fin": "2026-02-19T05:20:01Z",
+        "duree_traitement_sec": 73520,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-19T05:20:01Z",
+        "date_fin": "2026-02-19T23:41:11Z",
+        "duree_traitement_sec": 66070,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-19T23:41:11Z",
+        "date_fin": "2026-02-21T04:12:11Z",
+        "duree_traitement_sec": 102660,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-21T04:12:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-21T21:03:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-02-18T08:04:09Z",
+    "date_maj_technique": "2026-02-26T14:33:09Z",
+    "trace_id": "c2f79628-18c1-4dde-8aff-aa2b058b7b56",
+    "correlation_id": "bf14df35-7908-44ad-b356-2102a87a6491"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-02-18T08:03:41Z",
+    "updated_at": "2026-02-28T17:13:41Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1552782,
+    "depassement_sla": false,
+    "score_confiance": 0.517,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-19T04:03:41Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-19T15:03:41Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-18T23:03:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "_id": "e0b65d70736c43daa907c991acdec9c9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01963",
+    "fac_key": "FAC-2025-01963--f12b360fa4a4",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-25T03:13:07Z",
+    "Montant_TTC": 6022.24,
+    "Montant_HT": 6022.24
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Groupe",
+      "siren": "227308136"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-25T03:49:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 168
+      },
+      {
+        "date_retour": "2025-08-25T05:23:07Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 680
+      },
+      {
+        "date_retour": "2025-08-25T06:06:07Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 627
+      }
+    ],
+    "date_derniere_decision": "2025-08-25T06:06:07Z"
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-25T03:13:35Z",
+    "date_maj_technique": "2025-09-01T22:55:36Z",
+    "trace_id": "9445315b-6a11-463b-8ef6-6551d44ba533",
+    "correlation_id": "6416be1c-f274-4485-842b-fc6e38eb5b0b"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-25T03:13:07Z",
+    "updated_at": "2025-08-28T11:18:07Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9623.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1661705,
+      "checksum": "7c57234f456c401e9ea2348142fc076f"
+    },
+    {
+      "nom_fichier": "piece_2_5049.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 718577,
+      "checksum": "2ef7e694a5234ab389b3172e6a50331e"
+    },
+    {
+      "nom_fichier": "piece_3_3556.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2620427,
+      "checksum": "803fa8f7461141b481082e763febdd05"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 440386,
+    "depassement_sla": true,
+    "score_confiance": 0.806,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

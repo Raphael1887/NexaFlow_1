@@ -1,0 +1,141 @@
+{
+  "_id": "368a1a9727bf4014b3b7b5097c48490e",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-03889",
+    "fac_key": "FAC-2026-03889--de6a292e2aa5",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-05T14:59:40Z",
+    "Montant_TTC": 12331.17,
+    "Montant_HT": 12331.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "797200908"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "257848723"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-05T15:30:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 162
+      }
+    ],
+    "date_derniere_decision": "2026-03-05T15:30:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-07T21:52:00Z",
+      "date_enregistrement": "2026-03-07T21:52:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-05T15:38:40Z",
+        "date_fin": "2026-03-07T01:32:41Z",
+        "duree_traitement_sec": 122041,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-07T01:32:41Z",
+        "date_fin": "2026-03-07T21:52:00Z",
+        "duree_traitement_sec": 73159,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-07T21:52:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-09T21:25:57Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-06814"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.42,
+      "prix_unitaire_ht": 403.3,
+      "montant_ligne_ht": 1962.28,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 11.93,
+      "prix_unitaire_ht": 5695.04,
+      "montant_ligne_ht": 10368.89,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-03-05T14:59:40Z",
+    "updated_at": "2026-03-09T23:44:40Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2386382,
+    "depassement_sla": false,
+    "score_confiance": 0.898,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-07T07:59:40Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-03889",
+    "invoiceDate": "2026-03-05T14:59:40Z",
+    "issuerName": "Delta Logistics"
+  }
+}

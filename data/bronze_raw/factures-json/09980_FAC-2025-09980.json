@@ -1,0 +1,173 @@
+{
+  "_id": "0032baee41f749e39e6130c0c0e1d531",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-09980",
+    "fac_key": "FAC-2025-09980--a9ecc1091bf0",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-15T12:29:01Z",
+    "Montant_TTC": 23431.37,
+    "Montant_HT": 22209.83
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Holding",
+      "siren": "744609349"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-15T13:04:01Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 97
+      }
+    ],
+    "date_derniere_decision": "2025-09-15T13:04:01Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-18T04:55:16Z",
+      "date_enregistrement": "2025-09-18T04:55:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-15T13:15:01Z",
+        "date_fin": "2025-09-16T06:14:38Z",
+        "duree_traitement_sec": 61177,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-16T06:14:38Z",
+        "date_fin": "2025-09-18T02:23:10Z",
+        "duree_traitement_sec": 158912,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-18T02:23:10Z",
+        "date_fin": "2025-09-18T04:55:16Z",
+        "duree_traitement_sec": 9126,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-18T04:55:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-20T02:42:41Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 19.04,
+      "prix_unitaire_ht": 1287.65,
+      "montant_ligne_ht": 3536.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.81,
+      "prix_unitaire_ht": 4260.27,
+      "montant_ligne_ht": 18673.03,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-15T12:29:26Z",
+    "date_maj_technique": "2025-09-15T14:43:50Z",
+    "trace_id": "da6cb5f5-8280-4e80-8217-5fe9657e2bd1",
+    "correlation_id": "ab24853f-4437-4d8c-bf24-65a8ffc05363"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4438.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3011383,
+      "checksum": "5186ab8e1ea345be998e1f07d33ecb64"
+    },
+    {
+      "nom_fichier": "piece_2_7103.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3118256,
+      "checksum": "5d238c6cf3f34f9393a1162a986a7bd1"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1837024,
+    "depassement_sla": true,
+    "score_confiance": 0.717,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-09980",
+    "invoiceDate": "2025-09-15T12:29:01Z",
+    "issuerName": "Beta Holding"
+  }
+}

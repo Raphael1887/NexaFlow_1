@@ -1,0 +1,169 @@
+{
+  "_id": "058c5d431ca7485f9c85c09b2d624020",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05135",
+    "fac_key": "FAC-2025-05135--557cce097b22",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-29T05:37:54Z",
+    "Montant_TTC": 6692.1,
+    "Montant_HT": 5576.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "147810462"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "562529293"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T05:58:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 36
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T05:58:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-29T22:25:07Z",
+      "date_enregistrement": "2025-07-29T22:25:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T06:06:54Z",
+        "date_fin": "2025-07-29T09:43:49Z",
+        "duree_traitement_sec": 13015,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T09:43:49Z",
+        "date_fin": "2025-07-29T10:48:19Z",
+        "duree_traitement_sec": 3870,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-29T10:48:19Z",
+        "date_fin": "2025-07-29T22:25:07Z",
+        "duree_traitement_sec": 41808,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-29T22:25:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-31T22:37:50Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.89,
+      "prix_unitaire_ht": 315.08,
+      "montant_ligne_ht": 1425.02,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.93,
+      "prix_unitaire_ht": 880.91,
+      "montant_ligne_ht": 2307.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.83,
+      "prix_unitaire_ht": 691.76,
+      "montant_ligne_ht": 1844.09,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7654.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2199686,
+      "checksum": "97614e53a0ec4981be6423f63cd83981"
+    },
+    {
+      "nom_fichier": "piece_2_2111.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3141093,
+      "checksum": "c151c7fa0e6e46ab855a7b1d4827b547"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 955902,
+    "depassement_sla": false,
+    "score_confiance": 0.554,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-776",
+    "contrat_ref": "CTR-467573",
+    "commande_ref": "CMD-696649"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

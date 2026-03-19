@@ -1,0 +1,134 @@
+{
+  "_id": "fb82fbbf3aa74aeb9ade99fad929bb56",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07005",
+    "fac_key": "FAC-2025-07005--606ac63c3b3b",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-15T22:12:22Z",
+    "Montant_TTC": 17326.8,
+    "Montant_HT": 14439.0
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "369086175"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "268079258"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-15T22:37:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 723
+      }
+    ],
+    "date_derniere_decision": "2025-10-15T22:37:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-18T11:43:14Z",
+      "date_enregistrement": "2025-10-18T11:43:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-15T22:51:22Z",
+        "date_fin": "2025-10-17T05:40:30Z",
+        "duree_traitement_sec": 110948,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-17T05:40:30Z",
+        "date_fin": "2025-10-18T11:43:14Z",
+        "duree_traitement_sec": 108164,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-18T11:43:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-19T21:59:06Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-58674"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-15T22:12:35Z",
+    "date_maj_technique": "2025-10-19T23:59:32Z",
+    "trace_id": "2be4a3ae-1c63-4b0b-ab11-64196aa3d5ea",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-15T22:12:22Z",
+    "updated_at": "2025-10-22T06:01:22Z",
+    "events_count": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5714.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2853658,
+      "checksum": "d0d7974b7268443c8d7e2370e7a283d4"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-16T15:12:22Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-16T12:12:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

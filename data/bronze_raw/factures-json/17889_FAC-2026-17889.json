@@ -1,0 +1,154 @@
+{
+  "_id": "8c46025bf0ea45b08829a416dcb5eafa",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-17889",
+    "fac_key": "FAC-2026-17889--7419c1f389e8",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-06T10:38:39Z",
+    "Montant_TTC": 22169.28,
+    "Montant_HT": 20153.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "857641021"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-06T10:52:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 392
+      }
+    ],
+    "date_derniere_decision": "2026-02-06T10:52:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-02-07T03:15:32Z",
+      "date_enregistrement": "2026-02-07T03:15:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-06T11:20:39Z",
+        "date_fin": "2026-02-06T23:54:46Z",
+        "duree_traitement_sec": 45247,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-06T23:54:46Z",
+        "date_fin": "2026-02-07T03:15:32Z",
+        "duree_traitement_sec": 12046,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-02-07T03:15:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2026-02-09T04:57:06Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-89287"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 4.4,
+      "prix_unitaire_ht": 1919.37,
+      "montant_ligne_ht": 7008.2,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.48,
+      "prix_unitaire_ht": 6175.52,
+      "montant_ligne_ht": 13145.69,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-02-06T10:38:58Z",
+    "date_maj_technique": "2026-02-07T10:18:28Z",
+    "trace_id": "92162b2a-fd51-4c4e-9a9f-a9099c3075bd",
+    "correlation_id": "5358b4a7-92dd-48c7-afcb-48f718ebcd8f"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2026-02-06T10:38:39Z",
+    "updated_at": "2026-02-06T20:06:39Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 1657105,
+    "depassement_sla": false,
+    "score_confiance": 0.6,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-07T14:38:39Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "GED"
+}

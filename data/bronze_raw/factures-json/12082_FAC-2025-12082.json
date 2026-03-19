@@ -1,0 +1,152 @@
+{
+  "_id": "65c0249c95eb496caeee67b1517cd7b5",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12082",
+    "fac_key": "FAC-2025-12082--fadc0c2519ef",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-05T13:46:58Z",
+    "Montant_TTC": 5659.04,
+    "Montant_HT": 5144.58
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "945484109"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "171742088"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-05T14:40:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 371
+      }
+    ],
+    "date_derniere_decision": "2025-09-05T14:40:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-06T22:47:59Z",
+      "date_enregistrement": "2025-09-06T22:48:02Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-05T15:07:58Z",
+        "date_fin": "2025-09-06T12:13:14Z",
+        "duree_traitement_sec": 75916,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-06T12:13:14Z",
+        "date_fin": "2025-09-06T17:41:41Z",
+        "duree_traitement_sec": 19707,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-06T17:41:41Z",
+        "date_fin": "2025-09-06T22:47:59Z",
+        "duree_traitement_sec": 18378,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-06T22:47:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-08T21:23:46Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.02,
+      "prix_unitaire_ht": 3047.07,
+      "montant_ligne_ht": 5144.58,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-05T13:47:07Z",
+    "date_maj_technique": "2025-09-15T21:27:33Z",
+    "trace_id": "7e56cbd9-dc21-4376-a35a-4fbc7656d2cb",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1935270,
+    "depassement_sla": false,
+    "score_confiance": 0.768,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-06T21:46:58Z"
+    }
+  ],
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-431",
+    "contrat_ref": "CTR-131357",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

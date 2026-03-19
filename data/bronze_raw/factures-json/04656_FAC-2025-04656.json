@@ -1,0 +1,128 @@
+{
+  "_id": "35e2befaecff4c3b99400568b29012db",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04656",
+    "fac_key": "FAC-2025-04656--64e4663a593a",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-26T03:01:57Z",
+    "Montant_TTC": 17236.96,
+    "Montant_HT": 15669.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "610630296"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "129813124"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-26T03:26:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 600
+      }
+    ],
+    "date_derniere_decision": "2025-10-26T03:26:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-30T20:44:59Z",
+      "date_enregistrement": "2025-10-30T20:45:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-26T03:47:57Z",
+        "date_fin": "2025-10-27T15:56:36Z",
+        "duree_traitement_sec": 130119,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-27T15:56:36Z",
+        "date_fin": "2025-10-28T22:29:42Z",
+        "duree_traitement_sec": 109986,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-28T22:29:42Z",
+        "date_fin": "2025-10-30T20:44:59Z",
+        "duree_traitement_sec": 166517,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-30T20:44:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-01T11:45:39Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-26T03:02:23Z",
+    "date_maj_technique": "2025-11-11T17:20:06Z",
+    "trace_id": "88195da0-cc41-4b26-87fe-d68d3c62d38f",
+    "correlation_id": "647a24a7-0ff9-4893-b9d6-e51d711505d5"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-26T03:01:57Z",
+    "updated_at": "2025-10-30T07:56:57Z",
+    "events_count": 9
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-27T23:01:57Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-04656"
+}

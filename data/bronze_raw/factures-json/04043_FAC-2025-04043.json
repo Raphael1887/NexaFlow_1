@@ -1,0 +1,141 @@
+{
+  "_id": "e3ee60022fad406993015c5f88055c61",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04043",
+    "fac_key": "FAC-2025-04043--2f7cf0c99315",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-23T09:06:39Z",
+    "Montant_TTC": 27429.14,
+    "Montant_HT": 22857.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Logistics",
+      "siren": "461449325"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-23T09:24:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 307
+      }
+    ],
+    "date_derniere_decision": "2025-06-23T09:24:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-25T17:38:30Z",
+      "date_enregistrement": "2025-06-25T17:38:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-23T09:54:39Z",
+        "date_fin": "2025-06-24T12:17:56Z",
+        "duree_traitement_sec": 94997,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-24T12:17:56Z",
+        "date_fin": "2025-06-25T08:01:19Z",
+        "duree_traitement_sec": 71003,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-25T08:01:19Z",
+        "date_fin": "2025-06-25T17:38:30Z",
+        "duree_traitement_sec": 34631,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-25T17:38:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-27T11:03:38Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 3.04,
+      "prix_unitaire_ht": 5593.99,
+      "montant_ligne_ht": 7488.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 5.09,
+      "prix_unitaire_ht": 11117.14,
+      "montant_ligne_ht": 15368.68,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1993736,
+    "depassement_sla": false,
+    "score_confiance": 0.642,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-640",
+    "contrat_ref": "CTR-728530",
+    "commande_ref": "CMD-645611"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

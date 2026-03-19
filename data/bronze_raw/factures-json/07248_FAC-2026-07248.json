@@ -1,0 +1,164 @@
+{
+  "_id": "11c580d1aca74e019317aef99a57eaed",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-07248",
+    "fac_key": "FAC-2026-07248--3ddcc06acc4f",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T16:45:34Z",
+    "Montant_TTC": 10209.8,
+    "Montant_HT": 8508.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "173663093"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": "428417823"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T17:10:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 43
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T17:10:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-28T01:42:32Z",
+      "date_enregistrement": "2026-01-28T01:42:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T17:17:34Z",
+        "date_fin": "2026-01-26T05:40:23Z",
+        "duree_traitement_sec": 130969,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-26T05:40:23Z",
+        "date_fin": "2026-01-26T22:14:50Z",
+        "duree_traitement_sec": 59667,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-26T22:14:50Z",
+        "date_fin": "2026-01-28T01:42:32Z",
+        "duree_traitement_sec": 98862,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-28T01:42:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-29T05:38:49Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.04,
+      "prix_unitaire_ht": 1894.24,
+      "montant_ligne_ht": 4033.36,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 3.93,
+      "prix_unitaire_ht": 1003.57,
+      "montant_ligne_ht": 2543.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.51,
+      "prix_unitaire_ht": 257.94,
+      "montant_ligne_ht": 1195.81,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 13.12,
+      "prix_unitaire_ht": 152.82,
+      "montant_ligne_ht": 735.76,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-24T16:45:34Z",
+    "updated_at": "2026-02-02T21:31:34Z",
+    "events_count": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-27T02:45:34Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-25T23:45:34Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-25T08:45:34Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "API"
+}

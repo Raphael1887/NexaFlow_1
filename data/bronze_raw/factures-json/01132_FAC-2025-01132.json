@@ -1,0 +1,129 @@
+{
+  "_id": "96bc5952655f4684b1cce4b4a1eea46d",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01132",
+    "fac_key": "FAC-2025-01132--70660c404b64",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-22T21:15:23Z",
+    "Montant_TTC": 15453.01,
+    "Montant_HT": 14048.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "319938963"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "133586268"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-22T22:09:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 560
+      }
+    ],
+    "date_derniere_decision": "2025-05-22T22:09:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-25T20:59:32Z",
+      "date_enregistrement": "2025-05-25T20:59:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-22T22:18:23Z",
+        "date_fin": "2025-05-23T17:55:48Z",
+        "duree_traitement_sec": 70645,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-23T17:55:48Z",
+        "date_fin": "2025-05-25T17:30:12Z",
+        "duree_traitement_sec": 171264,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-25T17:30:12Z",
+        "date_fin": "2025-05-25T20:59:32Z",
+        "duree_traitement_sec": 12560,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-25T20:59:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-26T12:10:16Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 13.43,
+      "prix_unitaire_ht": 293.48,
+      "montant_ligne_ht": 1029.54,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 5.14,
+      "prix_unitaire_ht": 3856.29,
+      "montant_ligne_ht": 13018.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI"
+}

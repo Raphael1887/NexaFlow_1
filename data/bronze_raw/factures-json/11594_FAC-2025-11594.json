@@ -1,0 +1,158 @@
+{
+  "_id": "12114b9ca904432d9600491821098572",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11594",
+    "fac_key": "FAC-2025-11594--f94c2cbd0794",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-08T08:22:32Z",
+    "Montant_TTC": 11359.98,
+    "Montant_HT": 9466.65
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Énergie",
+      "siren": "132535745"
+    },
+    "recepteur": {
+      "nom": "Alpha Retail",
+      "siren": "916267910"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-08T08:42:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 349
+      }
+    ],
+    "date_derniere_decision": "2025-07-08T08:42:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-11T16:41:42Z",
+      "date_enregistrement": "2025-07-11T16:41:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-08T09:09:32Z",
+        "date_fin": "2025-07-09T15:53:34Z",
+        "duree_traitement_sec": 110642,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-09T15:53:34Z",
+        "date_fin": "2025-07-11T13:49:47Z",
+        "duree_traitement_sec": 165373,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-11T13:49:47Z",
+        "date_fin": "2025-07-11T16:41:42Z",
+        "duree_traitement_sec": 10315,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-11T16:41:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-13T02:55:34Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.44,
+      "prix_unitaire_ht": 370.83,
+      "montant_ligne_ht": 1757.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 15.88,
+      "prix_unitaire_ht": 1800.25,
+      "montant_ligne_ht": 7708.68,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-08T08:22:42Z",
+    "date_maj_technique": "2025-07-16T05:59:18Z",
+    "trace_id": "8fb4724b-7929-4f0e-92e3-75f18b6f9b58",
+    "correlation_id": "972a52d6-0e25-45f6-b4b8-d44cddf6cdeb"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-07-08T08:22:32Z",
+    "updated_at": "2025-07-16T10:02:32Z",
+    "events_count": 8
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-177",
+    "contrat_ref": "CTR-131449",
+    "commande_ref": "CMD-539318"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

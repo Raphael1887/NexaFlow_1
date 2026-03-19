@@ -1,0 +1,166 @@
+{
+  "_id": "9bbd11977edc487681ecde76ebff59da",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-13217",
+    "fac_key": "FAC-2026-13217--41a2101971db",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-02T17:07:24Z",
+    "Montant_TTC": 28717.25,
+    "Montant_HT": 23931.04
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "897451725"
+    },
+    "recepteur": {
+      "nom": "Beta Services",
+      "siren": "877408538"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-02T17:54:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 49
+      }
+    ],
+    "date_derniere_decision": "2026-03-02T17:54:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-06T02:36:30Z",
+      "date_enregistrement": "2026-03-06T02:36:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-02T18:02:24Z",
+        "date_fin": "2026-03-04T07:23:28Z",
+        "duree_traitement_sec": 134464,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-04T07:23:28Z",
+        "date_fin": "2026-03-05T02:16:51Z",
+        "duree_traitement_sec": 68003,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-05T02:16:51Z",
+        "date_fin": "2026-03-06T02:36:30Z",
+        "duree_traitement_sec": 87579,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-06T02:36:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-08T07:27:46Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 2.16,
+      "prix_unitaire_ht": 14469.85,
+      "montant_ligne_ht": 14879.63,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 16.69,
+      "prix_unitaire_ht": 112.15,
+      "montant_ligne_ht": 487.3,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 7.78,
+      "prix_unitaire_ht": 3292.98,
+      "montant_ligne_ht": 8564.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-02T17:07:24Z",
+    "updated_at": "2026-03-05T22:12:24Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-02T22:07:24Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-03T10:07:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-04T22:07:24Z"
+    }
+  ],
+  "fac_id": "FAC-2026-13217",
+  "fac_key": "FAC-2026-13217--41a2101971db",
+  "fac_type": "P2P",
+  "fac_emet": "CERES",
+  "fac_nom": "Facture télécom entreprise",
+  "fac_assu": false,
+  "fac_sdate": "2026-03-02T17:07:24Z",
+  "montant_ttc": 28717.25,
+  "montant_ht": 23931.04,
+  "emetteur_nom": "Nova Holding",
+  "emetteur_siren": "897451725",
+  "recepteur_nom": "Beta Services",
+  "recepteur_siren": "877408538"
+}

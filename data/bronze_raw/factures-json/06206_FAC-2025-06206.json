@@ -1,0 +1,86 @@
+{
+  "_id": "66fd718732e84429ad6918dcf3a2a41b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06206",
+    "fac_key": "FAC-2025-06206--e9f7a7c6bb16",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-02T10:08:23Z",
+    "Montant_TTC": 23516.86,
+    "Montant_HT": 21378.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "359626954"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "314231906"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T10:19:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 734
+      },
+      {
+        "date_retour": "2025-03-02T11:45:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 179
+      },
+      {
+        "date_retour": "2025-03-02T13:01:23Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 664
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T13:01:23Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.49,
+      "prix_unitaire_ht": 2467.58,
+      "montant_ligne_ht": 11892.67,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 9.66,
+      "prix_unitaire_ht": 6839.02,
+      "montant_ligne_ht": 9486.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1030.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2782803,
+      "checksum": "e778723d77bf44079fd7b36407b84394"
+    }
+  ]
+}

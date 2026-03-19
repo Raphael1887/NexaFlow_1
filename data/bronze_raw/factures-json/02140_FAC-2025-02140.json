@@ -1,0 +1,164 @@
+{
+  "_id": "4ffc7a9ca32146bf9c58bfb5042cfa89",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02140",
+    "fac_key": "FAC-2025-02140--c2f8aa4c283c",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-21T09:11:16Z",
+    "Montant_TTC": 25860.67,
+    "Montant_HT": 24512.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "221923610"
+    },
+    "recepteur": {
+      "nom": "Atlas Retail",
+      "siren": "573937958"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-21T10:04:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 312
+      }
+    ],
+    "date_derniere_decision": "2025-03-21T10:04:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-23T17:04:23Z",
+      "date_enregistrement": "2025-03-23T17:04:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-21T10:16:16Z",
+        "date_fin": "2025-03-21T19:00:55Z",
+        "duree_traitement_sec": 31479,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-21T19:00:55Z",
+        "date_fin": "2025-03-21T23:56:30Z",
+        "duree_traitement_sec": 17735,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-21T23:56:30Z",
+        "date_fin": "2025-03-23T17:04:23Z",
+        "duree_traitement_sec": 148073,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-23T17:04:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-24T10:54:40Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 17.08,
+      "prix_unitaire_ht": 1598.29,
+      "montant_ligne_ht": 1984.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 4.27,
+      "prix_unitaire_ht": 10026.09,
+      "montant_ligne_ht": 11671.68,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.99,
+      "prix_unitaire_ht": 1355.76,
+      "montant_ligne_ht": 3295.79,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 7.41,
+      "prix_unitaire_ht": 141.13,
+      "montant_ligne_ht": 258.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 4.21,
+      "prix_unitaire_ht": 308.45,
+      "montant_ligne_ht": 1458.62,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 18.84,
+      "prix_unitaire_ht": 2208.38,
+      "montant_ligne_ht": 5843.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-03-21T09:11:16Z",
+    "updated_at": "2025-03-26T12:54:16Z",
+    "events_count": 6
+  },
+  "kpi": {
+    "delai_total_sec": 1637856,
+    "depassement_sla": false,
+    "score_confiance": 0.668,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  }
+}

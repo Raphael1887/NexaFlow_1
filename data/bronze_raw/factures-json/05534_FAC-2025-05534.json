@@ -1,0 +1,122 @@
+{
+  "_id": "6a19721194124a48908167c4a6f19ed2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-05534",
+    "fac_key": "FAC-2025-05534--8fe146a339bf",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-16T08:52:14Z",
+    "Montant_TTC": 29269.66,
+    "Montant_HT": 24391.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "427463548"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "893362696"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-16T09:08:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 317
+      }
+    ],
+    "date_derniere_decision": "2025-03-16T09:08:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-21T00:36:10Z",
+      "date_enregistrement": "2025-03-21T00:36:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-16T09:36:14Z",
+        "date_fin": "2025-03-17T22:09:23Z",
+        "duree_traitement_sec": 131589,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-17T22:09:23Z",
+        "date_fin": "2025-03-19T16:05:46Z",
+        "duree_traitement_sec": 150983,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-19T16:05:46Z",
+        "date_fin": "2025-03-21T00:36:10Z",
+        "duree_traitement_sec": 117024,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-21T00:36:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-21T19:05:00Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1608010,
+    "depassement_sla": false,
+    "score_confiance": 0.832,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-19T01:52:14Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-18T20:52:14Z"
+    }
+  ],
+  "source": "PORTAIL"
+}

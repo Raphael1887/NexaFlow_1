@@ -1,0 +1,145 @@
+{
+  "_id": "055e9b16d3e641b28e1884eee1f037cb",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-10048",
+    "fac_key": "FAC-2025-10048--3effa1449b04",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-11T14:15:44Z",
+    "Montant_TTC": 14351.06,
+    "Montant_HT": 13046.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "346196853"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "002724960"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-11T14:29:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 161
+      }
+    ],
+    "date_derniere_decision": "2025-06-11T14:29:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-13T08:56:03Z",
+      "date_enregistrement": "2025-06-13T08:56:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-11T14:30:44Z",
+        "date_fin": "2025-06-12T13:59:46Z",
+        "duree_traitement_sec": 84542,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-12T13:59:46Z",
+        "date_fin": "2025-06-13T08:56:03Z",
+        "duree_traitement_sec": 68177,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-13T08:56:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-15T11:40:53Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 14.68,
+      "prix_unitaire_ht": 2542.37,
+      "montant_ligne_ht": 8427.83,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 14.12,
+      "prix_unitaire_ht": 643.77,
+      "montant_ligne_ht": 2768.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.01,
+      "prix_unitaire_ht": 126.9,
+      "montant_ligne_ht": 413.44,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 16.92,
+      "prix_unitaire_ht": 290.67,
+      "montant_ligne_ht": 1436.8,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-11T14:15:48Z",
+    "date_maj_technique": "2025-06-28T16:10:16Z",
+    "trace_id": "e4405db9-fa75-47da-9314-7b0229e6b1e0",
+    "correlation_id": "6365baeb-8805-4111-8f96-b3534710112c"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-06-11T14:15:44Z",
+    "updated_at": "2025-06-16T20:55:44Z",
+    "events_count": 2
+  },
+  "source": "EMAIL"
+}

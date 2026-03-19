@@ -1,0 +1,134 @@
+{
+  "_id": "c96de637de4549658507a7483a63722c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-16391",
+    "fac_key": "FAC-2026-16391--0b42b68ff743",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-20T04:53:17Z",
+    "Montant_TTC": 24663.75,
+    "Montant_HT": 22421.59
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "349660626"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "375659767"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-20T04:59:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 829
+      },
+      {
+        "date_retour": "2026-02-20T07:41:17Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 312
+      }
+    ],
+    "date_derniere_decision": "2026-02-20T07:41:17Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.3,
+      "prix_unitaire_ht": 753.56,
+      "montant_ligne_ht": 1127.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 7.27,
+      "prix_unitaire_ht": 2658.43,
+      "montant_ligne_ht": 6707.59,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.9,
+      "prix_unitaire_ht": 4291.44,
+      "montant_ligne_ht": 7475.03,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 8.42,
+      "prix_unitaire_ht": 577.48,
+      "montant_ligne_ht": 2307.87,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.73,
+      "prix_unitaire_ht": 1434.48,
+      "montant_ligne_ht": 4803.61,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9978.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3671850,
+      "checksum": "16e9268e688f4ecd9dd5d4ba2d1d46bd"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 930196,
+    "depassement_sla": true,
+    "score_confiance": 0.513,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-02-21T06:53:17Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-21T19:53:17Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

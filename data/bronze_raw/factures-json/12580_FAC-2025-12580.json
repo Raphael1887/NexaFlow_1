@@ -1,0 +1,132 @@
+{
+  "_id": "0b095fd8c3534f70bf7b56ff13a702dd",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-12580",
+    "fac_key": "FAC-2025-12580--eb91d6388993",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-25T01:14:12Z",
+    "Montant_TTC": 9534.59,
+    "Montant_HT": 9037.53
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "537961383"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-25T01:40:12Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 307
+      }
+    ],
+    "date_derniere_decision": "2025-11-25T01:40:12Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-27T16:43:55Z",
+      "date_enregistrement": "2025-11-27T16:43:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-25T01:51:12Z",
+        "date_fin": "2025-11-26T14:33:08Z",
+        "duree_traitement_sec": 132116,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-26T14:33:08Z",
+        "date_fin": "2025-11-27T16:43:55Z",
+        "duree_traitement_sec": 94247,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-27T16:43:55Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-29T10:04:02Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-76035"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.01,
+      "prix_unitaire_ht": 93.87,
+      "montant_ligne_ht": 300.28,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 13.47,
+      "prix_unitaire_ht": 619.17,
+      "montant_ligne_ht": 1904.44,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 14.77,
+      "prix_unitaire_ht": 2192.12,
+      "montant_ligne_ht": 6832.81,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-27T03:14:12Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EMAIL",
+  "fac_id": "FAC-2025-12580"
+}

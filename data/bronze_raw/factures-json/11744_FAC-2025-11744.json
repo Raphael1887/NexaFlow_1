@@ -1,0 +1,178 @@
+{
+  "_id": "b17e999adaf14e4891b9c3df746e14c2",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-11744",
+    "fac_key": "FAC-2025-11744--ded1c84d3c0a",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-15T19:05:57Z",
+    "Montant_TTC": 9581.9,
+    "Montant_HT": 9082.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "722555494"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": "024136030"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-15T19:27:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 461
+      }
+    ],
+    "date_derniere_decision": "2025-06-15T19:27:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-19T04:56:01Z",
+      "date_enregistrement": "2025-06-19T04:56:01Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-15T19:56:57Z",
+        "date_fin": "2025-06-17T19:26:42Z",
+        "duree_traitement_sec": 170985,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-17T19:26:42Z",
+        "date_fin": "2025-06-18T01:15:46Z",
+        "duree_traitement_sec": 20944,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-18T01:15:46Z",
+        "date_fin": "2025-06-19T04:56:01Z",
+        "duree_traitement_sec": 99615,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-19T04:56:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-20T05:23:36Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.24,
+      "prix_unitaire_ht": 1390.89,
+      "montant_ligne_ht": 5838.83,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 10.19,
+      "prix_unitaire_ht": 532.33,
+      "montant_ligne_ht": 1485.01,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 19.92,
+      "prix_unitaire_ht": 467.49,
+      "montant_ligne_ht": 1758.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-06-15T19:06:11Z",
+    "date_maj_technique": "2025-06-22T05:20:16Z",
+    "trace_id": "10f511bd-2eef-4191-8787-47da56b4e16c",
+    "correlation_id": "a4b4f4f2-d488-4d42-8ea2-f636a43cd16f"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-06-15T19:05:57Z",
+    "updated_at": "2025-06-26T04:24:57Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4967.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1094083,
+      "checksum": "a07523e0a8924dffa5f547c2eb3ffb0e"
+    },
+    {
+      "nom_fichier": "piece_2_8141.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1393067,
+      "checksum": "0b0fcff0b6b24a08866dc56ec5f67bfa"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1156948,
+    "depassement_sla": false,
+    "score_confiance": 0.727,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-06-17T22:05:57Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-06-17T01:05:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-15T20:05:57Z"
+    }
+  ],
+  "source": "EMAIL"
+}

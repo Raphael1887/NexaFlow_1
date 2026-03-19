@@ -1,0 +1,161 @@
+{
+  "_id": "cbcebb5cc7ee46f2834eeccebf8d2e1e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14451",
+    "fac_key": "FAC-2025-14451--5ea4d89e8854",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-25T17:45:41Z",
+    "Montant_TTC": 14225.11,
+    "Montant_HT": 13483.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "059887177"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "324699859"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-25T18:36:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 241
+      }
+    ],
+    "date_derniere_decision": "2025-11-25T18:36:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-29T02:04:17Z",
+      "date_enregistrement": "2025-11-29T02:04:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-25T19:02:41Z",
+        "date_fin": "2025-11-27T11:36:40Z",
+        "duree_traitement_sec": 146039,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-27T11:36:40Z",
+        "date_fin": "2025-11-27T13:41:11Z",
+        "duree_traitement_sec": 7471,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-27T13:41:11Z",
+        "date_fin": "2025-11-29T02:04:17Z",
+        "duree_traitement_sec": 130986,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-29T02:04:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-30T08:56:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.54,
+      "prix_unitaire_ht": 1215.86,
+      "montant_ligne_ht": 5015.58,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.28,
+      "prix_unitaire_ht": 5.51,
+      "montant_ligne_ht": 15.3,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 1.41,
+      "prix_unitaire_ht": 3586.32,
+      "montant_ligne_ht": 5559.33,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 19.89,
+      "prix_unitaire_ht": 805.09,
+      "montant_ligne_ht": 2893.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-25T17:45:41Z",
+    "updated_at": "2025-11-30T01:53:41Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4674.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3238845,
+      "checksum": "f2051885619043b5bbd1c4ce24f5e9d9"
+    },
+    {
+      "nom_fichier": "piece_2_3601.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2345886,
+      "checksum": "c35f979ba99b4fcf84054668e78fd9fb"
+    },
+    {
+      "nom_fichier": "piece_3_9798.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1211044,
+      "checksum": "9bc0debf70ae469b995a05a4db681013"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "_id": "d5b887d63ff841e5b941923503436f12",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09148",
+    "fac_key": "FAC-2025-09148--613f560ed984",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-02T18:56:20Z",
+    "Montant_TTC": 25739.3,
+    "Montant_HT": 24397.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Logistics",
+      "siren": "784440711"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "999714207"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-02T19:53:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 205
+      }
+    ],
+    "date_derniere_decision": "2025-12-02T19:53:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-04T12:21:21Z",
+      "date_enregistrement": "2025-12-04T12:21:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-02T20:20:20Z",
+        "date_fin": "2025-12-03T07:44:55Z",
+        "duree_traitement_sec": 41075,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-03T07:44:55Z",
+        "date_fin": "2025-12-03T21:41:27Z",
+        "duree_traitement_sec": 50192,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-03T21:41:27Z",
+        "date_fin": "2025-12-04T12:21:21Z",
+        "duree_traitement_sec": 52794,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-04T12:21:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-07T02:13:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.21,
+      "prix_unitaire_ht": 9092.05,
+      "montant_ligne_ht": 24397.44,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-02T18:56:44Z",
+    "date_maj_technique": "2025-12-22T12:18:39Z",
+    "trace_id": "74ca247c-968b-44a5-b4c6-d641438be7d7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-12-02T18:56:20Z",
+    "updated_at": "2025-12-09T00:14:20Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1923.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1589610,
+      "checksum": "70d67b071d414da894d64c5080775e59"
+    },
+    {
+      "nom_fichier": "piece_2_9734.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3191114,
+      "checksum": "c5fd72949a4f479d8419022a43b0e3da"
+    },
+    {
+      "nom_fichier": "piece_3_1031.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 2999959,
+      "checksum": "12f37d3209204891a7f7007119a4e123"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-04T23:56:20Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-04T19:56:20Z"
+    }
+  ]
+}

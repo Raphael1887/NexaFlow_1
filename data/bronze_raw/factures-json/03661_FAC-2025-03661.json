@@ -1,0 +1,117 @@
+{
+  "_id": "bd345a7856c74914a22aa2817e1eff19",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03661",
+    "fac_key": "FAC-2025-03661--9a8d430ae962",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-13T21:01:04Z",
+    "Montant_TTC": 14595.08,
+    "Montant_HT": 14595.08
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "883579026"
+    },
+    "recepteur": {
+      "nom": "Beta Industrie",
+      "siren": "785690355"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-13T21:53:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 823
+      }
+    ],
+    "date_derniere_decision": "2025-04-13T21:53:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-16T12:52:42Z",
+      "date_enregistrement": "2025-04-16T12:52:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-13T22:18:04Z",
+        "date_fin": "2025-04-15T19:47:34Z",
+        "duree_traitement_sec": 163770,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-15T19:47:34Z",
+        "date_fin": "2025-04-16T12:52:42Z",
+        "duree_traitement_sec": 61508,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-16T12:52:42Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-17T21:47:31Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-29816"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 13.84,
+      "prix_unitaire_ht": 2208.93,
+      "montant_ligne_ht": 5875.88,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 3.23,
+      "prix_unitaire_ht": 3251.52,
+      "montant_ligne_ht": 8719.2,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 166745,
+    "depassement_sla": true,
+    "score_confiance": 0.986,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  }
+}

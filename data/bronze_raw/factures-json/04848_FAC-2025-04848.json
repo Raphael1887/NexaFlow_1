@@ -1,0 +1,142 @@
+{
+  "_id": "7233325db39d4c37be60471e7caf0067",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04848",
+    "fac_key": "FAC-2025-04848--00ac9d2405c2",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-30T13:47:07Z",
+    "Montant_TTC": 8797.32,
+    "Montant_HT": 7331.1
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "613295168"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "181865611"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-30T14:38:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 513
+      }
+    ],
+    "date_derniere_decision": "2025-12-30T14:38:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-01T19:05:14Z",
+      "date_enregistrement": "2026-01-01T19:05:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-30T15:01:07Z",
+        "date_fin": "2026-01-01T01:57:44Z",
+        "duree_traitement_sec": 125797,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-01T01:57:44Z",
+        "date_fin": "2026-01-01T12:33:33Z",
+        "duree_traitement_sec": 38149,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-01T12:33:33Z",
+        "date_fin": "2026-01-01T19:05:14Z",
+        "duree_traitement_sec": 23501,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-01T19:05:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-03T03:59:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-30T13:47:15Z",
+    "date_maj_technique": "2026-01-20T01:31:29Z",
+    "trace_id": "afe6cc89-0247-43c4-9a91-ca7fe6087649",
+    "correlation_id": "6785df81-4474-49f9-acb1-6cad84707390"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-12-30T13:47:07Z",
+    "updated_at": "2026-01-03T19:31:07Z",
+    "events_count": 12
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-30T15:47:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-01T02:47:07Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

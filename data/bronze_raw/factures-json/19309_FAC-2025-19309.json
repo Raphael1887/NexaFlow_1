@@ -1,0 +1,109 @@
+{
+  "_id": "37d726db6e794533a356a5aae7aff65a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19309",
+    "fac_key": "FAC-2025-19309--3a23013f975f",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-11T08:52:39Z",
+    "Montant_TTC": 350.85,
+    "Montant_HT": 332.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Consulting",
+      "siren": "826333377"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "945501593"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-11T09:11:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 545
+      },
+      {
+        "date_retour": "2025-12-11T09:17:39Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 191
+      },
+      {
+        "date_retour": "2025-12-11T11:35:39Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 301
+      }
+    ],
+    "date_derniere_decision": "2025-12-11T11:35:39Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 9.96,
+      "montant_ligne_ht": 16.85,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.88,
+      "prix_unitaire_ht": 55.05,
+      "montant_ligne_ht": 171.35,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.12,
+      "prix_unitaire_ht": 29.83,
+      "montant_ligne_ht": 144.36,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-11T08:52:44Z",
+    "date_maj_technique": "2025-12-27T22:45:11Z",
+    "trace_id": "28a675d6-fb4c-4874-9a56-01371630e089",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-13T10:52:39Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE"
+}

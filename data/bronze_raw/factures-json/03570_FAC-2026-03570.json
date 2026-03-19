@@ -1,0 +1,139 @@
+{
+  "_id": "73d3ef76f98f43b5b56f310eb6c0caf9",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-03570",
+    "fac_key": "FAC-2026-03570--7630952bb668",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-29T17:01:49Z",
+    "Montant_TTC": 9715.09,
+    "Montant_HT": 8831.9
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Industrie",
+      "siren": "647008063"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "184237413"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-29T17:03:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 541
+      },
+      {
+        "date_retour": "2026-01-29T18:20:49Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 513
+      }
+    ],
+    "date_derniere_decision": "2026-01-29T18:20:49Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 18.25,
+      "prix_unitaire_ht": 356.33,
+      "montant_ligne_ht": 1348.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 12.73,
+      "prix_unitaire_ht": 2702.4,
+      "montant_ligne_ht": 4283.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 4.06,
+      "prix_unitaire_ht": 204.04,
+      "montant_ligne_ht": 866.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 11.47,
+      "prix_unitaire_ht": 135.23,
+      "montant_ligne_ht": 411.86,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 15.33,
+      "prix_unitaire_ht": 493.56,
+      "montant_ligne_ht": 1921.25,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-29T17:01:49Z",
+    "date_maj_technique": "2026-02-18T13:39:32Z",
+    "trace_id": "24100246-2e3d-4fc7-a355-d7476bc32130",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-30T09:01:49Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-29T20:01:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-03570",
+    "invoiceDate": "2026-01-29T17:01:49Z",
+    "issuerName": "Luna Industrie"
+  }
+}

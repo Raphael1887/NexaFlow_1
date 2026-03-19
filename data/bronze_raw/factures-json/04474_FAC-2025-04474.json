@@ -1,0 +1,179 @@
+{
+  "_id": "d8730fb236eb4f2ba1c45830f7b6b1b5",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-04474",
+    "fac_key": "FAC-2025-04474--9812ed83cec2",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-26T14:32:00Z",
+    "Montant_TTC": 8936.48,
+    "Montant_HT": 7447.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "505184338"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "103014404"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-26T15:15:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 544
+      }
+    ],
+    "date_derniere_decision": "2025-11-26T15:15:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-29T01:06:25Z",
+      "date_enregistrement": "2025-11-29T01:06:29Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-26T15:44:00Z",
+        "date_fin": "2025-11-27T20:01:55Z",
+        "duree_traitement_sec": 101875,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-27T20:01:55Z",
+        "date_fin": "2025-11-28T10:55:34Z",
+        "duree_traitement_sec": 53619,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-28T10:55:34Z",
+        "date_fin": "2025-11-29T01:06:25Z",
+        "duree_traitement_sec": 51051,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-29T01:06:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-29T20:18:29Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 2.22,
+      "prix_unitaire_ht": 2579.19,
+      "montant_ligne_ht": 3436.68,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 9.85,
+      "prix_unitaire_ht": 359.64,
+      "montant_ligne_ht": 1400.25,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 17.78,
+      "prix_unitaire_ht": 477.72,
+      "montant_ligne_ht": 832.74,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 13.84,
+      "prix_unitaire_ht": 146.25,
+      "montant_ligne_ht": 725.53,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 4.96,
+      "prix_unitaire_ht": 216.68,
+      "montant_ligne_ht": 1051.87,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-26T14:32:12Z",
+    "date_maj_technique": "2025-11-29T11:07:10Z",
+    "trace_id": "7fe21ccc-efd4-4aa5-9ee4-90d2a1f6462e",
+    "correlation_id": "41695124-80bc-4cc7-ad11-50e7682af624"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-11-26T14:32:00Z",
+    "updated_at": "2025-12-05T22:01:00Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-28T00:32:00Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-29T11:32:00Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "source": "EMAIL"
+}

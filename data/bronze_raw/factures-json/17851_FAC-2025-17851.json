@@ -1,0 +1,171 @@
+{
+  "_id": "7b843f558f264a448407e68eae30d92d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17851",
+    "fac_key": "FAC-2025-17851--d73fcb3080de",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-03T08:41:29Z",
+    "Montant_TTC": 6552.63,
+    "Montant_HT": 6211.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "551133375"
+    },
+    "recepteur": {
+      "nom": "Alpha Groupe",
+      "siren": "603466137"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-03T08:48:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 265
+      }
+    ],
+    "date_derniere_decision": "2025-01-03T08:48:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-01-06T07:46:21Z",
+      "date_enregistrement": "2025-01-06T07:46:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-03T09:10:29Z",
+        "date_fin": "2025-01-04T12:35:05Z",
+        "duree_traitement_sec": 98676,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-04T12:35:05Z",
+        "date_fin": "2025-01-06T07:46:21Z",
+        "duree_traitement_sec": 155476,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-01-06T07:46:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-01-08T16:31:14Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 14.6,
+      "prix_unitaire_ht": 483.9,
+      "montant_ligne_ht": 882.29,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.45,
+      "prix_unitaire_ht": 961.67,
+      "montant_ligne_ht": 1119.39,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 967.41,
+      "montant_ligne_ht": 4209.34,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-01-03T08:41:42Z",
+    "date_maj_technique": "2025-01-16T00:51:22Z",
+    "trace_id": "6805bbf7-c326-4dab-a0fa-11ef1e5c9c5e",
+    "correlation_id": "638014ef-782b-4038-ae2e-bd8d166fadae"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-03T08:41:29Z",
+    "updated_at": "2025-01-08T10:16:29Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1601837,
+    "depassement_sla": true,
+    "score_confiance": 0.687,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-05T20:41:29Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-01-04T09:41:29Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-152",
+    "contrat_ref": "CTR-854635",
+    "commande_ref": "CMD-261605"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "_id": "81b4aa90eeb54043869fea84d181ca0d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-19761",
+    "fac_key": "FAC-2025-19761--3db80de1db93",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-05T16:00:19Z",
+    "Montant_TTC": 5907.22,
+    "Montant_HT": 5599.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "131120205"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "704480680"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-05T16:13:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 342
+      }
+    ],
+    "date_derniere_decision": "2025-02-05T16:13:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-09T13:51:35Z",
+      "date_enregistrement": "2025-02-09T13:51:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-05T16:30:19Z",
+        "date_fin": "2025-02-07T06:17:23Z",
+        "duree_traitement_sec": 136024,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-07T06:17:23Z",
+        "date_fin": "2025-02-08T11:36:17Z",
+        "duree_traitement_sec": 105534,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-08T11:36:17Z",
+        "date_fin": "2025-02-09T13:51:35Z",
+        "duree_traitement_sec": 94518,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-09T13:51:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-11T18:52:14Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-05T16:00:41Z",
+    "date_maj_technique": "2025-02-21T21:07:55Z",
+    "trace_id": "142e2179-f8bb-499c-8f14-01ff5da22834",
+    "correlation_id": "92c85dd9-9427-4d26-bb8e-c2eac979cde1"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-06T04:00:19Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-06T23:00:19Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "legacy",
+  "fac_priorite": "CRITIQUE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-720",
+    "contrat_ref": "CTR-764305",
+    "commande_ref": "CMD-751526"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

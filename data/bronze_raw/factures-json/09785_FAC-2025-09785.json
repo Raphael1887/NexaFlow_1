@@ -1,0 +1,127 @@
+{
+  "_id": "8b5f51d5da9942cdbb049cb17851bc7d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09785",
+    "fac_key": "FAC-2025-09785--69aef10dc65c",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-08T16:27:52Z",
+    "Montant_TTC": 6867.98,
+    "Montant_HT": 6243.62
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Santé",
+      "siren": "859722288"
+    },
+    "recepteur": {
+      "nom": "Gamma Retail",
+      "siren": "382217652"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-08T16:33:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 708
+      }
+    ],
+    "date_derniere_decision": "2025-10-08T16:33:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-10-09T08:47:38Z",
+      "date_enregistrement": "2025-10-09T08:47:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-08T16:46:52Z",
+        "date_fin": "2025-10-08T21:03:24Z",
+        "duree_traitement_sec": 15392,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-08T21:03:24Z",
+        "date_fin": "2025-10-09T08:47:38Z",
+        "duree_traitement_sec": 42254,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-10-09T08:47:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-10-11T13:51:29Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-52577"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_8454.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1503839,
+      "checksum": "3578bf1176764cb9a8cf2bb2804cf121"
+    },
+    {
+      "nom_fichier": "piece_2_2298.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 144314,
+      "checksum": "a51efb39ae434440859b353348f0919e"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 678615,
+    "depassement_sla": true,
+    "score_confiance": 0.753,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-11T16:27:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-11T09:27:52Z"
+    }
+  ]
+}

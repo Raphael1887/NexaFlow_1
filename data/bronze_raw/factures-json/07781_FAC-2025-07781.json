@@ -1,0 +1,186 @@
+{
+  "_id": "7c233d6450c84db2a986d5c7e54bcf4c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07781",
+    "fac_key": "FAC-2025-07781--3bde5f7a0fec",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-14T22:48:54Z",
+    "Montant_TTC": 25688.83,
+    "Montant_HT": 21407.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "587010546"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-14T23:22:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 57
+      }
+    ],
+    "date_derniere_decision": "2025-09-14T23:22:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-17T14:00:21Z",
+      "date_enregistrement": "2025-09-17T14:00:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-14T23:37:54Z",
+        "date_fin": "2025-09-16T09:40:11Z",
+        "duree_traitement_sec": 122537,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-16T09:40:11Z",
+        "date_fin": "2025-09-16T19:18:07Z",
+        "duree_traitement_sec": 34676,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-16T19:18:07Z",
+        "date_fin": "2025-09-17T14:00:21Z",
+        "duree_traitement_sec": 67334,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-17T14:00:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-19T08:41:41Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 11.13,
+      "prix_unitaire_ht": 1331.24,
+      "montant_ligne_ht": 4726.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 11.31,
+      "prix_unitaire_ht": 130.36,
+      "montant_ligne_ht": 363.45,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 6.38,
+      "prix_unitaire_ht": 3946.92,
+      "montant_ligne_ht": 16317.85,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1738.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2978067,
+      "checksum": "a24493fbe55643a8b42e9f6463e45c68"
+    },
+    {
+      "nom_fichier": "piece_2_8316.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 103523,
+      "checksum": "f73d35790d2046f898a20e1ef2895e18"
+    },
+    {
+      "nom_fichier": "piece_3_7686.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2746317,
+      "checksum": "3cc3b929df634b47a1abfc3fa4e08aae"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-15T19:48:54Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-16T00:48:54Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-218",
+    "contrat_ref": "CTR-529280",
+    "commande_ref": "CMD-471516"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

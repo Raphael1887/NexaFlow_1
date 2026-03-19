@@ -1,0 +1,191 @@
+{
+  "_id": "aa0a0361458d441287b0d709bc811146",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-04141",
+    "fac_key": "FAC-2025-04141--98332e39fe7d",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-10T06:07:28Z",
+    "Montant_TTC": 6390.92,
+    "Montant_HT": 6390.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Retail",
+      "siren": "352945635"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "549725979"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-10T06:41:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 142
+      }
+    ],
+    "date_derniere_decision": "2025-07-10T06:41:28Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-12T20:43:21Z",
+      "date_enregistrement": "2025-07-12T20:43:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-10T07:02:28Z",
+        "date_fin": "2025-07-11T12:48:06Z",
+        "duree_traitement_sec": 107138,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-11T12:48:06Z",
+        "date_fin": "2025-07-12T00:05:35Z",
+        "duree_traitement_sec": 40649,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-12T00:05:35Z",
+        "date_fin": "2025-07-12T20:43:21Z",
+        "duree_traitement_sec": 74266,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-12T20:43:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-13T22:38:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 7.7,
+      "prix_unitaire_ht": 1289.35,
+      "montant_ligne_ht": 4046.84,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.08,
+      "prix_unitaire_ht": 231.99,
+      "montant_ligne_ht": 652.72,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.21,
+      "prix_unitaire_ht": 618.82,
+      "montant_ligne_ht": 1691.36,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-07-10T06:07:41Z",
+    "date_maj_technique": "2025-07-13T05:09:39Z",
+    "trace_id": "c2194145-b918-4f6c-82a6-a78eb755e6b7",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4539.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3449242,
+      "checksum": "ad699340724b48969334ed7daf8b2fa8"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-12T16:07:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-11T14:07:28Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-07-11T20:07:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-113",
+    "contrat_ref": "CTR-861669",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

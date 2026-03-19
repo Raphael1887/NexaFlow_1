@@ -1,0 +1,145 @@
+{
+  "_id": "30d198677c714da591508bfe1b9c1655",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03200",
+    "fac_key": "FAC-2025-03200--1895514c4ce9",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-14T21:52:09Z",
+    "Montant_TTC": 2681.23,
+    "Montant_HT": 2234.36
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "628147133"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "275159745"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-14T22:23:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 317
+      },
+      {
+        "date_retour": "2025-12-15T00:59:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 299
+      },
+      {
+        "date_retour": "2025-12-15T01:12:09Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 845
+      }
+    ],
+    "date_derniere_decision": "2025-12-15T01:12:09Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.09,
+      "prix_unitaire_ht": 240.91,
+      "montant_ligne_ht": 1085.84,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.73,
+      "prix_unitaire_ht": 264.79,
+      "montant_ligne_ht": 394.44,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 12.27,
+      "prix_unitaire_ht": 405.93,
+      "montant_ligne_ht": 432.2,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 6.62,
+      "prix_unitaire_ht": 91.97,
+      "montant_ligne_ht": 321.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-12-14T21:52:31Z",
+    "date_maj_technique": "2025-12-20T10:16:12Z",
+    "trace_id": "eac40ae5-f2e9-443e-9a38-700c1d15227d",
+    "correlation_id": "ba3a0d09-923e-4473-8ab1-5f15efbec439"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-12-14T21:52:09Z",
+    "updated_at": "2025-12-16T23:44:09Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1728567,
+    "depassement_sla": true,
+    "score_confiance": 0.543,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-638",
+    "contrat_ref": "CTR-996016",
+    "commande_ref": "CMD-178873"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

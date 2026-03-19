@@ -1,0 +1,167 @@
+{
+  "_id": "7b8b8d885cbd4ae5afcd71689a20ffbf",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-19455",
+    "fac_key": "FAC-2026-19455--282f312ade4b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-28T05:29:13Z",
+    "Montant_TTC": 4226.38,
+    "Montant_HT": 3521.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Services",
+      "siren": "734885593"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "758411921"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-28T06:06:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 852
+      }
+    ],
+    "date_derniere_decision": "2026-02-28T06:06:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-04T21:36:19Z",
+      "date_enregistrement": "2026-03-04T21:36:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-28T06:30:13Z",
+        "date_fin": "2026-03-01T13:58:40Z",
+        "duree_traitement_sec": 113307,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-01T13:58:40Z",
+        "date_fin": "2026-03-03T09:32:54Z",
+        "duree_traitement_sec": 156854,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-03T09:32:54Z",
+        "date_fin": "2026-03-04T21:36:19Z",
+        "duree_traitement_sec": 129805,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-04T21:36:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-05T21:44:29Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.49,
+      "prix_unitaire_ht": 693.98,
+      "montant_ligne_ht": 727.73,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.22,
+      "prix_unitaire_ht": 304.21,
+      "montant_ligne_ht": 529.0,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 3.2,
+      "prix_unitaire_ht": 62.33,
+      "montant_ligne_ht": 219.18,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 18.61,
+      "prix_unitaire_ht": 270.61,
+      "montant_ligne_ht": 1298.09,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 16.74,
+      "prix_unitaire_ht": 325.12,
+      "montant_ligne_ht": 747.98,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2026-02-28T05:29:18Z",
+    "date_maj_technique": "2026-03-11T02:59:37Z",
+    "trace_id": "7cae87b6-8807-467d-bb6d-c4bd04fb8a4e",
+    "correlation_id": "53cea2eb-3554-41f0-97e1-0184b674f630"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-28T05:29:13Z",
+    "updated_at": "2026-03-02T14:17:13Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1796660,
+    "depassement_sla": false,
+    "score_confiance": 0.925,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

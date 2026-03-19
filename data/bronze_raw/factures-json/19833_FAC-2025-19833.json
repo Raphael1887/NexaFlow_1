@@ -1,0 +1,186 @@
+{
+  "_id": "ead0335d3b734f8c8f0ea2fe6e24059f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19833",
+    "fac_key": "FAC-2025-19833--cb7dc1a39fe3",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-08T11:23:53Z",
+    "Montant_TTC": 14751.84,
+    "Montant_HT": 13982.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "914674808"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "848926423"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-08T11:51:53Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 777
+      }
+    ],
+    "date_derniere_decision": "2025-04-08T11:51:53Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-04-10T12:44:09Z",
+      "date_enregistrement": "2025-04-10T12:44:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-08T11:55:53Z",
+        "date_fin": "2025-04-09T05:06:03Z",
+        "duree_traitement_sec": 61810,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-09T05:06:03Z",
+        "date_fin": "2025-04-10T12:44:09Z",
+        "duree_traitement_sec": 113886,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-04-10T12:44:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-04-12T13:48:37Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2026-25418"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.52,
+      "prix_unitaire_ht": 5725.4,
+      "montant_ligne_ht": 8923.12,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 11.69,
+      "prix_unitaire_ht": 275.28,
+      "montant_ligne_ht": 1370.09,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 1.32,
+      "prix_unitaire_ht": 235.63,
+      "montant_ligne_ht": 797.17,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 11.39,
+      "prix_unitaire_ht": 7.02,
+      "montant_ligne_ht": 21.24,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 6.99,
+      "prix_unitaire_ht": 662.24,
+      "montant_ligne_ht": 2871.17,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-08T11:24:18Z",
+    "date_maj_technique": "2025-04-16T23:13:56Z",
+    "trace_id": "66ea0d7f-4c80-4a78-8f24-928587582d64",
+    "correlation_id": "8e11f5c2-59c9-4da0-8aac-c6334a124f02"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-08T11:23:53Z",
+    "updated_at": "2025-04-17T15:01:53Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-10T15:23:53Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-04-09T06:23:53Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-10T16:23:53Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "OCC",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NOR",
+  "fac_devise": "USD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

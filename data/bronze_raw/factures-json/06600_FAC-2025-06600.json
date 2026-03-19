@@ -1,0 +1,150 @@
+{
+  "_id": "db7ddd3dfe2344d0a97822042940eb42",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06600",
+    "fac_key": "FAC-2025-06600--471a8df72212",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-19T01:15:56Z",
+    "Montant_TTC": 16093.82,
+    "Montant_HT": 16093.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "347289660"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "992515024"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-19T02:06:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 166
+      }
+    ],
+    "date_derniere_decision": "2025-10-19T02:06:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-20T08:49:04Z",
+      "date_enregistrement": "2025-10-20T08:49:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-19T02:31:56Z",
+        "date_fin": "2025-10-19T07:34:08Z",
+        "duree_traitement_sec": 18132,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-19T07:34:08Z",
+        "date_fin": "2025-10-19T19:16:53Z",
+        "duree_traitement_sec": 42165,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-19T19:16:53Z",
+        "date_fin": "2025-10-20T08:49:04Z",
+        "duree_traitement_sec": 48731,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-20T08:49:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-21T06:02:29Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-19T01:16:12Z",
+    "date_maj_technique": "2025-10-30T03:14:40Z",
+    "trace_id": "5cd79aee-95ec-49f3-a876-f9179647dbbd",
+    "correlation_id": "aba76ca4-8514-442a-9cfa-bd47ee0cc408"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2025-10-19T01:15:56Z",
+    "updated_at": "2025-10-22T11:05:56Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-21T11:15:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-21T01:15:56Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-19T10:15:56Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-706",
+    "contrat_ref": "CTR-821689",
+    "commande_ref": "CMD-449029"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

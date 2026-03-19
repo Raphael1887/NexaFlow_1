@@ -1,0 +1,134 @@
+{
+  "_id": "029ce1f5debc4aebac49e4fb0c4e9bb4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08421",
+    "fac_key": "FAC-2025-08421--c5a93b9518d8",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-23T22:56:32Z",
+    "Montant_TTC": 21075.75,
+    "Montant_HT": 19977.01
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "303079870"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "399518366"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T23:14:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 395
+      },
+      {
+        "date_retour": "2025-02-24T01:07:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 760
+      },
+      {
+        "date_retour": "2025-02-24T01:49:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 510
+      }
+    ],
+    "date_derniere_decision": "2025-02-24T01:49:32Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.15,
+      "prix_unitaire_ht": 3041.61,
+      "montant_ligne_ht": 11871.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 6.32,
+      "prix_unitaire_ht": 350.08,
+      "montant_ligne_ht": 1368.34,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 14.74,
+      "prix_unitaire_ht": 260.23,
+      "montant_ligne_ht": 1076.14,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 1.93,
+      "prix_unitaire_ht": 3308.23,
+      "montant_ligne_ht": 5661.53,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-02-23T22:56:38Z",
+    "date_maj_technique": "2025-03-10T06:47:34Z",
+    "trace_id": "1e1fcf0b-ce85-450c-adec-47e75f8acc07",
+    "correlation_id": "6c52554c-3422-44b4-ab0a-40a5785f91f8"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-23T22:56:32Z",
+    "updated_at": "2025-03-02T01:32:32Z",
+    "events_count": 15
+  },
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-678",
+    "contrat_ref": "CTR-727593",
+    "commande_ref": "CMD-627726"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

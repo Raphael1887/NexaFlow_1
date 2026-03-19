@@ -1,0 +1,121 @@
+{
+  "_id": "eb5860184600424f8ba8b8818bf734e3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-14993",
+    "fac_key": "FAC-2025-14993--6b0e8c687182",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-22T07:53:37Z",
+    "Montant_TTC": 11181.08,
+    "Montant_HT": 9317.57
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "998551774"
+    },
+    "recepteur": {
+      "nom": "Hexa Groupe",
+      "siren": "662260935"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-22T08:39:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 418
+      }
+    ],
+    "date_derniere_decision": "2025-05-22T08:39:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-05-23T23:39:27Z",
+      "date_enregistrement": "2025-05-23T23:39:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-22T08:57:37Z",
+        "date_fin": "2025-05-23T11:11:52Z",
+        "duree_traitement_sec": 94455,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-23T11:11:52Z",
+        "date_fin": "2025-05-23T23:39:27Z",
+        "duree_traitement_sec": 44855,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-05-23T23:39:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-05-25T04:41:40Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-49034"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-05-22T07:53:37Z",
+    "updated_at": "2025-05-23T08:58:37Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3170.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 920398,
+      "checksum": "435d8d1a3dc24b11b4924d357d8ec918"
+    },
+    {
+      "nom_fichier": "piece_2_6261.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2308269,
+      "checksum": "05100618cb434baea8661bb6f91018f4"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-23T13:53:37Z"
+    }
+  ]
+}

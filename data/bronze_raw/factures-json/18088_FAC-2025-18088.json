@@ -1,0 +1,155 @@
+{
+  "_id": "eab0ab2bc9f54335a666ddd5f42b431e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18088",
+    "fac_key": "FAC-2025-18088--11b6437cb57e",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-02T23:49:14Z",
+    "Montant_TTC": 22135.51,
+    "Montant_HT": 20123.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "843273995"
+    },
+    "recepteur": {
+      "nom": "Beta Digital",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-03T00:13:14Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 516
+      }
+    ],
+    "date_derniere_decision": "2025-02-03T00:13:14Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-03T20:09:56Z",
+      "date_enregistrement": "2025-02-03T20:09:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-03T00:24:14Z",
+        "date_fin": "2025-02-03T15:42:16Z",
+        "duree_traitement_sec": 55082,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-03T15:42:16Z",
+        "date_fin": "2025-02-03T20:09:56Z",
+        "duree_traitement_sec": 16060,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-03T20:09:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-02-06T07:11:17Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-31381"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 3.47,
+      "prix_unitaire_ht": 2855.84,
+      "montant_ligne_ht": 10965.65,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 3.63,
+      "prix_unitaire_ht": 68.31,
+      "montant_ligne_ht": 177.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 10.95,
+      "prix_unitaire_ht": 2381.39,
+      "montant_ligne_ht": 8980.37,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-02-02T23:49:14Z",
+    "updated_at": "2025-02-07T00:00:14Z",
+    "events_count": 1
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1912.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3370018,
+      "checksum": "7ec3dfeb5d5946eead39616bf68d4b48"
+    },
+    {
+      "nom_fichier": "piece_2_7050.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2279320,
+      "checksum": "db17bf928c2a4c20a163a6bc18c3468f"
+    },
+    {
+      "nom_fichier": "piece_3_5596.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 970084,
+      "checksum": "08229def72dc4ad5976f21da5610300c"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": true
+  }
+}

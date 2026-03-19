@@ -1,0 +1,138 @@
+{
+  "_id": "307806cf3dbf41eb9fbe5d58cf0377f0",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17835",
+    "fac_key": "FAC-2025-17835--be132fb99c3a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-22T00:32:30Z",
+    "Montant_TTC": 10207.68,
+    "Montant_HT": 9279.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "924362850"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "123772163"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-22T00:57:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 376
+      }
+    ],
+    "date_derniere_decision": "2025-01-22T00:57:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-24T11:25:31Z",
+      "date_enregistrement": "2025-01-24T11:25:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-22T01:06:30Z",
+        "date_fin": "2025-01-22T03:44:13Z",
+        "duree_traitement_sec": 9463,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-22T03:44:13Z",
+        "date_fin": "2025-01-23T23:41:22Z",
+        "duree_traitement_sec": 158229,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-23T23:41:22Z",
+        "date_fin": "2025-01-24T11:25:31Z",
+        "duree_traitement_sec": 42249,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-24T11:25:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-25T08:42:08Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 9.1,
+      "prix_unitaire_ht": 1903.76,
+      "montant_ligne_ht": 9279.71,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-22T00:32:30Z",
+    "date_maj_technique": "2025-01-29T16:07:41Z",
+    "trace_id": "d492a786-7c1c-4da2-b7bf-a61d31547366",
+    "correlation_id": "7b469a46-e0b3-40ff-a254-c07e800324fa"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-22T00:32:30Z",
+    "updated_at": "2025-01-29T02:11:30Z",
+    "events_count": 8
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "_id": "5dd1fd1689c74cb189303f3c0356bfc8",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-07732",
+    "fac_key": "FAC-2025-07732--2efc7ba9824c",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-24T03:34:32Z",
+    "Montant_TTC": 16819.48,
+    "Montant_HT": 16819.48
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "083386831"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "143396645"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T04:29:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 174
+      },
+      {
+        "date_retour": "2025-03-24T05:53:32Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 355
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T05:53:32Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 4.06,
+      "prix_unitaire_ht": 643.24,
+      "montant_ligne_ht": 1356.75,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 11.93,
+      "prix_unitaire_ht": 204.24,
+      "montant_ligne_ht": 572.45,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 6.41,
+      "prix_unitaire_ht": 9843.48,
+      "montant_ligne_ht": 14890.28,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-24T03:34:49Z",
+    "date_maj_technique": "2025-04-09T10:06:00Z",
+    "trace_id": "c00bd5e4-de75-4e6a-8bd5-7f39f414f4d9",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3231.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3773972,
+      "checksum": "5df7833f65b64dcca4c13f5c560da872"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-509",
+    "contrat_ref": "CTR-217103",
+    "commande_ref": "CMD-613740"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "_id": "1ea1424bf40743c59240577a89a499e9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09930",
+    "fac_key": "FAC-2025-09930--b7fe20cb56aa",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-22T16:41:54Z",
+    "Montant_TTC": 18042.79,
+    "Montant_HT": 18042.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "406249698"
+    },
+    "recepteur": {
+      "nom": "Luna Santé",
+      "siren": "354730382"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-22T17:35:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 736
+      }
+    ],
+    "date_derniere_decision": "2025-09-22T17:35:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-27T00:16:09Z",
+      "date_enregistrement": "2025-09-27T00:16:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-22T17:48:54Z",
+        "date_fin": "2025-09-24T03:43:01Z",
+        "duree_traitement_sec": 122047,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-24T03:43:01Z",
+        "date_fin": "2025-09-25T22:09:42Z",
+        "duree_traitement_sec": 152801,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-25T22:09:42Z",
+        "date_fin": "2025-09-27T00:16:09Z",
+        "duree_traitement_sec": 93987,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-27T00:16:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-27T23:00:32Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.71,
+      "prix_unitaire_ht": 969.14,
+      "montant_ligne_ht": 2155.72,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 19.4,
+      "prix_unitaire_ht": 725.37,
+      "montant_ligne_ht": 1159.12,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 17.66,
+      "prix_unitaire_ht": 1517.48,
+      "montant_ligne_ht": 5246.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 5.36,
+      "prix_unitaire_ht": 2002.97,
+      "montant_ligne_ht": 9481.43,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-09-23T09:41:54Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-24T11:41:54Z"
+    }
+  ]
+}

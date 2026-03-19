@@ -1,0 +1,149 @@
+{
+  "_id": "8d4f67b33cf84fc79c1ecea53a67338d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-01601",
+    "fac_key": "FAC-2025-01601--dc03082aa342",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-18T10:38:41Z",
+    "Montant_TTC": 2495.92,
+    "Montant_HT": 2269.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "861307473"
+    },
+    "recepteur": {
+      "nom": "Hexa Services",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-18T11:01:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 264
+      }
+    ],
+    "date_derniere_decision": "2025-08-18T11:01:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-21T07:55:48Z",
+      "date_enregistrement": "2025-08-21T07:55:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-18T11:14:41Z",
+        "date_fin": "2025-08-20T08:35:35Z",
+        "duree_traitement_sec": 163254,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-20T08:35:35Z",
+        "date_fin": "2025-08-21T00:44:46Z",
+        "duree_traitement_sec": 58151,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-21T00:44:46Z",
+        "date_fin": "2025-08-21T07:55:48Z",
+        "duree_traitement_sec": 25862,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-21T07:55:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-23T13:44:30Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-18T10:39:09Z",
+    "date_maj_technique": "2025-09-05T20:42:18Z",
+    "trace_id": "224e6ef4-9768-458b-b9da-58544f11f30c",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-18T10:38:41Z",
+    "updated_at": "2025-08-26T13:12:41Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 983142,
+    "depassement_sla": false,
+    "score_confiance": 0.888,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-20T17:38:41Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-18T18:38:41Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "d9cd2b838fa945d5857d4b25ead3ed0c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15316",
+    "fac_key": "FAC-2025-15316--a3d0e1a14d92",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-16T09:52:44Z",
+    "Montant_TTC": 19073.42,
+    "Montant_HT": 19073.42
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Industrie",
+      "siren": "620076966"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-16T10:01:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 659
+      }
+    ],
+    "date_derniere_decision": "2025-11-16T10:01:44Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-18T05:55:56Z",
+      "date_enregistrement": "2025-11-18T05:56:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-16T10:24:44Z",
+        "date_fin": "2025-11-16T13:39:39Z",
+        "duree_traitement_sec": 11695,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-16T13:39:39Z",
+        "date_fin": "2025-11-18T05:55:56Z",
+        "duree_traitement_sec": 144977,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-18T05:55:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-18T20:19:39Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-16T09:53:06Z",
+    "date_maj_technique": "2025-11-29T08:00:01Z",
+    "trace_id": "bae72e22-91ec-4604-a6c7-2f13df07676a",
+    "correlation_id": "c856225f-f8d0-4419-8f63-ed82e8ed2221"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-11-16T09:52:44Z",
+    "updated_at": "2025-11-26T10:51:44Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-17T06:52:44Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-18T20:52:44Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-17T05:52:44Z"
+    }
+  ]
+}

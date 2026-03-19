@@ -1,0 +1,149 @@
+{
+  "_id": "f47f2e50eb1d4bdd9574502f5fc66036",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-17643",
+    "fac_key": "FAC-2025-17643--4969de3a7e8d",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-14T19:38:56Z",
+    "Montant_TTC": 18889.85,
+    "Montant_HT": 18889.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "471727568"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "884844493"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T20:31:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 724
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T20:31:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-17T13:32:53Z",
+      "date_enregistrement": "2025-10-17T13:32:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T20:32:56Z",
+        "date_fin": "2025-10-15T09:24:13Z",
+        "duree_traitement_sec": 46277,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T09:24:13Z",
+        "date_fin": "2025-10-16T23:24:37Z",
+        "duree_traitement_sec": 136824,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-16T23:24:37Z",
+        "date_fin": "2025-10-17T13:32:53Z",
+        "duree_traitement_sec": 50896,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-17T13:32:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-18T15:18:34Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-14T19:39:17Z",
+    "date_maj_technique": "2025-10-17T20:20:48Z",
+    "trace_id": "caba829a-d246-4ba6-bff4-578cf52da760",
+    "correlation_id": "23162d59-7167-4a18-a057-0b02b7009233"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-14T19:38:56Z",
+    "updated_at": "2025-10-19T23:57:56Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1268993,
+    "depassement_sla": false,
+    "score_confiance": 0.694,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-15T02:38:56Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-17T02:38:56Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

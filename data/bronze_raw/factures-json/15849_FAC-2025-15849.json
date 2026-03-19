@@ -1,0 +1,152 @@
+{
+  "_id": "32c55615d2624bf9954cd6c7bd9c2803",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-15849",
+    "fac_key": "FAC-2025-15849--8c9cb39948dd",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-30T04:52:00Z",
+    "Montant_TTC": 7716.34,
+    "Montant_HT": 6430.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "415468598"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-30T05:18:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 344
+      }
+    ],
+    "date_derniere_decision": "2025-07-30T05:18:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-02T06:13:49Z",
+      "date_enregistrement": "2025-08-02T06:13:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-30T05:34:00Z",
+        "date_fin": "2025-07-30T21:41:16Z",
+        "duree_traitement_sec": 58036,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-30T21:41:16Z",
+        "date_fin": "2025-08-01T11:06:02Z",
+        "duree_traitement_sec": 134686,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-01T11:06:02Z",
+        "date_fin": "2025-08-02T06:13:49Z",
+        "duree_traitement_sec": 68867,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-02T06:13:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-03T11:22:27Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.97,
+      "prix_unitaire_ht": 1405.27,
+      "montant_ligne_ht": 3541.14,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.4,
+      "prix_unitaire_ht": 1036.26,
+      "montant_ligne_ht": 1876.94,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 7.46,
+      "prix_unitaire_ht": 87.46,
+      "montant_ligne_ht": 215.66,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 2.87,
+      "prix_unitaire_ht": 334.81,
+      "montant_ligne_ht": 796.54,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-30T04:52:00Z",
+    "updated_at": "2025-07-31T11:10:00Z",
+    "events_count": 10
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EMAIL"
+}

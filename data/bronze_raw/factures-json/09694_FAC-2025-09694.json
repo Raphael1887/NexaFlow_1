@@ -1,0 +1,138 @@
+{
+  "_id": "0a3cac5c35424f70aeced3dd111106a8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09694",
+    "fac_key": "FAC-2025-09694--8cfae2d01de6",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-01T08:24:09Z",
+    "Montant_TTC": 23501.78,
+    "Montant_HT": 23501.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Retail",
+      "siren": "780521254"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-01T09:07:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 208
+      }
+    ],
+    "date_derniere_decision": "2025-02-01T09:07:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-03T06:44:54Z",
+      "date_enregistrement": "2025-02-03T06:44:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-01T09:17:09Z",
+        "date_fin": "2025-02-01T18:35:52Z",
+        "duree_traitement_sec": 33523,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-01T18:35:52Z",
+        "date_fin": "2025-02-02T12:15:02Z",
+        "duree_traitement_sec": 63550,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-02T12:15:02Z",
+        "date_fin": "2025-02-03T06:44:54Z",
+        "duree_traitement_sec": 66592,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-03T06:44:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-04T21:04:57Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-01T08:24:37Z",
+    "date_maj_technique": "2025-02-20T15:47:25Z",
+    "trace_id": "53e8ab96-54d5-46ff-b720-5bbf9552504d",
+    "correlation_id": null
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-02-01T08:24:09Z",
+    "updated_at": "2025-02-09T09:19:09Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6353.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2770743,
+      "checksum": "20af5df55ef8486aaa7a5337c920bb80"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-01T17:24:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-03T02:24:09Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-01T17:24:09Z"
+    }
+  ]
+}

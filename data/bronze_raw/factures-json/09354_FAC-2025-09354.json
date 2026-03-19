@@ -1,0 +1,155 @@
+{
+  "_id": "08b7f91982d54ba3a365e7b39be2ba49",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09354",
+    "fac_key": "FAC-2025-09354--9fe9dbdc02a0",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-30T19:19:23Z",
+    "Montant_TTC": 18373.72,
+    "Montant_HT": 16703.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "341789737"
+    },
+    "recepteur": {
+      "nom": "Hexa Énergie",
+      "siren": "754619783"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-30T20:10:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 136
+      }
+    ],
+    "date_derniere_decision": "2025-10-30T20:10:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-02T15:30:31Z",
+      "date_enregistrement": "2025-11-02T15:30:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-30T20:19:23Z",
+        "date_fin": "2025-11-01T17:52:29Z",
+        "duree_traitement_sec": 163986,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-01T17:52:29Z",
+        "date_fin": "2025-11-02T08:22:53Z",
+        "duree_traitement_sec": 52224,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-02T08:22:53Z",
+        "date_fin": "2025-11-02T15:30:31Z",
+        "duree_traitement_sec": 25658,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-02T15:30:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-04T16:57:17Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 16.73,
+      "prix_unitaire_ht": 1358.94,
+      "montant_ligne_ht": 4633.42,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.02,
+      "prix_unitaire_ht": 3352.51,
+      "montant_ligne_ht": 12069.96,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-30T19:19:29Z",
+    "date_maj_technique": "2025-11-07T20:44:54Z",
+    "trace_id": "a5487bde-0e06-4d45-a97c-2a64d22148ea",
+    "correlation_id": "a8f83c49-1c92-4f04-b084-743ffe3dfadc"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-30T19:19:23Z",
+    "updated_at": "2025-11-01T04:49:23Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 380009,
+    "depassement_sla": false,
+    "score_confiance": 0.905,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-699",
+    "contrat_ref": "CTR-170409",
+    "commande_ref": "CMD-448629"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

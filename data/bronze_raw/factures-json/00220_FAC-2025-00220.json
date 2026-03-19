@@ -1,0 +1,156 @@
+{
+  "_id": "46d66f78981a4ad2bff16a1ff5b5e80b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00220",
+    "fac_key": "FAC-2025-00220--7e75611e1bcd",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-29T09:34:47Z",
+    "Montant_TTC": 25585.79,
+    "Montant_HT": 21321.49
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Services",
+      "siren": "384375365"
+    },
+    "recepteur": {
+      "nom": "Sigma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-29T09:57:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 848
+      }
+    ],
+    "date_derniere_decision": "2025-07-29T09:57:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-31T12:04:22Z",
+      "date_enregistrement": "2025-07-31T12:04:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-29T10:07:47Z",
+        "date_fin": "2025-07-29T19:27:39Z",
+        "duree_traitement_sec": 33592,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-29T19:27:39Z",
+        "date_fin": "2025-07-31T12:04:22Z",
+        "duree_traitement_sec": 146203,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-31T12:04:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-01T13:28:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-40043"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.06,
+      "prix_unitaire_ht": 2173.46,
+      "montant_ligne_ht": 9735.96,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 3.12,
+      "prix_unitaire_ht": 1435.32,
+      "montant_ligne_ht": 6857.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 18.76,
+      "prix_unitaire_ht": 957.25,
+      "montant_ligne_ht": 4727.78,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-07-29T09:35:01Z",
+    "date_maj_technique": "2025-08-10T17:05:24Z",
+    "trace_id": "30033461-348e-42d1-9c52-8517b0445f15",
+    "correlation_id": "596c9def-2631-473a-8c1c-850110b6e764"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 711900,
+    "depassement_sla": true,
+    "score_confiance": 0.949,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-30T17:34:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-30T10:34:47Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-31T03:34:47Z"
+    }
+  ]
+}

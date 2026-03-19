@@ -1,0 +1,154 @@
+{
+  "_id": "0c5cd5b36e11487cbdaa396eb6c470e3",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02841",
+    "fac_key": "FAC-2025-02841--31b14aa9d077",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-16T20:43:07Z",
+    "Montant_TTC": 27066.42,
+    "Montant_HT": 22555.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "635641548"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "102503871"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-16T21:23:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 536
+      }
+    ],
+    "date_derniere_decision": "2025-08-16T21:23:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-08-20T01:30:07Z",
+      "date_enregistrement": "2025-08-20T01:30:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-16T21:43:07Z",
+        "date_fin": "2025-08-18T13:45:42Z",
+        "duree_traitement_sec": 144155,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-18T13:45:42Z",
+        "date_fin": "2025-08-20T01:30:07Z",
+        "duree_traitement_sec": 128665,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-08-20T01:30:07Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-08-21T03:00:24Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.81,
+      "prix_unitaire_ht": 16067.09,
+      "montant_ligne_ht": 22555.35,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-16T20:43:13Z",
+    "date_maj_technique": "2025-08-26T04:41:10Z",
+    "trace_id": "1133abbf-fa3a-4557-894f-d2aa23d622bb",
+    "correlation_id": "87dc702f-438f-4080-9d25-4af6e05694a4"
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "api",
+    "created_at": "2025-08-16T20:43:07Z",
+    "updated_at": "2025-08-21T01:23:07Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-18T03:43:07Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-08-17T11:43:07Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-17T18:43:07Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-525",
+    "contrat_ref": "CTR-703802",
+    "commande_ref": "CMD-815890"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

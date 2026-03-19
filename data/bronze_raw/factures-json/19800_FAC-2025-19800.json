@@ -1,0 +1,131 @@
+{
+  "_id": "d97d69f5c9574d1a9a129c5af934ab6c",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19800",
+    "fac_key": "FAC-2025-19800--51dcb7ff4c78",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-14T20:41:21Z",
+    "Montant_TTC": 4004.88,
+    "Montant_HT": 4004.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "545038788"
+    },
+    "recepteur": {
+      "nom": "Omega Industrie",
+      "siren": "665269643"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-14T21:20:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 765
+      }
+    ],
+    "date_derniere_decision": "2025-10-14T21:20:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-19T06:01:58Z",
+      "date_enregistrement": "2025-10-19T06:01:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-14T21:48:21Z",
+        "date_fin": "2025-10-15T23:05:01Z",
+        "duree_traitement_sec": 91000,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-15T23:05:01Z",
+        "date_fin": "2025-10-17T18:08:10Z",
+        "duree_traitement_sec": 154989,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-17T18:08:10Z",
+        "date_fin": "2025-10-19T06:01:58Z",
+        "duree_traitement_sec": 129228,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-19T06:01:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-20T19:31:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.53,
+      "prix_unitaire_ht": 686.1,
+      "montant_ligne_ht": 2114.76,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.57,
+      "prix_unitaire_ht": 589.89,
+      "montant_ligne_ht": 1890.12,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-14T20:41:47Z",
+    "date_maj_technique": "2025-10-29T02:47:35Z",
+    "trace_id": "bcc5c811-232a-4124-bbbe-e6d9c092d818",
+    "correlation_id": "7cd8c40d-dc82-41e8-9ce4-29c7e17385af"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "source": "GED",
+  "fac_id": "FAC-2025-19800"
+}

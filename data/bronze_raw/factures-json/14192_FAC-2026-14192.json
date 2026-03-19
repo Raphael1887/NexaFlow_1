@@ -1,0 +1,158 @@
+{
+  "_id": "f06024538e364201b12d370099e3225c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-14192",
+    "fac_key": "FAC-2026-14192--f5a848e91b71",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T04:41:57Z",
+    "Montant_TTC": 24890.63,
+    "Montant_HT": 20742.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Santé",
+      "siren": "009526506"
+    },
+    "recepteur": {
+      "nom": "Luna Services",
+      "siren": "321860097"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T05:00:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 276
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T05:00:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-07T05:38:05Z",
+      "date_enregistrement": "2026-03-07T05:38:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T05:01:57Z",
+        "date_fin": "2026-03-06T13:18:05Z",
+        "duree_traitement_sec": 29768,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-06T13:18:05Z",
+        "date_fin": "2026-03-06T20:39:39Z",
+        "duree_traitement_sec": 26494,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-06T20:39:39Z",
+        "date_fin": "2026-03-07T05:38:05Z",
+        "duree_traitement_sec": 32306,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-07T05:38:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-08T03:46:36Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.34,
+      "prix_unitaire_ht": 3865.35,
+      "montant_ligne_ht": 11769.93,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 11.84,
+      "prix_unitaire_ht": 11.9,
+      "montant_ligne_ht": 58.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.85,
+      "prix_unitaire_ht": 1897.8,
+      "montant_ligne_ht": 8913.43,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-03-06T04:42:21Z",
+    "date_maj_technique": "2026-03-16T22:15:39Z",
+    "trace_id": "c9822996-3d4a-4550-8b16-72d5a3eac06b",
+    "correlation_id": "d4b5795b-f6c8-481a-b538-196a10a0b5e9"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1029413,
+    "depassement_sla": false,
+    "score_confiance": 0.647,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-07T22:41:57Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-07T22:41:57Z"
+    }
+  ]
+}

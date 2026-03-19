@@ -1,0 +1,181 @@
+{
+  "_id": "6a2ce303893e4df59b3697b0b5a8ee76",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16848",
+    "fac_key": "FAC-2025-16848--a4b3dc884b85",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-17T21:02:57Z",
+    "Montant_TTC": 24173.37,
+    "Montant_HT": 22913.15
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "302609381"
+    },
+    "recepteur": {
+      "nom": "Luna Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-17T21:57:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 494
+      }
+    ],
+    "date_derniere_decision": "2025-12-17T21:57:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-21T22:10:32Z",
+      "date_enregistrement": "2025-12-21T22:10:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-17T22:04:57Z",
+        "date_fin": "2025-12-19T07:28:47Z",
+        "duree_traitement_sec": 120230,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T07:28:47Z",
+        "date_fin": "2025-12-21T05:54:25Z",
+        "duree_traitement_sec": 167138,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-21T05:54:25Z",
+        "date_fin": "2025-12-21T22:10:32Z",
+        "duree_traitement_sec": 58567,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-21T22:10:32Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-23T19:06:31Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 9.19,
+      "prix_unitaire_ht": 8060.13,
+      "montant_ligne_ht": 9668.56,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 15.94,
+      "prix_unitaire_ht": 2121.68,
+      "montant_ligne_ht": 9121.93,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 16.81,
+      "prix_unitaire_ht": 230.32,
+      "montant_ligne_ht": 1050.04,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 5.12,
+      "prix_unitaire_ht": 190.62,
+      "montant_ligne_ht": 728.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 11.71,
+      "prix_unitaire_ht": 273.96,
+      "montant_ligne_ht": 803.21,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 8.9,
+      "prix_unitaire_ht": 343.36,
+      "montant_ligne_ht": 1541.31,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "kpi": {
+    "delai_total_sec": 184729,
+    "depassement_sla": true,
+    "score_confiance": 0.594,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-19T07:02:57Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "compact",
+  "fac_priorite": "HAUTE",
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-858",
+    "contrat_ref": "CTR-588378",
+    "commande_ref": "CMD-692649"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

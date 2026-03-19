@@ -1,0 +1,165 @@
+{
+  "_id": "21285445a4ec4bca80c321eb6e0a9fe4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11495",
+    "fac_key": "FAC-2025-11495--e0a9e009aa60",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-21T21:31:39Z",
+    "Montant_TTC": 15026.88,
+    "Montant_HT": 15026.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Énergie",
+      "siren": "595009622"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "996935897"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-21T22:02:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 819
+      }
+    ],
+    "date_derniere_decision": "2025-08-21T22:02:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-23T21:59:21Z",
+      "date_enregistrement": "2025-08-23T21:59:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-21T22:19:39Z",
+        "date_fin": "2025-08-22T18:22:18Z",
+        "duree_traitement_sec": 72159,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-22T18:22:18Z",
+        "date_fin": "2025-08-23T21:59:21Z",
+        "duree_traitement_sec": 99423,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-23T21:59:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-08-25T01:33:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-48280"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 15.1,
+      "prix_unitaire_ht": 3187.79,
+      "montant_ligne_ht": 9625.59,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.35,
+      "prix_unitaire_ht": 1615.95,
+      "montant_ligne_ht": 3428.31,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.91,
+      "prix_unitaire_ht": 542.1,
+      "montant_ligne_ht": 1972.98,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-21T21:31:39Z",
+    "updated_at": "2025-08-26T04:57:39Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2462.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3602003,
+      "checksum": "b7eddf625a204d54b511fa8010b70bfe"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-24T06:31:39Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-23T07:31:39Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-08-23T05:31:39Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-135",
+    "contrat_ref": "CTR-841603",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

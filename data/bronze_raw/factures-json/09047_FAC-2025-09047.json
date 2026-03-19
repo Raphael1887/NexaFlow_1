@@ -1,0 +1,168 @@
+{
+  "_id": "c693d94a69814123aa8702f8419b2e2e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09047",
+    "fac_key": "FAC-2025-09047--cd97207f8705",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-17T03:36:55Z",
+    "Montant_TTC": 18656.14,
+    "Montant_HT": 15546.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Consulting",
+      "siren": "737910690"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "785657888"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-17T03:55:55Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 366
+      }
+    ],
+    "date_derniere_decision": "2025-01-17T03:55:55Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-18T19:04:45Z",
+      "date_enregistrement": "2025-01-18T19:04:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-17T03:56:55Z",
+        "date_fin": "2025-01-17T08:17:15Z",
+        "duree_traitement_sec": 15620,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-17T08:17:15Z",
+        "date_fin": "2025-01-18T12:50:09Z",
+        "duree_traitement_sec": 102774,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-18T12:50:09Z",
+        "date_fin": "2025-01-18T19:04:45Z",
+        "duree_traitement_sec": 22476,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-18T19:04:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-20T06:11:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 15.73,
+      "prix_unitaire_ht": 8024.19,
+      "montant_ligne_ht": 8833.39,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 2.32,
+      "prix_unitaire_ht": 282.11,
+      "montant_ligne_ht": 1070.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 6.13,
+      "prix_unitaire_ht": 739.87,
+      "montant_ligne_ht": 2772.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 2.59,
+      "prix_unitaire_ht": 376.72,
+      "montant_ligne_ht": 916.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 19.49,
+      "prix_unitaire_ht": 850.32,
+      "montant_ligne_ht": 1100.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Formation",
+      "quantite": 15.44,
+      "prix_unitaire_ht": 291.85,
+      "montant_ligne_ht": 852.29,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-17T03:37:05Z",
+    "date_maj_technique": "2025-02-04T18:35:40Z",
+    "trace_id": "c89e8c6b-cb1f-4d27-9f88-2939679a89f3",
+    "correlation_id": "65dd80bb-4b4f-48ea-83de-338eeea87819"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 610444,
+    "depassement_sla": true,
+    "score_confiance": 0.72,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "_id": "4f00767fe9f04761ad5a67cdbe7be960",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08760",
+    "fac_key": "FAC-2025-08760--deb565f57e1e",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-18T07:00:33Z",
+    "Montant_TTC": 22964.56,
+    "Montant_HT": 22964.56
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "217102967"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "894302218"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-18T07:51:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 888
+      }
+    ],
+    "date_derniere_decision": "2025-12-18T07:51:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-21T08:17:46Z",
+      "date_enregistrement": "2025-12-21T08:17:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-18T07:59:33Z",
+        "date_fin": "2025-12-19T15:12:16Z",
+        "duree_traitement_sec": 112363,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T15:12:16Z",
+        "date_fin": "2025-12-21T05:49:19Z",
+        "duree_traitement_sec": 139023,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-21T05:49:19Z",
+        "date_fin": "2025-12-21T08:17:46Z",
+        "duree_traitement_sec": 8907,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-21T08:17:46Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-22T10:02:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 19.33,
+      "prix_unitaire_ht": 100.25,
+      "montant_ligne_ht": 480.9,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 19.87,
+      "prix_unitaire_ht": 2281.74,
+      "montant_ligne_ht": 8626.32,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 2664.58,
+      "montant_ligne_ht": 8571.46,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 9.97,
+      "prix_unitaire_ht": 111.67,
+      "montant_ligne_ht": 445.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 1185.62,
+      "montant_ligne_ht": 4839.96,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-12-18T07:00:33Z",
+    "updated_at": "2025-12-23T10:47:33Z",
+    "events_count": 6
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-19T06:00:33Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-12-21T00:00:33Z"
+    }
+  ],
+  "source": "GED",
+  "fac_id": "FAC-2025-08760"
+}

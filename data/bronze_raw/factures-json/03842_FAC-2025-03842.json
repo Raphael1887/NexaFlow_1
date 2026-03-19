@@ -1,0 +1,94 @@
+{
+  "_id": "5f7ea5af27ad40cab725b5b3f922ec5a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03842",
+    "fac_key": "FAC-2025-03842--ec74078a356f",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-28T21:59:19Z",
+    "Montant_TTC": 18293.73,
+    "Montant_HT": 16630.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "117887913"
+    },
+    "recepteur": {
+      "nom": "Sigma Industrie",
+      "siren": "781519633"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-28T22:02:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 19
+      },
+      {
+        "date_retour": "2025-05-29T00:24:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 580
+      }
+    ],
+    "date_derniere_decision": "2025-05-29T00:24:19Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 4.24,
+      "prix_unitaire_ht": 385.69,
+      "montant_ligne_ht": 1097.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.24,
+      "prix_unitaire_ht": 287.45,
+      "montant_ligne_ht": 589.35,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 13.68,
+      "prix_unitaire_ht": 4318.33,
+      "montant_ligne_ht": 14944.23,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-28T21:59:19Z",
+    "updated_at": "2025-06-06T01:56:19Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-05-29T23:59:19Z"
+    }
+  ]
+}

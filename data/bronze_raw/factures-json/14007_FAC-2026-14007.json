@@ -1,0 +1,128 @@
+{
+  "_id": "c49b771fc9774755aba1f0aca33e9a73",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-14007",
+    "fac_key": "FAC-2026-14007--30375d7405de",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-20T04:30:50Z",
+    "Montant_TTC": 29166.86,
+    "Montant_HT": 24305.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "655125160"
+    },
+    "recepteur": {
+      "nom": "Delta Groupe",
+      "siren": "053291511"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T05:12:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 277
+      }
+    ],
+    "date_derniere_decision": "2026-01-20T05:12:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-21T06:33:50Z",
+      "date_enregistrement": "2026-01-21T06:33:51Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-20T05:29:50Z",
+        "date_fin": "2026-01-20T12:55:51Z",
+        "duree_traitement_sec": 26761,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-20T12:55:51Z",
+        "date_fin": "2026-01-21T06:33:50Z",
+        "duree_traitement_sec": 63479,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-21T06:33:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-22T10:25:44Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.89,
+      "prix_unitaire_ht": 6260.29,
+      "montant_ligne_ht": 24305.72,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "api",
+    "created_at": "2026-01-20T04:30:50Z",
+    "updated_at": "2026-01-23T13:23:50Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1085101,
+    "depassement_sla": true,
+    "score_confiance": 0.501,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-631",
+    "contrat_ref": "CTR-264268",
+    "commande_ref": "CMD-259693"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

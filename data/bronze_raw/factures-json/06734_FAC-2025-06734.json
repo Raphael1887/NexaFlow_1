@@ -1,0 +1,149 @@
+{
+  "_id": "b1a6eb17f4fb4e44bb6382f9675a6ba9",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06734",
+    "fac_key": "FAC-2025-06734--aebef36dd47a",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-11T23:56:33Z",
+    "Montant_TTC": 20599.54,
+    "Montant_HT": 17166.28
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "728130423"
+    },
+    "recepteur": {
+      "nom": "Alpha Services",
+      "siren": "833898932"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-12T00:34:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2025-07-12T00:34:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-14T05:00:44Z",
+      "date_enregistrement": "2025-07-14T05:00:45Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-12T00:42:33Z",
+        "date_fin": "2025-07-13T00:25:07Z",
+        "duree_traitement_sec": 85354,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-13T00:25:07Z",
+        "date_fin": "2025-07-14T03:49:22Z",
+        "duree_traitement_sec": 98655,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-14T03:49:22Z",
+        "date_fin": "2025-07-14T05:00:44Z",
+        "duree_traitement_sec": 4282,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-14T05:00:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-16T07:03:59Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 8.03,
+      "prix_unitaire_ht": 672.84,
+      "montant_ligne_ht": 2878.5,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 6492.62,
+      "montant_ligne_ht": 9588.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 16.05,
+      "prix_unitaire_ht": 55.47,
+      "montant_ligne_ht": 247.43,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 3.5,
+      "prix_unitaire_ht": 2682.24,
+      "montant_ligne_ht": 4451.8,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-07-11T23:56:33Z",
+    "updated_at": "2025-07-20T05:37:33Z",
+    "events_count": 7
+  },
+  "kpi": {
+    "delai_total_sec": 125760,
+    "depassement_sla": true,
+    "score_confiance": 0.962,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "source": "GED"
+}

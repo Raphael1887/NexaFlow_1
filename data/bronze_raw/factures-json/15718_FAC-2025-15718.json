@@ -1,0 +1,134 @@
+{
+  "_id": "2a0146cad37c43f784c3f0eaba59c68f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15718",
+    "fac_key": "FAC-2025-15718--d58986cbb439",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-05-21T21:51:00Z",
+    "Montant_TTC": 15117.97,
+    "Montant_HT": 15117.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Groupe",
+      "siren": "573000456"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "547943179"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-21T22:25:00Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 582
+      }
+    ],
+    "date_derniere_decision": "2025-05-21T22:25:00Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-26T07:40:33Z",
+      "date_enregistrement": "2025-05-26T07:40:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-21T22:50:00Z",
+        "date_fin": "2025-05-22T14:46:24Z",
+        "duree_traitement_sec": 57384,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-22T14:46:24Z",
+        "date_fin": "2025-05-24T11:28:53Z",
+        "duree_traitement_sec": 160949,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-24T11:28:53Z",
+        "date_fin": "2025-05-26T07:40:33Z",
+        "duree_traitement_sec": 159100,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-26T07:40:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-27T19:54:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.68,
+      "prix_unitaire_ht": 5610.38,
+      "montant_ligne_ht": 15117.97,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-21T21:51:00Z",
+    "updated_at": "2025-05-31T03:55:00Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 985076,
+    "depassement_sla": true,
+    "score_confiance": 0.663,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "GES",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

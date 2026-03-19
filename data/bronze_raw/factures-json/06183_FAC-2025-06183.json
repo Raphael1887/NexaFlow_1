@@ -1,0 +1,146 @@
+{
+  "_id": "c34adbd61cc44015963e142b7f76c465",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-06183",
+    "fac_key": "FAC-2025-06183--5887fda1ce61",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-08T15:22:07Z",
+    "Montant_TTC": 15581.52,
+    "Montant_HT": 15581.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "126680114"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": "691825572"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-08T15:39:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 424
+      }
+    ],
+    "date_derniere_decision": "2025-04-08T15:39:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-12T12:50:19Z",
+      "date_enregistrement": "2025-04-12T12:50:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-08T16:06:07Z",
+        "date_fin": "2025-04-09T18:37:08Z",
+        "duree_traitement_sec": 95461,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-09T18:37:08Z",
+        "date_fin": "2025-04-10T17:20:13Z",
+        "duree_traitement_sec": 81785,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-10T17:20:13Z",
+        "date_fin": "2025-04-12T12:50:19Z",
+        "duree_traitement_sec": 156606,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-12T12:50:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-13T13:13:48Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-08T15:22:25Z",
+    "date_maj_technique": "2025-04-09T23:34:09Z",
+    "trace_id": "a9e3ea64-2cc0-4c5b-9153-2fb519d21d16",
+    "correlation_id": "d9eb2296-5a8c-4d20-b2c0-34415d7d7875"
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3276.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 121033,
+      "checksum": "552f1f5a0a744430a610ad7e13965182"
+    },
+    {
+      "nom_fichier": "piece_2_2856.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 1500433,
+      "checksum": "a01526f5b0b0454595c68977e0e2083d"
+    },
+    {
+      "nom_fichier": "piece_3_6523.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3588041,
+      "checksum": "57b280d5efab4ab1901b06464b0f59db"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1349958,
+    "depassement_sla": false,
+    "score_confiance": 0.745,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-09T20:22:07Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-04-09T10:22:07Z"
+    }
+  ],
+  "source": "EDI",
+  "fac_id": "FAC-2025-06183"
+}

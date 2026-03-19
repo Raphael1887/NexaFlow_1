@@ -1,0 +1,119 @@
+{
+  "_id": "6674cb01cb1c4af9ac268f83b8c61641",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-02957",
+    "fac_key": "FAC-2025-02957--4660b8f3c7b6",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-02T13:44:29Z",
+    "Montant_TTC": 14760.54,
+    "Montant_HT": 12300.45
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "372967888"
+    },
+    "recepteur": {
+      "nom": "Hexa Logistics",
+      "siren": "257830877"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-02T14:29:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 178
+      }
+    ],
+    "date_derniere_decision": "2025-02-02T14:29:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-02-05T14:23:30Z",
+      "date_enregistrement": "2025-02-05T14:23:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-02T14:55:29Z",
+        "date_fin": "2025-02-03T16:02:44Z",
+        "duree_traitement_sec": 90435,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-03T16:02:44Z",
+        "date_fin": "2025-02-05T14:23:30Z",
+        "duree_traitement_sec": 166846,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-02-05T14:23:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-02-07T07:13:38Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-11955"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 2.03,
+      "prix_unitaire_ht": 622.31,
+      "montant_ligne_ht": 1346.26,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.54,
+      "prix_unitaire_ht": 4307.65,
+      "montant_ligne_ht": 10954.19,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-02T13:44:29Z",
+    "updated_at": "2025-02-05T17:49:29Z",
+    "events_count": 12
+  },
+  "source": "SFTP",
+  "fac_id": "FAC-2025-02957"
+}

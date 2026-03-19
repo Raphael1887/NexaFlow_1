@@ -1,0 +1,135 @@
+{
+  "_id": "206d937f97f746c5ba58178156aa92bd",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05246",
+    "fac_key": "FAC-2025-05246--00aad4d895a4",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-06T15:17:24Z",
+    "Montant_TTC": 23338.17,
+    "Montant_HT": 21216.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "751951936"
+    },
+    "recepteur": {
+      "nom": "Sigma Holding",
+      "siren": "304434581"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-06T15:48:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 683
+      }
+    ],
+    "date_derniere_decision": "2025-08-06T15:48:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-09T14:39:14Z",
+      "date_enregistrement": "2025-08-09T14:39:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-06T15:55:24Z",
+        "date_fin": "2025-08-07T22:37:12Z",
+        "duree_traitement_sec": 110508,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-07T22:37:12Z",
+        "date_fin": "2025-08-08T22:09:11Z",
+        "duree_traitement_sec": 84719,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-08T22:09:11Z",
+        "date_fin": "2025-08-09T14:39:14Z",
+        "duree_traitement_sec": 59403,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-09T14:39:14Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-11T23:11:00Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-08-06T15:17:37Z",
+    "date_maj_technique": "2025-08-09T15:28:28Z",
+    "trace_id": "f5d23bb4-2e44-4af8-ae81-70f0f3ed57be",
+    "correlation_id": "8322b70d-5f7f-45f9-ac46-c179d67fd906"
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-07T18:17:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-08-08T05:17:24Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-07T04:17:24Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-949",
+    "contrat_ref": "CTR-890621",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

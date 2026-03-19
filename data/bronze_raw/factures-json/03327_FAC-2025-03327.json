@@ -1,0 +1,143 @@
+{
+  "_id": "6fc210518bcd411ba058c24158d99f41",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03327",
+    "fac_key": "FAC-2025-03327--7344e797663f",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-09T03:14:51Z",
+    "Montant_TTC": 28771.18,
+    "Montant_HT": 23975.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Consulting",
+      "siren": "176698773"
+    },
+    "recepteur": {
+      "nom": "Sigma Logistics",
+      "siren": "545738593"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-09T03:15:51Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 170
+      },
+      {
+        "date_retour": "2025-04-09T06:04:51Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2025-04-09T06:04:51Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-12T00:16:54Z",
+      "date_enregistrement": "2025-04-12T00:16:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-09T06:10:51Z",
+        "date_fin": "2025-04-10T05:49:56Z",
+        "duree_traitement_sec": 85145,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-10T05:49:56Z",
+        "date_fin": "2025-04-11T07:20:44Z",
+        "duree_traitement_sec": 91848,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-11T07:20:44Z",
+        "date_fin": "2025-04-12T00:16:54Z",
+        "duree_traitement_sec": 60970,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-12T00:16:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-12T21:11:53Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.59,
+      "prix_unitaire_ht": 6929.84,
+      "montant_ligne_ht": 23975.98,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-09T03:14:51Z",
+    "updated_at": "2025-04-11T07:58:51Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 1486593,
+    "depassement_sla": false,
+    "score_confiance": 0.829,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-04-11T13:14:51Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-482",
+    "contrat_ref": "CTR-642273",
+    "commande_ref": "CMD-948423"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

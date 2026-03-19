@@ -1,0 +1,125 @@
+{
+  "_id": "1701826a990b4c3b814ba266cb327347",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10696",
+    "fac_key": "FAC-2025-10696--033781154b1d",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-21T11:37:41Z",
+    "Montant_TTC": 14947.12,
+    "Montant_HT": 13588.29
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "204396375"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "458946225"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-21T12:30:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 239
+      }
+    ],
+    "date_derniere_decision": "2025-03-21T12:30:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-25T20:56:12Z",
+      "date_enregistrement": "2025-03-25T20:56:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-21T12:47:41Z",
+        "date_fin": "2025-03-23T10:55:35Z",
+        "duree_traitement_sec": 166074,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-23T10:55:35Z",
+        "date_fin": "2025-03-24T09:14:58Z",
+        "duree_traitement_sec": 80363,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-24T09:14:58Z",
+        "date_fin": "2025-03-25T20:56:12Z",
+        "duree_traitement_sec": 128474,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-25T20:56:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-27T04:44:22Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.42,
+      "prix_unitaire_ht": 12118.78,
+      "montant_ligne_ht": 13588.29,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 334510,
+    "depassement_sla": true,
+    "score_confiance": 0.691,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-21T14:37:41Z"
+    }
+  ]
+}

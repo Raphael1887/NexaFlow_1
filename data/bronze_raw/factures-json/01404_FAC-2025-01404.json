@@ -1,0 +1,122 @@
+{
+  "_id": "d93fb10364f34670a42bfd7be7b77ba0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-01404",
+    "fac_key": "FAC-2025-01404--275d19e0c95b",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-19T14:52:52Z",
+    "Montant_TTC": 1441.44,
+    "Montant_HT": 1201.2
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Consulting",
+      "siren": "111962992"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-19T15:23:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 438
+      }
+    ],
+    "date_derniere_decision": "2025-03-19T15:23:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-20T16:06:52Z",
+      "date_enregistrement": "2025-03-20T16:06:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-19T15:44:52Z",
+        "date_fin": "2025-03-19T22:38:58Z",
+        "duree_traitement_sec": 24846,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-19T22:38:58Z",
+        "date_fin": "2025-03-20T16:06:52Z",
+        "duree_traitement_sec": 62874,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-20T16:06:52Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-23T03:02:13Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 14.65,
+      "prix_unitaire_ht": 741.51,
+      "montant_ligne_ht": 1201.2,
+      "taux_tva": 0.2
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2432014,
+    "depassement_sla": true,
+    "score_confiance": 0.739,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-21T20:52:52Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-22T02:52:52Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-22T07:52:52Z"
+    }
+  ],
+  "source": "EMAIL"
+}

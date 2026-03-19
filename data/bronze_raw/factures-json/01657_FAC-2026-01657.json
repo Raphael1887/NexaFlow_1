@@ -1,0 +1,165 @@
+{
+  "_id": "1beaa83f902e443ab21414dad571c2d8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-01657",
+    "fac_key": "FAC-2026-01657--83c421a8f1fd",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-07T13:12:19Z",
+    "Montant_TTC": 19737.11,
+    "Montant_HT": 19737.11
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Digital",
+      "siren": "491970732"
+    },
+    "recepteur": {
+      "nom": "Alpha Consulting",
+      "siren": "822835949"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-07T13:51:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 284
+      }
+    ],
+    "date_derniere_decision": "2026-02-07T13:51:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-10T13:45:10Z",
+      "date_enregistrement": "2026-02-10T13:45:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-07T14:17:19Z",
+        "date_fin": "2026-02-09T03:48:51Z",
+        "duree_traitement_sec": 135092,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-09T03:48:51Z",
+        "date_fin": "2026-02-10T08:11:50Z",
+        "duree_traitement_sec": 102179,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-10T08:11:50Z",
+        "date_fin": "2026-02-10T13:45:10Z",
+        "duree_traitement_sec": 20000,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-10T13:45:10Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-11T02:06:46Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.67,
+      "prix_unitaire_ht": 1628.05,
+      "montant_ligne_ht": 5042.05,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 1.66,
+      "prix_unitaire_ht": 389.35,
+      "montant_ligne_ht": 1550.68,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 19.76,
+      "prix_unitaire_ht": 1023.35,
+      "montant_ligne_ht": 3975.72,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 19.37,
+      "prix_unitaire_ht": 2629.82,
+      "montant_ligne_ht": 9168.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1991124,
+    "depassement_sla": true,
+    "score_confiance": 0.502,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-02-08T04:12:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-09T11:12:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "ES",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

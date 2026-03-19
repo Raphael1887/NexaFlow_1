@@ -1,0 +1,167 @@
+{
+  "_id": "07940e89e85b45e3b6f3d8fb4042c72c",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13630",
+    "fac_key": "FAC-2025-13630--fa69ec2df0f1",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-22T10:32:20Z",
+    "Montant_TTC": 15153.0,
+    "Montant_HT": 14363.03
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "976935528"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "730872633"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-22T10:51:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 127
+      }
+    ],
+    "date_derniere_decision": "2025-11-22T10:51:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-24T17:05:18Z",
+      "date_enregistrement": "2025-11-24T17:05:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-22T10:55:20Z",
+        "date_fin": "2025-11-23T20:58:35Z",
+        "duree_traitement_sec": 122595,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-23T20:58:35Z",
+        "date_fin": "2025-11-24T17:05:18Z",
+        "duree_traitement_sec": 72403,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-24T17:05:18Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-26T05:46:24Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.16,
+      "prix_unitaire_ht": 5629.43,
+      "montant_ligne_ht": 9126.82,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 17.61,
+      "prix_unitaire_ht": 66.24,
+      "montant_ligne_ht": 176.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 9.29,
+      "prix_unitaire_ht": 651.23,
+      "montant_ligne_ht": 2784.53,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 11.43,
+      "prix_unitaire_ht": 104.3,
+      "montant_ligne_ht": 140.09,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 19.14,
+      "prix_unitaire_ht": 249.17,
+      "montant_ligne_ht": 440.81,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Logistique",
+      "quantite": 10.54,
+      "prix_unitaire_ht": 1396.32,
+      "montant_ligne_ht": 1694.21,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-22T10:32:49Z",
+    "date_maj_technique": "2025-11-26T22:56:49Z",
+    "trace_id": "f9aacdba-4644-495e-9fa6-4e22111d6379",
+    "correlation_id": "e7888a5a-7a58-4695-8fa2-417a9f1edbe6"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-22T10:32:20Z",
+    "updated_at": "2025-11-27T12:04:20Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 2239409,
+    "depassement_sla": false,
+    "score_confiance": 0.535,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  }
+}

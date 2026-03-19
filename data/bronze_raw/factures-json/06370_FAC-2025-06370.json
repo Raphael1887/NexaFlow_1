@@ -1,0 +1,147 @@
+{
+  "_id": "4158ac062e554c3b93873d6c53ff0c8d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-06370",
+    "fac_key": "FAC-2025-06370--18089fca4ba7",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-21T13:22:42Z",
+    "Montant_TTC": 15391.23,
+    "Montant_HT": 15391.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "600012294"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "099540510"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-21T14:10:42Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 653
+      }
+    ],
+    "date_derniere_decision": "2025-01-21T14:10:42Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-22T15:48:59Z",
+      "date_enregistrement": "2025-01-22T15:49:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-21T14:27:42Z",
+        "date_fin": "2025-01-21T17:35:06Z",
+        "duree_traitement_sec": 11244,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-21T17:35:06Z",
+        "date_fin": "2025-01-22T15:48:59Z",
+        "duree_traitement_sec": 80033,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-22T15:48:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-23T08:22:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-91014"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 15.93,
+      "prix_unitaire_ht": 4558.02,
+      "montant_ligne_ht": 15391.23,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-01-21T13:22:52Z",
+    "date_maj_technique": "2025-02-04T18:05:36Z",
+    "trace_id": "2a2e12f9-0abb-4e1c-922e-c86484245657",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-21T13:22:42Z",
+    "updated_at": "2025-01-26T22:53:42Z",
+    "events_count": 3
+  },
+  "kpi": {
+    "delai_total_sec": 1787707,
+    "depassement_sla": true,
+    "score_confiance": 0.896,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-23T11:22:42Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-756",
+    "contrat_ref": "CTR-699706",
+    "commande_ref": "CMD-341109"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

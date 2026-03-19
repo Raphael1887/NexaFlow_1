@@ -1,0 +1,190 @@
+{
+  "_id": "4e7db9840fdf451eb2b1af3cbce9643e",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11050",
+    "fac_key": "FAC-2025-11050--8baa88ca5dd9",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-03T07:33:36Z",
+    "Montant_TTC": 7260.94,
+    "Montant_HT": 7260.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Groupe",
+      "siren": "098385222"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "239164245"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-03T07:53:36Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 350
+      }
+    ],
+    "date_derniere_decision": "2025-10-03T07:53:36Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-07T13:39:48Z",
+      "date_enregistrement": "2025-10-07T13:39:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-03T07:56:36Z",
+        "date_fin": "2025-10-05T07:42:48Z",
+        "duree_traitement_sec": 171972,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-05T07:42:48Z",
+        "date_fin": "2025-10-06T14:52:33Z",
+        "duree_traitement_sec": 112185,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-06T14:52:33Z",
+        "date_fin": "2025-10-07T13:39:48Z",
+        "duree_traitement_sec": 82035,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-07T13:39:48Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-07T17:08:23Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 19.94,
+      "prix_unitaire_ht": 250.85,
+      "montant_ligne_ht": 728.07,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.34,
+      "prix_unitaire_ht": 987.5,
+      "montant_ligne_ht": 4110.52,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 13.23,
+      "prix_unitaire_ht": 738.99,
+      "montant_ligne_ht": 1449.37,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 11.38,
+      "prix_unitaire_ht": 68.39,
+      "montant_ligne_ht": 282.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 11.36,
+      "prix_unitaire_ht": 170.18,
+      "montant_ligne_ht": 690.19,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-03T07:33:54Z",
+    "date_maj_technique": "2025-10-14T09:34:28Z",
+    "trace_id": "740b337f-98ad-41e3-ba4f-2ab438ea411d",
+    "correlation_id": "2c0b28da-d266-457b-ac0d-5e8f8d175c30"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1501982,
+    "depassement_sla": false,
+    "score_confiance": 0.954,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-05T09:33:36Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-101",
+    "contrat_ref": "CTR-474022",
+    "commande_ref": "CMD-320700"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

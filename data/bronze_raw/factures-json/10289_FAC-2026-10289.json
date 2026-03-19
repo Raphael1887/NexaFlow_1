@@ -1,0 +1,201 @@
+{
+  "_id": "6ebc651a5ca64bcb9fb97f505ef09100",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2026-10289",
+    "fac_key": "FAC-2026-10289--3b1821c37d73",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-11T16:39:49Z",
+    "Montant_TTC": 502.46,
+    "Montant_HT": 502.46
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "288897496"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "042856471"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T16:52:49Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 547
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T16:52:49Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-14T10:05:20Z",
+      "date_enregistrement": "2026-01-14T10:05:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T17:21:49Z",
+        "date_fin": "2026-01-12T23:15:54Z",
+        "duree_traitement_sec": 107645,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-12T23:15:54Z",
+        "date_fin": "2026-01-14T00:53:57Z",
+        "duree_traitement_sec": 92283,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-14T00:53:57Z",
+        "date_fin": "2026-01-14T10:05:20Z",
+        "duree_traitement_sec": 33083,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-14T10:05:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-15T23:50:13Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.2,
+      "prix_unitaire_ht": 170.96,
+      "montant_ligne_ht": 330.95,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 18.88,
+      "prix_unitaire_ht": 91.87,
+      "montant_ligne_ht": 110.77,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 18.04,
+      "prix_unitaire_ht": 7.38,
+      "montant_ligne_ht": 35.78,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 16.13,
+      "prix_unitaire_ht": 3.03,
+      "montant_ligne_ht": 6.23,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 17.58,
+      "prix_unitaire_ht": 3.78,
+      "montant_ligne_ht": 12.71,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 6.04,
+      "prix_unitaire_ht": 1.62,
+      "montant_ligne_ht": 6.02,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-11T16:40:00Z",
+    "date_maj_technique": "2026-01-16T23:45:03Z",
+    "trace_id": "074f5783-3a52-4f5e-8514-ac7740f41204",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2026-01-11T16:39:49Z",
+    "updated_at": "2026-01-17T00:48:49Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-14T12:39:49Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-12T22:39:49Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2026-10289",
+    "invoiceDate": "2026-01-11T16:39:49Z",
+    "issuerName": "Luna Retail"
+  }
+}

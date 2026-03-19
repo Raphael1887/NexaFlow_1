@@ -1,0 +1,128 @@
+{
+  "_id": "b7abc0d87b0d49f781d3c4db60cde2a4",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-04742",
+    "fac_key": "FAC-2025-04742--3c750db9f252",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-06-20T12:24:19Z",
+    "Montant_TTC": 14489.35,
+    "Montant_HT": 14489.35
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Logistics",
+      "siren": "221330088"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "898465795"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-20T12:51:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 761
+      }
+    ],
+    "date_derniere_decision": "2025-06-20T12:51:19Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-06-23T11:10:33Z",
+      "date_enregistrement": "2025-06-23T11:10:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-20T12:53:19Z",
+        "date_fin": "2025-06-22T11:21:36Z",
+        "duree_traitement_sec": 167297,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-22T11:21:36Z",
+        "date_fin": "2025-06-23T11:10:33Z",
+        "duree_traitement_sec": 85737,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-06-23T11:10:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-06-24T18:22:08Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-06-20T12:24:19Z",
+    "updated_at": "2025-06-21T20:09:19Z",
+    "events_count": 8
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-23T08:24:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-22T02:24:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-22T15:24:19Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "legacy-erp"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-04742",
+    "invoiceDate": "2025-06-20T12:24:19Z",
+    "issuerName": "Nova Logistics"
+  }
+}

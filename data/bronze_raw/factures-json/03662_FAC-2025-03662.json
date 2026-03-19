@@ -1,0 +1,190 @@
+{
+  "_id": "63487510a68143ed8945cf964e9bdf0e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03662",
+    "fac_key": "FAC-2025-03662--4528382a9065",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-12T16:52:09Z",
+    "Montant_TTC": 28831.82,
+    "Montant_HT": 24026.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Holding",
+      "siren": "803530281"
+    },
+    "recepteur": {
+      "nom": "Omega Groupe",
+      "siren": "563662470"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-12T17:12:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 572
+      }
+    ],
+    "date_derniere_decision": "2025-11-12T17:12:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-11-15T06:11:17Z",
+      "date_enregistrement": "2025-11-15T06:11:21Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-12T17:20:09Z",
+        "date_fin": "2025-11-14T07:05:28Z",
+        "duree_traitement_sec": 135919,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-14T07:05:28Z",
+        "date_fin": "2025-11-15T06:11:17Z",
+        "duree_traitement_sec": 83149,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-11-15T06:11:17Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-11-16T21:01:33Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-93075"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.88,
+      "prix_unitaire_ht": 3757.72,
+      "montant_ligne_ht": 13251.12,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.31,
+      "prix_unitaire_ht": 2197.2,
+      "montant_ligne_ht": 2241.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 11.61,
+      "prix_unitaire_ht": 339.64,
+      "montant_ligne_ht": 1108.65,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 19.32,
+      "prix_unitaire_ht": 939.03,
+      "montant_ligne_ht": 2803.31,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 18.22,
+      "prix_unitaire_ht": 2394.95,
+      "montant_ligne_ht": 2552.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 17.19,
+      "prix_unitaire_ht": 468.45,
+      "montant_ligne_ht": 2069.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-11-12T16:52:27Z",
+    "date_maj_technique": "2025-11-23T12:42:33Z",
+    "trace_id": "880f89ac-3afe-41e8-8760-0234fd5d959d",
+    "correlation_id": "98fd4517-e68a-45a0-b20f-dafa51e11149"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-11-12T16:52:09Z",
+    "updated_at": "2025-11-17T21:22:09Z",
+    "events_count": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-14T08:52:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-14T09:52:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-11-13T05:52:09Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "PACA",
+    "pays": "MA",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

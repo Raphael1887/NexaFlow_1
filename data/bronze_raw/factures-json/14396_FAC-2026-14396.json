@@ -1,0 +1,133 @@
+{
+  "_id": "ea672dd35cff418da36dd879e1a26c45",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-14396",
+    "fac_key": "FAC-2026-14396--6ce60a751c22",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-20T12:59:04Z",
+    "Montant_TTC": 27154.47,
+    "Montant_HT": 24685.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "964773386"
+    },
+    "recepteur": {
+      "nom": "Delta Services",
+      "siren": "604234395"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-20T13:47:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 837
+      },
+      {
+        "date_retour": "2026-01-20T16:40:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 257
+      },
+      {
+        "date_retour": "2026-01-20T18:11:04Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2026-01-20T18:11:04Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.2,
+      "prix_unitaire_ht": 3910.82,
+      "montant_ligne_ht": 11147.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.75,
+      "prix_unitaire_ht": 4249.28,
+      "montant_ligne_ht": 5588.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 14.53,
+      "prix_unitaire_ht": 1138.47,
+      "montant_ligne_ht": 3535.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 10.01,
+      "prix_unitaire_ht": 1809.02,
+      "montant_ligne_ht": 2402.95,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 13.32,
+      "prix_unitaire_ht": 570.76,
+      "montant_ligne_ht": 2011.17,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 2243875,
+    "depassement_sla": false,
+    "score_confiance": 0.889,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-20T19:59:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-22T04:59:04Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "ARA",
+    "pays": "MA",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

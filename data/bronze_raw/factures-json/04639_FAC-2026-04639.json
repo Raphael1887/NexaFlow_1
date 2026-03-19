@@ -1,0 +1,192 @@
+{
+  "_id": "276fe4ae262949bfa34a80ef731a5876",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2026-04639",
+    "fac_key": "FAC-2026-04639--e3e821c79539",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-11T07:27:03Z",
+    "Montant_TTC": 17887.26,
+    "Montant_HT": 17887.26
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Logistics",
+      "siren": "729102898"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "012023876"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-11T07:36:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 42
+      }
+    ],
+    "date_derniere_decision": "2026-01-11T07:36:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-15T01:53:24Z",
+      "date_enregistrement": "2026-01-15T01:53:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-11T07:37:03Z",
+        "date_fin": "2026-01-12T19:39:00Z",
+        "duree_traitement_sec": 129717,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-12T19:39:00Z",
+        "date_fin": "2026-01-13T05:11:22Z",
+        "duree_traitement_sec": 34342,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-13T05:11:22Z",
+        "date_fin": "2026-01-15T01:53:24Z",
+        "duree_traitement_sec": 160922,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-15T01:53:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-15T23:23:30Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.36,
+      "prix_unitaire_ht": 789.87,
+      "montant_ligne_ht": 3884.92,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.71,
+      "prix_unitaire_ht": 2151.58,
+      "montant_ligne_ht": 5615.22,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.09,
+      "prix_unitaire_ht": 7683.19,
+      "montant_ligne_ht": 8387.12,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-01-11T07:27:19Z",
+    "date_maj_technique": "2026-01-31T11:08:02Z",
+    "trace_id": "b10aeb8b-1a33-4a45-be66-77181160fd5d",
+    "correlation_id": "be78c954-dc60-48a7-881a-6a63fbb6d198"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-01-11T07:27:03Z",
+    "updated_at": "2026-01-13T16:28:03Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4979.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3179102,
+      "checksum": "7314f3e9ae7040c894a222239c719f21"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 778354,
+    "depassement_sla": true,
+    "score_confiance": 0.801,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-12T15:27:03Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-13T15:27:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE",
+  "fac_id": "FAC-2026-04639",
+  "fac_key": "FAC-2026-04639--e3e821c79539",
+  "fac_type": "O2C",
+  "fac_emet": "SAT1",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": false,
+  "fac_sdate": "2026-01-11T07:27:03Z",
+  "montant_ttc": 17887.26,
+  "montant_ht": 17887.26,
+  "emetteur_nom": "Omega Logistics",
+  "emetteur_siren": "729102898",
+  "recepteur_nom": "Gamma Énergie",
+  "recepteur_siren": "012023876"
+}

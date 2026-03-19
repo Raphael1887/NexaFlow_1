@@ -1,0 +1,133 @@
+{
+  "_id": "2ce9b735b81c496b81f6f9dbfb848fe9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12876",
+    "fac_key": "FAC-2025-12876--1235c01cff2b",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-10T16:30:21Z",
+    "Montant_TTC": 4552.88,
+    "Montant_HT": 4552.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "414970485"
+    },
+    "recepteur": {
+      "nom": "Luna Énergie",
+      "siren": "283706320"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-10T16:50:21Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 184
+      }
+    ],
+    "date_derniere_decision": "2025-09-10T16:50:21Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-09-12T13:31:33Z",
+      "date_enregistrement": "2025-09-12T13:31:33Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-10T17:18:21Z",
+        "date_fin": "2025-09-11T11:37:00Z",
+        "duree_traitement_sec": 65919,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-11T11:37:00Z",
+        "date_fin": "2025-09-12T13:31:33Z",
+        "duree_traitement_sec": 93273,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-09-12T13:31:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-09-13T23:21:30Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ERP",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-09-10T16:30:32Z",
+    "date_maj_technique": "2025-09-21T08:53:16Z",
+    "trace_id": "62378914-5aa7-4e11-8501-66e421a3019b",
+    "correlation_id": "4d0ad68b-5c65-44da-b9a8-2f4dafd8e7d1"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6781.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3219839,
+      "checksum": "a4d5e4243a2249e2a979a785a1848e60"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-13T02:30:21Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "HAUTE"
+}

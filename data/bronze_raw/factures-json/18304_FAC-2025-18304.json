@@ -1,0 +1,131 @@
+{
+  "_id": "d09f0c2a40984ae7af93e04a86824212",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18304",
+    "fac_key": "FAC-2025-18304--8299a10f7b32",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-05T22:10:03Z",
+    "Montant_TTC": 17536.39,
+    "Montant_HT": 14613.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "152429826"
+    },
+    "recepteur": {
+      "nom": "Luna Retail",
+      "siren": "625399448"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-05T22:46:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 125
+      }
+    ],
+    "date_derniere_decision": "2025-11-05T22:46:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-07T07:13:33Z",
+      "date_enregistrement": "2025-11-07T07:13:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-05T23:09:03Z",
+        "date_fin": "2025-11-06T04:49:41Z",
+        "duree_traitement_sec": 20438,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-06T04:49:41Z",
+        "date_fin": "2025-11-06T12:35:28Z",
+        "duree_traitement_sec": 27947,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-06T12:35:28Z",
+        "date_fin": "2025-11-07T07:13:33Z",
+        "duree_traitement_sec": 67085,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-07T07:13:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-09T04:41:12Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 12.2,
+      "prix_unitaire_ht": 3381.48,
+      "montant_ligne_ht": 14613.66,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-11-05T22:10:33Z",
+    "date_maj_technique": "2025-11-22T23:16:26Z",
+    "trace_id": "d5653d04-acf5-4fbf-8b7d-e291f4c4e6ee",
+    "correlation_id": "1f483251-e94f-40ef-b378-93a6d85f058d"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

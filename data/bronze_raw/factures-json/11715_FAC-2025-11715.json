@@ -1,0 +1,142 @@
+{
+  "_id": "aeba2381c2ad4d9498d9c2cb1072e688",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-11715",
+    "fac_key": "FAC-2025-11715--f62db2545a1c",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-01T10:31:11Z",
+    "Montant_TTC": 27727.15,
+    "Montant_HT": 23105.96
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Consulting",
+      "siren": "110046816"
+    },
+    "recepteur": {
+      "nom": "Gamma Consulting",
+      "siren": "352366864"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-01T11:12:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 705
+      },
+      {
+        "date_retour": "2025-09-01T11:31:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 343
+      }
+    ],
+    "date_derniere_decision": "2025-09-01T11:31:11Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 14.39,
+      "prix_unitaire_ht": 3560.22,
+      "montant_ligne_ht": 7697.06,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 15.81,
+      "prix_unitaire_ht": 2433.22,
+      "montant_ligne_ht": 3396.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 12.27,
+      "prix_unitaire_ht": 1922.52,
+      "montant_ligne_ht": 4395.97,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 12.88,
+      "prix_unitaire_ht": 1417.07,
+      "montant_ligne_ht": 2936.07,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 12.83,
+      "prix_unitaire_ht": 641.65,
+      "montant_ligne_ht": 1835.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 4.47,
+      "prix_unitaire_ht": 722.29,
+      "montant_ligne_ht": 2844.75,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 2430624,
+    "depassement_sla": true,
+    "score_confiance": 0.782,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-03T01:31:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-03T20:31:11Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-09-01T20:31:11Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-372",
+    "contrat_ref": "CTR-277816",
+    "commande_ref": "CMD-680011"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

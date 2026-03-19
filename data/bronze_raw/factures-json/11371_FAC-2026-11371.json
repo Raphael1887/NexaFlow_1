@@ -1,0 +1,163 @@
+{
+  "_id": "85e29ed1f3db45488cf6f04be7190222",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-11371",
+    "fac_key": "FAC-2026-11371--130ddd7a4e55",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-29T12:52:57Z",
+    "Montant_TTC": 12226.48,
+    "Montant_HT": 11114.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Retail",
+      "siren": "374299502"
+    },
+    "recepteur": {
+      "nom": "Delta Holding",
+      "siren": "304179455"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-29T13:47:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 413
+      }
+    ],
+    "date_derniere_decision": "2026-01-29T13:47:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-02T06:33:45Z",
+      "date_enregistrement": "2026-02-02T06:33:48Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-29T14:10:57Z",
+        "date_fin": "2026-01-30T12:09:32Z",
+        "duree_traitement_sec": 79115,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-30T12:09:32Z",
+        "date_fin": "2026-01-31T11:57:15Z",
+        "duree_traitement_sec": 85663,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-31T11:57:15Z",
+        "date_fin": "2026-02-02T06:33:45Z",
+        "duree_traitement_sec": 153390,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-02T06:33:45Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-04T00:56:16Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 12.17,
+      "prix_unitaire_ht": 778.57,
+      "montant_ligne_ht": 2103.49,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 12.26,
+      "prix_unitaire_ht": 1165.03,
+      "montant_ligne_ht": 5513.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 3.37,
+      "prix_unitaire_ht": 482.41,
+      "montant_ligne_ht": 1492.43,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 5.51,
+      "prix_unitaire_ht": 795.56,
+      "montant_ligne_ht": 2005.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-01-29T12:53:18Z",
+    "date_maj_technique": "2026-02-13T02:21:04Z",
+    "trace_id": "613fe00a-e7cf-4e52-b3b8-cc085a0454a1",
+    "correlation_id": "1dc0980b-1f74-4cc5-8a53-89f4aeb94d31"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-29T12:52:57Z",
+    "updated_at": "2026-01-31T13:22:57Z",
+    "events_count": 3
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "EDI"
+}

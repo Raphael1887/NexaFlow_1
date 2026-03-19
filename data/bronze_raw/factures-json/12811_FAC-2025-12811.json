@@ -1,0 +1,138 @@
+{
+  "_id": "8725f3e0bdd9433381ecdfba0330841d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12811",
+    "fac_key": "FAC-2025-12811--c82983539081",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-27T16:38:27Z",
+    "Montant_TTC": 473.42,
+    "Montant_HT": 448.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Digital",
+      "siren": "845295100"
+    },
+    "recepteur": {
+      "nom": "Atlas Groupe",
+      "siren": "944530909"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-27T17:38:27Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 250
+      },
+      {
+        "date_retour": "2025-10-27T18:16:27Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 747
+      }
+    ],
+    "date_derniere_decision": "2025-10-27T18:16:27Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.7,
+      "prix_unitaire_ht": 68.15,
+      "montant_ligne_ht": 256.27,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 5.41,
+      "prix_unitaire_ht": 5.28,
+      "montant_ligne_ht": 15.48,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.6,
+      "prix_unitaire_ht": 16.37,
+      "montant_ligne_ht": 16.76,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 14.59,
+      "prix_unitaire_ht": 128.41,
+      "montant_ligne_ht": 160.23,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-27T16:38:49Z",
+    "date_maj_technique": "2025-11-16T08:35:33Z",
+    "trace_id": "c1009bd4-bcff-47cd-93dc-2336b2b15998",
+    "correlation_id": "ebd8a1b8-407a-459a-882f-cd44759a7624"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-27T16:38:27Z",
+    "updated_at": "2025-11-05T19:38:27Z",
+    "events_count": 1
+  },
+  "kpi": {
+    "delai_total_sec": 288154,
+    "depassement_sla": false,
+    "score_confiance": 0.534,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-29T09:38:27Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-29T00:38:27Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-274",
+    "contrat_ref": "CTR-731381",
+    "commande_ref": "CMD-372448"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

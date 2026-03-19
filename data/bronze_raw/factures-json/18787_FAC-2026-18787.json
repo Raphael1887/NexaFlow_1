@@ -1,0 +1,99 @@
+{
+  "_id": "04e43505cffa49ea85a889401828eca0",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18787",
+    "fac_key": "FAC-2026-18787--65e678697f0b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-21T04:34:13Z",
+    "Montant_TTC": 12065.59,
+    "Montant_HT": 10968.72
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Santé",
+      "siren": "077548751"
+    },
+    "recepteur": {
+      "nom": "Omega Logistics",
+      "siren": "486558346"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-21T05:03:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 319
+      },
+      {
+        "date_retour": "2026-01-21T07:05:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 254
+      },
+      {
+        "date_retour": "2026-01-21T09:57:13Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 763
+      }
+    ],
+    "date_derniere_decision": "2026-01-21T09:57:13Z"
+  },
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-01-21T04:34:15Z",
+    "date_maj_technique": "2026-01-26T08:27:12Z",
+    "trace_id": "3f72278d-f9fc-408f-a827-7b2aed8885ad",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2026-01-21T04:34:13Z",
+    "updated_at": "2026-01-26T13:11:13Z",
+    "events_count": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-01-23T23:34:13Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-22T15:34:13Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-21T19:34:13Z"
+    }
+  ],
+  "source": "GED"
+}

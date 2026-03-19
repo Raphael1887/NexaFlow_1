@@ -1,0 +1,173 @@
+{
+  "_id": "aa6d6453fbd64a99aa1ed85393d5a302",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05323",
+    "fac_key": "FAC-2025-05323--fd8a17d8b58d",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-18T01:35:23Z",
+    "Montant_TTC": 8674.21,
+    "Montant_HT": 8674.21
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Industrie",
+      "siren": "583689432"
+    },
+    "recepteur": {
+      "nom": "Delta Santé",
+      "siren": "856391968"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-18T02:05:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 816
+      }
+    ],
+    "date_derniere_decision": "2025-07-18T02:05:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-20T14:37:49Z",
+      "date_enregistrement": "2025-07-20T14:37:52Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-18T02:18:23Z",
+        "date_fin": "2025-07-19T09:25:51Z",
+        "duree_traitement_sec": 112048,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-19T09:25:51Z",
+        "date_fin": "2025-07-19T16:59:46Z",
+        "duree_traitement_sec": 27235,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-19T16:59:46Z",
+        "date_fin": "2025-07-20T14:37:49Z",
+        "duree_traitement_sec": 77883,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-20T14:37:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-22T01:22:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 14.19,
+      "prix_unitaire_ht": 2202.93,
+      "montant_ligne_ht": 3087.76,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.77,
+      "prix_unitaire_ht": 1152.06,
+      "montant_ligne_ht": 1381.65,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 3.08,
+      "prix_unitaire_ht": 36.57,
+      "montant_ligne_ht": 159.12,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 12.34,
+      "prix_unitaire_ht": 1343.61,
+      "montant_ligne_ht": 4045.68,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-07-18T01:35:23Z",
+    "updated_at": "2025-07-24T03:23:23Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1443.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1298017,
+      "checksum": "bc12344bd4c44f8bb0282d50c8a6ce65"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-19T16:35:23Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-07-18T22:35:23Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "NAQ",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "_id": "1145870ed2e3412c9c996330721bcc13",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18474",
+    "fac_key": "FAC-2025-18474--1e9cccc1bf6b",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-04-11T23:20:35Z",
+    "Montant_TTC": 941.48,
+    "Montant_HT": 892.4
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "914536246"
+    },
+    "recepteur": {
+      "nom": "Hexa Digital",
+      "siren": "450240348"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-11T23:56:35Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 456
+      },
+      {
+        "date_retour": "2025-04-12T01:08:35Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 577
+      }
+    ],
+    "date_derniere_decision": "2025-04-12T01:08:35Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 15.96,
+      "prix_unitaire_ht": 209.26,
+      "montant_ligne_ht": 892.4,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-11T23:20:56Z",
+    "date_maj_technique": "2025-04-13T05:29:46Z",
+    "trace_id": "e600b6d4-9264-403b-a513-8f5b5813c470",
+    "correlation_id": "2e4bc895-2341-4404-9e54-cde31fb47966"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-04-11T23:20:35Z",
+    "updated_at": "2025-04-21T02:54:35Z",
+    "events_count": 9
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4651.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 803123,
+      "checksum": "fa9ccd8450644e2c8da6863b55c25f94"
+    },
+    {
+      "nom_fichier": "piece_2_5973.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 624425,
+      "checksum": "71cf61dd383447a58569d2ad36032d31"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2261303,
+    "depassement_sla": true,
+    "score_confiance": 0.654,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-764",
+    "contrat_ref": "CTR-700341",
+    "commande_ref": "CMD-264671"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

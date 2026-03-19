@@ -1,0 +1,102 @@
+{
+  "_id": "953f39d5083a45788a1b05a5f5942f33",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-05744",
+    "fac_key": "FAC-2025-05744--818be1eb4c78",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-07T09:37:44Z",
+    "Montant_TTC": 21889.05,
+    "Montant_HT": 19899.14
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "140205860"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "911180027"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-07T10:14:44Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 793
+      },
+      {
+        "date_retour": "2025-09-07T11:13:44Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 856
+      },
+      {
+        "date_retour": "2025-09-07T13:59:44Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 799
+      }
+    ],
+    "date_derniere_decision": "2025-09-07T13:59:44Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 5.78,
+      "prix_unitaire_ht": 8282.37,
+      "montant_ligne_ht": 19899.14,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-09-07T09:37:45Z",
+    "date_maj_technique": "2025-09-24T19:05:48Z",
+    "trace_id": "dade46c9-5f5c-4028-89e3-d08c210a76eb",
+    "correlation_id": "fb03debf-01df-4a46-adf0-bbf978be00fa"
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2893.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 3552862,
+      "checksum": "c87df9d8511a420f94077e5e7bfa3cec"
+    },
+    {
+      "nom_fichier": "piece_2_8256.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 967433,
+      "checksum": "9b18634598f446a0a6c7044a2380bf08"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 41599,
+    "depassement_sla": true,
+    "score_confiance": 0.89,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-09T08:37:44Z"
+    }
+  ]
+}

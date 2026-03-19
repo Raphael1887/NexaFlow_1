@@ -1,0 +1,157 @@
+{
+  "_id": "0651c553f65f45e8aeefcd4621c8726d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18578",
+    "fac_key": "FAC-2025-18578--2f49d97082c2",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-16T03:32:04Z",
+    "Montant_TTC": 1599.47,
+    "Montant_HT": 1332.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Industrie",
+      "siren": "523828731"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "940839872"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-16T03:41:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 534
+      }
+    ],
+    "date_derniere_decision": "2025-12-16T03:41:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-18T01:09:50Z",
+      "date_enregistrement": "2025-12-18T01:09:55Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-16T03:48:04Z",
+        "date_fin": "2025-12-16T21:20:47Z",
+        "duree_traitement_sec": 63163,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-16T21:20:47Z",
+        "date_fin": "2025-12-17T10:27:22Z",
+        "duree_traitement_sec": 47195,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-17T10:27:22Z",
+        "date_fin": "2025-12-18T01:09:50Z",
+        "duree_traitement_sec": 52948,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-18T01:09:50Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-19T02:50:58Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 7.18,
+      "prix_unitaire_ht": 373.74,
+      "montant_ligne_ht": 1332.89,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-12-16T03:32:09Z",
+    "date_maj_technique": "2025-12-26T16:00:16Z",
+    "trace_id": "95e33562-dfdf-464c-92ca-ff0e63e6e410",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.workflow",
+    "priorite": "HAUTE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-16T03:32:04Z",
+    "updated_at": "2025-12-19T10:27:04Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 1740067,
+    "depassement_sla": true,
+    "score_confiance": 0.678,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-718",
+    "contrat_ref": "CTR-295779",
+    "commande_ref": "CMD-255644"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

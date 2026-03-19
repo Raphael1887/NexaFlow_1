@@ -1,0 +1,122 @@
+{
+  "_id": "549b988131cd4a4c837687a59b18f24e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-19938",
+    "fac_key": "FAC-2025-19938--09ccd2916d83",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-04T09:58:19Z",
+    "Montant_TTC": 24769.5,
+    "Montant_HT": 20641.25
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "213148972"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-04T10:56:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 846
+      },
+      {
+        "date_retour": "2025-02-04T11:53:19Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 721
+      },
+      {
+        "date_retour": "2025-02-04T11:57:19Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Doublon technique détecté",
+        "duree_traitement_sec": 104
+      }
+    ],
+    "date_derniere_decision": "2025-02-04T11:57:19Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 8.08,
+      "prix_unitaire_ht": 4599.52,
+      "montant_ligne_ht": 14332.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.08,
+      "prix_unitaire_ht": 312.47,
+      "montant_ligne_ht": 1403.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 2.97,
+      "prix_unitaire_ht": 2034.83,
+      "montant_ligne_ht": 4904.88,
+      "taux_tva": 0.2
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-04T09:58:19Z",
+    "updated_at": "2025-02-11T11:53:19Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 747625,
+    "depassement_sla": false,
+    "score_confiance": 0.914,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-05T12:58:19Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-06T18:58:19Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-05T17:58:19Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

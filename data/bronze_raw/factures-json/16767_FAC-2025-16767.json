@@ -1,0 +1,154 @@
+{
+  "_id": "192373fed30f4af098614c7c840e0365",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16767",
+    "fac_key": "FAC-2025-16767--72b2690a3389",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-24T08:44:54Z",
+    "Montant_TTC": 11743.05,
+    "Montant_HT": 11130.85
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "124925030"
+    },
+    "recepteur": {
+      "nom": "Atlas Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-24T09:18:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 353
+      }
+    ],
+    "date_derniere_decision": "2025-04-24T09:18:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-28T06:19:25Z",
+      "date_enregistrement": "2025-04-28T06:19:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-24T09:27:54Z",
+        "date_fin": "2025-04-25T14:49:07Z",
+        "duree_traitement_sec": 105673,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-25T14:49:07Z",
+        "date_fin": "2025-04-27T07:54:08Z",
+        "duree_traitement_sec": 147901,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-27T07:54:08Z",
+        "date_fin": "2025-04-28T06:19:25Z",
+        "duree_traitement_sec": 80717,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-28T06:19:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-30T00:50:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.84,
+      "prix_unitaire_ht": 3997.03,
+      "montant_ligne_ht": 6604.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 10.62,
+      "prix_unitaire_ht": 1910.55,
+      "montant_ligne_ht": 1978.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.95,
+      "prix_unitaire_ht": 643.86,
+      "montant_ligne_ht": 2547.29,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-04-24T08:45:21Z",
+    "date_maj_technique": "2025-05-12T06:55:48Z",
+    "trace_id": "b488dbe0-1567-4dfb-9f0e-ec3fa60e2121",
+    "correlation_id": "797449f1-f00c-4ddb-a0aa-e37911e47aae"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1226146,
+    "depassement_sla": true,
+    "score_confiance": 0.84,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "2bf999f3e5de44f6a6cfb014a115fd3f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-06838",
+    "fac_key": "FAC-2025-06838--48d417a01d46",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-30T14:08:23Z",
+    "Montant_TTC": 24216.69,
+    "Montant_HT": 22015.17
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Énergie",
+      "siren": "751865292"
+    },
+    "recepteur": {
+      "nom": "Delta Logistics",
+      "siren": "184647470"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-30T14:30:23Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 553
+      }
+    ],
+    "date_derniere_decision": "2025-01-30T14:30:23Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-01T20:46:01Z",
+      "date_enregistrement": "2025-02-01T20:46:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-30T14:52:23Z",
+        "date_fin": "2025-01-31T05:34:33Z",
+        "duree_traitement_sec": 52930,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-31T05:34:33Z",
+        "date_fin": "2025-01-31T19:07:05Z",
+        "duree_traitement_sec": 48752,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-31T19:07:05Z",
+        "date_fin": "2025-02-01T20:46:01Z",
+        "duree_traitement_sec": 92336,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-01T20:46:01Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-02T12:05:55Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.66,
+      "prix_unitaire_ht": 533.88,
+      "montant_ligne_ht": 1818.04,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.01,
+      "prix_unitaire_ht": 347.5,
+      "montant_ligne_ht": 1544.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 10.85,
+      "prix_unitaire_ht": 4942.41,
+      "montant_ligne_ht": 10518.83,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.37,
+      "prix_unitaire_ht": 742.29,
+      "montant_ligne_ht": 3289.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 10.1,
+      "prix_unitaire_ht": 1124.15,
+      "montant_ligne_ht": 4844.38,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 423514,
+    "depassement_sla": true,
+    "score_confiance": 0.811,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "_id": "e3efeca1651d47a6abe9598e0ab21daa",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07520",
+    "fac_key": "FAC-2025-07520--8097d28fe96b",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-06-01T04:22:22Z",
+    "Montant_TTC": 2021.77,
+    "Montant_HT": 1837.97
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Groupe",
+      "siren": "117435932"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "759727807"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-06-01T04:35:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 340
+      }
+    ],
+    "date_derniere_decision": "2025-06-01T04:35:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-06-02T04:17:09Z",
+      "date_enregistrement": "2025-06-02T04:17:10Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-06-01T04:50:22Z",
+        "date_fin": "2025-06-01T08:42:21Z",
+        "duree_traitement_sec": 13919,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-06-01T08:42:21Z",
+        "date_fin": "2025-06-01T11:29:31Z",
+        "duree_traitement_sec": 10030,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-06-01T11:29:31Z",
+        "date_fin": "2025-06-02T04:17:09Z",
+        "duree_traitement_sec": 60458,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-06-02T04:17:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-06-03T07:37:23Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.62,
+      "prix_unitaire_ht": 965.99,
+      "montant_ligne_ht": 1018.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.07,
+      "prix_unitaire_ht": 70.08,
+      "montant_ligne_ht": 327.64,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.97,
+      "prix_unitaire_ht": 117.18,
+      "montant_ligne_ht": 316.48,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 10.45,
+      "prix_unitaire_ht": 20.86,
+      "montant_ligne_ht": 51.89,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 19.2,
+      "prix_unitaire_ht": 43.0,
+      "montant_ligne_ht": 67.17,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 3.48,
+      "prix_unitaire_ht": 24.55,
+      "montant_ligne_ht": 56.27,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-06-01T04:22:30Z",
+    "date_maj_technique": "2025-06-19T13:16:30Z",
+    "trace_id": "551c8245-2fa4-4d84-9148-94f4e0763505",
+    "correlation_id": "79158f54-d907-46fa-b29d-2c1bcbfa5ac5"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-01T08:22:22Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-06-01T09:22:22Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-06-01T05:22:22Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "MA",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "_id": "78359fffbf194ba7a72ae386a10871d4",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-00060",
+    "fac_key": "FAC-2025-00060--115c2856d599",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-08T19:08:40Z",
+    "Montant_TTC": 17167.46,
+    "Montant_HT": 15606.78
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "717058650"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "141381138"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-08T19:51:40Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 264
+      }
+    ],
+    "date_derniere_decision": "2025-09-08T19:51:40Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-12T06:02:22Z",
+      "date_enregistrement": "2025-09-12T06:02:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-08T20:15:40Z",
+        "date_fin": "2025-09-10T12:55:13Z",
+        "duree_traitement_sec": 146373,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-10T12:55:13Z",
+        "date_fin": "2025-09-10T20:37:12Z",
+        "duree_traitement_sec": 27719,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-10T20:37:12Z",
+        "date_fin": "2025-09-12T06:02:22Z",
+        "duree_traitement_sec": 120310,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-12T06:02:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-13T11:35:10Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.15,
+      "prix_unitaire_ht": 1513.15,
+      "montant_ligne_ht": 4842.58,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.06,
+      "prix_unitaire_ht": 1851.54,
+      "montant_ligne_ht": 7511.22,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 7.15,
+      "prix_unitaire_ht": 500.96,
+      "montant_ligne_ht": 983.33,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Maintenance",
+      "quantite": 15.55,
+      "prix_unitaire_ht": 184.74,
+      "montant_ligne_ht": 869.14,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 7.84,
+      "prix_unitaire_ht": 498.47,
+      "montant_ligne_ht": 1400.51,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-09-08T19:08:40Z",
+    "updated_at": "2025-09-13T19:30:40Z",
+    "events_count": 13
+  },
+  "source": "EDI",
+  "fac_id": "FAC-2025-00060"
+}

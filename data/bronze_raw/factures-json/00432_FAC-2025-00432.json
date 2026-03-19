@@ -1,0 +1,160 @@
+{
+  "_id": "ad860672c4b942819e376fa534a3a4ce",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-00432",
+    "fac_key": "FAC-2025-00432--3f0e43e49c33",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-23T22:11:18Z",
+    "Montant_TTC": 18367.99,
+    "Montant_HT": 15306.66
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Énergie",
+      "siren": "621380595"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "484542259"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T23:04:18Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 876
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T23:04:18Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-24T11:21:00Z",
+      "date_enregistrement": "2025-10-24T11:21:05Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T23:24:18Z",
+        "date_fin": "2025-10-24T04:19:25Z",
+        "duree_traitement_sec": 17707,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-24T04:19:25Z",
+        "date_fin": "2025-10-24T11:21:00Z",
+        "duree_traitement_sec": 25295,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-24T11:21:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-25T16:43:20Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 19.57,
+      "prix_unitaire_ht": 272.94,
+      "montant_ligne_ht": 1153.66,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.37,
+      "prix_unitaire_ht": 1080.11,
+      "montant_ligne_ht": 4251.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.91,
+      "prix_unitaire_ht": 4229.98,
+      "montant_ligne_ht": 9901.11,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-10-23T22:11:22Z",
+    "date_maj_technique": "2025-10-31T07:41:03Z",
+    "trace_id": "fcf280a8-cd34-40e8-bd65-61d19663df22",
+    "correlation_id": "854d83c7-008a-4b8a-bde2-0b804ceff948"
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "api",
+    "created_at": "2025-10-23T22:11:18Z",
+    "updated_at": "2025-10-24T01:34:18Z",
+    "events_count": 15
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-26T07:11:18Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-25T20:11:18Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-25T15:11:18Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-172",
+    "contrat_ref": "CTR-269063",
+    "commande_ref": "CMD-432580"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

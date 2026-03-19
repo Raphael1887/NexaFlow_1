@@ -1,0 +1,160 @@
+{
+  "_id": "811462c333684e3b944f2ff3f8cee070",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02425",
+    "fac_key": "FAC-2025-02425--772f262d3f22",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-29T17:17:47Z",
+    "Montant_TTC": 14547.8,
+    "Montant_HT": 13789.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Groupe",
+      "siren": "945019734"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": "320696261"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-29T17:51:47Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 128
+      }
+    ],
+    "date_derniere_decision": "2025-01-29T17:51:47Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-02T09:11:35Z",
+      "date_enregistrement": "2025-02-02T09:11:38Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-29T17:56:47Z",
+        "date_fin": "2025-01-30T07:16:04Z",
+        "duree_traitement_sec": 47957,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-30T07:16:04Z",
+        "date_fin": "2025-02-01T02:32:14Z",
+        "duree_traitement_sec": 155770,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-01T02:32:14Z",
+        "date_fin": "2025-02-02T09:11:35Z",
+        "duree_traitement_sec": 110361,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-02T09:11:35Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-03T06:07:19Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.03,
+      "prix_unitaire_ht": 108.41,
+      "montant_ligne_ht": 372.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.21,
+      "prix_unitaire_ht": 2340.21,
+      "montant_ligne_ht": 5518.67,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 2.78,
+      "prix_unitaire_ht": 1926.84,
+      "montant_ligne_ht": 7898.14,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-29T17:17:47Z",
+    "updated_at": "2025-02-03T23:50:47Z",
+    "events_count": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1995890,
+    "depassement_sla": true,
+    "score_confiance": 0.972,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-31T19:17:47Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-30T09:17:47Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-01-29T21:17:47Z"
+    }
+  ]
+}

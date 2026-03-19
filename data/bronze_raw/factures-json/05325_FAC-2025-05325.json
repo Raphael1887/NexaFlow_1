@@ -1,0 +1,179 @@
+{
+  "_id": "0ad6689e3c5f4034be9a1a49e6803c82",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05325",
+    "fac_key": "FAC-2025-05325--ec7707b4ba0f",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-09T10:51:03Z",
+    "Montant_TTC": 4439.37,
+    "Montant_HT": 4035.79
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Énergie",
+      "siren": "899789399"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "587942491"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T11:13:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 692
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T11:13:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-11T07:32:49Z",
+      "date_enregistrement": "2025-10-11T07:32:50Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T11:21:03Z",
+        "date_fin": "2025-10-11T05:27:05Z",
+        "duree_traitement_sec": 151562,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-11T05:27:05Z",
+        "date_fin": "2025-10-11T07:32:49Z",
+        "duree_traitement_sec": 7544,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-11T07:32:49Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T23:38:36Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.58,
+      "prix_unitaire_ht": 595.54,
+      "montant_ligne_ht": 1839.83,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 12.78,
+      "prix_unitaire_ht": 19.21,
+      "montant_ligne_ht": 22.59,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 9.35,
+      "prix_unitaire_ht": 517.34,
+      "montant_ligne_ht": 2173.37,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-10-09T10:51:15Z",
+    "date_maj_technique": "2025-10-10T20:19:23Z",
+    "trace_id": "ae002cd5-360f-47d1-a294-5f6195de2953",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-10-09T10:51:03Z",
+    "updated_at": "2025-10-10T11:06:03Z",
+    "events_count": 12
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9767.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 52502,
+      "checksum": "e55a8759ad8442ce809cfc3bfce70138"
+    },
+    {
+      "nom_fichier": "piece_2_7588.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2566611,
+      "checksum": "b48dcfe9ae4a49f4a44f558e7a01b69c"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1628045,
+    "depassement_sla": false,
+    "score_confiance": 0.786,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "NAQ",
+    "pays": "FR",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-121",
+    "contrat_ref": "CTR-773896",
+    "commande_ref": "CMD-372028"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "_id": "5806dc660ed245eb92cf4632ea8d3c99",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-00947",
+    "fac_key": "FAC-2026-00947--9a0961fde567",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2026-02-14T07:44:59Z",
+    "Montant_TTC": 7364.7,
+    "Montant_HT": 6980.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "882914547"
+    },
+    "recepteur": {
+      "nom": "Alpha Santé",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-14T07:56:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 105
+      }
+    ],
+    "date_derniere_decision": "2026-02-14T07:56:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-02-16T01:48:20Z",
+      "date_enregistrement": "2026-02-16T01:48:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-14T08:17:59Z",
+        "date_fin": "2026-02-15T05:40:54Z",
+        "duree_traitement_sec": 76975,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-15T05:40:54Z",
+        "date_fin": "2026-02-16T01:48:20Z",
+        "duree_traitement_sec": 72446,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-02-16T01:48:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-02-17T09:34:48Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 11.42,
+      "prix_unitaire_ht": 2161.84,
+      "montant_ligne_ht": 6980.76,
+      "taux_tva": 0.055
+    }
+  ],
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_2353.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2644129,
+      "checksum": "ceead8d72e534cbd872c24a86809c828"
+    },
+    {
+      "nom_fichier": "piece_2_8558.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1033697,
+      "checksum": "67d3308be5e249f4bfaba7c77b33a77b"
+    },
+    {
+      "nom_fichier": "piece_3_4504.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 2463056,
+      "checksum": "d06069cbeb5f4e73b5bdfb01fb07ec1a"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 418878,
+    "depassement_sla": true,
+    "score_confiance": 0.732,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-16T06:44:59Z"
+    }
+  ]
+}

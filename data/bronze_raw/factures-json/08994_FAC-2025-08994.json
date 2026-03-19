@@ -1,0 +1,126 @@
+{
+  "_id": "48bcd3f8d0004308b5c2b4594bfeda3b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08994",
+    "fac_key": "FAC-2025-08994--3ff40ab7b17c",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-06T10:45:30Z",
+    "Montant_TTC": 16328.24,
+    "Montant_HT": 13606.87
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Logistics",
+      "siren": "490621206"
+    },
+    "recepteur": {
+      "nom": "Nova Groupe",
+      "siren": "392123951"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-06T10:53:30Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 473
+      }
+    ],
+    "date_derniere_decision": "2025-01-06T10:53:30Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-10T18:25:33Z",
+      "date_enregistrement": "2025-01-10T18:25:35Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-06T11:23:30Z",
+        "date_fin": "2025-01-08T09:46:44Z",
+        "duree_traitement_sec": 166994,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-08T09:46:44Z",
+        "date_fin": "2025-01-09T13:17:16Z",
+        "duree_traitement_sec": 99032,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-09T13:17:16Z",
+        "date_fin": "2025-01-10T18:25:33Z",
+        "duree_traitement_sec": 104897,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-10T18:25:33Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-12T01:43:43Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 19.25,
+      "prix_unitaire_ht": 982.55,
+      "montant_ligne_ht": 984.24,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 11.33,
+      "prix_unitaire_ht": 2647.78,
+      "montant_ligne_ht": 12622.63,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-01-06T10:45:30Z",
+    "updated_at": "2025-01-12T16:48:30Z",
+    "events_count": 12
+  },
+  "source": "EMAIL"
+}

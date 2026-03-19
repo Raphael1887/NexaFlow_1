@@ -1,0 +1,164 @@
+{
+  "_id": "0aaea4e5ad5a4fefa8b349cc31fac1cb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-05877",
+    "fac_key": "FAC-2025-05877--48ce1cc2105e",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-22T14:46:25Z",
+    "Montant_TTC": 13208.33,
+    "Montant_HT": 11006.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Santé",
+      "siren": "397137344"
+    },
+    "recepteur": {
+      "nom": "Gamma Digital",
+      "siren": "303240357"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-22T15:05:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 12
+      }
+    ],
+    "date_derniere_decision": "2025-11-22T15:05:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-23T08:52:23Z",
+      "date_enregistrement": "2025-11-23T08:52:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-22T15:28:25Z",
+        "date_fin": "2025-11-23T07:02:07Z",
+        "duree_traitement_sec": 56022,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-23T07:02:07Z",
+        "date_fin": "2025-11-23T08:52:23Z",
+        "duree_traitement_sec": 6616,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-23T08:52:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-26T02:13:50Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 8.78,
+      "prix_unitaire_ht": 4052.95,
+      "montant_ligne_ht": 7515.59,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.69,
+      "prix_unitaire_ht": 107.76,
+      "montant_ligne_ht": 295.95,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 16.75,
+      "prix_unitaire_ht": 14.45,
+      "montant_ligne_ht": 21.62,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 15.87,
+      "prix_unitaire_ht": 411.73,
+      "montant_ligne_ht": 1713.37,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 19.57,
+      "prix_unitaire_ht": 736.09,
+      "montant_ligne_ht": 1460.41,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-22T14:46:36Z",
+    "date_maj_technique": "2025-12-09T11:37:55Z",
+    "trace_id": "7cde9bc7-2b36-4433-94f0-ce13a519379f",
+    "correlation_id": "a756ddf9-96e9-435f-a3c7-f11b713c6883"
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-11-22T14:46:25Z",
+    "updated_at": "2025-11-30T16:41:25Z",
+    "events_count": 10
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-23T00:46:25Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-774",
+    "contrat_ref": "CTR-457478",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "_id": "d7c9d785e36444778d347ec4ce3efcce",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16734",
+    "fac_key": "FAC-2025-16734--de226ac809b1",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-20T08:17:57Z",
+    "Montant_TTC": 12900.07,
+    "Montant_HT": 11727.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Retail",
+      "siren": "697562812"
+    },
+    "recepteur": {
+      "nom": "Beta Santé",
+      "siren": "458450030"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-20T09:02:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 135
+      }
+    ],
+    "date_derniere_decision": "2025-10-20T09:02:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-25T00:16:29Z",
+      "date_enregistrement": "2025-10-25T00:16:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-20T09:26:57Z",
+        "date_fin": "2025-10-21T22:23:08Z",
+        "duree_traitement_sec": 132971,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-21T22:23:08Z",
+        "date_fin": "2025-10-23T11:48:37Z",
+        "duree_traitement_sec": 134729,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-23T11:48:37Z",
+        "date_fin": "2025-10-25T00:16:29Z",
+        "duree_traitement_sec": 131272,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-25T00:16:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T07:34:44Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-20T08:17:57Z",
+    "updated_at": "2025-10-28T16:01:57Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 804370,
+    "depassement_sla": false,
+    "score_confiance": 0.634,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-21T02:17:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-10-21T22:17:57Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-23T01:17:57Z"
+    }
+  ]
+}

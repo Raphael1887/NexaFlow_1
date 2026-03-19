@@ -1,0 +1,130 @@
+{
+  "_id": "8d6bfe2021174c96a16190de5cc545dd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-09687",
+    "fac_key": "FAC-2025-09687--f0a310169bc6",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-14T03:12:29Z",
+    "Montant_TTC": 14368.99,
+    "Montant_HT": 11974.16
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "809764725"
+    },
+    "recepteur": {
+      "nom": "Delta Industrie",
+      "siren": "248013281"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-14T03:48:29Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 751
+      }
+    ],
+    "date_derniere_decision": "2025-02-14T03:48:29Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-02-16T06:41:02Z",
+      "date_enregistrement": "2025-02-16T06:41:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-14T04:02:29Z",
+        "date_fin": "2025-02-14T09:12:19Z",
+        "duree_traitement_sec": 18590,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-14T09:12:19Z",
+        "date_fin": "2025-02-16T06:41:02Z",
+        "duree_traitement_sec": 163723,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-02-16T06:41:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-02-17T00:01:36Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 4.74,
+      "prix_unitaire_ht": 2914.45,
+      "montant_ligne_ht": 11974.16,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-02-14T03:12:52Z",
+    "date_maj_technique": "2025-02-17T08:50:05Z",
+    "trace_id": "8379a660-373a-43a5-aebc-2e81b8438704",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-14T03:12:29Z",
+    "updated_at": "2025-02-19T10:47:29Z",
+    "events_count": 2
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "PACA",
+    "pays": "FR",
+    "mode_paiement": "VIREMENT",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

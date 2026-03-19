@@ -1,0 +1,141 @@
+{
+  "_id": "08dc2d111ea34bc2b790e754ee6180bb",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02343",
+    "fac_key": "FAC-2025-02343--1991ad50ddb3",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-23T15:28:25Z",
+    "Montant_TTC": 12826.09,
+    "Montant_HT": 10688.41
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "003396478"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": "963806996"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-23T16:20:25Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 62
+      }
+    ],
+    "date_derniere_decision": "2025-02-23T16:20:25Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-25T12:26:22Z",
+      "date_enregistrement": "2025-02-25T12:26:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-23T16:25:25Z",
+        "date_fin": "2025-02-24T00:21:30Z",
+        "duree_traitement_sec": 28565,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-24T00:21:30Z",
+        "date_fin": "2025-02-24T23:13:03Z",
+        "duree_traitement_sec": 82293,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-24T23:13:03Z",
+        "date_fin": "2025-02-25T12:26:22Z",
+        "duree_traitement_sec": 47599,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-25T12:26:22Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-27T15:18:38Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.32,
+      "prix_unitaire_ht": 1905.72,
+      "montant_ligne_ht": 7404.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 15.79,
+      "prix_unitaire_ht": 1612.69,
+      "montant_ligne_ht": 3283.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-02-23T15:28:42Z",
+    "date_maj_technique": "2025-03-13T13:28:54Z",
+    "trace_id": "dfb7c84b-0523-497f-a9d9-fb82fbbe0961",
+    "correlation_id": "18c3170c-dcdf-4896-8191-bbef7f885c87"
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-216",
+    "contrat_ref": "CTR-401495",
+    "commande_ref": "CMD-245402"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

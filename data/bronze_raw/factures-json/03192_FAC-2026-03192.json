@@ -1,0 +1,183 @@
+{
+  "_id": "3a43100dff544620b9e69a6211523942",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2026-03192",
+    "fac_key": "FAC-2026-03192--185e7f926f71",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2026-03-06T18:18:37Z",
+    "Montant_TTC": 2453.98,
+    "Montant_HT": 2230.89
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "546847764"
+    },
+    "recepteur": {
+      "nom": "Nova Digital",
+      "siren": "547413835"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-06T18:35:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 495
+      }
+    ],
+    "date_derniere_decision": "2026-03-06T18:35:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-09T15:03:16Z",
+      "date_enregistrement": "2026-03-09T15:03:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-06T18:41:37Z",
+        "date_fin": "2026-03-07T18:44:39Z",
+        "duree_traitement_sec": 86582,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-07T18:44:39Z",
+        "date_fin": "2026-03-09T11:27:06Z",
+        "duree_traitement_sec": 146547,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-09T11:27:06Z",
+        "date_fin": "2026-03-09T15:03:16Z",
+        "duree_traitement_sec": 12970,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-09T15:03:16Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-11T10:08:18Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.45,
+      "prix_unitaire_ht": 23.74,
+      "montant_ligne_ht": 110.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 15.41,
+      "prix_unitaire_ht": 145.61,
+      "montant_ligne_ht": 562.39,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 9.68,
+      "prix_unitaire_ht": 212.06,
+      "montant_ligne_ht": 626.09,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 5.15,
+      "prix_unitaire_ht": 79.68,
+      "montant_ligne_ht": 364.28,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 6.4,
+      "prix_unitaire_ht": 122.99,
+      "montant_ligne_ht": 567.41,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-03-06T18:18:37Z",
+    "updated_at": "2026-03-06T20:51:37Z",
+    "events_count": 10
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_1526.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 1972024,
+      "checksum": "541127e8fad04f7ea9044929a6eda598"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-09T02:18:37Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-03-07T01:18:37Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-954",
+    "contrat_ref": "CTR-547998",
+    "commande_ref": "CMD-400517"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

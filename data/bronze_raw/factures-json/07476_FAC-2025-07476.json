@@ -1,0 +1,151 @@
+{
+  "_id": "118a479574eb4f65bfce4e5a1fb8c6e3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07476",
+    "fac_key": "FAC-2025-07476--c9fbc39e899e",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-12-18T16:18:50Z",
+    "Montant_TTC": 16266.82,
+    "Montant_HT": 14788.02
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "860229561"
+    },
+    "recepteur": {
+      "nom": "Hexa Retail",
+      "siren": "961863698"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-18T17:03:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 90
+      }
+    ],
+    "date_derniere_decision": "2025-12-18T17:03:50Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-12-21T04:53:31Z",
+      "date_enregistrement": "2025-12-21T04:53:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-18T17:09:50Z",
+        "date_fin": "2025-12-19T14:38:51Z",
+        "duree_traitement_sec": 77341,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-19T14:38:51Z",
+        "date_fin": "2025-12-21T03:27:51Z",
+        "duree_traitement_sec": 132540,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-12-21T03:27:51Z",
+        "date_fin": "2025-12-21T04:53:31Z",
+        "duree_traitement_sec": 5140,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-12-21T04:53:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-12-21T20:21:26Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 16.56,
+      "prix_unitaire_ht": 476.3,
+      "montant_ligne_ht": 931.72,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 3.07,
+      "prix_unitaire_ht": 2948.62,
+      "montant_ligne_ht": 5459.4,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 17.43,
+      "prix_unitaire_ht": 290.13,
+      "montant_ligne_ht": 828.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 5.62,
+      "prix_unitaire_ht": 1664.18,
+      "montant_ligne_ht": 7568.65,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 1452392,
+    "depassement_sla": true,
+    "score_confiance": 0.82,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "OCC",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "MAD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

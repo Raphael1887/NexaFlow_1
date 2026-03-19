@@ -1,0 +1,138 @@
+{
+  "_id": "b9d3da36cae94159b556bf0160dcd73b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03314",
+    "fac_key": "FAC-2025-03314--0f7d0ffdb64b",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-06T19:56:37Z",
+    "Montant_TTC": 1650.89,
+    "Montant_HT": 1564.82
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Logistics",
+      "siren": "187254010"
+    },
+    "recepteur": {
+      "nom": "Nova Consulting",
+      "siren": "727257893"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-06T20:13:37Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 118
+      }
+    ],
+    "date_derniere_decision": "2025-09-06T20:13:37Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-08T09:32:08Z",
+      "date_enregistrement": "2025-09-08T09:32:08Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-06T20:36:37Z",
+        "date_fin": "2025-09-07T07:36:07Z",
+        "duree_traitement_sec": 39570,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-07T07:36:07Z",
+        "date_fin": "2025-09-08T03:58:44Z",
+        "duree_traitement_sec": 73357,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-08T03:58:44Z",
+        "date_fin": "2025-09-08T09:32:08Z",
+        "duree_traitement_sec": 20004,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-08T09:32:08Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-08T18:07:03Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 9.37,
+      "prix_unitaire_ht": 62.38,
+      "montant_ligne_ht": 176.32,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.74,
+      "prix_unitaire_ht": 253.07,
+      "montant_ligne_ht": 909.78,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.2,
+      "prix_unitaire_ht": 152.28,
+      "montant_ligne_ht": 478.72,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "GED1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "HAUTE",
+    "tentatives": 4
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-997",
+    "contrat_ref": "CTR-724051",
+    "commande_ref": "CMD-862667"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

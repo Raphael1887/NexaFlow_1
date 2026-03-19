@@ -1,0 +1,161 @@
+{
+  "_id": "3a423f031a8e4d8ab564ee60a4ab79e2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03675",
+    "fac_key": "FAC-2025-03675--afc81b15893f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-09T14:29:41Z",
+    "Montant_TTC": 11713.85,
+    "Montant_HT": 10648.95
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Retail",
+      "siren": "822723769"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "617106477"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-09T14:51:41Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 301
+      }
+    ],
+    "date_derniere_decision": "2025-10-09T14:51:41Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-10-10T22:52:13Z",
+      "date_enregistrement": "2025-10-10T22:52:17Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-09T14:59:41Z",
+        "date_fin": "2025-10-10T13:45:38Z",
+        "duree_traitement_sec": 81957,
+        "satellite": "GED1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-10T13:45:38Z",
+        "date_fin": "2025-10-10T22:52:13Z",
+        "duree_traitement_sec": 32795,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-10-10T22:52:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-10-13T17:08:21Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 1.53,
+      "prix_unitaire_ht": 190.74,
+      "montant_ligne_ht": 696.7,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 4.47,
+      "prix_unitaire_ht": 1196.33,
+      "montant_ligne_ht": 3851.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 19.37,
+      "prix_unitaire_ht": 618.06,
+      "montant_ligne_ht": 2857.29,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.81,
+      "prix_unitaire_ht": 861.85,
+      "montant_ligne_ht": 3243.67,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "API",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-09T14:29:45Z",
+    "date_maj_technique": "2025-10-24T15:33:54Z",
+    "trace_id": "73981b28-0084-4bf3-b2fb-59d6d06cc8d1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-09T14:29:41Z",
+    "updated_at": "2025-10-19T17:19:41Z",
+    "events_count": 9
+  },
+  "kpi": {
+    "delai_total_sec": 2009890,
+    "depassement_sla": false,
+    "score_confiance": 0.526,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "SAT1",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

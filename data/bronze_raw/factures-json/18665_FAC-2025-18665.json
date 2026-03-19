@@ -1,0 +1,100 @@
+{
+  "_id": "065157f361b849a6a92cce20bce0fb4d",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-18665",
+    "fac_key": "FAC-2025-18665--57cc5579b2d0",
+    "fac_type": "P2P",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-09-29T21:01:11Z",
+    "Montant_TTC": 19095.05,
+    "Montant_HT": 15912.54
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Logistics",
+      "siren": "241439513"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-29T21:31:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 687
+      },
+      {
+        "date_retour": "2025-09-29T22:04:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 49
+      },
+      {
+        "date_retour": "2025-09-30T01:01:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 765
+      }
+    ],
+    "date_derniere_decision": "2025-09-30T01:01:11Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 9.09,
+      "prix_unitaire_ht": 3724.26,
+      "montant_ligne_ht": 15912.54,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-09-29T21:01:29Z",
+    "date_maj_technique": "2025-10-04T15:21:55Z",
+    "trace_id": "3154cd04-a8e1-45d2-8616-4a8407d0ba5f",
+    "correlation_id": "3e66643b-b1aa-4265-8b94-97adca308293"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1081348,
+    "depassement_sla": true,
+    "score_confiance": 0.725,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-381",
+    "contrat_ref": "CTR-746900",
+    "commande_ref": "CMD-559261"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

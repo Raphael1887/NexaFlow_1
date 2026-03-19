@@ -1,0 +1,200 @@
+{
+  "_id": "78c869de1b5944f9a5a1875cf4ec9693",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-13843",
+    "fac_key": "FAC-2025-13843--258ac3106ea1",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-14T01:17:59Z",
+    "Montant_TTC": 27551.92,
+    "Montant_HT": 22959.93
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "554340434"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "158775303"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-14T01:34:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 640
+      }
+    ],
+    "date_derniere_decision": "2025-02-14T01:34:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-18T19:46:05Z",
+      "date_enregistrement": "2025-02-18T19:46:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-14T01:40:59Z",
+        "date_fin": "2025-02-15T05:49:12Z",
+        "duree_traitement_sec": 101293,
+        "satellite": "SAT-A",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-15T05:49:12Z",
+        "date_fin": "2025-02-17T05:07:52Z",
+        "duree_traitement_sec": 170320,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-17T05:07:52Z",
+        "date_fin": "2025-02-18T19:46:05Z",
+        "duree_traitement_sec": 139093,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-18T19:46:05Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-20T07:14:45Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 4.07,
+      "prix_unitaire_ht": 4679.98,
+      "montant_ligne_ht": 10987.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 3.55,
+      "prix_unitaire_ht": 4993.27,
+      "montant_ligne_ht": 8229.82,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 6.88,
+      "prix_unitaire_ht": 61.46,
+      "montant_ligne_ht": 260.19,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Cloud",
+      "quantite": 8.22,
+      "prix_unitaire_ht": 344.88,
+      "montant_ligne_ht": 1285.13,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 18.88,
+      "prix_unitaire_ht": 185.41,
+      "montant_ligne_ht": 901.04,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Télécom",
+      "quantite": 9.82,
+      "prix_unitaire_ht": 500.05,
+      "montant_ligne_ht": 1296.19,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "CERES1",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-02-14T01:17:59Z",
+    "updated_at": "2025-02-18T03:08:59Z",
+    "events_count": 4
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-02-16T23:17:59Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-15T16:17:59Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-16T22:17:59Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "IDF",
+    "pays": "ES",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": true,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-13843",
+  "fac_key": "FAC-2025-13843--258ac3106ea1",
+  "fac_type": "O2C",
+  "fac_emet": "SAT2",
+  "fac_nom": "Facture services mensuels",
+  "fac_assu": false,
+  "fac_sdate": "2025-02-14T01:17:59Z",
+  "montant_ttc": 27551.92,
+  "montant_ht": 22959.93,
+  "emetteur_nom": "Alpha Logistics",
+  "emetteur_siren": "554340434",
+  "recepteur_nom": "Sigma Retail",
+  "recepteur_siren": "158775303"
+}

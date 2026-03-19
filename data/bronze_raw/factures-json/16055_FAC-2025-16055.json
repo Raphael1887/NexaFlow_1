@@ -1,0 +1,108 @@
+{
+  "_id": "9caf95bdccb3496f8717de2f9d935110",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-16055",
+    "fac_key": "FAC-2025-16055--4724b4e77ac3",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-01T21:13:15Z",
+    "Montant_TTC": 26926.64,
+    "Montant_HT": 24478.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "671509437"
+    },
+    "recepteur": {
+      "nom": "Alpha Digital",
+      "siren": "582637648"
+    }
+  },
+  "pa": {
+    "etat_actuel": "EN_ATTENTE",
+    "historique": [],
+    "date_derniere_decision": null
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 13.35,
+      "prix_unitaire_ht": 6722.96,
+      "montant_ligne_ht": 8309.25,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.58,
+      "prix_unitaire_ht": 9890.05,
+      "montant_ligne_ht": 16169.51,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EDI",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-11-01T21:13:26Z",
+    "date_maj_technique": "2025-11-21T10:27:08Z",
+    "trace_id": "b7ba6a9a-8c87-4b83-9270-1bd056075a32",
+    "correlation_id": "308833b3-5dcf-4cc0-8874-27d7ed127f3d"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "api",
+    "created_at": "2025-11-01T21:13:15Z",
+    "updated_at": "2025-11-09T01:46:15Z",
+    "events_count": 13
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_4016.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 520433,
+      "checksum": "9eb1be0f21cc4742ab9721313b38ad80"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-02T16:13:15Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-01T23:13:15Z"
+    }
+  ],
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-354",
+    "contrat_ref": "CTR-101607",
+    "commande_ref": "CMD-149025"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "_id": "6c19e4301b054e88a751c9ba0ef94fc8",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04491",
+    "fac_key": "FAC-2026-04491--7f6f784ddbf6",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-01T18:47:22Z",
+    "Montant_TTC": 12716.68,
+    "Montant_HT": 10597.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "380589483"
+    },
+    "recepteur": {
+      "nom": "Gamma Industrie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-01T19:33:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 523
+      }
+    ],
+    "date_derniere_decision": "2026-03-01T19:33:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-03-04T01:24:24Z",
+      "date_enregistrement": "2026-03-04T01:24:26Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-01T19:53:22Z",
+        "date_fin": "2026-03-03T03:27:31Z",
+        "duree_traitement_sec": 113649,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-03T03:27:31Z",
+        "date_fin": "2026-03-04T01:24:24Z",
+        "duree_traitement_sec": 79013,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-03-04T01:24:24Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-03-06T09:13:49Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2026-03-01T18:47:28Z",
+    "date_maj_technique": "2026-03-11T23:08:34Z",
+    "trace_id": "80916a8b-9736-4d7f-b697-440b6fc3528b",
+    "correlation_id": "7bf34f44-d5d4-4059-82e9-afdf76ecb41e"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2026-03-01T18:47:22Z",
+    "updated_at": "2026-03-09T01:15:22Z",
+    "events_count": 7
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-01T19:47:22Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-01T21:47:22Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-03T21:47:22Z"
+    }
+  ]
+}

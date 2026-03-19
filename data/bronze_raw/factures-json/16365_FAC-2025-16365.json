@@ -1,0 +1,127 @@
+{
+  "_id": "33d12a42610d4e368fb5e9f7cdbfbb1e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16365",
+    "fac_key": "FAC-2025-16365--95123db34756",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-20T10:45:54Z",
+    "Montant_TTC": 4285.39,
+    "Montant_HT": 4061.98
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Services",
+      "siren": "149733562"
+    },
+    "recepteur": {
+      "nom": "Omega Retail",
+      "siren": "052502169"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-20T11:29:54Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 480
+      }
+    ],
+    "date_derniere_decision": "2025-03-20T11:29:54Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-23T01:53:41Z",
+      "date_enregistrement": "2025-03-23T01:53:42Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-20T11:54:54Z",
+        "date_fin": "2025-03-21T22:41:01Z",
+        "duree_traitement_sec": 125167,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-21T22:41:01Z",
+        "date_fin": "2025-03-23T01:53:41Z",
+        "duree_traitement_sec": 97960,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-23T01:53:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-24T16:01:10Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 9.45,
+      "prix_unitaire_ht": 1287.25,
+      "montant_ligne_ht": 4061.98,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-20T10:45:58Z",
+    "date_maj_technique": "2025-04-05T12:58:14Z",
+    "trace_id": "0c8444b6-98a7-4262-97b6-901a4a070152",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "IDF",
+    "pays": "BE",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "BASSE"
+}

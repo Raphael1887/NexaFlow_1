@@ -1,0 +1,143 @@
+{
+  "_id": "ad71da1efddd4bb791ac868598d51d4e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11126",
+    "fac_key": "FAC-2025-11126--1627a774ed28",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-26T01:20:11Z",
+    "Montant_TTC": 10842.64,
+    "Montant_HT": 10277.38
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Groupe",
+      "siren": "015285010"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "809741007"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-26T01:40:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 577
+      }
+    ],
+    "date_derniere_decision": "2025-02-26T01:40:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-01T23:09:27Z",
+      "date_enregistrement": "2025-03-01T23:09:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-26T01:50:11Z",
+        "date_fin": "2025-02-28T01:04:31Z",
+        "duree_traitement_sec": 170060,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-28T01:04:31Z",
+        "date_fin": "2025-02-28T13:27:15Z",
+        "duree_traitement_sec": 44564,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-28T13:27:15Z",
+        "date_fin": "2025-03-01T23:09:27Z",
+        "duree_traitement_sec": 121332,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-01T23:09:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-02T15:29:53Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 11.5,
+      "prix_unitaire_ht": 1595.68,
+      "montant_ligne_ht": 4884.9,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 1.96,
+      "prix_unitaire_ht": 1225.34,
+      "montant_ligne_ht": 5392.48,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-26T01:20:15Z",
+    "date_maj_technique": "2025-03-14T01:07:32Z",
+    "trace_id": "77589309-6a78-4951-90df-0791110921c0",
+    "correlation_id": "96bffb1c-202c-4bd6-b3b1-ca35da8aa6cc"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-26T01:20:11Z",
+    "updated_at": "2025-03-03T10:14:11Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1654254,
+    "depassement_sla": true,
+    "score_confiance": 0.949,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  }
+}

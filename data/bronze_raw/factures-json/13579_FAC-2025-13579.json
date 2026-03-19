@@ -1,0 +1,176 @@
+{
+  "_id": "7faf6ca827734b9fa1937d11486446bc",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-13579",
+    "fac_key": "FAC-2025-13579--d3b7107f23a9",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-10-23T13:30:39Z",
+    "Montant_TTC": 17265.12,
+    "Montant_HT": 14387.6
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "936460687"
+    },
+    "recepteur": {
+      "nom": "Beta Holding",
+      "siren": "023490686"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-23T13:35:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 485
+      }
+    ],
+    "date_derniere_decision": "2025-10-23T13:35:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-26T06:11:12Z",
+      "date_enregistrement": "2025-10-26T06:11:15Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-23T13:43:39Z",
+        "date_fin": "2025-10-24T02:55:49Z",
+        "duree_traitement_sec": 47530,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-24T02:55:49Z",
+        "date_fin": "2025-10-24T23:25:34Z",
+        "duree_traitement_sec": 73785,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-24T23:25:34Z",
+        "date_fin": "2025-10-26T06:11:12Z",
+        "duree_traitement_sec": 110738,
+        "satellite": "MEWS1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-26T06:11:12Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-27T17:23:02Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 15.65,
+      "prix_unitaire_ht": 3234.78,
+      "montant_ligne_ht": 6819.83,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 19.58,
+      "prix_unitaire_ht": 1833.49,
+      "montant_ligne_ht": 3810.15,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 13.48,
+      "prix_unitaire_ht": 87.91,
+      "montant_ligne_ht": 118.27,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 12.49,
+      "prix_unitaire_ht": 36.1,
+      "montant_ligne_ht": 124.54,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Formation",
+      "quantite": 12.24,
+      "prix_unitaire_ht": 178.61,
+      "montant_ligne_ht": 777.21,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Energie",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 813.29,
+      "montant_ligne_ht": 2737.6,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES2",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-10-23T13:30:39Z",
+    "updated_at": "2025-10-24T20:29:39Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 430246,
+    "depassement_sla": false,
+    "score_confiance": 0.81,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-939",
+    "contrat_ref": "CTR-323243",
+    "commande_ref": "CMD-619757"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

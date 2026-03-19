@@ -1,0 +1,139 @@
+{
+  "_id": "b7f5e02733e340d7838f46e0f1ea458a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-10868",
+    "fac_key": "FAC-2025-10868--b05b88c4f739",
+    "fac_type": "P2P",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-01-21T19:10:52Z",
+    "Montant_TTC": 16236.58,
+    "Montant_HT": 15390.12
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Holding",
+      "siren": "451000374"
+    },
+    "recepteur": {
+      "nom": "Atlas Santé",
+      "siren": "209881538"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-21T19:15:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 859
+      }
+    ],
+    "date_derniere_decision": "2025-01-21T19:15:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-01-24T23:08:11Z",
+      "date_enregistrement": "2025-01-24T23:08:14Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-21T19:38:52Z",
+        "date_fin": "2025-01-22T05:33:14Z",
+        "duree_traitement_sec": 35662,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-22T05:33:14Z",
+        "date_fin": "2025-01-23T17:21:31Z",
+        "duree_traitement_sec": 128897,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-01-23T17:21:31Z",
+        "date_fin": "2025-01-24T23:08:11Z",
+        "duree_traitement_sec": 107200,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-01-24T23:08:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-01-26T20:02:30Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 1.88,
+      "prix_unitaire_ht": 670.71,
+      "montant_ligne_ht": 1900.55,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 8.55,
+      "prix_unitaire_ht": 2842.4,
+      "montant_ligne_ht": 13489.57,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-01-21T19:11:22Z",
+    "date_maj_technique": "2025-02-04T00:36:44Z",
+    "trace_id": "551fd74c-0339-431b-b71e-c2353777c0a9",
+    "correlation_id": "a580241b-643f-46d2-a01f-2f0f5b9ef94d"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 4
+  },
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "MAD",
+    "nature_document": "AVOIR",
+    "is_test": true,
+    "has_attachment": false
+  }
+}

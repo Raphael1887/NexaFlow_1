@@ -1,0 +1,124 @@
+{
+  "_id": "1c71399aef644ae581e2179b9657f3b1",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-14141",
+    "fac_key": "FAC-2025-14141--25ec37b9a3a6",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-17T01:30:50Z",
+    "Montant_TTC": 5182.05,
+    "Montant_HT": 5182.05
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Énergie",
+      "siren": "573269917"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-17T02:18:50Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 847
+      },
+      {
+        "date_retour": "2025-03-17T05:14:50Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 23
+      },
+      {
+        "date_retour": "2025-03-17T07:57:50Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-002",
+        "message_erreur": "Référence achat absente",
+        "duree_traitement_sec": 608
+      }
+    ],
+    "date_derniere_decision": "2025-03-17T07:57:50Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 3.13,
+      "prix_unitaire_ht": 668.47,
+      "montant_ligne_ht": 1474.21,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 17.77,
+      "prix_unitaire_ht": 1448.01,
+      "montant_ligne_ht": 2408.76,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.1,
+      "prix_unitaire_ht": 685.69,
+      "montant_ligne_ht": 1299.08,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1466701,
+    "depassement_sla": true,
+    "score_confiance": 0.935,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-17T12:30:50Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "PRIM",
+    "region": "GES",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "EUR",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "OCC",
+  "fac_devise": "MAD",
+  "fac_modele": "legacy",
+  "fac_priorite": "NORMALE",
+  "legacy_flags": {
+    "isMigrated": true,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-14141",
+    "invoiceDate": "2025-03-17T01:30:50Z",
+    "issuerName": "Sigma Énergie"
+  }
+}

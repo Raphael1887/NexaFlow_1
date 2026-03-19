@@ -1,0 +1,102 @@
+{
+  "_id": "ba40fe172e3546cfb58f7465c8904c11",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-13245",
+    "fac_key": "FAC-2026-13245--754102056795",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-25T12:05:24Z",
+    "Montant_TTC": 1938.1,
+    "Montant_HT": 1837.06
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Santé",
+      "siren": "442919438"
+    },
+    "recepteur": {
+      "nom": "Beta Groupe",
+      "siren": "934261058"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-25T12:22:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 662
+      },
+      {
+        "date_retour": "2026-01-25T12:55:24Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-001",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 630
+      }
+    ],
+    "date_derniere_decision": "2026-01-25T12:55:24Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 6.93,
+      "prix_unitaire_ht": 131.05,
+      "montant_ligne_ht": 587.0,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Cloud",
+      "quantite": 14.41,
+      "prix_unitaire_ht": 476.19,
+      "montant_ligne_ht": 746.1,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 3.22,
+      "prix_unitaire_ht": 138.06,
+      "montant_ligne_ht": 503.96,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.workflow",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2026-01-25T12:05:24Z",
+    "updated_at": "2026-02-01T17:51:24Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-28T05:05:24Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-25T18:05:24Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2026-13245"
+}

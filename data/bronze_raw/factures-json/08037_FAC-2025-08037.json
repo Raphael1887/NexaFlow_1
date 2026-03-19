@@ -1,0 +1,152 @@
+{
+  "_id": "7b81c744d693449a8e1c32e3598ed0cf",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-08037",
+    "fac_key": "FAC-2025-08037--7fa123ae9dc1",
+    "fac_type": "P2P",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-24T23:55:10Z",
+    "Montant_TTC": 16939.74,
+    "Montant_HT": 16939.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Groupe",
+      "siren": "584137182"
+    },
+    "recepteur": {
+      "nom": "Gamma Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-25T00:26:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 527
+      }
+    ],
+    "date_derniere_decision": "2025-02-25T00:26:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-28T21:37:26Z",
+      "date_enregistrement": "2025-02-28T21:37:28Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-25T00:52:10Z",
+        "date_fin": "2025-02-26T20:11:25Z",
+        "duree_traitement_sec": 155955,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-26T20:11:25Z",
+        "date_fin": "2025-02-28T12:37:12Z",
+        "duree_traitement_sec": 145547,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-28T12:37:12Z",
+        "date_fin": "2025-02-28T21:37:26Z",
+        "duree_traitement_sec": 32414,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-28T21:37:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-02T23:28:25Z",
+      "source": "GED",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 5.22,
+      "prix_unitaire_ht": 8687.97,
+      "montant_ligne_ht": 16939.74,
+      "taux_tva": 0.0
+    }
+  ],
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-02-24T23:55:10Z",
+    "updated_at": "2025-03-04T09:51:10Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 2509870,
+    "depassement_sla": true,
+    "score_confiance": 0.852,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-02-27T06:55:10Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-26T20:55:10Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "ARA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-572",
+    "contrat_ref": "CTR-746798",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

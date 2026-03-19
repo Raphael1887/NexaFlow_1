@@ -1,0 +1,189 @@
+{
+  "_id": "c1b8a56a069d4200abfe57b2ad1d37a4",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-03405",
+    "fac_key": "FAC-2025-03405--b3565103bf95",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-11T05:05:20Z",
+    "Montant_TTC": 13646.74,
+    "Montant_HT": 13646.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Industrie",
+      "siren": "966131643"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "478361437"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-11T05:24:20Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 728
+      }
+    ],
+    "date_derniere_decision": "2025-02-11T05:24:20Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-15T12:53:59Z",
+      "date_enregistrement": "2025-02-15T12:54:00Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-11T05:42:20Z",
+        "date_fin": "2025-02-11T22:55:48Z",
+        "duree_traitement_sec": 62008,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-11T22:55:48Z",
+        "date_fin": "2025-02-13T14:51:48Z",
+        "duree_traitement_sec": 143760,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-13T14:51:48Z",
+        "date_fin": "2025-02-15T12:53:59Z",
+        "duree_traitement_sec": 165731,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-15T12:53:59Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-17T12:06:45Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 10.13,
+      "prix_unitaire_ht": 592.01,
+      "montant_ligne_ht": 1268.27,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 8.31,
+      "prix_unitaire_ht": 7045.22,
+      "montant_ligne_ht": 12378.47,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-02-11T05:05:48Z",
+    "date_maj_technique": "2025-02-19T13:14:58Z",
+    "trace_id": "4085efb1-a69d-4ad7-bf02-f300724aebc3",
+    "correlation_id": "955e824a-83cb-4647-b576-197b2e7591ea"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "system",
+    "created_at": "2025-02-11T05:05:20Z",
+    "updated_at": "2025-02-13T07:07:20Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 2219160,
+    "depassement_sla": true,
+    "score_confiance": 0.836,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-13T08:05:20Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-13T17:05:20Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-02-13T06:05:20Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "OCC",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "IDF",
+  "fac_devise": "USD",
+  "fac_modele": "rich",
+  "fac_priorite": "NORMALE",
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-373",
+    "contrat_ref": "CTR-373535",
+    "commande_ref": null
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

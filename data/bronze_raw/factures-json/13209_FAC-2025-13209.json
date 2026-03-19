@@ -1,0 +1,137 @@
+{
+  "_id": "cfacf7ea2c0343fdb2edff95ad3e6dcd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13209",
+    "fac_key": "FAC-2025-13209--d11a1994d31f",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-23T14:47:45Z",
+    "Montant_TTC": 13071.15,
+    "Montant_HT": 11882.86
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "480627817"
+    },
+    "recepteur": {
+      "nom": "Sigma Groupe",
+      "siren": "805495292"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-23T15:01:45Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 731
+      }
+    ],
+    "date_derniere_decision": "2025-12-23T15:01:45Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-12-25T17:33:57Z",
+      "date_enregistrement": "2025-12-25T17:33:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-23T15:25:45Z",
+        "date_fin": "2025-12-23T19:05:52Z",
+        "duree_traitement_sec": 13207,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-23T19:05:52Z",
+        "date_fin": "2025-12-25T17:33:57Z",
+        "duree_traitement_sec": 167285,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-12-25T17:33:57Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-12-26T12:43:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 12.26,
+      "prix_unitaire_ht": 584.32,
+      "montant_ligne_ht": 593.81,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Télécom",
+      "quantite": 12.42,
+      "prix_unitaire_ht": 1555.24,
+      "montant_ligne_ht": 7367.41,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 10.58,
+      "prix_unitaire_ht": 904.02,
+      "montant_ligne_ht": 3921.64,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "OCR",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-12-23T14:47:46Z",
+    "date_maj_technique": "2026-01-05T17:53:08Z",
+    "trace_id": "9b153518-bf1f-49f4-b13a-49bd7ade5f39",
+    "correlation_id": "93022037-16a8-4e80-872c-a899590bb26f"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-23T20:47:45Z"
+    }
+  ]
+}

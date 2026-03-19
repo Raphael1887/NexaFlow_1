@@ -1,0 +1,161 @@
+{
+  "_id": "d66c9e373d064066b2c9019f9a8b91dc",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-17789",
+    "fac_key": "FAC-2025-17789--0129295cee97",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-24T22:13:10Z",
+    "Montant_TTC": 18865.82,
+    "Montant_HT": 15721.52
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Santé",
+      "siren": "216158367"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "947200974"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-24T22:52:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 216
+      }
+    ],
+    "date_derniere_decision": "2025-02-24T22:52:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-27T19:20:58Z",
+      "date_enregistrement": "2025-02-27T19:20:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-24T23:22:10Z",
+        "date_fin": "2025-02-25T17:23:38Z",
+        "duree_traitement_sec": 64888,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-25T17:23:38Z",
+        "date_fin": "2025-02-26T04:57:49Z",
+        "duree_traitement_sec": 41651,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-26T04:57:49Z",
+        "date_fin": "2025-02-27T19:20:58Z",
+        "duree_traitement_sec": 138189,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-27T19:20:58Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-01T18:42:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 5.93,
+      "prix_unitaire_ht": 395.09,
+      "montant_ligne_ht": 808.57,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 13.07,
+      "prix_unitaire_ht": 5354.01,
+      "montant_ligne_ht": 7109.77,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 9.39,
+      "prix_unitaire_ht": 181.55,
+      "montant_ligne_ht": 875.41,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 10.89,
+      "prix_unitaire_ht": 2268.46,
+      "montant_ligne_ht": 6927.77,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-24T22:13:38Z",
+    "date_maj_technique": "2025-02-28T11:53:57Z",
+    "trace_id": "e1aad9d7-163c-48cb-8ebc-753521724ed1",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "kpi": {
+    "delai_total_sec": 1937838,
+    "depassement_sla": false,
+    "score_confiance": 0.743,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "old-batch"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-17789",
+    "invoiceDate": "2025-02-24T22:13:10Z",
+    "issuerName": "Gamma Santé"
+  }
+}

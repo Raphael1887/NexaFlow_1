@@ -1,0 +1,130 @@
+{
+  "_id": "8067dd86ee364de9b4a5abb48b47bc4b",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08043",
+    "fac_key": "FAC-2025-08043--9b142b290793",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-30T13:01:04Z",
+    "Montant_TTC": 22135.2,
+    "Montant_HT": 20981.23
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Services",
+      "siren": "095217526"
+    },
+    "recepteur": {
+      "nom": "Hexa Santé",
+      "siren": "197277687"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-30T13:03:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 508
+      }
+    ],
+    "date_derniere_decision": "2025-09-30T13:03:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-02T21:26:38Z",
+      "date_enregistrement": "2025-10-02T21:26:39Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-30T13:29:04Z",
+        "date_fin": "2025-10-01T13:52:54Z",
+        "duree_traitement_sec": 87830,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-01T13:52:54Z",
+        "date_fin": "2025-10-01T22:20:34Z",
+        "duree_traitement_sec": 30460,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-01T22:20:34Z",
+        "date_fin": "2025-10-02T21:26:38Z",
+        "duree_traitement_sec": 83164,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-02T21:26:38Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-04T11:21:04Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.28,
+      "prix_unitaire_ht": 5495.98,
+      "montant_ligne_ht": 20981.23,
+      "taux_tva": 0.055
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1980263,
+    "depassement_sla": true,
+    "score_confiance": 0.738,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-09-30T14:01:04Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-10-01T23:01:04Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-10-01T13:01:04Z"
+    }
+  ],
+  "source": "GED"
+}

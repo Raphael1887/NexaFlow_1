@@ -1,0 +1,141 @@
+{
+  "_id": "192309af63484a6c9c04702d2cdcec4a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-15854",
+    "fac_key": "FAC-2026-15854--66755db07cba",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-04T20:15:28Z",
+    "Montant_TTC": 19658.63,
+    "Montant_HT": 16382.19
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Santé",
+      "siren": "301092246"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "622501485"
+    }
+  },
+  "pa": {
+    "etat_actuel": "REJETEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-04T20:52:28Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 331
+      },
+      {
+        "date_retour": "2026-02-04T21:55:28Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-301",
+        "message_erreur": "Pièce jointe corrompue",
+        "duree_traitement_sec": 208
+      }
+    ],
+    "date_derniere_decision": "2026-02-04T21:55:28Z"
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 2.86,
+      "prix_unitaire_ht": 126.64,
+      "montant_ligne_ht": 446.92,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.36,
+      "prix_unitaire_ht": 745.73,
+      "montant_ligne_ht": 1532.49,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Logistique",
+      "quantite": 15.18,
+      "prix_unitaire_ht": 1346.33,
+      "montant_ligne_ht": 3318.64,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 16.49,
+      "prix_unitaire_ht": 2766.25,
+      "montant_ligne_ht": 11084.14,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "API",
+    "origine_flux": "EMAIL",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-04T20:15:46Z",
+    "date_maj_technique": "2026-02-19T20:17:00Z",
+    "trace_id": "0bc67437-0382-4af3-951f-449ca5f8d3c0",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-02-04T20:15:28Z",
+    "updated_at": "2026-02-15T01:39:28Z",
+    "events_count": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6030.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 2730034,
+      "checksum": "4ccbd4ef1e5b4828aee98f5c02348200"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-02-07T20:15:28Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-02-06T11:15:28Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NAQ",
+    "pays": "BE",
+    "mode_paiement": "VIREMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": true,
+    "has_attachment": true
+  },
+  "fac_region": "ARA",
+  "fac_devise": "MAD",
+  "fac_modele": "standard",
+  "fac_priorite": "HAUTE"
+}

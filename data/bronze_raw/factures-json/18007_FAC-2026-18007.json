@@ -1,0 +1,162 @@
+{
+  "_id": "e9d22d2910a54ce681d5bcfd2bb83394",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-18007",
+    "fac_key": "FAC-2026-18007--e96a427813b4",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-01-24T00:57:04Z",
+    "Montant_TTC": 19374.73,
+    "Montant_HT": 17613.39
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "386017121"
+    },
+    "recepteur": {
+      "nom": "Hexa Consulting",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-24T01:24:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 892
+      }
+    ],
+    "date_derniere_decision": "2026-01-24T01:24:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-01-26T01:19:36Z",
+      "date_enregistrement": "2026-01-26T01:19:41Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-24T01:26:04Z",
+        "date_fin": "2026-01-24T21:59:00Z",
+        "duree_traitement_sec": 73976,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-24T21:59:00Z",
+        "date_fin": "2026-01-25T23:23:17Z",
+        "duree_traitement_sec": 91457,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-01-25T23:23:17Z",
+        "date_fin": "2026-01-26T01:19:36Z",
+        "duree_traitement_sec": 6979,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-01-26T01:19:36Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-01-26T23:32:39Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.95,
+      "prix_unitaire_ht": 4887.77,
+      "montant_ligne_ht": 11511.13,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.06,
+      "prix_unitaire_ht": 861.57,
+      "montant_ligne_ht": 2754.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 11.56,
+      "prix_unitaire_ht": 680.84,
+      "montant_ligne_ht": 3348.18,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "NORMALE",
+    "tentatives": 5
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2026-01-24T00:57:04Z",
+    "updated_at": "2026-02-02T02:58:04Z",
+    "events_count": 15
+  },
+  "kpi": {
+    "delai_total_sec": 2374684,
+    "depassement_sla": false,
+    "score_confiance": 0.917,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-24T12:57:04Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-26T11:57:04Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-01-24T02:57:04Z"
+    }
+  ],
+  "source": "EDI",
+  "fac_id": "FAC-2026-18007"
+}

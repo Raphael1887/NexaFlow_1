@@ -1,0 +1,143 @@
+{
+  "_id": "8561156a771449b48cd31be563ccb094",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-09535",
+    "fac_key": "FAC-2025-09535--ba2cd2fed83b",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": false,
+    "fac_sdate": "2025-08-27T20:24:03Z",
+    "Montant_TTC": 25913.71,
+    "Montant_HT": 24562.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Industrie",
+      "siren": "134983111"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "492934547"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-27T20:49:03Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "WF-901",
+        "message_erreur": "Format XML invalide",
+        "duree_traitement_sec": 426
+      },
+      {
+        "date_retour": "2025-08-27T21:09:03Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 550
+      }
+    ],
+    "date_derniere_decision": "2025-08-27T21:09:03Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-08-28T13:22:29Z",
+      "date_enregistrement": "2025-08-28T13:22:34Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-27T21:32:03Z",
+        "date_fin": "2025-08-28T10:29:40Z",
+        "duree_traitement_sec": 46657,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-28T10:29:40Z",
+        "date_fin": "2025-08-28T13:22:29Z",
+        "duree_traitement_sec": 10369,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-08-28T13:22:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-08-30T22:53:11Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-93032"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-08-27T20:24:03Z",
+    "updated_at": "2025-08-30T03:49:03Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 1075540,
+    "depassement_sla": false,
+    "score_confiance": 0.659,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-08-29T03:24:03Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-829",
+    "contrat_ref": "CTR-203460",
+    "commande_ref": "CMD-951607"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": false
+  }
+}

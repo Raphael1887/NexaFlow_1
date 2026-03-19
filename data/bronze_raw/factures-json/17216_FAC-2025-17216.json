@@ -1,0 +1,142 @@
+{
+  "_id": "adf37b62f4014536a3153cdd70aede55",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-17216",
+    "fac_key": "FAC-2025-17216--047b1944c051",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-01T02:11:58Z",
+    "Montant_TTC": 1018.27,
+    "Montant_HT": 925.7
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "587646193"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": "468731032"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-01T02:53:58Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 427
+      }
+    ],
+    "date_derniere_decision": "2025-03-01T02:53:58Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-02T07:55:41Z",
+      "date_enregistrement": "2025-03-02T07:55:43Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-01T03:10:58Z",
+        "date_fin": "2025-03-01T20:47:58Z",
+        "duree_traitement_sec": 63420,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-01T20:47:58Z",
+        "date_fin": "2025-03-02T07:55:41Z",
+        "duree_traitement_sec": 40063,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-02T07:55:41Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-04T04:10:46Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-98907"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 7.96,
+      "prix_unitaire_ht": 56.06,
+      "montant_ligne_ht": 190.94,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 6.36,
+      "prix_unitaire_ht": 287.61,
+      "montant_ligne_ht": 391.06,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 4.63,
+      "prix_unitaire_ht": 198.64,
+      "montant_ligne_ht": 343.7,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-03-01T02:12:23Z",
+    "date_maj_technique": "2025-03-03T12:36:14Z",
+    "trace_id": "fb77506a-be9d-4009-ae80-e93aaf89fe3b",
+    "correlation_id": null
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-01T23:11:58Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-03T04:11:58Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-01T19:11:58Z"
+    }
+  ],
+  "source": "GED"
+}

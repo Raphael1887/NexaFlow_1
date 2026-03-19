@@ -1,0 +1,160 @@
+{
+  "_id": "998138297de142d680c78affc3c1dc4e",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-03719",
+    "fac_key": "FAC-2025-03719--cc4f3bf87eca",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-26T06:30:32Z",
+    "Montant_TTC": 18371.77,
+    "Montant_HT": 18371.77
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Énergie",
+      "siren": "949936157"
+    },
+    "recepteur": {
+      "nom": "Nova Santé",
+      "siren": "143206311"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-26T07:17:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 78
+      }
+    ],
+    "date_derniere_decision": "2025-05-26T07:17:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-05-29T10:48:00Z",
+      "date_enregistrement": "2025-05-29T10:48:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-26T07:22:32Z",
+        "date_fin": "2025-05-27T12:13:10Z",
+        "duree_traitement_sec": 103838,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-27T12:13:10Z",
+        "date_fin": "2025-05-29T10:48:00Z",
+        "duree_traitement_sec": 167690,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-05-29T10:48:00Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-05-30T15:46:21Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 14.31,
+      "prix_unitaire_ht": 1861.65,
+      "montant_ligne_ht": 2583.06,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.07,
+      "prix_unitaire_ht": 5870.1,
+      "montant_ligne_ht": 15788.71,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "API",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2025-05-26T06:30:47Z",
+    "date_maj_technique": "2025-06-15T08:06:24Z",
+    "trace_id": "372af634-54f7-4c10-8270-8e54da9172cd",
+    "correlation_id": "1e69e82e-46b2-42cd-96f3-2b96889b11b1"
+  },
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-05-26T06:30:32Z",
+    "updated_at": "2025-06-03T14:10:32Z",
+    "events_count": 10
+  },
+  "kpi": {
+    "delai_total_sec": 1803200,
+    "depassement_sla": false,
+    "score_confiance": 0.986,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-27T12:30:32Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-05-26T18:30:32Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "MEWS",
+    "region": "PACA",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "source": "SFTP"
+}

@@ -1,0 +1,126 @@
+{
+  "_id": "95fce04fa4824d8db6d1bf1f59a217a2",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-04960",
+    "fac_key": "FAC-2025-04960--ea2c4e213bae",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": false,
+    "fac_sdate": "2025-02-16T17:44:17Z",
+    "Montant_TTC": 12672.97,
+    "Montant_HT": 11520.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "359597501"
+    },
+    "recepteur": {
+      "nom": "Beta Retail",
+      "siren": "972706477"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-16T18:17:17Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 324
+      }
+    ],
+    "date_derniere_decision": "2025-02-16T18:17:17Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-18T19:21:20Z",
+      "date_enregistrement": "2025-02-18T19:21:20Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-16T18:25:17Z",
+        "date_fin": "2025-02-17T13:33:11Z",
+        "duree_traitement_sec": 68874,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-17T13:33:11Z",
+        "date_fin": "2025-02-17T14:58:53Z",
+        "duree_traitement_sec": 5142,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-17T14:58:53Z",
+        "date_fin": "2025-02-18T19:21:20Z",
+        "duree_traitement_sec": 102147,
+        "satellite": "SAT-A",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-18T19:21:20Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-20T19:51:49Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 15.21,
+      "prix_unitaire_ht": 3469.9,
+      "montant_ligne_ht": 6421.38,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 7.95,
+      "prix_unitaire_ht": 352.32,
+      "montant_ligne_ht": 1406.63,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 11.07,
+      "prix_unitaire_ht": 804.82,
+      "montant_ligne_ht": 3692.87,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "_id": "1e6471f1374249f1b67d1955a87da391",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-15812",
+    "fac_key": "FAC-2025-15812--e5efaf2802ce",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-11-27T15:06:57Z",
+    "Montant_TTC": 24589.57,
+    "Montant_HT": 20491.31
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Digital",
+      "siren": "410467234"
+    },
+    "recepteur": {
+      "nom": "Omega Holding",
+      "siren": "612687671"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-27T15:10:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 704
+      }
+    ],
+    "date_derniere_decision": "2025-11-27T15:10:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-28T12:24:21Z",
+      "date_enregistrement": "2025-11-28T12:24:23Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-27T15:34:57Z",
+        "date_fin": "2025-11-28T00:19:11Z",
+        "duree_traitement_sec": 31454,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-28T00:19:11Z",
+        "date_fin": "2025-11-28T07:13:14Z",
+        "duree_traitement_sec": 24843,
+        "satellite": "GED1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-28T07:13:14Z",
+        "date_fin": "2025-11-28T12:24:21Z",
+        "duree_traitement_sec": 18667,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-28T12:24:21Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-29T03:39:37Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 16.08,
+      "prix_unitaire_ht": 1311.97,
+      "montant_ligne_ht": 4419.86,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 13.81,
+      "prix_unitaire_ht": 6631.95,
+      "montant_ligne_ht": 16071.45,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "CERES1",
+    "satellite_source": "GED1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "batch",
+    "updated_by": "system",
+    "created_at": "2025-11-27T15:06:57Z",
+    "updated_at": "2025-12-04T19:53:57Z",
+    "events_count": 4
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9318.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 273093,
+      "checksum": "7d07bd02e43e4c58b07aa597810ea904"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 753532,
+    "depassement_sla": true,
+    "score_confiance": 0.675,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-28T19:06:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-11-28T03:06:57Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-11-29T07:06:57Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "SAT2",
+    "region": "GES",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "USD",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "business": {
+    "client_segment": "PME",
+    "centre_cout": "CC-934",
+    "contrat_ref": "CTR-896575",
+    "commande_ref": "CMD-624818"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": true,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

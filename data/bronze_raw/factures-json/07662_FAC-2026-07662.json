@@ -1,0 +1,144 @@
+{
+  "_id": "7e5401d8c4ad4e4893dc741a30417c53",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-07662",
+    "fac_key": "FAC-2026-07662--91c025978d51",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2026-01-28T09:07:48Z",
+    "Montant_TTC": 18939.03,
+    "Montant_HT": 17217.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Digital",
+      "siren": "146021490"
+    },
+    "recepteur": {
+      "nom": "Gamma Énergie",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-01-28T09:32:48Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 528
+      }
+    ],
+    "date_derniere_decision": "2026-01-28T09:32:48Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2026-01-30T05:24:19Z",
+      "date_enregistrement": "2026-01-30T05:24:24Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-01-28T09:35:48Z",
+        "date_fin": "2026-01-29T20:59:37Z",
+        "duree_traitement_sec": 127429,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-01-29T20:59:37Z",
+        "date_fin": "2026-01-30T05:24:19Z",
+        "duree_traitement_sec": 30282,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2026-01-30T05:24:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2026-01-31T08:52:02Z",
+      "source": "Portail",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2026-01-28T09:07:48Z",
+    "updated_at": "2026-02-01T11:46:48Z",
+    "events_count": 8
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_9377.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3521967,
+      "checksum": "16d70ff0759343679bc2dc93d92bacfc"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 1118367,
+    "depassement_sla": false,
+    "score_confiance": 0.792,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-28T20:07:48Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "Écart de montant détecté",
+      "date_detection": "2026-01-29T14:07:48Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-01-28T21:07:48Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "CERES",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "ESPECES",
+    "devise": "MAD",
+    "nature_document": "FACTURE",
+    "is_test": false,
+    "has_attachment": true
+  }
+}

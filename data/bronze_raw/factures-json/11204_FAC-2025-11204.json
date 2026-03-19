@@ -1,0 +1,119 @@
+{
+  "_id": "444568440b2f4fe795aaa3c7ad166dc1",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-11204",
+    "fac_key": "FAC-2025-11204--a454eae4f971",
+    "fac_type": "O2C",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-03T04:27:32Z",
+    "Montant_TTC": 14880.73,
+    "Montant_HT": 14880.73
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "012030217"
+    },
+    "recepteur": {
+      "nom": "Luna Industrie",
+      "siren": "906163635"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-03T04:36:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 347
+      }
+    ],
+    "date_derniere_decision": "2025-07-03T04:36:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-05T11:43:03Z",
+      "date_enregistrement": "2025-07-05T11:43:03Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-03T04:53:32Z",
+        "date_fin": "2025-07-03T05:47:14Z",
+        "duree_traitement_sec": 3222,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-03T05:47:14Z",
+        "date_fin": "2025-07-04T02:19:28Z",
+        "duree_traitement_sec": 73934,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-04T02:19:28Z",
+        "date_fin": "2025-07-05T11:43:03Z",
+        "duree_traitement_sec": 120215,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-05T11:43:03Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-07T12:08:23Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "api",
+    "created_at": "2025-07-03T04:27:32Z",
+    "updated_at": "2025-07-08T14:03:32Z",
+    "events_count": 12
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-05T11:27:32Z"
+    }
+  ],
+  "fac_region": "NAQ",
+  "fac_devise": "USD",
+  "fac_modele": "standard",
+  "fac_priorite": "CRITIQUE"
+}

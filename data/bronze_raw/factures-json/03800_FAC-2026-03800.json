@@ -1,0 +1,131 @@
+{
+  "_id": "823461fb4dc74e0f956abd812c98448a",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-03800",
+    "fac_key": "FAC-2026-03800--599e5036f95a",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-04T08:25:13Z",
+    "Montant_TTC": 17790.63,
+    "Montant_HT": 16173.3
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Services",
+      "siren": "024332102"
+    },
+    "recepteur": {
+      "nom": "Sigma Retail",
+      "siren": "962907499"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-04T09:16:13Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 286
+      }
+    ],
+    "date_derniere_decision": "2026-03-04T09:16:13Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-06T14:03:54Z",
+      "date_enregistrement": "2026-03-06T14:03:58Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-04T09:27:13Z",
+        "date_fin": "2026-03-05T08:28:12Z",
+        "duree_traitement_sec": 82859,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-05T08:28:12Z",
+        "date_fin": "2026-03-06T12:25:28Z",
+        "duree_traitement_sec": 100636,
+        "satellite": "GED1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-03-06T12:25:28Z",
+        "date_fin": "2026-03-06T14:03:54Z",
+        "duree_traitement_sec": 5906,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-06T14:03:54Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-07T19:05:53Z",
+      "source": "Portail",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 12.9,
+      "prix_unitaire_ht": 8442.73,
+      "montant_ligne_ht": 16173.3,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "kpi": {
+    "delai_total_sec": 1003507,
+    "depassement_sla": true,
+    "score_confiance": 0.803,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2026-03-05T22:25:13Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2026-03-05T21:25:13Z"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "_id": "fd7dafe9fa634266879b3a3d73d1067f",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-02621",
+    "fac_key": "FAC-2025-02621--23b37ba81b4f",
+    "fac_type": "O2C",
+    "fac_emet": "MEWS",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2025-07-23T00:01:24Z",
+    "Montant_TTC": 10599.92,
+    "Montant_HT": 8833.27
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Énergie",
+      "siren": "468765536"
+    },
+    "recepteur": {
+      "nom": "Atlas Consulting",
+      "siren": "992288403"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-23T00:45:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 25
+      }
+    ],
+    "date_derniere_decision": "2025-07-23T00:45:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-07-24T15:40:25Z",
+      "date_enregistrement": "2025-07-24T15:40:30Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-23T01:07:24Z",
+        "date_fin": "2025-07-23T01:37:29Z",
+        "duree_traitement_sec": 1805,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-23T01:37:29Z",
+        "date_fin": "2025-07-24T15:40:25Z",
+        "duree_traitement_sec": 136976,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-07-24T15:40:25Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-07-26T16:18:42Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-68435"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 18.02,
+      "prix_unitaire_ht": 933.41,
+      "montant_ligne_ht": 4643.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 18.81,
+      "prix_unitaire_ht": 1607.87,
+      "montant_ligne_ht": 2921.75,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 5.34,
+      "prix_unitaire_ht": 513.84,
+      "montant_ligne_ht": 1268.17,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "OCR",
+    "origine_flux": "PORTAIL",
+    "langue_document": "fr",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-07-23T00:01:47Z",
+    "date_maj_technique": "2025-07-25T22:37:26Z",
+    "trace_id": "c313c89c-b2e7-4b5d-be6a-6a57c0e70215",
+    "correlation_id": "062c3d7a-5c1a-4944-8fef-2b1eaf862553"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "PRIMO1",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-07-23T00:01:24Z",
+    "updated_at": "2025-08-02T06:37:24Z",
+    "events_count": 7
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_5484.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 824371,
+      "checksum": "da361118ffb04fd18709be4bba5152e7"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 2483729,
+    "depassement_sla": false,
+    "score_confiance": 0.587,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-23T19:01:24Z"
+    }
+  ]
+}

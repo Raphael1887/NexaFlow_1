@@ -1,0 +1,127 @@
+{
+  "_id": "68057b21b521458eba4d5174f712727b",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-07251",
+    "fac_key": "FAC-2025-07251--c58e99532d36",
+    "fac_type": "P2P",
+    "fac_emet": "GED",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-09T14:55:09Z",
+    "Montant_TTC": 1493.82,
+    "Montant_HT": 1415.94
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Santé",
+      "siren": "298953021"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "027370692"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-09T15:42:09Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 315
+      }
+    ],
+    "date_derniere_decision": "2025-03-09T15:42:09Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-11T13:38:34Z",
+      "date_enregistrement": "2025-03-11T13:38:37Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-09T16:10:09Z",
+        "date_fin": "2025-03-10T06:58:29Z",
+        "duree_traitement_sec": 53300,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-10T06:58:29Z",
+        "date_fin": "2025-03-11T13:38:34Z",
+        "duree_traitement_sec": 110405,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-11T13:38:34Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-13T08:21:27Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "GED",
+    "satellite_cible": "GED1",
+    "satellite_source": "PRIMO2",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "system",
+    "created_at": "2025-03-09T14:55:09Z",
+    "updated_at": "2025-03-18T18:33:09Z",
+    "events_count": 14
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_7094.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 84494,
+      "checksum": "8d5cc0ee7cf0449c8a431d69e386db20"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-11T11:55:09Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "Écart de montant détecté",
+      "date_detection": "2025-03-11T19:55:09Z"
+    },
+    {
+      "code": "ANO-021",
+      "severite": "ERROR",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-03-10T09:55:09Z"
+    }
+  ]
+}

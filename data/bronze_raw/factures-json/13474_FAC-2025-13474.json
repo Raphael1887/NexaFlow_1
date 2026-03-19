@@ -1,0 +1,191 @@
+{
+  "_id": "0a32a99eef194b74a2642d5611fb09bd",
+  "model_variant": "flat",
+  "glob": {
+    "fac_id": "FAC-2025-13474",
+    "fac_key": "FAC-2025-13474--e294874761cc",
+    "fac_type": "O2C",
+    "fac_emet": "GED",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": false,
+    "fac_sdate": "2025-12-11T16:54:11Z",
+    "Montant_TTC": 22006.91,
+    "Montant_HT": 20859.63
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Services",
+      "siren": "384591291"
+    },
+    "recepteur": {
+      "nom": "Delta Énergie",
+      "siren": "894253218"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-12-11T17:41:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-101",
+        "message_erreur": "SIREN émetteur manquant",
+        "duree_traitement_sec": 283
+      },
+      {
+        "date_retour": "2025-12-11T19:30:11Z",
+        "statut_retour": "REJETEE",
+        "code_erreur": "PA-201",
+        "message_erreur": "Montant incohérent",
+        "duree_traitement_sec": 241
+      },
+      {
+        "date_retour": "2025-12-11T20:49:11Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 824
+      }
+    ],
+    "date_derniere_decision": "2025-12-11T20:49:11Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-12-12T20:03:04Z",
+      "date_enregistrement": "2025-12-12T20:03:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-12-11T20:53:11Z",
+        "date_fin": "2025-12-11T23:20:30Z",
+        "duree_traitement_sec": 8839,
+        "satellite": "CERES2",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-12-11T23:20:30Z",
+        "date_fin": "2025-12-12T20:03:04Z",
+        "duree_traitement_sec": 74554,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-12-12T20:03:04Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-12-13T12:17:15Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2026-73698"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.15,
+      "prix_unitaire_ht": 394.04,
+      "montant_ligne_ht": 1218.6,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 13.25,
+      "prix_unitaire_ht": 602.79,
+      "montant_ligne_ht": 738.8,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 11.89,
+      "prix_unitaire_ht": 1463.61,
+      "montant_ligne_ht": 4392.46,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 4.07,
+      "prix_unitaire_ht": 4968.16,
+      "montant_ligne_ht": 5447.11,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Logistique",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 2627.22,
+      "montant_ligne_ht": 9062.66,
+      "taux_tva": 0.055
+    }
+  ],
+  "audit": {
+    "created_by": "system",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-12-11T16:54:11Z",
+    "updated_at": "2025-12-12T19:18:11Z",
+    "events_count": 13
+  },
+  "kpi": {
+    "delai_total_sec": 1336065,
+    "depassement_sla": false,
+    "score_confiance": 0.972,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-12-13T10:54:11Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-12-11T22:54:11Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "GED",
+    "region": "ARA",
+    "pays": "FR",
+    "mode_paiement": "ESPECES",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_id": "FAC-2025-13474",
+  "fac_key": "FAC-2025-13474--e294874761cc",
+  "fac_type": "O2C",
+  "fac_emet": "GED",
+  "fac_nom": "Facture abonnement cloud",
+  "fac_assu": false,
+  "fac_sdate": "2025-12-11T16:54:11Z",
+  "montant_ttc": 22006.91,
+  "montant_ht": 20859.63,
+  "emetteur_nom": "Beta Services",
+  "emetteur_siren": "384591291",
+  "recepteur_nom": "Delta Énergie",
+  "recepteur_siren": "894253218"
+}

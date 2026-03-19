@@ -1,0 +1,164 @@
+{
+  "_id": "556e1c5d1aab4e71ba080c7316b01cba",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-19261",
+    "fac_key": "FAC-2025-19261--954f9791c093",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-06T04:00:52Z",
+    "Montant_TTC": 15700.17,
+    "Montant_HT": 14272.88
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Sigma Holding",
+      "siren": "277694389"
+    },
+    "recepteur": {
+      "nom": "Omega Services",
+      "siren": "477661779"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-06T04:59:52Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 258
+      }
+    ],
+    "date_derniere_decision": "2025-09-06T04:59:52Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-09-10T04:05:30Z",
+      "date_enregistrement": "2025-09-10T04:05:32Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-06T05:07:52Z",
+        "date_fin": "2025-09-06T17:36:38Z",
+        "duree_traitement_sec": 44926,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-06T17:36:38Z",
+        "date_fin": "2025-09-08T05:46:52Z",
+        "duree_traitement_sec": 130214,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-08T05:46:52Z",
+        "date_fin": "2025-09-10T04:05:30Z",
+        "duree_traitement_sec": 166718,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-09-10T04:05:30Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-09-10T13:09:56Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Formation",
+      "quantite": 9.9,
+      "prix_unitaire_ht": 3352.37,
+      "montant_ligne_ht": 6105.08,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 3.46,
+      "prix_unitaire_ht": 1265.96,
+      "montant_ligne_ht": 3900.24,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.5,
+      "prix_unitaire_ht": 1153.28,
+      "montant_ligne_ht": 4267.56,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "SAT-A",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 0
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_3659.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3288034,
+      "checksum": "9b2dfbee09fb427995862b291acb582e"
+    },
+    {
+      "nom_fichier": "piece_2_8370.pdf",
+      "type_mime": "application/pdf",
+      "taille_octets": 3777861,
+      "checksum": "cc2d39d01ae64fc796d14fe68be96e1b"
+    },
+    {
+      "nom_fichier": "piece_3_2589.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 246875,
+      "checksum": "6c93a60e1c5f4d5e8d4e0693319946dc"
+    }
+  ],
+  "kpi": {
+    "delai_total_sec": 90940,
+    "depassement_sla": true,
+    "score_confiance": 0.854,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "NOR",
+    "pays": "MA",
+    "mode_paiement": "CHEQUE",
+    "devise": "EUR",
+    "nature_document": "PROFORMA",
+    "is_test": false,
+    "has_attachment": true
+  },
+  "source": "EDI"
+}

@@ -1,0 +1,185 @@
+{
+  "_id": "53eba2f75e9d4d9d84f5aa0150c5fbe5",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-03065",
+    "fac_key": "FAC-2025-03065--a7dbc694a03e",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture abonnement cloud",
+    "fac_assu": true,
+    "fac_sdate": "2025-07-10T09:45:24Z",
+    "Montant_TTC": 23954.56,
+    "Montant_HT": 19962.13
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Retail",
+      "siren": "748751513"
+    },
+    "recepteur": {
+      "nom": "Sigma Consulting",
+      "siren": "650716358"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-07-10T09:50:24Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 550
+      }
+    ],
+    "date_derniere_decision": "2025-07-10T09:50:24Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-07-12T21:54:02Z",
+      "date_enregistrement": "2025-07-12T21:54:04Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-07-10T10:09:24Z",
+        "date_fin": "2025-07-10T16:23:04Z",
+        "duree_traitement_sec": 22420,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-07-10T16:23:04Z",
+        "date_fin": "2025-07-11T12:31:53Z",
+        "duree_traitement_sec": 72529,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-07-11T12:31:53Z",
+        "date_fin": "2025-07-12T21:54:02Z",
+        "duree_traitement_sec": 120129,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-07-12T21:54:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-07-15T11:06:30Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 7.31,
+      "prix_unitaire_ht": 3541.75,
+      "montant_ligne_ht": 10401.34,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 4.61,
+      "prix_unitaire_ht": 749.09,
+      "montant_ligne_ht": 1222.08,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 14.22,
+      "prix_unitaire_ht": 1353.39,
+      "montant_ligne_ht": 3377.76,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 18.05,
+      "prix_unitaire_ht": 382.11,
+      "montant_ligne_ht": 1209.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Conseil",
+      "quantite": 6.87,
+      "prix_unitaire_ht": 441.42,
+      "montant_ligne_ht": 2077.56,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Cloud",
+      "quantite": 5.08,
+      "prix_unitaire_ht": 359.57,
+      "montant_ligne_ht": 1673.84,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "OCR",
+    "origine_flux": "EDI",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-07-10T09:45:40Z",
+    "date_maj_technique": "2025-07-30T01:07:48Z",
+    "trace_id": "41a2b3a4-8b75-45fd-a95d-7dd999d40704",
+    "correlation_id": "b7a8c36d-97aa-4107-af97-70aeee482d77"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-07-12T05:45:24Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-07-13T01:45:24Z"
+    }
+  ],
+  "flat_attrs": {
+    "plateforme_code": "ISIE",
+    "region": "PACA",
+    "pays": "ES",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "AVOIR",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

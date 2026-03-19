@@ -1,0 +1,124 @@
+{
+  "_id": "7bee0897cbca4615a7b64de21c88e43d",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-00978",
+    "fac_key": "FAC-2025-00978--0715476ecd30",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": true,
+    "fac_sdate": "2025-01-01T02:28:07Z",
+    "Montant_TTC": 16938.81,
+    "Montant_HT": 16055.74
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Atlas Retail",
+      "siren": "944205203"
+    },
+    "recepteur": {
+      "nom": "Alpha Énergie",
+      "siren": "712875334"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-01-01T03:18:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 583
+      }
+    ],
+    "date_derniere_decision": "2025-01-01T03:18:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-01-02T21:05:29Z",
+      "date_enregistrement": "2025-01-02T21:05:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-01-01T03:45:07Z",
+        "date_fin": "2025-01-02T02:14:01Z",
+        "duree_traitement_sec": 80934,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-01-02T02:14:01Z",
+        "date_fin": "2025-01-02T21:05:29Z",
+        "duree_traitement_sec": 67888,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-01-02T21:05:29Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_AVOIR",
+      "date_cloture": "2025-01-04T17:02:13Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "AVOIR",
+        "fac_id": "AV-2025-73374"
+      }
+    }
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "operator",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-01-01T02:28:07Z",
+    "updated_at": "2025-01-08T02:47:07Z",
+    "events_count": 8
+  },
+  "kpi": {
+    "delai_total_sec": 1792795,
+    "depassement_sla": false,
+    "score_confiance": 0.812,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-01-02T17:28:07Z"
+    },
+    {
+      "code": "ANO-001",
+      "severite": "WARN",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-01-03T01:28:07Z"
+    }
+  ],
+  "fac_region": "IDF",
+  "fac_devise": "EUR",
+  "fac_modele": "legacy",
+  "fac_priorite": "HAUTE"
+}

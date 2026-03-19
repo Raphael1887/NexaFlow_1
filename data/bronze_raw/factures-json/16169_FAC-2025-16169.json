@@ -1,0 +1,142 @@
+{
+  "_id": "b8e8fe725c05483fa1f9ea033bc4f3f9",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-16169",
+    "fac_key": "FAC-2025-16169--7757ed6f4fae",
+    "fac_type": "O2C",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-24T22:28:22Z",
+    "Montant_TTC": 15475.76,
+    "Montant_HT": 12896.47
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Beta Énergie",
+      "siren": "205749663"
+    },
+    "recepteur": {
+      "nom": "Luna Consulting",
+      "siren": "297064955"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-24T22:55:22Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 324
+      }
+    ],
+    "date_derniere_decision": "2025-03-24T22:55:22Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-29T06:52:53Z",
+      "date_enregistrement": "2025-03-29T06:52:54Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-B",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-24T23:21:22Z",
+        "date_fin": "2025-03-26T10:52:48Z",
+        "duree_traitement_sec": 127886,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-26T10:52:48Z",
+        "date_fin": "2025-03-27T18:56:38Z",
+        "duree_traitement_sec": 115430,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-27T18:56:38Z",
+        "date_fin": "2025-03-29T06:52:53Z",
+        "duree_traitement_sec": 129375,
+        "satellite": "SAT-B",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-29T06:52:53Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-B",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-31T18:04:46Z",
+      "source": "ISIE",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 17.39,
+      "prix_unitaire_ht": 1107.98,
+      "montant_ligne_ht": 4139.55,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 19.79,
+      "prix_unitaire_ht": 3131.61,
+      "montant_ligne_ht": 5335.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 12.62,
+      "prix_unitaire_ht": 813.41,
+      "montant_ligne_ht": 1253.11,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Conseil",
+      "quantite": 10.46,
+      "prix_unitaire_ht": 91.65,
+      "montant_ligne_ht": 371.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 3.01,
+      "prix_unitaire_ht": 580.66,
+      "montant_ligne_ht": 1796.7,
+      "taux_tva": 0.2
+    }
+  ],
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "BASSE",
+    "tentatives": 3
+  }
+}

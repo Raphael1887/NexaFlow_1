@@ -1,0 +1,154 @@
+{
+  "_id": "d922af6462f948cead0d92f916cd312b",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-12530",
+    "fac_key": "FAC-2025-12530--bb68770aefcf",
+    "fac_type": "P2P",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-02-18T04:09:56Z",
+    "Montant_TTC": 25870.17,
+    "Montant_HT": 23518.34
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Industrie",
+      "siren": "746987993"
+    },
+    "recepteur": {
+      "nom": "Gamma Logistics",
+      "siren": "984124472"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-02-18T04:27:56Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 654
+      }
+    ],
+    "date_derniere_decision": "2025-02-18T04:27:56Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-02-20T01:47:56Z",
+      "date_enregistrement": "2025-02-20T01:47:56Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-02-18T04:50:56Z",
+        "date_fin": "2025-02-18T14:16:38Z",
+        "duree_traitement_sec": 33942,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-02-18T14:16:38Z",
+        "date_fin": "2025-02-19T17:29:23Z",
+        "duree_traitement_sec": 97965,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-02-19T17:29:23Z",
+        "date_fin": "2025-02-20T01:47:56Z",
+        "duree_traitement_sec": 29913,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-02-20T01:47:56Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-02-22T00:26:31Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 3.03,
+      "prix_unitaire_ht": 3009.86,
+      "montant_ligne_ht": 12026.52,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 14.97,
+      "prix_unitaire_ht": 11142.65,
+      "montant_ligne_ht": 11491.82,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.0",
+    "modele_source": "ERP",
+    "origine_flux": "PORTAIL",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-02-18T04:10:21Z",
+    "date_maj_technique": "2025-03-04T10:17:12Z",
+    "trace_id": "cba64e3a-f8fb-405d-b48a-6d661b97748c",
+    "correlation_id": "474bc51b-1475-4da6-856b-114e8e0b63a5"
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-02-18T04:09:56Z",
+    "updated_at": "2025-02-18T07:10:56Z",
+    "events_count": 11
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-20T16:09:56Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "INFO",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-02-21T01:09:56Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-299",
+    "contrat_ref": "CTR-541216",
+    "commande_ref": "CMD-799842"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

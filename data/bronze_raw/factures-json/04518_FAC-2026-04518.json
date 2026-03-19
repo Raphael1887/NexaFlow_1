@@ -1,0 +1,155 @@
+{
+  "_id": "6e2aad806d9947c790ff9441188dcafe",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-04518",
+    "fac_key": "FAC-2026-04518--e204d6cc7fdb",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-09T01:57:04Z",
+    "Montant_TTC": 25471.83,
+    "Montant_HT": 24143.91
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Holding",
+      "siren": "811739605"
+    },
+    "recepteur": {
+      "nom": "Gamma Services",
+      "siren": "961503350"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-09T01:59:04Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 261
+      }
+    ],
+    "date_derniere_decision": "2026-02-09T01:59:04Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-02-13T12:30:19Z",
+      "date_enregistrement": "2026-02-13T12:30:19Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-09T02:07:04Z",
+        "date_fin": "2026-02-11T00:57:24Z",
+        "duree_traitement_sec": 168620,
+        "satellite": "CERES2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-11T00:57:24Z",
+        "date_fin": "2026-02-13T00:25:33Z",
+        "duree_traitement_sec": 170889,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-13T00:25:33Z",
+        "date_fin": "2026-02-13T12:30:19Z",
+        "duree_traitement_sec": 43486,
+        "satellite": "CERES1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-02-13T12:30:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-02-13T23:13:09Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Logistique",
+      "quantite": 4.86,
+      "prix_unitaire_ht": 6472.14,
+      "montant_ligne_ht": 9412.42,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Formation",
+      "quantite": 4.97,
+      "prix_unitaire_ht": 187.11,
+      "montant_ligne_ht": 894.91,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 19.68,
+      "prix_unitaire_ht": 1731.28,
+      "montant_ligne_ht": 3520.2,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Energie",
+      "quantite": 6.11,
+      "prix_unitaire_ht": 4183.22,
+      "montant_ligne_ht": 10316.38,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "Import manuel",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "xml",
+    "date_creation_technique": "2026-02-09T01:57:16Z",
+    "date_maj_technique": "2026-02-28T02:40:48Z",
+    "trace_id": "fe5c494c-2bec-4b4f-b9f1-4502d667df0e",
+    "correlation_id": "da4681aa-3b4c-41f3-abea-86220d7f4586"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "CERES1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "flat_attrs": {
+    "plateforme_code": "OCTAVE",
+    "region": "ARA",
+    "pays": "BE",
+    "mode_paiement": "CB",
+    "devise": "MAD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  }
+}

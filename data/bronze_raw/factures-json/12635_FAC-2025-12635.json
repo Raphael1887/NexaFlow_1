@@ -1,0 +1,151 @@
+{
+  "_id": "216a89beacf942bc9e447fc53656eebd",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-12635",
+    "fac_key": "FAC-2025-12635--072fa02d1c13",
+    "fac_type": "P2P",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-11-13T11:28:33Z",
+    "Montant_TTC": 20705.71,
+    "Montant_HT": 18823.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Alpha Logistics",
+      "siren": "174831495"
+    },
+    "recepteur": {
+      "nom": "Hexa Industrie",
+      "siren": "832627158"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-11-13T12:16:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 366
+      }
+    ],
+    "date_derniere_decision": "2025-11-13T12:16:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-11-15T04:29:23Z",
+      "date_enregistrement": "2025-11-15T04:29:25Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-11-13T12:42:33Z",
+        "date_fin": "2025-11-14T13:38:15Z",
+        "duree_traitement_sec": 89742,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-14T13:38:15Z",
+        "date_fin": "2025-11-15T04:29:23Z",
+        "duree_traitement_sec": 53468,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-11-15T04:29:23Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-11-16T02:38:30Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 11.69,
+      "prix_unitaire_ht": 100.85,
+      "montant_ligne_ht": 319.75,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Energie",
+      "quantite": 17.14,
+      "prix_unitaire_ht": 642.4,
+      "montant_ligne_ht": 2931.66,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 8.96,
+      "prix_unitaire_ht": 4457.51,
+      "montant_ligne_ht": 15571.96,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ERP",
+    "origine_flux": "API",
+    "langue_document": "en",
+    "format_source": "xml",
+    "date_creation_technique": "2025-11-13T11:28:33Z",
+    "date_maj_technique": "2025-11-18T23:13:14Z",
+    "trace_id": "962e29db-4da5-4bd3-9d9a-188c24d97aef",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "CERES1",
+    "file_attente": "q.pa",
+    "priorite": "BASSE",
+    "tentatives": 3
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-11-13T11:28:33Z",
+    "updated_at": "2025-11-17T16:52:33Z",
+    "events_count": 14
+  },
+  "kpi": {
+    "delai_total_sec": 1822164,
+    "depassement_sla": false,
+    "score_confiance": 0.768,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 1
+  },
+  "anomalies": [
+    {
+      "code": "ANO-021",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-11-16T00:28:33Z"
+    }
+  ]
+}

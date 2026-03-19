@@ -1,0 +1,183 @@
+{
+  "_id": "7d0b46d7ea8947e0842484bb0f4f5356",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-08828",
+    "fac_key": "FAC-2025-08828--a8b4124449a2",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture télécom entreprise",
+    "fac_assu": true,
+    "fac_sdate": "2025-05-14T06:53:34Z",
+    "Montant_TTC": 3797.7,
+    "Montant_HT": 3164.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Logistics",
+      "siren": "810076306"
+    },
+    "recepteur": {
+      "nom": "Nova Holding",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-05-14T07:52:34Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 775
+      }
+    ],
+    "date_derniere_decision": "2025-05-14T07:52:34Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-05-16T06:48:26Z",
+      "date_enregistrement": "2025-05-16T06:48:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-05-14T07:54:34Z",
+        "date_fin": "2025-05-15T03:03:33Z",
+        "duree_traitement_sec": 68939,
+        "satellite": "PRIMO1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-05-15T03:03:33Z",
+        "date_fin": "2025-05-16T06:43:29Z",
+        "duree_traitement_sec": 99596,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-05-16T06:43:29Z",
+        "date_fin": "2025-05-16T06:48:26Z",
+        "duree_traitement_sec": 297,
+        "satellite": "PRIMO1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-05-16T06:48:26Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-05-19T00:50:13Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Télécom",
+      "quantite": 1.78,
+      "prix_unitaire_ht": 186.68,
+      "montant_ligne_ht": 289.42,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Maintenance",
+      "quantite": 6.16,
+      "prix_unitaire_ht": 372.92,
+      "montant_ligne_ht": 745.35,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 7.79,
+      "prix_unitaire_ht": 588.27,
+      "montant_ligne_ht": 610.23,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 19.05,
+      "prix_unitaire_ht": 595.17,
+      "montant_ligne_ht": 852.98,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Energie",
+      "quantite": 2.93,
+      "prix_unitaire_ht": 86.27,
+      "montant_ligne_ht": 264.71,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Conseil",
+      "quantite": 7.03,
+      "prix_unitaire_ht": 93.83,
+      "montant_ligne_ht": 402.06,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-05-14T06:53:59Z",
+    "date_maj_technique": "2025-06-03T08:27:51Z",
+    "trace_id": "2ba9db14-9a61-4cfa-8e92-6189d4a0144b",
+    "correlation_id": "aa76874e-ed8e-4a49-ab0d-5f06f2f37e4f"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 5
+  },
+  "kpi": {
+    "delai_total_sec": 2100496,
+    "depassement_sla": true,
+    "score_confiance": 0.868,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "NOR",
+    "pays": "BE",
+    "mode_paiement": "PRELEVEMENT",
+    "devise": "USD",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "NAQ",
+  "fac_devise": "EUR",
+  "fac_modele": "rich",
+  "fac_priorite": "BASSE",
+  "source": "EDI"
+}

@@ -1,0 +1,156 @@
+{
+  "_id": "df7c0402c5554b9890a15e0d44a53f2f",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-14997",
+    "fac_key": "FAC-2025-14997--08cebc30f62b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-21T06:55:07Z",
+    "Montant_TTC": 25879.61,
+    "Montant_HT": 24530.44
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Retail",
+      "siren": "291884630"
+    },
+    "recepteur": {
+      "nom": "Atlas Énergie",
+      "siren": "880030184"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-21T07:40:07Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 671
+      }
+    ],
+    "date_derniere_decision": "2025-10-21T07:40:07Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-23T23:05:31Z",
+      "date_enregistrement": "2025-10-23T23:05:36Z",
+      "duree_traitement_sec": null,
+      "satellite": "GED1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-21T07:51:07Z",
+        "date_fin": "2025-10-22T16:54:03Z",
+        "duree_traitement_sec": 118976,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-10-22T16:54:03Z",
+        "date_fin": "2025-10-23T09:39:46Z",
+        "duree_traitement_sec": 60343,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-10-23T09:39:46Z",
+        "date_fin": "2025-10-23T23:05:31Z",
+        "duree_traitement_sec": 48345,
+        "satellite": "SAT-A",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-23T23:05:31Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "GED1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-25T17:30:22Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Maintenance",
+      "quantite": 10.66,
+      "prix_unitaire_ht": 6860.56,
+      "montant_ligne_ht": 16911.88,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 10.72,
+      "prix_unitaire_ht": 437.62,
+      "montant_ligne_ht": 1120.33,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Maintenance",
+      "quantite": 18.8,
+      "prix_unitaire_ht": 2008.11,
+      "montant_ligne_ht": 6498.23,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "fr",
+    "format_source": "json",
+    "date_creation_technique": "2025-10-21T06:55:16Z",
+    "date_maj_technique": "2025-10-29T07:24:21Z",
+    "trace_id": "68b017d0-363e-4dab-9c03-8f35de4bf1fc",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "SAT-B",
+    "file_attente": "q.rejets",
+    "priorite": "BASSE",
+    "tentatives": 2
+  },
+  "audit": {
+    "created_by": "api",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-10-21T06:55:07Z",
+    "updated_at": "2025-10-24T06:59:07Z",
+    "events_count": 2
+  },
+  "business": {
+    "client_segment": "Public",
+    "centre_cout": "CC-106",
+    "contrat_ref": "CTR-301035",
+    "commande_ref": "CMD-257229"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": false
+  }
+}

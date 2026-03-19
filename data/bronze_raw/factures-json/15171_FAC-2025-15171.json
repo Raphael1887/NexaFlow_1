@@ -1,0 +1,173 @@
+{
+  "_id": "076e2679e6314eea87b513dac074f01e",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-15171",
+    "fac_key": "FAC-2025-15171--a1545cf317cb",
+    "fac_type": "O2C",
+    "fac_emet": "PRIM",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-23T14:55:10Z",
+    "Montant_TTC": 13131.25,
+    "Montant_HT": 10942.71
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "582392460"
+    },
+    "recepteur": {
+      "nom": "Delta Digital",
+      "siren": "438946155"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-23T15:32:10Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 282
+      }
+    ],
+    "date_derniere_decision": "2025-03-23T15:32:10Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2025-03-25T11:05:51Z",
+      "date_enregistrement": "2025-03-25T11:05:53Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-23T16:02:10Z",
+        "date_fin": "2025-03-25T06:51:58Z",
+        "duree_traitement_sec": 139788,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-25T06:51:58Z",
+        "date_fin": "2025-03-25T11:05:51Z",
+        "duree_traitement_sec": 15233,
+        "satellite": "GED1",
+        "commentaire": ""
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2025-03-25T11:05:51Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2025-03-26T06:27:53Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-40965"
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 15.04,
+      "prix_unitaire_ht": 1588.49,
+      "montant_ligne_ht": 1865.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.01,
+      "prix_unitaire_ht": 932.19,
+      "montant_ligne_ht": 1814.03,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Télécom",
+      "quantite": 14.47,
+      "prix_unitaire_ht": 2200.07,
+      "montant_ligne_ht": 7262.79,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.0",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "json",
+    "date_creation_technique": "2025-03-23T14:55:18Z",
+    "date_maj_technique": "2025-04-02T14:52:59Z",
+    "trace_id": "273a9953-8236-4be1-9fb9-e45d799e41fd",
+    "correlation_id": "edbaf862-a9a6-47f3-9861-a5bb5b1556d3"
+  },
+  "routing": {
+    "canal_entree": "PORTAIL",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.workflow",
+    "priorite": "CRITIQUE",
+    "tentatives": 5
+  },
+  "pieces_jointes": [
+    {
+      "nom_fichier": "piece_1_6700.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 1793422,
+      "checksum": "b07757bd805a4b4db1ed367c98ee0b42"
+    },
+    {
+      "nom_fichier": "piece_2_5412.pdf",
+      "type_mime": "image/png",
+      "taille_octets": 99927,
+      "checksum": "064cdb8d506b4f62ac8ba22382d5365f"
+    },
+    {
+      "nom_fichier": "piece_3_2217.pdf",
+      "type_mime": "application/xml",
+      "taille_octets": 3760703,
+      "checksum": "94704ce47bae48999308240923a85d05"
+    }
+  ],
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-25T16:55:10Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-26T09:55:10Z"
+    },
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-24T00:55:10Z"
+    }
+  ],
+  "fac_region": "NOR",
+  "fac_devise": "MAD",
+  "fac_modele": "rich",
+  "fac_priorite": "CRITIQUE"
+}

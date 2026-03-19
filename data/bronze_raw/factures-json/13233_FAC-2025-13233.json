@@ -1,0 +1,126 @@
+{
+  "_id": "651d8bc3eaba4d7dba4eb4012fbd52f4",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-13233",
+    "fac_key": "FAC-2025-13233--649d69466f8c",
+    "fac_type": "O2C",
+    "fac_emet": "CERES",
+    "fac_nom": "Avoir correctif",
+    "fac_assu": true,
+    "fac_sdate": "2025-03-25T12:00:46Z",
+    "Montant_TTC": 11706.75,
+    "Montant_HT": 10642.5
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Industrie",
+      "siren": "403968979"
+    },
+    "recepteur": {
+      "nom": "Omega Santé",
+      "siren": "561102141"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-25T12:52:46Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 198
+      }
+    ],
+    "date_derniere_decision": "2025-03-25T12:52:46Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-03-27T23:19:09Z",
+      "date_enregistrement": "2025-03-27T23:19:09Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-25T13:04:46Z",
+        "date_fin": "2025-03-26T10:34:38Z",
+        "duree_traitement_sec": 77392,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-26T10:34:38Z",
+        "date_fin": "2025-03-26T11:35:09Z",
+        "duree_traitement_sec": 3631,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-03-26T11:35:09Z",
+        "date_fin": "2025-03-27T23:19:09Z",
+        "duree_traitement_sec": 128640,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-03-27T23:19:09Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-03-29T19:38:33Z",
+      "source": "ISIE",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 11.59,
+      "prix_unitaire_ht": 2040.05,
+      "montant_ligne_ht": 3417.05,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 19.21,
+      "prix_unitaire_ht": 5818.55,
+      "montant_ligne_ht": 7225.45,
+      "taux_tva": 0.1
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-010",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-25T16:00:46Z"
+    }
+  ]
+}

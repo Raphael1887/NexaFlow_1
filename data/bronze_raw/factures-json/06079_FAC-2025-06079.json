@@ -1,0 +1,171 @@
+{
+  "_id": "627898479c78496ca7579d7a728aa853",
+  "model_variant": "legacy",
+  "glob": {
+    "fac_id": "FAC-2025-06079",
+    "fac_key": "FAC-2025-06079--217f11d1f97b",
+    "fac_type": "O2C",
+    "fac_emet": "SAT2",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2025-09-28T19:32:59Z",
+    "Montant_TTC": 20213.55,
+    "Montant_HT": 19159.76
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Gamma Digital",
+      "siren": "887248137"
+    },
+    "recepteur": {
+      "nom": "Sigma Services",
+      "siren": "922924717"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-09-28T19:58:59Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 529
+      }
+    ],
+    "date_derniere_decision": "2025-09-28T19:58:59Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-10-02T01:13:19Z",
+      "date_enregistrement": "2025-10-02T01:13:22Z",
+      "duree_traitement_sec": null,
+      "satellite": "ISIE1",
+      "commentaire": ""
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-09-28T20:06:59Z",
+        "date_fin": "2025-09-30T04:16:24Z",
+        "duree_traitement_sec": 115765,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-09-30T04:16:24Z",
+        "date_fin": "2025-09-30T12:00:48Z",
+        "duree_traitement_sec": 27864,
+        "satellite": "PRIMO2",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-09-30T12:00:48Z",
+        "date_fin": "2025-10-02T01:13:19Z",
+        "duree_traitement_sec": 133951,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-10-02T01:13:19Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "ISIE1",
+        "commentaire": ""
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-10-03T12:24:08Z",
+      "source": "GED",
+      "commentaire": "Clôture après rejet métier",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.32,
+      "prix_unitaire_ht": 1286.01,
+      "montant_ligne_ht": 3970.65,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 18.63,
+      "prix_unitaire_ht": 2674.68,
+      "montant_ligne_ht": 9963.89,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 8.28,
+      "prix_unitaire_ht": 324.52,
+      "montant_ligne_ht": 838.09,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Formation",
+      "quantite": 10.57,
+      "prix_unitaire_ht": 4344.26,
+      "montant_ligne_ht": 4387.13,
+      "taux_tva": 0.055
+    }
+  ],
+  "routing": {
+    "canal_entree": "EDI",
+    "satellite_cible": "GED1",
+    "satellite_source": "ISIE1",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "system",
+    "created_at": "2025-09-28T19:32:59Z",
+    "updated_at": "2025-09-29T03:01:59Z",
+    "events_count": 11
+  },
+  "kpi": {
+    "delai_total_sec": 95621,
+    "depassement_sla": false,
+    "score_confiance": 0.802,
+    "nb_rejets_techniques": 1,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-09-29T03:32:59Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2025-10-01T17:32:59Z"
+    }
+  ],
+  "legacy_flags": {
+    "isMigrated": false,
+    "sourceSystem": "v1-api"
+  },
+  "header": {
+    "invoiceNumber": "FAC-2025-06079",
+    "invoiceDate": "2025-09-28T19:32:59Z",
+    "issuerName": "Gamma Digital"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_id": "cd9fa81618864d189ed4a94fccbf9c61",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2026-06260",
+    "fac_key": "FAC-2026-06260--2588bbebd54d",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2026-02-26T17:28:16Z",
+    "Montant_TTC": 5511.64,
+    "Montant_HT": 5511.64
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Holding",
+      "siren": "009313938"
+    },
+    "recepteur": {
+      "nom": "Omega Digital",
+      "siren": "398403033"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-02-26T17:34:16Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 675
+      }
+    ],
+    "date_derniere_decision": "2026-02-26T17:34:16Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2026-03-01T00:17:11Z",
+      "date_enregistrement": "2026-03-01T00:17:13Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES2",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-02-26T18:00:16Z",
+        "date_fin": "2026-02-27T02:04:29Z",
+        "duree_traitement_sec": 29053,
+        "satellite": "CERES2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-02-27T02:04:29Z",
+        "date_fin": "2026-02-28T08:03:58Z",
+        "duree_traitement_sec": 107969,
+        "satellite": "MEWS1",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2026-02-28T08:03:58Z",
+        "date_fin": "2026-03-01T00:17:11Z",
+        "duree_traitement_sec": 58393,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2026-03-01T00:17:11Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES2",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2026-03-02T07:57:10Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 1.8,
+      "prix_unitaire_ht": 2211.7,
+      "montant_ligne_ht": 3399.81,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 12.06,
+      "prix_unitaire_ht": 291.19,
+      "montant_ligne_ht": 1314.1,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Conseil",
+      "quantite": 6.9,
+      "prix_unitaire_ht": 97.68,
+      "montant_ligne_ht": 358.8,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 11.68,
+      "prix_unitaire_ht": 44.31,
+      "montant_ligne_ht": 65.09,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Maintenance",
+      "quantite": 14.88,
+      "prix_unitaire_ht": 29.53,
+      "montant_ligne_ht": 147.18,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 6,
+      "designation": "Maintenance",
+      "quantite": 6.07,
+      "prix_unitaire_ht": 46.7,
+      "montant_ligne_ht": 226.66,
+      "taux_tva": 0.0
+    }
+  ],
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES2",
+    "file_attente": "q.pa",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "system",
+    "created_at": "2026-02-26T17:28:16Z",
+    "updated_at": "2026-02-28T01:21:16Z",
+    "events_count": 12
+  },
+  "kpi": {
+    "delai_total_sec": 414107,
+    "depassement_sla": true,
+    "score_confiance": 0.73,
+    "nb_rejets_techniques": 2,
+    "nb_rejets_metier": 0
+  }
+}

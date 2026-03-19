@@ -1,0 +1,158 @@
+{
+  "_id": "f9c989abb2a1459fb103bdc4b0bd8ad3",
+  "model_variant": "standard",
+  "glob": {
+    "fac_id": "FAC-2025-18017",
+    "fac_key": "FAC-2025-18017--050f08959e43",
+    "fac_type": "O2C",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture logistique régionale",
+    "fac_assu": true,
+    "fac_sdate": "2025-08-07T00:31:32Z",
+    "Montant_TTC": 14375.81,
+    "Montant_HT": 13068.92
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Hexa Consulting",
+      "siren": "554643419"
+    },
+    "recepteur": {
+      "nom": "Delta Retail",
+      "siren": "336444678"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-08-07T01:11:32Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 553
+      }
+    ],
+    "date_derniere_decision": "2025-08-07T01:11:32Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-08-08T15:05:44Z",
+      "date_enregistrement": "2025-08-08T15:05:44Z",
+      "duree_traitement_sec": null,
+      "satellite": "SAT-A",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-08-07T01:27:32Z",
+        "date_fin": "2025-08-07T07:52:08Z",
+        "duree_traitement_sec": 23076,
+        "satellite": "ISIE1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-08-07T07:52:08Z",
+        "date_fin": "2025-08-07T23:14:31Z",
+        "duree_traitement_sec": 55343,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-08-07T23:14:31Z",
+        "date_fin": "2025-08-08T15:05:44Z",
+        "duree_traitement_sec": 57073,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-08-08T15:05:44Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-08-09T14:27:51Z",
+      "source": "PA/Satellite",
+      "commentaire": "Clôture suite à émission d’un avoir",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Energie",
+      "quantite": 5.69,
+      "prix_unitaire_ht": 444.0,
+      "montant_ligne_ht": 1549.1,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 4.94,
+      "prix_unitaire_ht": 1967.27,
+      "montant_ligne_ht": 6803.71,
+      "taux_tva": 0.1
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Formation",
+      "quantite": 13.62,
+      "prix_unitaire_ht": 3613.59,
+      "montant_ligne_ht": 4716.11,
+      "taux_tva": 0.1
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ETL",
+    "origine_flux": "GED",
+    "langue_document": "en",
+    "format_source": "edifact",
+    "date_creation_technique": "2025-08-07T00:31:36Z",
+    "date_maj_technique": "2025-08-10T15:14:28Z",
+    "trace_id": "98938485-d69e-44e9-b8e3-5dc4231758e8",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "ISIE1",
+    "satellite_source": "MEWS1",
+    "file_attente": "q.workflow",
+    "priorite": "NORMALE",
+    "tentatives": 0
+  },
+  "audit": {
+    "created_by": "system",
+    "updated_by": "workflow-engine",
+    "created_at": "2025-08-07T00:31:32Z",
+    "updated_at": "2025-08-12T02:03:32Z",
+    "events_count": 12
+  },
+  "flat_attrs": {
+    "plateforme_code": "NEXA",
+    "region": "IDF",
+    "pays": "FR",
+    "mode_paiement": "CB",
+    "devise": "EUR",
+    "nature_document": "RECTIFICATIVE",
+    "is_test": false,
+    "has_attachment": false
+  },
+  "fac_region": "PACA",
+  "fac_devise": "MAD",
+  "fac_modele": "compact",
+  "fac_priorite": "CRITIQUE"
+}

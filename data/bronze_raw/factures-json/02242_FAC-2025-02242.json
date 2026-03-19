@@ -1,0 +1,164 @@
+{
+  "_id": "1c601a3229d846d6a2bd1913b76f1eca",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-02242",
+    "fac_key": "FAC-2025-02242--c167cfced904",
+    "fac_type": "P2P",
+    "fac_emet": "SAT1",
+    "fac_nom": "Facture prestations de conseil",
+    "fac_assu": false,
+    "fac_sdate": "2025-04-05T12:26:39Z",
+    "Montant_TTC": 23080.88,
+    "Montant_HT": 19234.07
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Delta Holding",
+      "siren": "243569493"
+    },
+    "recepteur": {
+      "nom": "Alpha Holding",
+      "siren": "527983023"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-04-05T13:15:39Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 686
+      }
+    ],
+    "date_derniere_decision": "2025-04-05T13:15:39Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-04-08T13:19:27Z",
+      "date_enregistrement": "2025-04-08T13:19:31Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-04-05T13:26:39Z",
+        "date_fin": "2025-04-07T06:28:33Z",
+        "duree_traitement_sec": 147714,
+        "satellite": "SAT-B",
+        "commentaire": ""
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-04-07T06:28:33Z",
+        "date_fin": "2025-04-08T04:04:55Z",
+        "duree_traitement_sec": 77782,
+        "satellite": "PRIMO1",
+        "commentaire": ""
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-04-08T04:04:55Z",
+        "date_fin": "2025-04-08T13:19:27Z",
+        "duree_traitement_sec": 33272,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-04-08T13:19:27Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-04-09T16:30:09Z",
+      "source": "ISIE",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 10.75,
+      "prix_unitaire_ht": 1484.25,
+      "montant_ligne_ht": 4066.88,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 5.87,
+      "prix_unitaire_ht": 2765.66,
+      "montant_ligne_ht": 9317.89,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 16.44,
+      "prix_unitaire_ht": 162.4,
+      "montant_ligne_ht": 518.38,
+      "taux_tva": 0.2
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Logistique",
+      "quantite": 14.48,
+      "prix_unitaire_ht": 1355.67,
+      "montant_ligne_ht": 5330.92,
+      "taux_tva": 0.2
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "ETL",
+    "origine_flux": "SFTP",
+    "langue_document": "en",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-04-05T12:27:07Z",
+    "date_maj_technique": "2025-04-09T11:30:47Z",
+    "trace_id": "1bd94cdd-3641-43eb-8059-00b9e266b234",
+    "correlation_id": null
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "PRIMO2",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "NORMALE",
+    "tentatives": 1
+  },
+  "audit": {
+    "created_by": "collector",
+    "updated_by": "pa-gateway",
+    "created_at": "2025-04-05T12:26:39Z",
+    "updated_at": "2025-04-09T21:32:39Z",
+    "events_count": 11
+  },
+  "business": {
+    "client_segment": "ETI",
+    "centre_cout": "CC-354",
+    "contrat_ref": "CTR-669966",
+    "commande_ref": "CMD-528267"
+  },
+  "compliance": {
+    "factur_x": true,
+    "archivage_legal": false,
+    "signature_presente": true,
+    "piste_audit_fiable": true
+  }
+}

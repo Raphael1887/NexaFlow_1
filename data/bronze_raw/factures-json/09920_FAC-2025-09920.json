@@ -1,0 +1,155 @@
+{
+  "_id": "786ba4185266414cba00213830a3b8ee",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2025-09920",
+    "fac_key": "FAC-2025-09920--787e5b6541f8",
+    "fac_type": "O2C",
+    "fac_emet": "ISIE",
+    "fac_nom": "Facture services mensuels",
+    "fac_assu": false,
+    "fac_sdate": "2025-10-30T12:45:57Z",
+    "Montant_TTC": 5332.55,
+    "Montant_HT": 5332.55
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Omega Holding",
+      "siren": "006832619"
+    },
+    "recepteur": {
+      "nom": "Luna Logistics",
+      "siren": "767646410"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-10-30T13:23:57Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 670
+      }
+    ],
+    "date_derniere_decision": "2025-10-30T13:23:57Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "PAYEE",
+      "date_debut": "2025-11-04T05:23:13Z",
+      "date_enregistrement": "2025-11-04T05:23:16Z",
+      "duree_traitement_sec": null,
+      "satellite": "CERES1",
+      "commentaire": "Validation manuelle"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-10-30T13:36:57Z",
+        "date_fin": "2025-11-01T02:59:04Z",
+        "duree_traitement_sec": 134527,
+        "satellite": "SAT-A",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-11-01T02:59:04Z",
+        "date_fin": "2025-11-03T02:14:18Z",
+        "duree_traitement_sec": 170114,
+        "satellite": "PRIMO2",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "VALIDEE",
+        "date_debut": "2025-11-03T02:14:18Z",
+        "date_fin": "2025-11-04T05:23:13Z",
+        "duree_traitement_sec": 97735,
+        "satellite": "MEWS1",
+        "commentaire": ""
+      },
+      {
+        "statut": "PAYEE",
+        "date_debut": "2025-11-04T05:23:13Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "CERES1",
+        "commentaire": "Validation manuelle"
+      }
+    ],
+    "cloture_finale": {
+      "code": "PAYEE",
+      "date_cloture": "2025-11-06T07:23:12Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Cloud",
+      "quantite": 17.98,
+      "prix_unitaire_ht": 163.63,
+      "montant_ligne_ht": 501.17,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Logistique",
+      "quantite": 17.74,
+      "prix_unitaire_ht": 825.84,
+      "montant_ligne_ht": 2064.57,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Cloud",
+      "quantite": 14.67,
+      "prix_unitaire_ht": 357.99,
+      "montant_ligne_ht": 1501.12,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 13.14,
+      "prix_unitaire_ht": 15.12,
+      "montant_ligne_ht": 68.79,
+      "taux_tva": 0.0
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Télécom",
+      "quantite": 16.31,
+      "prix_unitaire_ht": 1159.49,
+      "montant_ligne_ht": 1196.9,
+      "taux_tva": 0.0
+    }
+  ],
+  "metadata": {
+    "schema_version": "1.1",
+    "modele_source": "ERP",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "factur-x",
+    "date_creation_technique": "2025-10-30T12:45:58Z",
+    "date_maj_technique": "2025-11-03T09:48:06Z",
+    "trace_id": "30f21aa3-8d15-4315-a04c-965a47114f5a",
+    "correlation_id": "0c9ad1f7-c6ef-4d01-b00c-2eb1093ce892"
+  },
+  "routing": {
+    "canal_entree": "SFTP",
+    "satellite_cible": "MEWS1",
+    "satellite_source": "CERES1",
+    "file_attente": "q.factures",
+    "priorite": "HAUTE",
+    "tentatives": 2
+  },
+  "source": "API",
+  "fac_id": "FAC-2025-09920"
+}

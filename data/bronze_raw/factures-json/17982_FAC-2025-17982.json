@@ -1,0 +1,178 @@
+{
+  "_id": "cf1d10317ed347c3b114a897f69b297c",
+  "model_variant": "rich",
+  "glob": {
+    "fac_id": "FAC-2025-17982",
+    "fac_key": "FAC-2025-17982--da8a9245d278",
+    "fac_type": "P2P",
+    "fac_emet": "NEXA",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": false,
+    "fac_sdate": "2025-03-02T09:33:33Z",
+    "Montant_TTC": 5678.4,
+    "Montant_HT": 5382.37
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Luna Services",
+      "siren": "806679432"
+    },
+    "recepteur": {
+      "nom": "Alpha Logistics",
+      "siren": null
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2025-03-02T10:23:33Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 352
+      }
+    ],
+    "date_derniere_decision": "2025-03-02T10:23:33Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "REJETEE",
+      "date_debut": "2025-03-04T08:04:02Z",
+      "date_enregistrement": "2025-03-04T08:04:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "MEWS1",
+      "commentaire": "Contrôle automatique"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2025-03-02T10:35:33Z",
+        "date_fin": "2025-03-02T20:29:57Z",
+        "duree_traitement_sec": 35664,
+        "satellite": "CERES1",
+        "commentaire": "Contrôle automatique"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2025-03-02T20:29:57Z",
+        "date_fin": "2025-03-04T08:04:02Z",
+        "duree_traitement_sec": 128045,
+        "satellite": "CERES1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "REJETEE",
+        "date_debut": "2025-03-04T08:04:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "MEWS1",
+        "commentaire": "Contrôle automatique"
+      }
+    ],
+    "cloture_finale": {
+      "code": "REJETEE",
+      "date_cloture": "2025-03-05T08:13:34Z",
+      "source": "Portail",
+      "commentaire": "Clôture automatique après paiement",
+      "reference_cloture_REJET": {
+        "type": null,
+        "fac_id": null
+      }
+    }
+  },
+  "lignes": [
+    {
+      "ligne_id": 1,
+      "designation": "Conseil",
+      "quantite": 11.72,
+      "prix_unitaire_ht": 570.2,
+      "montant_ligne_ht": 2159.75,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 2,
+      "designation": "Conseil",
+      "quantite": 9.44,
+      "prix_unitaire_ht": 242.85,
+      "montant_ligne_ht": 778.51,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 3,
+      "designation": "Energie",
+      "quantite": 18.02,
+      "prix_unitaire_ht": 854.83,
+      "montant_ligne_ht": 1686.57,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 4,
+      "designation": "Télécom",
+      "quantite": 3.94,
+      "prix_unitaire_ht": 87.03,
+      "montant_ligne_ht": 202.31,
+      "taux_tva": 0.055
+    },
+    {
+      "ligne_id": 5,
+      "designation": "Cloud",
+      "quantite": 17.9,
+      "prix_unitaire_ht": 468.32,
+      "montant_ligne_ht": 555.23,
+      "taux_tva": 0.055
+    }
+  ],
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "API",
+    "origine_flux": "SFTP",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2025-03-02T09:33:39Z",
+    "date_maj_technique": "2025-03-21T06:23:23Z",
+    "trace_id": "60770452-129b-4876-bc10-fcfe6fd69c48",
+    "correlation_id": "8fe5e5ab-8e4c-40ff-9b66-277b5208e616"
+  },
+  "routing": {
+    "canal_entree": "API",
+    "satellite_cible": "SAT-A",
+    "satellite_source": "GED1",
+    "file_attente": "q.rejets",
+    "priorite": "CRITIQUE",
+    "tentatives": 4
+  },
+  "kpi": {
+    "delai_total_sec": 1649767,
+    "depassement_sla": false,
+    "score_confiance": 0.518,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 2
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "ERROR",
+      "message": "SIREN récepteur absent",
+      "date_detection": "2025-03-04T11:33:33Z"
+    },
+    {
+      "code": "ANO-003",
+      "severite": "WARN",
+      "message": "Métadonnée manquante",
+      "date_detection": "2025-03-02T17:33:33Z"
+    }
+  ],
+  "business": {
+    "client_segment": "Grand compte",
+    "centre_cout": "CC-235",
+    "contrat_ref": "CTR-864227",
+    "commande_ref": "CMD-860787"
+  },
+  "compliance": {
+    "factur_x": false,
+    "archivage_legal": false,
+    "signature_presente": false,
+    "piste_audit_fiable": true
+  }
+}

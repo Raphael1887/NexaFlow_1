@@ -1,0 +1,120 @@
+{
+  "_id": "f486c1e8030943f5964f50e67673c8ed",
+  "model_variant": "minimal",
+  "glob": {
+    "fac_id": "FAC-2026-16948",
+    "fac_key": "FAC-2026-16948--931ebb024fba",
+    "fac_type": "P2P",
+    "fac_emet": "OCTAVE",
+    "fac_nom": "Facture maintenance préventive",
+    "fac_assu": true,
+    "fac_sdate": "2026-03-03T06:19:06Z",
+    "Montant_TTC": 12513.75,
+    "Montant_HT": 12513.75
+  },
+  "tiers": {
+    "emetteur": {
+      "nom": "Nova Santé",
+      "siren": "211286788"
+    },
+    "recepteur": {
+      "nom": "Hexa Holding",
+      "siren": "950805977"
+    }
+  },
+  "pa": {
+    "etat_actuel": "ACCEPTEE",
+    "historique": [
+      {
+        "date_retour": "2026-03-03T06:30:06Z",
+        "statut_retour": "ACCEPTEE",
+        "code_erreur": null,
+        "message_erreur": null,
+        "duree_traitement_sec": 883
+      }
+    ],
+    "date_derniere_decision": "2026-03-03T06:30:06Z"
+  },
+  "workflow": {
+    "etat_actuel": {
+      "statut": "LITIGE",
+      "date_debut": "2026-03-05T09:28:02Z",
+      "date_enregistrement": "2026-03-05T09:28:06Z",
+      "duree_traitement_sec": null,
+      "satellite": "PRIMO2",
+      "commentaire": "Escalade métier"
+    },
+    "historique_statuts": [
+      {
+        "statut": "RECUE",
+        "date_debut": "2026-03-03T06:52:06Z",
+        "date_fin": "2026-03-03T17:39:41Z",
+        "duree_traitement_sec": 38855,
+        "satellite": "PRIMO1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "EN_VALIDATION",
+        "date_debut": "2026-03-03T17:39:41Z",
+        "date_fin": "2026-03-05T09:28:02Z",
+        "duree_traitement_sec": 143301,
+        "satellite": "ISIE1",
+        "commentaire": "Escalade métier"
+      },
+      {
+        "statut": "LITIGE",
+        "date_debut": "2026-03-05T09:28:02Z",
+        "date_fin": null,
+        "duree_traitement_sec": null,
+        "satellite": "PRIMO2",
+        "commentaire": "Escalade métier"
+      }
+    ],
+    "cloture_finale": {
+      "code": "LITIGE_RECTIFICATIVE",
+      "date_cloture": "2026-03-06T21:03:05Z",
+      "source": "GED",
+      "commentaire": "Clôture suite à facture rectificative",
+      "reference_cloture_REJET": {
+        "type": "RECTIFICATIVE",
+        "fac_id": "RECT-2025-91419"
+      }
+    }
+  },
+  "metadata": {
+    "schema_version": "2.1",
+    "modele_source": "Import manuel",
+    "origine_flux": "EMAIL",
+    "langue_document": "fr",
+    "format_source": "pdf+xml",
+    "date_creation_technique": "2026-03-03T06:19:08Z",
+    "date_maj_technique": "2026-03-13T15:25:43Z",
+    "trace_id": "8c46e474-6c05-4d5d-be1a-ea1c885a64d4",
+    "correlation_id": "74176c72-0964-4a8e-a124-4c1815cf8501"
+  },
+  "routing": {
+    "canal_entree": "EMAIL",
+    "satellite_cible": "SAT-B",
+    "satellite_source": "PRIMO1",
+    "file_attente": "q.factures",
+    "priorite": "CRITIQUE",
+    "tentatives": 2
+  },
+  "kpi": {
+    "delai_total_sec": 1805311,
+    "depassement_sla": true,
+    "score_confiance": 0.626,
+    "nb_rejets_techniques": 0,
+    "nb_rejets_metier": 0
+  },
+  "anomalies": [
+    {
+      "code": "ANO-001",
+      "severite": "INFO",
+      "message": "Statut reçu hors séquence",
+      "date_detection": "2026-03-05T22:19:06Z"
+    }
+  ],
+  "source": "SFTP",
+  "fac_id": "FAC-2026-16948"
+}
